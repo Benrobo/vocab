@@ -156,7 +156,9 @@ function Deck() {
       >
         <SwipeButton direction="left" progress={progress} onSwipe={swipe} />
         <div className="min-w-0 flex-1">
-          {topCard ? <PronounceWordButton word={topCard.word} /> : null}
+          {topCard ? (
+            <PronounceWordButton key={topCard.word.id} word={topCard.word} />
+          ) : null}
         </div>
         <SwipeButton direction="right" progress={progress} onSwipe={swipe} />
       </div>

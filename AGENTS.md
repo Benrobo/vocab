@@ -20,6 +20,7 @@ apps/app/            The web app (React, Vite, TanStack Router, Tailwind)
   src/modules/       Product domains (see below)
   src/components/    App-wide UI primitives with no domain knowledge
   src/hooks/         App-wide hooks: storage, media queries, sound, speech and gaze
+  src/lib/speech/    The worker that says words with Kokoro
   src/lib/storage/   The storage adapters, and index.ts, which picks one
   src/utils/         Domain-free helpers: dates, text and class names
   src/styles/        globals.css: design tokens, themes, motion
@@ -238,9 +239,17 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   enter and exit animations stay in CSS tokens. Both respect reduced motion. In
   code, check it with `usePrefersReducedMotion()`.
 - Sheets go through `AdaptiveSheet` (a vaul drawer below `lg`, a Radix dialog
-  from `lg` up). Pronunciation goes through `useSpeech()`, which uses the
-  browser's speech synthesis in British English, and its button is hidden where
-  that is unsupported. Sharing uses the Web Share API with a clipboard fallback.
+  from `lg` up). Sharing uses the Web Share API with a clipboard fallback.
+- Pronunciation goes through `useSpeech()`. `lib/speech/speech-worker.ts` runs
+  Kokoro's Emma voice on the reader's device and makes each word from its IPA.
+  Never store audio files for words or add the model to the repository. It
+  downloads on the first Listen (about 92 MB, from a fixed Hugging Face version)
+  and is kept in the browser's Cache Storage. Kokoro says single words badly, so
+  it says a short phrase first, which is then cut off. Kokoro rounds its timings
+  to whole steps, so the cut must too. If Kokoro can't run, `useSpeech()` uses
+  the browser's voice. Two headers let Kokoro use several threads, which makes
+  it about three times faster. They are in `vercel.json` and `vite.config.ts`.
+  Because of them, files from other sites must allow cross-origin use.
 - Toasts are Sonner's own: call `toast.success()`, `toast.info()` or
   `toast.error()` from `sonner`. If an action can be repeated, pass an `id` so
   its toast updates instead of adding another. `ui/sonner.tsx` styles every
@@ -274,7 +283,9 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   `storage.set(key, value)` and `storage.remove(key)`. In React, use
   `useStorage(key, schema)`, which works like `useState` and updates every
   component that uses that key. Nothing else touches `localStorage`, except the
-  theme script in `index.html`, which runs before the app loads.
+  theme script in `index.html`, which runs before the app loads. The downloaded
+  voice is the one thing kept in Cache Storage, because it is too big for
+  `localStorage`.
 - **Storage is an adapter.** `StorageAdapter` (`storage-adapter.ts`) is the base
   class, `LocalStorageAdapter` (`local-storage.ts`) extends it, and `index.ts`
   creates the one the app uses. To add another, such as IndexedDB, write a class

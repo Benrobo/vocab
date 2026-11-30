@@ -231,11 +231,37 @@ they sit above the tab bar. The left and right offsets are 0 so that Sonner's
 phone layout keeps them centred. Actions that can be repeated pass an id, so
 their toast updates instead of adding another.
 
-## Speech synthesis for pronunciation
+## Kokoro for pronunciation
 
-The browser's `speechSynthesis` speaks each word in British English. There are
-no audio files to write, host or license, and the button hides itself where
-the API is missing.
+Words were first spoken by the browser's `speechSynthesis`. Its voices differ
+between devices, and some are unclear or say words wrongly. Recording each word
+would add a file for every word, so the owner chose Kokoro, a free voice model
+with an Apache 2.0 licence. It makes any word from its IPA on the reader's
+device, with no audio files, backend or account.
+
+- **Download:** the model is about 92 MB, so it only downloads on the first
+  Listen, and the button shows its progress. It comes from one fixed version on
+  Hugging Face, stays out of the repository and is kept in Cache Storage. The
+  browser can still clear it. Vite also builds the 15 MB program that runs it
+  (about 4 MB compressed). It loads when needed and uses the normal browser
+  cache.
+- **Accuracy:** Kokoro says single words badly. In a test of 48 words in Chrome,
+  a speech recogniser compared the sounds it heard with our IPA. It rated 6
+  clips as poor for words on their own, and 1 when a short phrase came first.
+  A longer phrase was slower and no more accurate. The app cuts that phrase off
+  using the model's timings, rounded to whole steps as the model does.
+- **Speed:** the cross-origin headers let it use several threads. On an M4 Pro,
+  a new word takes about 1.5 seconds with four threads and 4.8 with one. Words
+  already played stay in memory until the page reloads, so replaying them is
+  instant. It runs in a worker, so the page doesn't freeze.
+- **Fallback:** if Kokoro can't download or run, the app says so and uses the
+  browser's voice. Kokoro used over 800 MB of memory at its peak in desktop
+  Chrome. A phone with too little memory may reload the page instead of using
+  the fallback, so test on real phones.
+
+We use `onnxruntime-web` directly. `kokoro-js` also turns spelling into sounds,
+which we don't need because every word has its IPA. `comlink` lets the app call
+the worker like a normal function.
 
 ## Blocking loader reloads
 

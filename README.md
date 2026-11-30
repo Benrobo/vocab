@@ -56,6 +56,16 @@ Words live in `apps/app/src/modules/vocabulary/data/words/`, one file per
 letter. The [`vocabulary-library`](.agents/skills/vocabulary-library/SKILL.md)
 skill describes how to add or change entries.
 
+## Pronunciation
+
+Listen uses the British voice Emma from
+[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open voice model with an
+Apache 2.0 licence. It runs on your device. The first time you press Listen,
+your browser downloads the model (about 92 MB) from
+[Hugging Face](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped)
+and keeps it for next time, unless it needs the space. If Kokoro can't run, the
+app uses your browser's own voice.
+
 ## Deploying
 
 The app builds to static files in `apps/app/dist`. To deploy it, import the

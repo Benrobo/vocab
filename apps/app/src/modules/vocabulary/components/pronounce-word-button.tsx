@@ -15,18 +15,20 @@ const WAVE_PROFILE = [
 const WAVE_PROFILE_PEAK = 24;
 
 export function PronounceWordButton({ word }: { word: VocabularyWord }) {
-  const { canSpeak, isSpeaking, speak } = useSpeech();
-
-  if (!canSpeak) {
-    return null;
-  }
+  const { status, downloadPercent, speak } = useSpeech();
+  const isLoading = status === "loading";
 
   return (
     <Button
       variant="outline"
-      aria-label={`Listen to ${word.word}`}
-      data-speaking={isSpeaking}
-      onClick={() => speak(word.word)}
+      aria-label={
+        isLoading
+          ? `Loading the voice for ${word.word}`
+          : `Listen to ${word.word}`
+      }
+      aria-busy={isLoading}
+      data-speaking={status === "speaking"}
+      onClick={() => speak(word)}
       className="h-16 w-full justify-start gap-3 pr-4.5 pl-2.5 text-brand-ink shadow-control"
     >
       <span className="relative grid size-11 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground">
@@ -34,12 +36,18 @@ export function PronounceWordButton({ word }: { word: VocabularyWord }) {
           aria-hidden
           className="pointer-events-none absolute inset-0 rounded-full opacity-0 group-data-[speaking=true]/button:animate-speak-ring motion-reduce:group-data-[speaking=true]/button:animate-none"
         />
-        <HugeiconsIcon
-          icon={VolumeHighIcon}
-          strokeWidth={2}
-          className="[&_path:first-child]:fill-current group-data-[speaking=true]/button:[&_path:not(:first-child)]:animate-speak-waves motion-reduce:group-data-[speaking=true]/button:[&_path:not(:first-child)]:animate-none"
-          aria-hidden
-        />
+        {downloadPercent === null ? (
+          <HugeiconsIcon
+            icon={VolumeHighIcon}
+            strokeWidth={2}
+            className="group-aria-busy/button:animate-pulse [&_path:first-child]:fill-current group-data-[speaking=true]/button:[&_path:not(:first-child)]:animate-speak-waves motion-reduce:group-aria-busy/button:animate-none motion-reduce:group-aria-busy/button:opacity-50 motion-reduce:group-data-[speaking=true]/button:[&_path:not(:first-child)]:animate-none"
+            aria-hidden
+          />
+        ) : (
+          <span className="font-semibold text-xs tabular-nums">
+            {downloadPercent}%
+          </span>
+        )}
       </span>
       <span
         aria-hidden

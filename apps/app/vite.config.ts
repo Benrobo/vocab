@@ -5,6 +5,10 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
 
 const VOCABULARY_LIBRARY_CHUNK_LIMIT_KB = 900;
+const SPEECH_THREAD_HEADERS = {
+  "Cross-Origin-Opener-Policy": "same-origin",
+  "Cross-Origin-Embedder-Policy": "require-corp",
+};
 
 export default defineConfig({
   plugins: [
@@ -19,9 +23,17 @@ export default defineConfig({
   },
   server: {
     port: 5310,
+    headers: SPEECH_THREAD_HEADERS,
   },
   preview: {
     port: 5311,
+    headers: SPEECH_THREAD_HEADERS,
+  },
+  worker: {
+    format: "es",
+  },
+  optimizeDeps: {
+    exclude: ["onnxruntime-web"],
   },
   build: {
     chunkSizeWarningLimit: VOCABULARY_LIBRARY_CHUNK_LIMIT_KB,
