@@ -58,9 +58,9 @@ skill describes how to add or change entries.
 
 ## Deploying
 
-The app builds to static files in `apps/app/dist`. Deploy it to Vercel from the
-root of the repository. `vercel.json` has all the settings, so nothing needs to
-be changed in the dashboard.
+The app builds to static files in `apps/app/dist`. To deploy it, import the
+repository into Vercel and set the Root Directory to `apps/app`. The other build
+settings are in `apps/app/vercel.json`.
 
 ## Licence
 

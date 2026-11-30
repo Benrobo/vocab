@@ -148,12 +148,16 @@ Source Serif 4 and Hanken Grotesk packages when the native design arrived.
 
 ## Static deployment
 
-The app builds to static files for Vercel. `vercel.json` is at the root, so a
-deployment needs no dashboard settings. It builds the app and sends every page
-to `index.html`, so pages can be opened directly. Files in `/assets` are left
-out of that rule, so a missing one gives a 404 instead of the home page. Their
-names change with their contents, so browsers can keep them for a year.
-`.vercelignore` limits what is uploaded to what the build needs.
+The app builds to static files for Vercel. The project's Root Directory must be
+`apps/app`, because Vercel reads `vercel.json` from that folder. Its paths start
+there too, so the output folder is `dist`. With `apps/app/dist`, Vercel looks in
+`apps/app/apps/app/dist` and the deployment fails.
+
+`vercel.json` builds the app and sends every page to `index.html`, so pages can
+be opened directly. Files in `/assets` are left out of that rule, so a missing
+one gives a 404 instead of the home page. Their names change with their
+contents, so browsers can keep them for a year. `.vercelignore` stays at the
+root and limits the files to what the build needs.
 
 ## Native-app design
 
