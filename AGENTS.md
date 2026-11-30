@@ -141,8 +141,9 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   (the Today pager), `example` (the example panel), `raised` (outline buttons),
   `knock` (details cut out of filled tab icons), `glass`, `glass-edge`,
   `glass-highlight`, `scrim`, and Vee's `mascot-ink`, `mascot-cream`,
-  `mascot-shade`, `mascot-blush` and `mascot-mark` (the accent mark, which
-  `AppMark` turns white). Shadows, radii, easings and animations are tokens too.
+  `mascot-shade`, `mascot-blush`, `mascot-mark` (the accent mark, which
+  `AppMark` turns white) and `mascot-limb` (its waving arms, which must show
+  against the page). Shadows, radii, easings and animations are tokens too.
   The default Tailwind palette is disabled, so only these exist. Every colour
   that changes with the theme uses `light-dark()`. Never hardcode a colour in a
   component or use an arbitrary colour class.
@@ -170,27 +171,40 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   `MascotAvatar`, `showToast`) and are built from `ui/` pieces. Shared
   components accept slots (`actions`, `children`, render functions) instead of
   importing domains.
-- Below `lg`, Today is a chat with Vee (`DailyWordChat`), on trial. It copies
-  "C · Chat" and "C · Word details" in `design/vocab-app.html`, so check any
-  change against them. `docs/decisions.md` lists the only agreed differences.
-  Its messages come from `createDailyChat(words, replies, startedAt)`, a pure
-  function, so change the conversation there. Vee isn't an AI and must never
-  look like one: replies are fixed buttons, never a text box. `DailyWordPages`,
+- Below `lg`, Today is a chat with Vee (`DailyWordChat`), on trial. New words
+  open on a welcome, where Vee asks whether the reader is ready. After Yes, the
+  words arrive one at a time. After No, Vee sleeps until the reader is ready.
+  Once the reader has said Yes, coming back shows the whole chat. Vee isn't an
+  AI and must never look like one: readers answer with fixed buttons, never a
+  text box. The cards, bubbles, header and details sheet copy "C · Chat" and
+  "C · Word details" in `design/vocab-app.html`, so check any change against
+  them. `docs/decisions.md` lists the only agreed differences. `DailyWordPages`,
   the previous layout, stays until the owner chooses. Then delete the one not
   chosen, with its tests and any parts only it uses.
+- The chat's messages come from `createDailyChat(words, startedAt)`, a pure
+  function, and their wording from `daily-chat-copy.ts`, so change the
+  conversation there. `useChatDelivery` decides when each message arrives, and
+  `useChatScroll` keeps the newest one in view unless the reader has scrolled
+  up. Every row in the chat needs `data-chat-row`. Older rows move to their new
+  places with `glideFrom` (`src/lib/glide.ts`), while the new message grows with
+  `animate-message-grow`. Both take 520ms with the same easing, so they move as
+  one. Always change them together.
 - The word pages in `DailyWordPages` scale with the screen. `fluid-page` sets
   `--spacing` from the available height and width, so size anything inside it
   with spacing utilities and `text-[length:--spacing(4.25)]`, never fixed `rem`
   text. Use the `short` variant (under 44rem tall) to tighten layouts on small
   phones. Check page layouts on phones from 320×568 to 440×956, on tablets and
   in landscape, with the words that have the least and the most text.
-- Every `Mascot` is alive unless it is `isStill`, as on older chat messages, so
-  long chats stay calm and cheap to run. It breathes and blinks with the
+- Every `Mascot` is alive unless it is `isStill`, as beside the chat's opening
+  question, so the chat stays calm. It breathes and blinks with the
   `animate-breathe` and `animate-blink` tokens. `watchPointer`
   (`src/lib/watch-pointer.ts`) sets `--gaze-x` and `--gaze-y`, which move its
   eyes, and its cheeks and mouth a little less, towards the pointer or the last
-  tap. When nothing moves, it glances around. Asleep, it only breathes. All of
-  it stops with reduced motion.
+  tap. When nothing moves, it glances around. Asleep, it only breathes. Its two
+  faces fade into each other when `mood` changes. `isWaving` adds arms that wave
+  hello, and the raised one lowers when it falls asleep. All of it stops with
+  reduced motion. To animate a whole mascot, animate an element around it,
+  because breathing already uses its own `animation`.
 - Motion tied to scrolling uses `motion/react` (`useScroll`, `useTransform`),
   as in the desktop word stack, where the centred card grows to full size.
   Simple enter and exit animations stay in CSS tokens. Both respect reduced
@@ -204,10 +218,11 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
 - Interface sounds come from `useSound()` in `src/lib/use-sound.ts`:
   `playSound("increase")`. The patch there holds every sound, synthesised with
   `@web-kits/audio` and named for what happened: `tick`, `increase`,
-  `decrease`, `select`, `open`, `close`, `success` and `unavailable`. Only
-  controls that change something make a sound (steppers, choices, switches,
-  sheets, share, save, chat replies and their answers, and pages or cards
-  settling into place). Navigation links and ordinary buttons stay silent. Add
+  `decrease`, `select`, `open`, `close`, `receive`, `success` and
+  `unavailable`. Sounds are only for controls that change something (steppers,
+  choices, switches, sheets, share, save, and answers to Vee), messages arriving
+  in the chat, and pages or cards settling into place. Navigation links and
+  ordinary buttons stay silent. Add
   a sound to the patch rather than playing audio anywhere else, and keep sounds
   short and quiet. They follow the Sounds preference, stay silent with reduced
   motion or without Web Audio, and never play before the first tap or click.
@@ -230,9 +245,11 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
 - Keys: `vocab:learning-preferences`, `vocab:daily-selection`,
   `vocab:daily-chat`, `vocab:appearance`, `vocab:sounds`. Add new keys with the
   `vocab:` prefix.
-- `vocab:daily-chat` holds only when today's chat started and the replies so
-  far, so the chat survives a reload. Opening a new day's words or a new
-  selection replaces it. It is not a history, so never build one from it.
+- `vocab:daily-chat` holds only which words the chat is for and when Vee asked.
+  It is saved when the reader says Yes, so the chat is still there after a
+  reload. Saying No saves nothing. New words bring the welcome back, and saying
+  Yes to them replaces what was saved. It is not a history, so never build one
+  from it.
 - The Today route's loader calls `loadDailyWords()`, which returns today's
   stored selection or draws and stores a new random one. Days are UTC.
   Changing the words-per-day count clears today's selection so a new one is

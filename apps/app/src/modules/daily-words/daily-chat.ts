@@ -1,53 +1,26 @@
 import { z } from "zod";
-import type { Dayjs } from "@/lib/dayjs";
-import { createLocalStore, useLocalStore } from "@/lib/local-store";
+import { type Dayjs, dayjs } from "@/lib/dayjs";
+import { createLocalStore } from "@/lib/local-store";
 
-export const dailyChatReplySchema = z.enum(["examples", "next", "finish"]);
-
-export const dailyChatProgressSchema = z.strictObject({
+export const dailyChatStartSchema = z.strictObject({
   chatKey: z.string().min(1),
   startedAt: z.iso.datetime(),
-  replies: z.array(dailyChatReplySchema),
 });
 
-export type DailyChatReply = z.infer<typeof dailyChatReplySchema>;
+export type DailyChatStart = z.infer<typeof dailyChatStartSchema>;
 
-export type DailyChatProgress = z.infer<typeof dailyChatProgressSchema>;
-
-export const dailyChatStore = createLocalStore<DailyChatProgress | null>({
+export const dailyChatStore = createLocalStore<DailyChatStart | null>({
   key: "vocab:daily-chat",
-  schema: dailyChatProgressSchema.nullable(),
+  schema: dailyChatStartSchema.nullable(),
   fallback: null,
 });
 
-export function useDailyChatProgress(
-  chatKey: string
-): DailyChatProgress | null {
-  const progress = useLocalStore(dailyChatStore);
+export function readDailyChatStart(chatKey: string): Dayjs | null {
+  const start = dailyChatStore.read();
 
-  return progress?.chatKey === chatKey ? progress : null;
+  return start?.chatKey === chatKey ? dayjs(start.startedAt) : null;
 }
 
-export function startDailyChat(chatKey: string, startedAt: Dayjs): void {
-  if (dailyChatStore.read()?.chatKey !== chatKey) {
-    dailyChatStore.write({
-      chatKey,
-      startedAt: startedAt.toISOString(),
-      replies: [],
-    });
-  }
-}
-
-export function addDailyChatReply(
-  chatKey: string,
-  reply: DailyChatReply
-): void {
-  const progress = dailyChatStore.read();
-
-  if (progress?.chatKey === chatKey) {
-    dailyChatStore.write({
-      ...progress,
-      replies: [...progress.replies, reply],
-    });
-  }
+export function saveDailyChatStart(chatKey: string, startedAt: Dayjs): void {
+  dailyChatStore.write({ chatKey, startedAt: startedAt.toISOString() });
 }

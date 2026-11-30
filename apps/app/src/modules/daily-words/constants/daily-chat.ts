@@ -1,7 +1,5 @@
-import type { DailyChatReply } from "@/modules/daily-words/daily-chat";
+export const CHAT_START_LABEL = "Yes, I’m ready";
 
-export const DAILY_CHAT_REPLY_LABELS: Record<DailyChatReply, string> = {
-  examples: "Use it in a sentence",
-  next: "Next word",
-  finish: "Got it",
-};
+export const CHAT_OPENING_MESSAGE_COUNT = 2;
+
+export const CHAT_TYPING_ROW_ID = "typing";

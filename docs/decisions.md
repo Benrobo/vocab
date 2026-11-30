@@ -118,40 +118,65 @@ The app builds to static files. `apps/app/vercel.json` rewrites every path to
 
 ## Today as a chat (on trial)
 
-Below `lg`, Today is being tried as a chat with Vee, the board's "C · Chat". The
-pager described in the next section is kept, unused, until the owner chooses
-between them.
+Below `lg`, Today is being tried as a chat with Vee, based on the board's
+"C · Chat". The pager described in the next section is kept, unused, until the
+owner chooses between them.
 
-It copies the board's layout, sizes, icons and text. Vee sends each word as a
-card with its level and Save, the word, its pronunciation and part of speech,
-and its first meaning. Below those, the sound-wave listen button sits beside
-Details. Details opens a sheet where the reader can page through all the day's
-words. Each word has a wide Listen button, numbered meanings, examples as chat
-bubbles, and Save and Share in the footer. Replies are fixed buttons ("Use it in
-a sentence", "Next word", "Got it"), because Vee isn't an AI and a text box
-would suggest it was.
+The cards, bubbles, header and details sheet copy the board's layout, sizes and
+icons. Vee sends each word as a card with its level and Save, the word, its
+pronunciation and part of speech, and its first meaning. Below those, the
+sound-wave listen button sits beside Details. Details opens a sheet where the
+reader can page through the words that have arrived, so it never gives away the
+next one. Each word has a wide Listen button, numbered meanings, examples as
+chat bubbles, and Save and Share in the footer.
 
-It differs from the board only where the app has to:
+On the board, the reader taps a reply to get each word. The owner found that
+repetitive and asked for a welcome instead, with the words then arriving by
+themselves:
+
+- **Welcome:** new words open with Vee waving and asking whether the reader is
+  ready, with Yes and No buttons. They are fixed buttons because Vee isn't an AI
+  and a text box would suggest it was. After No, Vee lowers its arm and falls
+  asleep, and the Yes button grows to fill the row. After Yes, the welcome fades
+  out. The chat then opens with that question and answer.
+- **Delivery:** Vee types, then the next message takes the place of the typing
+  dots. The pause after a word depends on the length of its meaning, so each
+  word takes a little over two seconds. Messages wait while Details is open or a
+  finger is on the screen. That uses touch events, because pointer events are
+  cancelled as soon as the browser starts scrolling.
+- **Movement:** messages build up from the bottom, so the newest message, the
+  typing dots and Vee's avatar always appear in the same place. When something
+  arrives, the chat scrolls to the end at once, and each older row glides there
+  from its old position. These glides add to each other, so one can start before
+  the last has finished without a jump. The new message is revealed by a
+  `clip-path` that starts as the typing bubble and grows as the older rows
+  glide, with the same easing, so they move as one. Its shadow appears once it
+  has grown, because a wider clip would leave square corners as it grows.
+- **Reading back:** scrolling up stops the chat following new messages. A button
+  then goes to the latest message and counts the ones that have arrived since.
+  Only scrolling up counts as leaving the end, so the button's own smooth scroll
+  doesn't count.
+
+Otherwise, it differs from the board only where the app has to:
 
 - Cards and bubbles take the same share of the screen as on the board's 393px
   phone, so they look the same on other phones.
+- Vee's two-sentence messages break between the sentences. When a line wraps by
+  itself, its bubble stays at full width and leaves a gap beside the text.
 - The sheet is as tall as the day's longest word needs, up to the board's full
   height. The board's longer words leave almost no gap above Save and Share, and
   this keeps that gap small on taller phones. Every word shares the height, so
   the paging buttons stay put. At the first and last word they use
   `aria-disabled`, because disabling the focused button would lose focus.
-- The greeting matches the time the chat started, so it only says "Morning!" in
-  the morning. With two words, the goodbye says "That's both", not "That's all
-  two".
+- The greeting matches the time Vee asked, so it only says "Morning!" in the
+  morning. With two words, the goodbye says "That's both", not "That's all two".
 - Save says it is coming soon, because saving isn't built yet.
 
-`createDailyChat` rebuilds the whole conversation from the day's words, the
-saved replies and the time the chat started, and skips any reply that no longer
-fits. Only the start time and replies are stored, for today's words, so a reload
-or a change of tab keeps the reader's place without keeping a history. Each
-reply is saved straight away. Vee's answer is only held back while the typing
-dots show, so leaving early loses nothing. With reduced motion, answers appear
-at once.
+`createDailyChat` rebuilds the whole conversation from the day's words and the
+time Vee asked. Only that time and which words it was for are stored, and only
+once the reader says Yes. After a reload or a change of tab, the whole chat is
+there, even if some words hadn't arrived yet, and no history is kept. With
+reduced motion, the whole chat appears at once, starting from the top.
 
 ## Native-app design
 
@@ -200,8 +225,14 @@ together. `watchPointer` only sets two CSS variables, so following the pointer
 never re-renders React. The eyes move further than the cheeks and mouth, so the
 whole face seems to turn. As on the board, Vee is cream with an ink outline,
 pink cheeks and a tangerine mark. On the tangerine app mark, the mark is white.
-In the chat, only the avatar on the newest message moves. Nothing moves with
-reduced motion.
+
+Both faces are always drawn and fade into each other, so Vee falls asleep
+smoothly. In the chat's welcome, Vee waves. Its arms and the outlines of its
+hands are ink in the light theme and cream in the dark one, because ink would
+disappear against a dark page. Each arm starts exactly on the edge of the body,
+where the body's outline hides its rounded end. In the chat, the avatar beside
+the opening question is still, and only the one beside the newest message
+moves. Nothing moves with reduced motion.
 
 There is no mascot library. The ones considered draw their own faces or need
 sprite sheets, so they would have replaced Vee's look.
@@ -244,11 +275,12 @@ animation dependency, and simple enter and exit animations stay in CSS.
 
 ## Synthesised interface sounds
 
-Page ticks, steppers, choices, sheets, success and "coming soon" each have a
-short sound, played with `@web-kits/audio` (MIT). Only controls that change
-something make a sound. Navigation stays silent, as it does in native apps. The approach follows the owner's
-other apps: one patch of sounds named for what happened, one `useSound` hook,
-and a provider that follows a stored on or off setting. Vocab's sounds are
+Page ticks, steppers, choices, sheets, incoming messages, success and "coming
+soon" each have a short sound, played with `@web-kits/audio` (MIT). Sounds are
+only for controls that change something, messages arriving, and pages or cards
+settling into place. Navigation stays silent, as it does in native apps. There
+is one patch of sounds named for what happened, one `useSound` hook, and a
+provider that follows a stored on or off setting. Vocab's sounds are
 synthesised from oscillators and filtered noise in `src/lib/use-sound.ts`, so
 there are no audio files to make, host or license, and nothing is copied from
 another project. Sounds are on by default and can be turned off in Preferences.

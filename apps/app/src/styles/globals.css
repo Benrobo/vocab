@@ -240,8 +240,8 @@
   --animate-vee-in: vee-in 760ms var(--ease-spring) backwards;
   --animate-welcome-out: welcome-out 340ms ease-in forwards;
   --animate-message-in: message-in 440ms var(--ease-spring-soft) backwards;
-  --animate-message-grow: message-grow 520ms var(--ease-out-soft) backwards;
-  --animate-message-reveal: message-reveal 360ms ease-out 120ms backwards;
+  --animate-message-grow: message-grow 800ms var(--ease-out-soft) backwards;
+  --animate-message-reveal: message-reveal 380ms ease-out 50ms backwards;
   --animate-typing: typing 1s ease-in-out infinite;
 
   @keyframes speak-ring {
@@ -376,8 +376,11 @@
           1.25rem 0.4375rem
       );
     }
+    65% {
+      clip-path: inset(0 round 1.25rem 1.25rem 1.25rem 0.4375rem);
+    }
     to {
-      clip-path: inset(0 -2.5rem -2.5rem -2.5rem round 1.5rem);
+      clip-path: inset(-2.5rem round 1.25rem 1.25rem 1.25rem 0.4375rem);
     }
   }
 

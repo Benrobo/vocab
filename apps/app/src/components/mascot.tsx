@@ -50,7 +50,7 @@ export function Mascot({
       className={cn(
         "block h-auto origin-bottom overflow-visible",
         !isStill && "motion-safe:animate-breathe",
-        isSleepy && "[animation-duration:5.6s]",
+        isSleepy && "motion-safe:[animation-duration:5.6s]",
         className
       )}
     >
@@ -243,24 +243,24 @@ function WavingArms({ isLowered }: { isLowered: boolean }) {
       <g
         className={cn(
           "origin-bottom-left transition-[rotate] duration-700 ease-out-soft [transform-box:fill-box] motion-reduce:transition-none",
-          isLowered ? "rotate-[118deg]" : "motion-safe:animate-wave"
+          isLowered ? "rotate-[130deg]" : "motion-safe:animate-wave"
         )}
       >
         <path
-          d="M101.5 64c6.5-3.2 10-9.4 10-17"
+          d="M103.5 64c4-4.5 7-10.5 8-17"
           strokeWidth={3.2}
           strokeLinecap="round"
           className={LIMB_CLASS}
         />
-        <Hand x={111.5} y={44.5} />
+        <Hand x={111.9} y={44.5} className="stroke-mascot-limb" />
       </g>
       <path
-        d="M19 67c-4.8 2.2-7 6.4-6.8 10.6"
+        d="M17.1 67c-4 3.6-6.8 8.6-7.8 14.5"
         strokeWidth={3.2}
         strokeLinecap="round"
         className={LIMB_CLASS}
       />
-      <Hand x={12.4} y={80.5} />
+      <Hand x={9} y={84} className="stroke-mascot-limb" />
     </>
   );
 }
@@ -286,14 +286,22 @@ function HoldingArms() {
   );
 }
 
-function Hand({ x, y }: { x: number; y: number }) {
+function Hand({
+  x,
+  y,
+  className,
+}: {
+  x: number;
+  y: number;
+  className?: string;
+}) {
   return (
     <circle
       cx={x}
       cy={y}
       r="4.4"
       strokeWidth={2.8}
-      className="fill-mascot-cream stroke-mascot-ink"
+      className={cn("fill-mascot-cream stroke-mascot-ink", className)}
     />
   );
 }
