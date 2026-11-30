@@ -1,0 +1,983 @@
+[
+  {
+    "id": "label",
+    "word": "label",
+    "pronunciation": "/ˈleɪbl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small piece of paper or fabric attached to something to give information about it.",
+      "A word or phrase used to describe a person or group, often unfairly."
+    ],
+    "examples": [
+      "Check the label to see if the jumper can go in the washing machine.",
+      "She hated the label of troublemaker that followed her through school."
+    ]
+  },
+  {
+    "id": "lachrymose",
+    "word": "lachrymose",
+    "pronunciation": "/ˈlækrɪməʊs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Tending to cry easily or often.",
+      "Sad enough to make people cry."
+    ],
+    "examples": [
+      "After two glasses of wine, my uncle becomes lachrymose and sentimental.",
+      "Critics dismissed the film as a lachrymose tale with a predictable ending."
+    ]
+  },
+  {
+    "id": "lack",
+    "word": "lack",
+    "pronunciation": "/læk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The state of not having something, or not having enough of it."
+    ],
+    "examples": [
+      "The project was cancelled because of a lack of funding.",
+      "His lack of experience showed during the first few weeks."
+    ]
+  },
+  {
+    "id": "lackadaisical",
+    "word": "lackadaisical",
+    "pronunciation": "/ˌlækəˈdeɪzɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Showing little effort, interest or enthusiasm."],
+    "examples": [
+      "The team's lackadaisical defending cost them two easy goals.",
+      "Inspectors criticised the council's lackadaisical approach to road repairs."
+    ]
+  },
+  {
+    "id": "laconic",
+    "word": "laconic",
+    "pronunciation": "/ləˈkɒnɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Using very few words, often in a way that seems dry or rather cool."
+    ],
+    "examples": [
+      "The farmer gave a laconic nod and went back to his work.",
+      "Her laconic replies made the interview hard to edit."
+    ]
+  },
+  {
+    "id": "ladder",
+    "word": "ladder",
+    "pronunciation": "/ˈlædə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of equipment with steps between two long sides, used for climbing up.",
+      "A series of levels by which someone can rise in a job or organisation."
+    ],
+    "examples": [
+      "He climbed the ladder to clear the leaves from the gutter.",
+      "She worked her way up the career ladder from receptionist to director."
+    ]
+  },
+  {
+    "id": "lament",
+    "word": "lament",
+    "pronunciation": "/ləˈment/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To express deep sadness or regret about something."],
+    "examples": [
+      "Older residents lament the loss of the village shop.",
+      "Fans lamented the decision to close the historic stadium."
+    ]
+  },
+  {
+    "id": "landlord",
+    "word": "landlord",
+    "pronunciation": "/ˈlændlɔːd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person or company that rents a house, flat or room to someone.",
+      "A man who runs a pub."
+    ],
+    "examples": [
+      "Our landlord finally agreed to fix the broken heating.",
+      "The landlord of the village pub knows everyone by name."
+    ]
+  },
+  {
+    "id": "landmark",
+    "word": "landmark",
+    "pronunciation": "/ˈlændmɑːk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A building or feature that is easy to see and recognise from a distance.",
+      "An important event or stage in the development of something."
+    ],
+    "examples": [
+      "The old clock tower is the town's most famous landmark.",
+      "The ruling was a landmark in the fight for equal pay."
+    ]
+  },
+  {
+    "id": "landscape",
+    "word": "landscape",
+    "pronunciation": "/ˈlændskeɪp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Everything you can see when you look across a large area of countryside.",
+      "A painting or photograph of countryside."
+    ],
+    "examples": [
+      "The train passed through a beautiful landscape of hills and lakes.",
+      "She painted a small landscape of the valley at sunset."
+    ]
+  },
+  {
+    "id": "lane",
+    "word": "lane",
+    "pronunciation": "/leɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A narrow road, especially in the countryside.",
+      "One of the parallel strips that a road is divided into for traffic."
+    ],
+    "examples": [
+      "We walked down a quiet lane lined with tall hedges.",
+      "Stay in the left lane unless you are overtaking."
+    ]
+  },
+  {
+    "id": "languid",
+    "word": "languid",
+    "pronunciation": "/ˈlæŋgwɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Moving slowly and gracefully with little energy or effort.",
+      "Pleasantly slow, calm and relaxed."
+    ],
+    "examples": [
+      "The cat stretched out with a languid yawn in the sunshine.",
+      "We spent a languid afternoon drifting down the river."
+    ]
+  },
+  {
+    "id": "lapse",
+    "word": "lapse",
+    "pronunciation": "/læps/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A brief failure of concentration, memory or good behaviour.",
+      "A period of time passing between two events."
+    ],
+    "examples": [
+      "A momentary lapse in concentration caused the accident.",
+      "After a lapse of ten years, the festival returned to the town."
+    ]
+  },
+  {
+    "id": "laptop",
+    "word": "laptop",
+    "pronunciation": "/ˈlæptɒp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small portable computer that you can rest on your knees."],
+    "examples": [
+      "I always take my laptop when I work from the café.",
+      "The battery on this old laptop only lasts about an hour."
+    ]
+  },
+  {
+    "id": "largesse",
+    "word": "largesse",
+    "pronunciation": "/lɑːˈʒes/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Generosity in giving money or gifts, especially by a wealthy or powerful person."
+    ],
+    "examples": [
+      "The new library was built thanks to the largesse of a local businesswoman.",
+      "Voters grew suspicious of the government's sudden largesse before the election."
+    ]
+  },
+  {
+    "id": "lassitude",
+    "word": "lassitude",
+    "pronunciation": "/ˈlæsɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A state of physical or mental tiredness and lack of energy."],
+    "examples": [
+      "The long heatwave left everyone in the office in a state of lassitude.",
+      "Patients often report lassitude for weeks after the fever has passed."
+    ]
+  },
+  {
+    "id": "latent",
+    "word": "latent",
+    "pronunciation": "/ˈleɪtnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Present but hidden and not yet developed or active."],
+    "examples": [
+      "The course helped her discover a latent talent for drawing.",
+      "The virus can remain latent in the body for many years."
+    ]
+  },
+  {
+    "id": "laudable",
+    "word": "laudable",
+    "pronunciation": "/ˈlɔːdəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Deserving praise, even if not always successful."],
+    "examples": [
+      "Cutting waste is a laudable aim, but the plan is poorly funded.",
+      "The students made a laudable effort to raise money for the shelter."
+    ]
+  },
+  {
+    "id": "launch",
+    "word": "launch",
+    "pronunciation": "/lɔːntʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To start a new activity, product or campaign.",
+      "To send a rocket, ship or missile into the air or water."
+    ],
+    "examples": [
+      "The company will launch its new phone in the spring.",
+      "They plan to launch the satellite from a base in the desert."
+    ]
+  },
+  {
+    "id": "laundry",
+    "word": "laundry",
+    "pronunciation": "/ˈlɔːndri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Clothes and sheets that need washing or have just been washed.",
+      "A place or business where clothes are washed."
+    ],
+    "examples": [
+      "I do the laundry every Sunday morning.",
+      "The hotel laundry returned my shirts perfectly ironed."
+    ]
+  },
+  {
+    "id": "lavish",
+    "word": "lavish",
+    "pronunciation": "/ˈlævɪʃ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Very rich, expensive or generous in quantity."],
+    "examples": [
+      "They held a lavish wedding with three hundred guests.",
+      "The critics were lavish in their praise of her first novel."
+    ]
+  },
+  {
+    "id": "lawn",
+    "word": "lawn",
+    "pronunciation": "/lɔːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An area of short, regularly cut grass in a garden or park."],
+    "examples": [
+      "My dad mows the lawn every Saturday in summer.",
+      "The children had a picnic on the lawn behind the house."
+    ]
+  },
+  {
+    "id": "lax",
+    "word": "lax",
+    "pronunciation": "/læks/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not strict or careful enough about rules or standards."],
+    "examples": [
+      "Lax security allowed the thieves to walk straight in.",
+      "Parents complained that the school had become lax about homework."
+    ]
+  },
+  {
+    "id": "lazy",
+    "word": "lazy",
+    "pronunciation": "/ˈleɪzi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Not willing to work or use any effort.",
+      "Slow and relaxed, without much activity."
+    ],
+    "examples": [
+      "He is too lazy to wash up after dinner.",
+      "We spent a lazy Sunday reading in the garden."
+    ]
+  },
+  {
+    "id": "leaflet",
+    "word": "leaflet",
+    "pronunciation": "/ˈliːflət/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A printed sheet of paper, often folded, that gives information or advertises something."
+    ],
+    "examples": [
+      "Volunteers handed out a leaflet about the recycling scheme.",
+      "There's a leaflet in the waiting room explaining the new opening hours."
+    ]
+  },
+  {
+    "id": "leak",
+    "word": "leak",
+    "pronunciation": "/liːk/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To let liquid or gas escape through a hole or crack.",
+      "To give secret information to the public or the press."
+    ],
+    "examples": [
+      "The roof started to leak during the storm.",
+      "Someone leaked the report to a newspaper before it was published."
+    ]
+  },
+  {
+    "id": "leather",
+    "word": "leather",
+    "pronunciation": "/ˈleðə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Animal skin that has been treated and is used to make shoes, bags and clothes."
+    ],
+    "examples": [
+      "She bought a brown leather bag at the market.",
+      "The seats in the old car were made of cracked leather."
+    ]
+  },
+  {
+    "id": "lecture",
+    "word": "lecture",
+    "pronunciation": "/ˈlektʃə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A formal talk on a subject, especially to students at a university.",
+      "A long, serious talk criticising someone's behaviour."
+    ],
+    "examples": [
+      "The first lecture of the course starts at nine o'clock.",
+      "I got a lecture from my mum about coming home so late."
+    ]
+  },
+  {
+    "id": "legacy",
+    "word": "legacy",
+    "pronunciation": "/ˈlegəsi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Something that exists or results from a past event or person.",
+      "Money or property left to someone after a person dies."
+    ],
+    "examples": [
+      "The war left a legacy of distrust between the two towns.",
+      "She used her small legacy to pay for a nursing course."
+    ]
+  },
+  {
+    "id": "legend",
+    "word": "legend",
+    "pronunciation": "/ˈledʒənd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An old, traditional story that may or may not be true.",
+      "A very famous person, admired for their skill in a particular field."
+    ],
+    "examples": [
+      "According to local legend, a giant lived in the cave above the bay.",
+      "The goalkeeper became a legend after twenty years at the club."
+    ]
+  },
+  {
+    "id": "legitimate",
+    "word": "legitimate",
+    "pronunciation": "/lɪˈdʒɪtɪmət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Allowed by law or by the rules.",
+      "Reasonable and acceptable in the circumstances."
+    ],
+    "examples": [
+      "The website looked legitimate, but it was actually a scam.",
+      "Customers have a legitimate reason to complain about the delays."
+    ]
+  },
+  {
+    "id": "leisure",
+    "word": "leisure",
+    "pronunciation": "/ˈleʒə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Time when you are not working and can relax or enjoy hobbies."
+    ],
+    "examples": [
+      "With two small children, she has very little leisure time.",
+      "The town has a new leisure centre with a pool and gym."
+    ]
+  },
+  {
+    "id": "lend",
+    "word": "lend",
+    "pronunciation": "/lend/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To give something to someone for a short time, expecting it back.",
+      "To give money to someone that must be paid back later."
+    ],
+    "examples": [
+      "Could you lend me your umbrella until tomorrow?",
+      "The bank refused to lend them enough money to buy the house."
+    ]
+  },
+  {
+    "id": "lenient",
+    "word": "lenient",
+    "pronunciation": "/ˈliːniənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Less strict than expected when punishing someone or applying rules."
+    ],
+    "examples": [
+      "Many people thought the judge was too lenient with the drunk driver.",
+      "Our new teacher is more lenient about late homework."
+    ]
+  },
+  {
+    "id": "lethal",
+    "word": "lethal",
+    "pronunciation": "/ˈliːθl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Able to cause death.", "Very dangerous or harmful."],
+    "examples": [
+      "Some mushrooms in these woods are lethal if eaten.",
+      "The combination of ice and speed proved lethal on the mountain road."
+    ]
+  },
+  {
+    "id": "lethargic",
+    "word": "lethargic",
+    "pronunciation": "/ləˈθɑːdʒɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Feeling tired and without the energy or interest to do anything."
+    ],
+    "examples": [
+      "I always feel lethargic after a big lunch.",
+      "The dog seemed lethargic, so we took him to the vet."
+    ]
+  },
+  {
+    "id": "levity",
+    "word": "levity",
+    "pronunciation": "/ˈlevəti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Humour or lack of seriousness, especially when it seems out of place."
+    ],
+    "examples": [
+      "His joke brought a moment of levity to the tense meeting.",
+      "The headteacher warned that there was no room for levity at the ceremony."
+    ]
+  },
+  {
+    "id": "liable",
+    "word": "liable",
+    "pronunciation": "/ˈlaɪəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Legally responsible for paying for damage or loss.",
+      "Likely to do or experience something, especially something bad."
+    ],
+    "examples": [
+      "The company was found liable for the injuries caused by the faulty heater.",
+      "This old bridge is liable to flood after heavy rain."
+    ]
+  },
+  {
+    "id": "lifestyle",
+    "word": "lifestyle",
+    "pronunciation": "/ˈlaɪfstaɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The way a person or group lives, including their habits and activities."
+    ],
+    "examples": [
+      "Moving to the countryside gave us a much calmer lifestyle.",
+      "Doctors say a healthy lifestyle can prevent many diseases."
+    ]
+  },
+  {
+    "id": "lightning",
+    "word": "lightning",
+    "pronunciation": "/ˈlaɪtnɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A bright flash of electricity in the sky during a storm."],
+    "examples": [
+      "The old oak tree was struck by lightning last summer.",
+      "We counted the seconds between the lightning and the thunder."
+    ]
+  },
+  {
+    "id": "likelihood",
+    "word": "likelihood",
+    "pronunciation": "/ˈlaɪklihʊd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The chance that something will happen."],
+    "examples": [
+      "Regular exercise reduces the likelihood of heart disease.",
+      "In all likelihood, the meeting will be postponed again."
+    ]
+  },
+  {
+    "id": "limit",
+    "word": "limit",
+    "pronunciation": "/ˈlɪmɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The greatest amount or number that is allowed or possible.",
+      "A point or line beyond which something does not go."
+    ],
+    "examples": [
+      "The speed limit on this road is thirty miles an hour.",
+      "There is a limit to how much noise I can put up with."
+    ]
+  },
+  {
+    "id": "limpid",
+    "word": "limpid",
+    "pronunciation": "/ˈlɪmpɪd/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Completely clear and transparent, like clean water.",
+      "Expressed clearly and simply, so it is easy to follow."
+    ],
+    "examples": [
+      "Fish darted through the limpid pools below the waterfall.",
+      "Reviewers praised the limpid prose of her short stories."
+    ]
+  },
+  {
+    "id": "lineage",
+    "word": "lineage",
+    "pronunciation": "/ˈlɪniɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The series of ancestors from whom a person or family is descended."
+    ],
+    "examples": [
+      "The family can trace its lineage back to medieval farmers.",
+      "Each horse at the show came with papers proving its lineage."
+    ]
+  },
+  {
+    "id": "linger",
+    "word": "linger",
+    "pronunciation": "/ˈlɪŋgə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To stay somewhere longer than necessary, often because you do not want to leave.",
+      "To continue to exist for longer than expected."
+    ],
+    "examples": [
+      "Guests seemed to linger in the garden long after the party ended.",
+      "The smell of smoke lingered in the kitchen for days."
+    ]
+  },
+  {
+    "id": "liquid",
+    "word": "liquid",
+    "pronunciation": "/ˈlɪkwɪd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A substance such as water or oil that flows freely and is not solid or gas."
+    ],
+    "examples": [
+      "You cannot take more than a small amount of liquid through airport security.",
+      "Stir the sauce until the liquid has thickened."
+    ]
+  },
+  {
+    "id": "litany",
+    "word": "litany",
+    "pronunciation": "/ˈlɪtəni/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A long and tedious list of complaints, problems or reasons.",
+      "A series of prayers said by a priest with responses from the congregation."
+    ],
+    "examples": [
+      "The inspector's report contained a litany of safety failures.",
+      "She listened patiently to his litany of excuses."
+    ]
+  },
+  {
+    "id": "literacy",
+    "word": "literacy",
+    "pronunciation": "/ˈlɪtərəsi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The ability to read and write.",
+      "Basic knowledge and skill in a particular subject."
+    ],
+    "examples": [
+      "The charity runs evening classes to improve adult literacy.",
+      "Schools are now teaching digital literacy alongside maths and science."
+    ]
+  },
+  {
+    "id": "litigious",
+    "word": "litigious",
+    "pronunciation": "/lɪˈtɪdʒəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Too quick to take legal action to settle disagreements."],
+    "examples": [
+      "In such a litigious culture, doctors worry about every small mistake.",
+      "The litigious neighbour threatened to sue over a fallen branch."
+    ]
+  },
+  {
+    "id": "litter",
+    "word": "litter",
+    "pronunciation": "/ˈlɪtə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Rubbish such as paper, cans and wrappers left lying in a public place.",
+      "A group of baby animals born to one mother at the same time."
+    ],
+    "examples": [
+      "Volunteers collected bags of litter from the beach.",
+      "Our cat had a litter of five kittens in the airing cupboard."
+    ]
+  },
+  {
+    "id": "livelihood",
+    "word": "livelihood",
+    "pronunciation": "/ˈlaɪvlihʊd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The way someone earns the money they need to live."],
+    "examples": [
+      "Fishing has been the livelihood of this village for centuries.",
+      "The drought threatened the livelihood of thousands of farmers."
+    ]
+  },
+  {
+    "id": "loan",
+    "word": "loan",
+    "pronunciation": "/ləʊn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An amount of money borrowed, usually from a bank, that must be paid back.",
+      "The act of borrowing or lending something."
+    ],
+    "examples": [
+      "They took out a loan to pay for the new kitchen.",
+      "The painting is on loan from a gallery in Paris."
+    ]
+  },
+  {
+    "id": "lobby",
+    "word": "lobby",
+    "pronunciation": "/ˈlɒbi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The entrance hall of a hotel, theatre or other large building.",
+      "A group of people who try to persuade politicians to support their cause."
+    ],
+    "examples": [
+      "I'll meet you in the hotel lobby at seven.",
+      "The farming lobby is strongly opposed to the new trade deal."
+    ]
+  },
+  {
+    "id": "local",
+    "word": "local",
+    "pronunciation": "/ˈləʊkl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Belonging to or relating to the area where you live or a particular area."
+    ],
+    "examples": [
+      "We buy our vegetables from a local farm shop.",
+      "The local newspaper reported on the new cycle path."
+    ]
+  },
+  {
+    "id": "lofty",
+    "word": "lofty",
+    "pronunciation": "/ˈlɒfti/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very high and impressive.",
+      "Noble or ambitious in aim, sometimes unrealistically so.",
+      "Behaving as if you are more important than other people."
+    ],
+    "examples": [
+      "The castle stands on a lofty hill above the river.",
+      "The charity has lofty goals but very little money."
+    ]
+  },
+  {
+    "id": "logical",
+    "word": "logical",
+    "pronunciation": "/ˈlɒdʒɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Following clear and sensible reasoning.",
+      "Being the natural or expected result of something."
+    ],
+    "examples": [
+      "There must be a logical explanation for the strange noise.",
+      "After years as a nurse, becoming a midwife was a logical next step."
+    ]
+  },
+  {
+    "id": "lonely",
+    "word": "lonely",
+    "pronunciation": "/ˈləʊnli/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Unhappy because you are alone or have no friends.",
+      "Far from other places and rarely visited."
+    ],
+    "examples": [
+      "She felt lonely during her first month in the new city.",
+      "A lonely farmhouse stood at the end of the track."
+    ]
+  },
+  {
+    "id": "loophole",
+    "word": "loophole",
+    "pronunciation": "/ˈluːphəʊl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A small mistake in a law or rule that lets people avoid obeying it."
+    ],
+    "examples": [
+      "The firm used a tax loophole to avoid paying millions.",
+      "Ministers promised to close the loophole in the planning rules."
+    ]
+  },
+  {
+    "id": "loquacious",
+    "word": "loquacious",
+    "pronunciation": "/ləˈkweɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Tending to talk a great deal."],
+    "examples": [
+      "Our loquacious taxi driver told us his whole life story.",
+      "He is usually quiet, but becomes loquacious when the topic is football."
+    ]
+  },
+  {
+    "id": "loyal",
+    "word": "loyal",
+    "pronunciation": "/ˈlɔɪəl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Always supporting a person, group or belief, even in difficult times."
+    ],
+    "examples": [
+      "The dog stayed loyal to its owner until the very end.",
+      "The café has many loyal customers who come every morning."
+    ]
+  },
+  {
+    "id": "lucid",
+    "word": "lucid",
+    "pronunciation": "/ˈluːsɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Expressed clearly and easy to understand.",
+      "Able to think clearly, especially during or after an illness."
+    ],
+    "examples": [
+      "The professor gave a lucid explanation of a very complex theory.",
+      "Despite her fever, she remained lucid enough to answer questions."
+    ]
+  },
+  {
+    "id": "lucrative",
+    "word": "lucrative",
+    "pronunciation": "/ˈluːkrətɪv/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Producing a lot of money or profit."],
+    "examples": [
+      "He left teaching for a more lucrative job in finance.",
+      "Selling handmade candles online turned into a lucrative business."
+    ]
+  },
+  {
+    "id": "ludicrous",
+    "word": "ludicrous",
+    "pronunciation": "/ˈluːdɪkrəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["So unreasonable or silly that it seems laughable."],
+    "examples": [
+      "They are asking a ludicrous price for such a tiny flat.",
+      "The idea that he stole the money is ludicrous."
+    ]
+  },
+  {
+    "id": "luggage",
+    "word": "luggage",
+    "pronunciation": "/ˈlʌgɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The bags and cases that a person takes with them when travelling."
+    ],
+    "examples": [
+      "Our luggage was lost somewhere between Madrid and Rome.",
+      "Please do not leave your luggage unattended in the station."
+    ]
+  },
+  {
+    "id": "lugubrious",
+    "word": "lugubrious",
+    "pronunciation": "/ləˈguːbriəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Looking or sounding sad and gloomy, often in an exaggerated way."
+    ],
+    "examples": [
+      "The bloodhound gazed at us with lugubrious eyes.",
+      "A lugubrious tune played as the credits rolled."
+    ]
+  },
+  {
+    "id": "lull",
+    "word": "lull",
+    "pronunciation": "/lʌl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A short, quiet period when activity or noise stops or slows."
+    ],
+    "examples": [
+      "During a lull in the conversation, I heard the clock ticking.",
+      "We ran to the car in a brief lull in the storm."
+    ]
+  },
+  {
+    "id": "luminous",
+    "word": "luminous",
+    "pronunciation": "/ˈluːmɪnəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Giving off light, especially so as to shine in the dark.",
+      "Very bright in colour."
+    ],
+    "examples": [
+      "The watch has luminous hands so you can read it at night.",
+      "Cyclists should wear a luminous jacket after dark."
+    ]
+  },
+  {
+    "id": "lure",
+    "word": "lure",
+    "pronunciation": "/lʊə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To persuade someone to go somewhere or do something by offering a reward."
+    ],
+    "examples": [
+      "The shop used huge discounts to lure customers inside.",
+      "Thieves tried to lure the guard away from the entrance."
+    ]
+  },
+  {
+    "id": "lurid",
+    "word": "lurid",
+    "pronunciation": "/ˈlʊərɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Unpleasantly bright in colour.",
+      "Shocking and described in deliberately unpleasant detail."
+    ],
+    "examples": [
+      "He painted the bedroom a lurid shade of orange.",
+      "The tabloids printed lurid stories about the singer's private life."
+    ]
+  },
+  {
+    "id": "luxury",
+    "word": "luxury",
+    "pronunciation": "/ˈlʌkʃəri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Great comfort and pleasure, usually costing a lot of money.",
+      "Something expensive and enjoyable that is not necessary."
+    ],
+    "examples": [
+      "They spent their honeymoon in a hotel of great luxury.",
+      "A long bath is my favourite luxury after a busy week."
+    ]
+  }
+]

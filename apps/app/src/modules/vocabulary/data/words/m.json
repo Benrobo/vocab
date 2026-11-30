@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "machination",
+    "word": "machination",
+    "pronunciation": "/ˌmækɪˈneɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A secret and cunning scheme designed to gain power or harm someone."
+    ],
+    "examples": [
+      "The novel follows the machinations of a duke determined to seize the throne.",
+      "Few voters understood the backroom machinations that led to the sudden resignation."
+    ]
+  },
+  {
+    "id": "magazine",
+    "word": "magazine",
+    "pronunciation": "/ˌmægəˈziːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A thin printed publication with articles and photographs that comes out regularly."
+    ],
+    "examples": [
+      "I read a cooking magazine while I waited at the dentist.",
+      "She has written a monthly column for the magazine for ten years."
+    ]
+  },
+  {
+    "id": "magnanimous",
+    "word": "magnanimous",
+    "pronunciation": "/mægˈnænɪməs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Generous and forgiving, especially towards a rival or someone who has been defeated."
+    ],
+    "examples": [
+      "The champion was magnanimous in victory and praised her opponent's courage.",
+      "It was magnanimous of him to share the credit with the junior staff."
+    ]
+  },
+  {
+    "id": "magnet",
+    "word": "magnet",
+    "pronunciation": "/ˈmægnət/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of metal or stone that pulls iron and steel towards it.",
+      "A person or place that attracts many people."
+    ],
+    "examples": [
+      "We stuck the shopping list to the fridge with a magnet.",
+      "The new park has become a magnet for families at the weekend."
+    ]
+  },
+  {
+    "id": "magnificent",
+    "word": "magnificent",
+    "pronunciation": "/mægˈnɪfɪsnt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Extremely beautiful, impressive or grand."],
+    "examples": [
+      "From the top of the hill we had a magnificent view of the bay.",
+      "The orchestra gave a magnificent performance on the final night."
+    ]
+  },
+  {
+    "id": "maintain",
+    "word": "maintain",
+    "pronunciation": "/meɪnˈteɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To keep something at the same level or in the same condition.",
+      "To keep a building or machine in good repair.",
+      "To insist firmly that something is true."
+    ],
+    "examples": [
+      "It can be hard to maintain your concentration during a long meeting.",
+      "He has always maintained that he was at home that evening."
+    ]
+  },
+  {
+    "id": "majority",
+    "word": "majority",
+    "pronunciation": "/məˈdʒɒrəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The larger part or number of a group."],
+    "examples": [
+      "The majority of students walk or cycle to school.",
+      "The proposal was approved by a large majority of members."
+    ]
+  },
+  {
+    "id": "malfeasance",
+    "word": "malfeasance",
+    "pronunciation": "/mælˈfiːzns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Wrongdoing, especially by a public official or someone in a position of trust."
+    ],
+    "examples": [
+      "The inquiry found no evidence of malfeasance by the council's finance team.",
+      "Several directors were accused of malfeasance after the pension fund collapsed."
+    ]
+  },
+  {
+    "id": "malicious",
+    "word": "malicious",
+    "pronunciation": "/məˈlɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Intending to hurt or upset someone, or to cause damage."],
+    "examples": [
+      "She was upset by the malicious rumours spreading around the office.",
+      "Never open attachments from strangers, as they may contain malicious software."
+    ]
+  },
+  {
+    "id": "malinger",
+    "word": "malinger",
+    "pronunciation": "/məˈlɪŋgə/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To pretend to be ill in order to avoid work or duty."],
+    "examples": [
+      "The manager suspected that some staff were malingering on Mondays.",
+      "Soldiers who were caught trying to malinger faced serious punishment."
+    ]
+  },
+  {
+    "id": "malleable",
+    "word": "malleable",
+    "pronunciation": "/ˈmæliəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Able to be hammered or pressed into a new shape without breaking.",
+      "Easily influenced or changed by other people."
+    ],
+    "examples": [
+      "Gold is so malleable that it can be beaten into extremely thin sheets.",
+      "Young children's opinions are often malleable and shaped by their parents."
+    ]
+  },
+  {
+    "id": "manage",
+    "word": "manage",
+    "pronunciation": "/ˈmænɪdʒ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To succeed in doing something difficult.",
+      "To be in charge of a business, team or project."
+    ],
+    "examples": [
+      "Somehow we managed to catch the last train home.",
+      "She manages a small bakery in the centre of town."
+    ]
+  },
+  {
+    "id": "mandatory",
+    "word": "mandatory",
+    "pronunciation": "/ˈmændətəri/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Required by a law or rule, so that there is no choice."],
+    "examples": [
+      "Wearing a helmet is mandatory for everyone on the building site.",
+      "The training course is mandatory for all new employees."
+    ]
+  },
+  {
+    "id": "manifest",
+    "word": "manifest",
+    "pronunciation": "/ˈmænɪfest/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To show a feeling, quality or illness clearly through signs or actions."
+    ],
+    "examples": [
+      "His anxiety manifested itself in sleepless nights and a loss of appetite.",
+      "The disease can manifest in different ways in children and adults."
+    ]
+  },
+  {
+    "id": "manners",
+    "word": "manners",
+    "pronunciation": "/ˈmænəz/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Polite ways of behaving towards other people."],
+    "examples": [
+      "It is good manners to thank the host before you leave.",
+      "My grandmother always told us off for bad table manners."
+    ]
+  },
+  {
+    "id": "manufacture",
+    "word": "manufacture",
+    "pronunciation": "/ˌmænjuˈfæktʃə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make goods in large quantities, usually using machines in a factory."
+    ],
+    "examples": [
+      "The company manufactures bicycle parts in a factory outside the city.",
+      "Most of the toys sold here are manufactured overseas."
+    ]
+  },
+  {
+    "id": "margin",
+    "word": "margin",
+    "pronunciation": "/ˈmɑːdʒɪn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The empty space along the edge of a page.",
+      "The amount by which one total is larger than another, as in a vote or race."
+    ],
+    "examples": [
+      "The teacher wrote helpful comments in the margin of my essay.",
+      "The team won by a narrow margin of just two points."
+    ]
+  },
+  {
+    "id": "marginalise",
+    "word": "marginalise",
+    "pronunciation": "/ˈmɑːdʒɪnəlaɪz/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To treat a person or group as unimportant and push them to the edge of society."
+    ],
+    "examples": [
+      "The charity works with communities that have been marginalised for generations.",
+      "Critics warned that the new rules would marginalise smaller political parties."
+    ]
+  },
+  {
+    "id": "market",
+    "word": "market",
+    "pronunciation": "/ˈmɑːkɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A place, often outdoors, where people buy and sell food and other goods.",
+      "The demand for a particular product or service."
+    ],
+    "examples": [
+      "We buy fresh fruit and vegetables at the market every Saturday.",
+      "There is a growing market for electric cars in rural areas."
+    ]
+  },
+  {
+    "id": "marriage",
+    "word": "marriage",
+    "pronunciation": "/ˈmærɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The legal relationship between two people who are husband and wife or partners.",
+      "The ceremony at which two people become husband and wife or partners."
+    ],
+    "examples": [
+      "My parents have had a long and happy marriage.",
+      "Their marriage took place in a small church by the sea."
+    ]
+  },
+  {
+    "id": "massive",
+    "word": "massive",
+    "pronunciation": "/ˈmæsɪv/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Very large, heavy or serious."],
+    "examples": [
+      "A massive oak tree fell across the road during the storm.",
+      "Winning the scholarship made a massive difference to her life."
+    ]
+  },
+  {
+    "id": "mature",
+    "word": "mature",
+    "pronunciation": "/məˈtʃʊə/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Behaving in a sensible way, like an adult.",
+      "Fully grown or developed."
+    ],
+    "examples": [
+      "He is very mature for a boy of only twelve.",
+      "Mature trees provide shade and shelter for many kinds of birds."
+    ]
+  },
+  {
+    "id": "maudlin",
+    "word": "maudlin",
+    "pronunciation": "/ˈmɔːdlɪn/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Sad and sentimental in a foolish or tearful way, often after drinking alcohol."
+    ],
+    "examples": [
+      "By midnight the party had turned maudlin, with everyone singing old love songs.",
+      "The film avoids becoming maudlin despite its tragic ending."
+    ]
+  },
+  {
+    "id": "maximum",
+    "word": "maximum",
+    "pronunciation": "/ˈmæksɪməm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The largest amount, number or level that is possible or allowed."
+    ],
+    "examples": [
+      "The lift can carry a maximum of eight people.",
+      "Turn the oven up to the maximum and bake the bread for ten minutes."
+    ]
+  },
+  {
+    "id": "meadow",
+    "word": "meadow",
+    "pronunciation": "/ˈmedəʊ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A field of grass and wild flowers, often used for hay."],
+    "examples": [
+      "We had a picnic in a meadow full of buttercups.",
+      "Cows were grazing peacefully in the meadow beside the river."
+    ]
+  },
+  {
+    "id": "meagre",
+    "word": "meagre",
+    "pronunciation": "/ˈmiːgə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Too small in amount or quality to be enough."],
+    "examples": [
+      "The workers complained that their meagre wages barely covered the rent.",
+      "After the long walk, a meagre sandwich did little to satisfy our hunger."
+    ]
+  },
+  {
+    "id": "meal",
+    "word": "meal",
+    "pronunciation": "/miːl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An occasion when food is eaten, or the food eaten at that time."
+    ],
+    "examples": [
+      "Breakfast is the most important meal of the day for me.",
+      "We went out for a meal to celebrate her new job."
+    ]
+  },
+  {
+    "id": "mean",
+    "word": "mean",
+    "pronunciation": "/miːn/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Unkind or unfair to other people.",
+      "Not willing to spend or share money."
+    ],
+    "examples": [
+      "It was mean of you to laugh when he fell over.",
+      "He is too mean to buy anyone a drink."
+    ]
+  },
+  {
+    "id": "meander",
+    "word": "meander",
+    "pronunciation": "/miˈændə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To follow a winding course, as a river or path does.",
+      "To wander slowly without any clear purpose."
+    ],
+    "examples": [
+      "The stream meanders through the valley before reaching the sea.",
+      "We spent the afternoon meandering around the old town."
+    ]
+  },
+  {
+    "id": "meanwhile",
+    "word": "meanwhile",
+    "pronunciation": "/ˈmiːnwaɪl/",
+    "partOfSpeech": "adverb",
+    "level": "intermediate",
+    "meanings": [
+      "At the same time as something else is happening, or until something happens."
+    ],
+    "examples": [
+      "I cooked dinner; meanwhile, the children set the table.",
+      "The new library opens in spring, and meanwhile books can be borrowed from the school."
+    ]
+  },
+  {
+    "id": "measure",
+    "word": "measure",
+    "pronunciation": "/ˈmeʒə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To find the size, length or amount of something using a standard unit."
+    ],
+    "examples": [
+      "The nurse measured my height and weight.",
+      "Measure the window carefully before you buy new curtains."
+    ]
+  },
+  {
+    "id": "mechanism",
+    "word": "mechanism",
+    "pronunciation": "/ˈmekənɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A set of moving parts in a machine that perform a particular task.",
+      "A method or system for achieving something."
+    ],
+    "examples": [
+      "The locking mechanism on the door had rusted.",
+      "The company has no proper mechanism for dealing with complaints."
+    ]
+  },
+  {
+    "id": "medicine",
+    "word": "medicine",
+    "pronunciation": "/ˈmedsn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A substance taken to treat or prevent an illness.",
+      "The study and treatment of illness and injury."
+    ],
+    "examples": [
+      "Take this medicine twice a day after meals.",
+      "Her brother is studying medicine at university."
+    ]
+  },
+  {
+    "id": "mediocre",
+    "word": "mediocre",
+    "pronunciation": "/ˌmiːdiˈəʊkə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Of only average quality, and not very good."],
+    "examples": [
+      "The hotel was expensive, but the food was mediocre.",
+      "After a mediocre first season, the team improved dramatically."
+    ]
+  },
+  {
+    "id": "melancholy",
+    "word": "melancholy",
+    "pronunciation": "/ˈmelənkəli/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A deep and lasting sadness, often without an obvious cause."],
+    "examples": [
+      "A sense of melancholy settled over him as autumn arrived.",
+      "Her paintings capture the quiet melancholy of empty seaside towns."
+    ]
+  },
+  {
+    "id": "mellow",
+    "word": "mellow",
+    "pronunciation": "/ˈmeləʊ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Soft, warm and pleasant in sound, colour or taste.",
+      "Relaxed and calm, especially with age or experience."
+    ],
+    "examples": [
+      "The singer has a mellow voice that suits slow jazz.",
+      "My father has become much more mellow since he retired."
+    ]
+  },
+  {
+    "id": "melt",
+    "word": "melt",
+    "pronunciation": "/melt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To change from a solid into a liquid because of heat."],
+    "examples": [
+      "The snow began to melt as soon as the sun came out.",
+      "Melt the butter in a pan before adding the flour."
+    ]
+  },
+  {
+    "id": "memory",
+    "word": "memory",
+    "pronunciation": "/ˈmeməri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The ability to remember things.",
+      "Something that you remember from the past."
+    ],
+    "examples": [
+      "My grandfather has a wonderful memory for names.",
+      "My earliest memory is of learning to swim with my dad."
+    ]
+  },
+  {
+    "id": "mend",
+    "word": "mend",
+    "pronunciation": "/mend/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To repair something that is broken, torn or damaged."],
+    "examples": [
+      "Can you mend the hole in my jeans?",
+      "Dad mended the broken fence before the dog could escape."
+    ]
+  },
+  {
+    "id": "mendacious",
+    "word": "mendacious",
+    "pronunciation": "/menˈdeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Not telling the truth, or tending to tell lies."],
+    "examples": [
+      "The newspaper was criticised for publishing a mendacious account of the trial.",
+      "Investors were misled by a series of mendacious financial reports."
+    ]
+  },
+  {
+    "id": "mention",
+    "word": "mention",
+    "pronunciation": "/ˈmenʃn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To speak or write about something briefly, without giving many details."
+    ],
+    "examples": [
+      "She mentioned that she might be late for dinner.",
+      "Please don't mention the party to Tom, because it's a surprise."
+    ]
+  },
+  {
+    "id": "menu",
+    "word": "menu",
+    "pronunciation": "/ˈmenjuː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A list of the dishes available in a restaurant.",
+      "A list of choices shown on a computer screen."
+    ],
+    "examples": [
+      "The waiter brought us the menu and a jug of water.",
+      "Click the settings menu to change the language."
+    ]
+  },
+  {
+    "id": "merchant",
+    "word": "merchant",
+    "pronunciation": "/ˈmɜːtʃənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who buys and sells goods in large amounts, often abroad."
+    ],
+    "examples": [
+      "In the past, wealthy merchants built grand houses along the harbour.",
+      "The wine merchant recommended a bottle to go with the fish."
+    ]
+  },
+  {
+    "id": "mercurial",
+    "word": "mercurial",
+    "pronunciation": "/mɜːˈkjʊəriəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Changing mood or behaviour suddenly and unpredictably."],
+    "examples": [
+      "The band's mercurial lead singer was famous for walking off stage.",
+      "Working for such a mercurial boss left everyone on edge."
+    ]
+  },
+  {
+    "id": "meretricious",
+    "word": "meretricious",
+    "pronunciation": "/ˌmerəˈtrɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Attractive on the surface but having no real value or sincerity."
+    ],
+    "examples": [
+      "The critic dismissed the film as meretricious spectacle with no real story.",
+      "The building's meretricious decoration hides very poor construction."
+    ]
+  },
+  {
+    "id": "merge",
+    "word": "merge",
+    "pronunciation": "/mɜːdʒ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To combine two or more things so that they become one."],
+    "examples": [
+      "The two banks merged to form one of the largest lenders in the country.",
+      "Drivers must merge into a single lane before the bridge."
+    ]
+  },
+  {
+    "id": "merit",
+    "word": "merit",
+    "pronunciation": "/ˈmerɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A good quality or feature that deserves praise or reward."],
+    "examples": [
+      "Each idea should be judged on its own merits.",
+      "Scholarships are awarded on merit rather than family income."
+    ]
+  },
+  {
+    "id": "mess",
+    "word": "mess",
+    "pronunciation": "/mes/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A dirty or untidy state, or a place in that state.",
+      "A situation full of problems and confusion."
+    ],
+    "examples": [
+      "The kitchen was a complete mess after the party.",
+      "I made a mess of my driving test and failed."
+    ]
+  },
+  {
+    "id": "message",
+    "word": "message",
+    "pronunciation": "/ˈmesɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of written or spoken information sent to someone.",
+      "The main idea that a book, film or speech tries to communicate."
+    ],
+    "examples": [
+      "I left a message on her phone asking her to call back.",
+      "The film's message is that kindness matters more than success."
+    ]
+  },
+  {
+    "id": "methodical",
+    "word": "methodical",
+    "pronunciation": "/məˈθɒdɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Doing things carefully and in a planned, ordered way."],
+    "examples": [
+      "She is a methodical worker who checks every figure twice.",
+      "The detectives made a methodical search of the house."
+    ]
+  },
+  {
+    "id": "meticulous",
+    "word": "meticulous",
+    "pronunciation": "/məˈtɪkjələs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Paying very close attention to every detail."],
+    "examples": [
+      "The restorers did a meticulous job on the old painting.",
+      "He keeps meticulous records of every penny he spends."
+    ]
+  },
+  {
+    "id": "midnight",
+    "word": "midnight",
+    "pronunciation": "/ˈmɪdnaɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Twelve o'clock at night."],
+    "examples": [
+      "The fireworks started at midnight on New Year's Eve.",
+      "We didn't get home until after midnight."
+    ]
+  },
+  {
+    "id": "migrate",
+    "word": "migrate",
+    "pronunciation": "/maɪˈgreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To travel to a different region each year at a particular season, as birds and animals do.",
+      "To move to another country or area to find work or a better life."
+    ],
+    "examples": [
+      "Swallows migrate south to Africa every autumn.",
+      "Many young people migrated to the cities in search of jobs."
+    ]
+  },
+  {
+    "id": "mild",
+    "word": "mild",
+    "pronunciation": "/maɪld/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Not severe, strong or extreme.",
+      "Warmer than usual, used about weather in winter."
+    ],
+    "examples": [
+      "I only had a mild cold, so I still went to work.",
+      "We've had a very mild winter with hardly any frost."
+    ]
+  },
+  {
+    "id": "mimic",
+    "word": "mimic",
+    "pronunciation": "/ˈmɪmɪk/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To copy the way someone speaks or moves, often to make people laugh.",
+      "To look or behave like something else."
+    ],
+    "examples": [
+      "My brother can mimic our teacher's voice perfectly.",
+      "Some harmless insects mimic wasps to frighten away birds."
+    ]
+  },
+  {
+    "id": "minimal",
+    "word": "minimal",
+    "pronunciation": "/ˈmɪnɪməl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Very small in amount or degree, or as small as possible."],
+    "examples": [
+      "The storm caused only minimal damage to the village.",
+      "The flat is decorated in a minimal style with white walls."
+    ]
+  },
+  {
+    "id": "mirage",
+    "word": "mirage",
+    "pronunciation": "/ˈmɪrɑːʒ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something seen in hot weather, such as a pool of water, that is not really there.",
+      "A hope or idea that cannot become real."
+    ],
+    "examples": [
+      "The lake ahead turned out to be a mirage caused by the heat.",
+      "For many families, owning a home has become a distant mirage."
+    ]
+  },
+  {
+    "id": "mirror",
+    "word": "mirror",
+    "pronunciation": "/ˈmɪrə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A piece of special glass in which you can see yourself."],
+    "examples": [
+      "She checked her hair in the mirror before the interview.",
+      "Always look in your mirror before changing lanes."
+    ]
+  },
+  {
+    "id": "misanthrope",
+    "word": "misanthrope",
+    "pronunciation": "/ˈmɪsənθrəʊp/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A person who dislikes other people and avoids human company."
+    ],
+    "examples": [
+      "The old misanthrope lived alone on the island and refused all visitors.",
+      "Despite his reputation as a misanthrope, he gave generously to local charities."
+    ]
+  },
+  {
+    "id": "mischief",
+    "word": "mischief",
+    "pronunciation": "/ˈmɪstʃɪf/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Slightly bad behaviour, especially by children, that causes trouble but no serious harm."
+    ],
+    "examples": [
+      "The twins are always getting into mischief when their parents aren't looking.",
+      "There was a look of mischief in her eyes as she hid his keys."
+    ]
+  },
+  {
+    "id": "miserable",
+    "word": "miserable",
+    "pronunciation": "/ˈmɪzrəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very unhappy or uncomfortable.",
+      "Making you feel unhappy, especially about weather or conditions."
+    ],
+    "examples": [
+      "He felt miserable after losing his job.",
+      "It was a cold, miserable day, so we stayed indoors."
+    ]
+  },
+  {
+    "id": "misgiving",
+    "word": "misgiving",
+    "pronunciation": "/ˌmɪsˈgɪvɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A feeling of doubt or worry about whether something is right or will succeed."
+    ],
+    "examples": [
+      "Despite her misgivings, she agreed to lend him the money.",
+      "Many teachers expressed misgivings about the new exam system."
+    ]
+  },
+  {
+    "id": "misleading",
+    "word": "misleading",
+    "pronunciation": "/ˌmɪsˈliːdɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Giving a wrong idea or impression, whether on purpose or not."
+    ],
+    "examples": [
+      "The advert was banned for making misleading claims about weight loss.",
+      "The sign was misleading, and we ended up at the wrong entrance."
+    ]
+  },
+  {
+    "id": "mistake",
+    "word": "mistake",
+    "pronunciation": "/mɪˈsteɪk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something that is wrong, or an action that has a bad result."
+    ],
+    "examples": [
+      "There are a few spelling mistakes in your letter.",
+      "Leaving my umbrella at home was a big mistake."
+    ]
+  },
+  {
+    "id": "mitigate",
+    "word": "mitigate",
+    "pronunciation": "/ˈmɪtɪgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make something harmful or unpleasant less severe."],
+    "examples": [
+      "New flood barriers should help mitigate the risk to homes by the river.",
+      "The company took steps to mitigate the impact of the job cuts."
+    ]
+  },
+  {
+    "id": "mixture",
+    "word": "mixture",
+    "pronunciation": "/ˈmɪkstʃə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A combination of different things or substances."],
+    "examples": [
+      "Pour the cake mixture into a greased tin.",
+      "I felt a mixture of excitement and fear before the race."
+    ]
+  },
+  {
+    "id": "moderate",
+    "word": "moderate",
+    "pronunciation": "/ˈmɒdərət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Neither very large nor very small in amount, size or strength.",
+      "Having political opinions that are not extreme."
+    ],
+    "examples": [
+      "Doctors recommend at least thirty minutes of moderate exercise a day.",
+      "The party is trying to win back moderate voters."
+    ]
+  },
+  {
+    "id": "modern",
+    "word": "modern",
+    "pronunciation": "/ˈmɒdn/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Belonging to the present time or the recent past.",
+      "Using the newest ideas, designs or equipment."
+    ],
+    "examples": [
+      "Modern life can be very stressful.",
+      "The hospital has a modern operating theatre."
+    ]
+  },
+  {
+    "id": "modest",
+    "word": "modest",
+    "pronunciation": "/ˈmɒdɪst/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not talking much about your own abilities or achievements.",
+      "Not very large in size, amount or value."
+    ],
+    "examples": [
+      "She is very modest about her success as a writer.",
+      "They live in a modest house on the edge of town."
+    ]
+  },
+  {
+    "id": "modicum",
+    "word": "modicum",
+    "pronunciation": "/ˈmɒdɪkəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A small amount of something good, such as sense or respect."],
+    "examples": [
+      "Anyone with a modicum of common sense would have checked the weather first.",
+      "The reforms brought a modicum of stability to the region."
+    ]
+  },
+  {
+    "id": "moist",
+    "word": "moist",
+    "pronunciation": "/mɔɪst/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Slightly wet, often in a pleasant way."],
+    "examples": [
+      "Keep the soil moist until the seeds start to grow.",
+      "This chocolate cake is lovely and moist."
+    ]
+  },
+  {
+    "id": "mollify",
+    "word": "mollify",
+    "pronunciation": "/ˈmɒlɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To calm someone who is angry or upset, often by giving them something."
+    ],
+    "examples": [
+      "The airline offered free meals to mollify the delayed passengers.",
+      "Nothing the minister said could mollify the furious farmers."
+    ]
+  },
+  {
+    "id": "momentous",
+    "word": "momentous",
+    "pronunciation": "/məˈmentəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very important because of its great effect on the future."],
+    "examples": [
+      "Leaving home for university was a momentous step for her.",
+      "The treaty was signed on a momentous day for both nations."
+    ]
+  },
+  {
+    "id": "monitor",
+    "word": "monitor",
+    "pronunciation": "/ˈmɒnɪtə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To watch or check something carefully over a period of time."
+    ],
+    "examples": [
+      "Nurses monitored her heart rate throughout the night.",
+      "The council is monitoring air quality near the school."
+    ]
+  },
+  {
+    "id": "monotonous",
+    "word": "monotonous",
+    "pronunciation": "/məˈnɒtənəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Boring because it stays the same and never changes."],
+    "examples": [
+      "Packing boxes all day is monotonous work.",
+      "The lecturer spoke in such a monotonous voice that half the class fell asleep."
+    ]
+  },
+  {
+    "id": "mood",
+    "word": "mood",
+    "pronunciation": "/muːd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The way you feel at a particular time.",
+      "The general feeling among a group of people or in a place."
+    ],
+    "examples": [
+      "Dad is in a good mood because his team won.",
+      "The mood in the office changed after the announcement."
+    ]
+  },
+  {
+    "id": "moral",
+    "word": "moral",
+    "pronunciation": "/ˈmɒrəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Relating to ideas of right and wrong behaviour.",
+      "Behaving in a way that is good, honest and fair."
+    ],
+    "examples": [
+      "Doctors sometimes face difficult moral decisions.",
+      "He felt a moral duty to report what he had seen."
+    ]
+  },
+  {
+    "id": "moratorium",
+    "word": "moratorium",
+    "pronunciation": "/ˌmɒrəˈtɔːriəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An official, temporary stop to an activity, often agreed by a government."
+    ],
+    "examples": [
+      "The government announced a moratorium on new coal mines.",
+      "A moratorium on evictions protected tenants during the crisis."
+    ]
+  },
+  {
+    "id": "morose",
+    "word": "morose",
+    "pronunciation": "/məˈrəʊs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Unhappy, bad-tempered and unwilling to talk."],
+    "examples": [
+      "He sat in morose silence for the rest of the journey.",
+      "The usually cheerful coach looked morose after the defeat."
+    ]
+  },
+  {
+    "id": "mortgage",
+    "word": "mortgage",
+    "pronunciation": "/ˈmɔːgɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A loan from a bank used to buy a house, paid back over many years."
+    ],
+    "examples": [
+      "They took out a mortgage to buy their first flat.",
+      "Rising interest rates have made mortgage payments more expensive."
+    ]
+  },
+  {
+    "id": "motivate",
+    "word": "motivate",
+    "pronunciation": "/ˈməʊtɪveɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make someone want to do something, especially something that needs effort.",
+      "To be the reason for an action."
+    ],
+    "examples": [
+      "A good teacher knows how to motivate pupils who are struggling.",
+      "Police believe the attack was motivated by jealousy."
+    ]
+  },
+  {
+    "id": "motorway",
+    "word": "motorway",
+    "pronunciation": "/ˈməʊtəweɪ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A wide road built for fast traffic travelling long distances."
+    ],
+    "examples": [
+      "There was a long queue of traffic on the motorway this morning.",
+      "Take the motorway north and leave at the second exit."
+    ]
+  },
+  {
+    "id": "mountain",
+    "word": "mountain",
+    "pronunciation": "/ˈmaʊntən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A very high hill, often with steep sides.",
+      "A large pile or amount of something."
+    ],
+    "examples": [
+      "We climbed to the top of the mountain in five hours.",
+      "I have a mountain of washing to do this weekend."
+    ]
+  },
+  {
+    "id": "mourn",
+    "word": "mourn",
+    "pronunciation": "/mɔːn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To feel or show deep sadness because someone has died or something is lost."
+    ],
+    "examples": [
+      "The whole village mourned the loss of the young fisherman.",
+      "Fans are still mourning the closure of the old stadium."
+    ]
+  },
+  {
+    "id": "mud",
+    "word": "mud",
+    "pronunciation": "/mʌd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Soft, wet earth or soil."],
+    "examples": [
+      "Take your boots off, they're covered in mud.",
+      "The car got stuck in the mud at the bottom of the field."
+    ]
+  },
+  {
+    "id": "mug",
+    "word": "mug",
+    "pronunciation": "/mʌg/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large cup with straight sides and a handle, used without a saucer."
+    ],
+    "examples": [
+      "She drank a mug of hot chocolate before bed.",
+      "He bought me a mug with a picture of my cat on it."
+    ]
+  },
+  {
+    "id": "mundane",
+    "word": "mundane",
+    "pronunciation": "/mʌnˈdeɪn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Ordinary and dull, without anything exciting or interesting."
+    ],
+    "examples": [
+      "Most of my job involves mundane tasks like answering emails.",
+      "The poems find beauty in the most mundane details of daily life."
+    ]
+  },
+  {
+    "id": "munificent",
+    "word": "munificent",
+    "pronunciation": "/mjuːˈnɪfɪsnt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Extremely generous, especially in giving large sums of money."
+    ],
+    "examples": [
+      "A munificent gift from a former student paid for the new library.",
+      "The museum thanked its munificent patrons at the opening dinner."
+    ]
+  },
+  {
+    "id": "muscle",
+    "word": "muscle",
+    "pronunciation": "/ˈmʌsl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of flesh in the body that tightens and relaxes to produce movement."
+    ],
+    "examples": [
+      "I pulled a muscle in my leg while playing football.",
+      "Swimming is a great way to build muscle without hurting your joints."
+    ]
+  },
+  {
+    "id": "museum",
+    "word": "museum",
+    "pronunciation": "/mjuˈziːəm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A building where interesting objects from art, science or history are kept and shown."
+    ],
+    "examples": [
+      "We saw dinosaur bones at the natural history museum.",
+      "The museum is free to enter on the first Sunday of each month."
+    ]
+  },
+  {
+    "id": "musician",
+    "word": "musician",
+    "pronunciation": "/mjuˈzɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A person who plays an instrument or sings, especially as a job."
+    ],
+    "examples": [
+      "A street musician was playing the violin outside the station.",
+      "She wants to become a professional musician when she leaves school."
+    ]
+  },
+  {
+    "id": "muster",
+    "word": "muster",
+    "pronunciation": "/ˈmʌstə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To gather enough of a quality such as courage or energy to do something.",
+      "To bring people together, especially soldiers, in one place."
+    ],
+    "examples": [
+      "He finally mustered the courage to ask her out.",
+      "The general mustered his troops on the hill at dawn."
+    ]
+  },
+  {
+    "id": "mutual",
+    "word": "mutual",
+    "pronunciation": "/ˈmjuːtʃuəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Felt or done equally by each of two or more people towards the other.",
+      "Shared by two or more people."
+    ],
+    "examples": [
+      "Their friendship is based on mutual respect.",
+      "We met through a mutual friend at a wedding."
+    ]
+  },
+  {
+    "id": "myriad",
+    "word": "myriad",
+    "pronunciation": "/ˈmɪriəd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A very large number of something."],
+    "examples": [
+      "The coral reef is home to a myriad of colourful fish.",
+      "She faced a myriad of problems in her first year as head teacher."
+    ]
+  },
+  {
+    "id": "mystery",
+    "word": "mystery",
+    "pronunciation": "/ˈmɪstri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something strange that nobody can explain or understand.",
+      "A story or film about a crime that must be solved."
+    ],
+    "examples": [
+      "How the cat got onto the roof is still a mystery.",
+      "I love reading murder mystery novels on holiday."
+    ]
+  },
+  {
+    "id": "myth",
+    "word": "myth",
+    "pronunciation": "/mɪθ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An ancient story about gods, heroes or how the world began.",
+      "A belief that many people hold but that is false."
+    ],
+    "examples": [
+      "The children read Greek myths about monsters and brave warriors.",
+      "It is a myth that goldfish only remember things for three seconds."
+    ]
+  }
+]

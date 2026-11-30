@@ -1,0 +1,728 @@
+[
+  {
+    "id": "ubiquitous",
+    "word": "ubiquitous",
+    "pronunciation": "/juːˈbɪkwɪtəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Seeming to be everywhere at once, or found very commonly."],
+    "examples": [
+      "Mobile phones have become ubiquitous, even in remote mountain villages.",
+      "The ubiquitous coffee chains on the high street all look the same to me."
+    ]
+  },
+  {
+    "id": "ugly",
+    "word": "ugly",
+    "pronunciation": "/ˈʌgli/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Unpleasant to look at.",
+      "Threatening or likely to turn violent or nasty."
+    ],
+    "examples": [
+      "They knocked down the ugly concrete car park and planted a garden instead.",
+      "The argument outside the pub turned ugly when someone threw a glass."
+    ]
+  },
+  {
+    "id": "ulterior",
+    "word": "ulterior",
+    "pronunciation": "/ʌlˈtɪəriə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Kept hidden on purpose, especially when describing a reason or aim."
+    ],
+    "examples": [
+      "I wondered whether his sudden kindness hid an ulterior motive.",
+      "She insisted she had no ulterior purpose in offering to help with the accounts."
+    ]
+  },
+  {
+    "id": "ultimate",
+    "word": "ultimate",
+    "pronunciation": "/ˈʌltɪmət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Coming at the end of a long process.",
+      "Being the best or most extreme example of something."
+    ],
+    "examples": [
+      "Our ultimate goal is to open a small bakery in the town centre.",
+      "For many climbers, standing on that summit is the ultimate achievement."
+    ]
+  },
+  {
+    "id": "ultimatum",
+    "word": "ultimatum",
+    "pronunciation": "/ˌʌltɪˈmeɪtəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A final demand that brings a penalty or serious action if it is refused."
+    ],
+    "examples": [
+      "The landlord gave us an ultimatum: pay the rent by Friday or leave.",
+      "The union issued an ultimatum to management ahead of the planned strike."
+    ]
+  },
+  {
+    "id": "umbrage",
+    "word": "umbrage",
+    "pronunciation": "/ˈʌmbrɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A feeling of offence or resentment at being treated badly."],
+    "examples": [
+      "The minister took umbrage at the suggestion that she had misled parliament.",
+      "He takes umbrage whenever anyone questions his cooking."
+    ]
+  },
+  {
+    "id": "umbrella",
+    "word": "umbrella",
+    "pronunciation": "/ʌmˈbrelə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A folding frame covered in fabric that you hold over your head in the rain.",
+      "Something that covers or includes many different things or groups."
+    ],
+    "examples": [
+      "Take an umbrella, because the forecast says it will pour this afternoon.",
+      "Several small charities work together under the umbrella of one national trust."
+    ]
+  },
+  {
+    "id": "unanimous",
+    "word": "unanimous",
+    "pronunciation": "/juˈnænɪməs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Agreed by every person involved, with nobody against."],
+    "examples": [
+      "The committee reached a unanimous decision to approve the new playground.",
+      "Critics were unanimous in their praise for the young director's first film."
+    ]
+  },
+  {
+    "id": "unassuming",
+    "word": "unassuming",
+    "pronunciation": "/ˌʌnəˈsjuːmɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Modest and quiet, without trying to attract attention."],
+    "examples": [
+      "Behind the unassuming shopfront is one of the best restaurants in the city.",
+      "Despite her fame, she remained an unassuming and friendly neighbour."
+    ]
+  },
+  {
+    "id": "unbiased",
+    "word": "unbiased",
+    "pronunciation": "/ʌnˈbaɪəst/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Fair and not influenced by personal opinions or favouritism."
+    ],
+    "examples": [
+      "We need an unbiased referee who doesn't know either team.",
+      "The report aims to give an unbiased account of what happened."
+    ]
+  },
+  {
+    "id": "uncanny",
+    "word": "uncanny",
+    "pronunciation": "/ʌnˈkæni/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Strange or mysterious in a way that is hard to explain."],
+    "examples": [
+      "She bears an uncanny resemblance to my late grandmother.",
+      "He has an uncanny ability to guess what I'm about to say."
+    ]
+  },
+  {
+    "id": "unctuous",
+    "word": "unctuous",
+    "pronunciation": "/ˈʌŋktʃuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Too eager to please or flatter, in a way that seems insincere."
+    ],
+    "examples": [
+      "The unctuous salesman kept complimenting my taste in cars.",
+      "His unctuous manner made the guests trust him even less."
+    ]
+  },
+  {
+    "id": "underestimate",
+    "word": "underestimate",
+    "pronunciation": "/ˌʌndərˈestɪmeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To think that something is smaller, easier or less important than it really is."
+    ],
+    "examples": [
+      "Never underestimate how long it takes to drive through London at rush hour.",
+      "The visiting team underestimated their opponents and lost heavily."
+    ]
+  },
+  {
+    "id": "undergo",
+    "word": "undergo",
+    "pronunciation": "/ˌʌndəˈgəʊ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To experience something, especially a change or an unpleasant process."
+    ],
+    "examples": [
+      "My father will undergo knee surgery next month.",
+      "The old library is about to undergo a major renovation."
+    ]
+  },
+  {
+    "id": "undermine",
+    "word": "undermine",
+    "pronunciation": "/ˌʌndəˈmaɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To gradually weaken someone's confidence, authority or chances of success."
+    ],
+    "examples": [
+      "Constant criticism can undermine a child's sense of self-worth.",
+      "The scandal threatened to undermine public trust in the police."
+    ]
+  },
+  {
+    "id": "undertake",
+    "word": "undertake",
+    "pronunciation": "/ˌʌndəˈteɪk/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To accept responsibility for a task and begin doing it."],
+    "examples": [
+      "The council will undertake a full review of local bus routes.",
+      "Few people would undertake such a long journey on foot."
+    ]
+  },
+  {
+    "id": "undulate",
+    "word": "undulate",
+    "pronunciation": "/ˈʌndjuleɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To move or be shaped in gentle rising and falling curves."],
+    "examples": [
+      "The wheat fields seemed to undulate in the summer breeze.",
+      "Beyond the village, the hills undulate gently towards the coast."
+    ]
+  },
+  {
+    "id": "unearth",
+    "word": "unearth",
+    "pronunciation": "/ʌnˈɜːθ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To find something buried by digging it out of the ground.",
+      "To discover something hidden or forgotten after searching."
+    ],
+    "examples": [
+      "Builders managed to unearth a Roman coin while digging the foundations.",
+      "The journalist hoped to unearth fresh evidence in the old court records."
+    ]
+  },
+  {
+    "id": "unequivocal",
+    "word": "unequivocal",
+    "pronunciation": "/ˌʌnɪˈkwɪvəkl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Completely clear, leaving no doubt about the meaning."],
+    "examples": [
+      "The answer from the board was an unequivocal no.",
+      "She gave her unequivocal support to the new safety rules."
+    ]
+  },
+  {
+    "id": "unfold",
+    "word": "unfold",
+    "pronunciation": "/ʌnˈfəʊld/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To open out something that was folded.",
+      "To develop or be revealed gradually over time."
+    ],
+    "examples": [
+      "He began to unfold the map across the kitchen table.",
+      "We watched the drama unfold live on the evening news."
+    ]
+  },
+  {
+    "id": "uniform",
+    "word": "uniform",
+    "pronunciation": "/ˈjuːnɪfɔːm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A special set of clothes worn by all members of a school, team or job."
+    ],
+    "examples": [
+      "Pupils at my school had to wear a green uniform with a striped tie.",
+      "The nurse changed out of her uniform before driving home."
+    ]
+  },
+  {
+    "id": "unique",
+    "word": "unique",
+    "pronunciation": "/juˈniːk/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Being the only one of its kind.", "Very special or unusual."],
+    "examples": [
+      "Every snowflake is said to have a unique pattern.",
+      "The hotel offers a unique chance to sleep beneath the northern lights."
+    ]
+  },
+  {
+    "id": "unravel",
+    "word": "unravel",
+    "pronunciation": "/ʌnˈrævl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To separate threads that are knitted or tangled together.",
+      "To solve or explain something complicated or mysterious."
+    ],
+    "examples": [
+      "My old jumper started to unravel at the sleeve.",
+      "Detectives worked for months to unravel the mystery of the missing painting."
+    ]
+  },
+  {
+    "id": "unruly",
+    "word": "unruly",
+    "pronunciation": "/ʌnˈruːli/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Behaving badly and difficult to control."],
+    "examples": [
+      "The pilot diverted the flight because of an unruly passenger.",
+      "No amount of gel could tame his unruly curls."
+    ]
+  },
+  {
+    "id": "unscathed",
+    "word": "unscathed",
+    "pronunciation": "/ʌnˈskeɪðd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not hurt or damaged after a dangerous or difficult event."],
+    "examples": [
+      "Remarkably, the driver walked away from the crash unscathed.",
+      "Few businesses came through the recession unscathed."
+    ]
+  },
+  {
+    "id": "untidy",
+    "word": "untidy",
+    "pronunciation": "/ʌnˈtaɪdi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Messy and not arranged in a neat or ordered way."],
+    "examples": [
+      "My brother's bedroom is always untidy, with clothes all over the floor.",
+      "Her handwriting was so untidy that I couldn't read the note."
+    ]
+  },
+  {
+    "id": "unwieldy",
+    "word": "unwieldy",
+    "pronunciation": "/ʌnˈwiːldi/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Difficult to carry or move because of its size, shape or weight.",
+      "Too large or complicated to work well."
+    ],
+    "examples": [
+      "We struggled to get the unwieldy sofa up the narrow stairs.",
+      "The old filing system had become slow and unwieldy."
+    ]
+  },
+  {
+    "id": "unwitting",
+    "word": "unwitting",
+    "pronunciation": "/ʌnˈwɪtɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not aware of what you are doing or of what is happening."],
+    "examples": [
+      "The tourists became unwitting accomplices when they carried the parcel through customs.",
+      "He was the unwitting cause of the argument between his two friends."
+    ]
+  },
+  {
+    "id": "upbeat",
+    "word": "upbeat",
+    "pronunciation": "/ˈʌpbiːt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Cheerful and hopeful about the future."],
+    "examples": [
+      "Despite the bad results, the coach sounded upbeat after the match.",
+      "The café plays upbeat music to keep everyone lively in the morning."
+    ]
+  },
+  {
+    "id": "upbringing",
+    "word": "upbringing",
+    "pronunciation": "/ˈʌpbrɪŋɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The way a child is cared for and taught how to behave while growing up."
+    ],
+    "examples": [
+      "She credits her strict upbringing for her strong work ethic.",
+      "His rural upbringing gave him a love of animals and open spaces."
+    ]
+  },
+  {
+    "id": "upheaval",
+    "word": "upheaval",
+    "pronunciation": "/ʌpˈhiːvl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A sudden, major change that causes disorder or difficulty."],
+    "examples": [
+      "Moving to a new country was a huge upheaval for the whole family.",
+      "The industry went through years of upheaval after the new law passed."
+    ]
+  },
+  {
+    "id": "uphold",
+    "word": "uphold",
+    "pronunciation": "/ʌpˈhəʊld/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To support or defend a principle, law or decision and make sure it continues."
+    ],
+    "examples": [
+      "Judges have a duty to uphold the law, whatever their personal views.",
+      "The appeal court decided to uphold the original verdict."
+    ]
+  },
+  {
+    "id": "upholstery",
+    "word": "upholstery",
+    "pronunciation": "/ʌpˈhəʊlstəri/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The soft padding and fabric covering chairs, sofas and car seats."
+    ],
+    "examples": [
+      "The cat has torn the upholstery on the armchair to shreds.",
+      "The old car still had its original leather upholstery."
+    ]
+  },
+  {
+    "id": "upkeep",
+    "word": "upkeep",
+    "pronunciation": "/ˈʌpkiːp/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The cost or work of keeping something in good condition."],
+    "examples": [
+      "The upkeep of a large garden takes up most of my weekends.",
+      "The village relies on donations for the upkeep of the church."
+    ]
+  },
+  {
+    "id": "uplifting",
+    "word": "uplifting",
+    "pronunciation": "/ʌpˈlɪftɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Making you feel happier and more hopeful."],
+    "examples": [
+      "It was an uplifting story about neighbours helping each other after the flood.",
+      "The choir ended the concert with an uplifting song."
+    ]
+  },
+  {
+    "id": "upright",
+    "word": "upright",
+    "pronunciation": "/ˈʌpraɪt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Standing or sitting straight up rather than leaning or lying down.",
+      "Honest and behaving in a morally correct way."
+    ],
+    "examples": [
+      "Please return your seat to the upright position before landing.",
+      "He was known as an upright citizen who never cheated anyone."
+    ]
+  },
+  {
+    "id": "uprising",
+    "word": "uprising",
+    "pronunciation": "/ˈʌpraɪzɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An attempt by a group of people to fight against those in power."
+    ],
+    "examples": [
+      "The army crushed the uprising within a few days.",
+      "The novel is set during a peasant uprising in the fourteenth century."
+    ]
+  },
+  {
+    "id": "uproar",
+    "word": "uproar",
+    "pronunciation": "/ˈʌprɔː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A loud, angry public reaction or a scene of noisy confusion."
+    ],
+    "examples": [
+      "The plan to close the hospital caused uproar across the region.",
+      "The classroom was in uproar when the teacher walked back in."
+    ]
+  },
+  {
+    "id": "uproot",
+    "word": "uproot",
+    "pronunciation": "/ʌpˈruːt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To pull a plant or tree out of the ground with its roots.",
+      "To make someone leave the place where they have lived for a long time."
+    ],
+    "examples": [
+      "The storm managed to uproot several old oaks in the park.",
+      "They didn't want to uproot the children in the middle of the school year."
+    ]
+  },
+  {
+    "id": "upset",
+    "word": "upset",
+    "pronunciation": "/ʌpˈset/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Unhappy, worried or disappointed about something."],
+    "examples": [
+      "She was really upset when she lost her grandmother's ring.",
+      "Don't get upset, it was only a small mistake."
+    ]
+  },
+  {
+    "id": "upstairs",
+    "word": "upstairs",
+    "pronunciation": "/ˌʌpˈsteəz/",
+    "partOfSpeech": "adverb",
+    "level": "beginner",
+    "meanings": ["On or towards a higher floor of a building."],
+    "examples": [
+      "The children ran upstairs to get ready for bed.",
+      "Our neighbours upstairs play loud music every Saturday night."
+    ]
+  },
+  {
+    "id": "upstream",
+    "word": "upstream",
+    "pronunciation": "/ˌʌpˈstriːm/",
+    "partOfSpeech": "adverb",
+    "level": "intermediate",
+    "meanings": [
+      "Towards the place a river or stream flows from, against the current."
+    ],
+    "examples": [
+      "Salmon swim upstream every autumn to lay their eggs.",
+      "We rowed upstream for an hour before stopping for lunch."
+    ]
+  },
+  {
+    "id": "urban",
+    "word": "urban",
+    "pronunciation": "/ˈɜːbən/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Belonging to or found in a town or city."],
+    "examples": [
+      "Foxes have adapted well to urban life and are often seen at night.",
+      "More than half the world's population now lives in urban areas."
+    ]
+  },
+  {
+    "id": "urge",
+    "word": "urge",
+    "pronunciation": "/ɜːdʒ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To strongly advise or encourage someone to do something."],
+    "examples": [
+      "Doctors urge everyone to get plenty of sleep before exams.",
+      "I would urge you to read the contract carefully before signing it."
+    ]
+  },
+  {
+    "id": "urgent",
+    "word": "urgent",
+    "pronunciation": "/ˈɜːdʒənt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Needing attention or action immediately."],
+    "examples": [
+      "Sorry to call so late, but it's urgent.",
+      "The village is in urgent need of a new bridge."
+    ]
+  },
+  {
+    "id": "usher",
+    "word": "usher",
+    "pronunciation": "/ˈʌʃə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To guide someone politely to a place, often by showing them the way."
+    ],
+    "examples": [
+      "A waiter came to usher us to a table by the window.",
+      "Security staff tried to usher the crowd away from the stage."
+    ]
+  },
+  {
+    "id": "usurp",
+    "word": "usurp",
+    "pronunciation": "/juˈzɜːp/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To take power or a position from someone without having the right to."
+    ],
+    "examples": [
+      "The king's brother plotted to usurp the throne.",
+      "Some fear that unelected advisers will usurp the role of parliament."
+    ]
+  },
+  {
+    "id": "usury",
+    "word": "usury",
+    "pronunciation": "/ˈjuːʒəri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The practice of lending money at unfairly high rates of interest."
+    ],
+    "examples": [
+      "In medieval Europe, usury was widely condemned by the Church.",
+      "Critics accused the payday lenders of little more than legalised usury."
+    ]
+  },
+  {
+    "id": "utensil",
+    "word": "utensil",
+    "pronunciation": "/juˈtensl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A tool or object used in the house, especially for cooking or eating."
+    ],
+    "examples": [
+      "Hang each kitchen utensil on the hooks above the cooker.",
+      "A wooden spoon is the only utensil you need for this recipe."
+    ]
+  },
+  {
+    "id": "utilitarian",
+    "word": "utilitarian",
+    "pronunciation": "/ˌjuːtɪlɪˈteəriən/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Designed to be useful and practical rather than attractive."],
+    "examples": [
+      "The office had a utilitarian look, with grey desks and bare walls.",
+      "These utilitarian boots aren't pretty, but they keep my feet dry."
+    ]
+  },
+  {
+    "id": "utility",
+    "word": "utility",
+    "pronunciation": "/juˈtɪləti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A public service such as gas, water or electricity.",
+      "The quality of being useful."
+    ],
+    "examples": [
+      "Our monthly utility bills have risen sharply this winter.",
+      "Some doubt the utility of yet another meeting on the subject."
+    ]
+  },
+  {
+    "id": "utmost",
+    "word": "utmost",
+    "pronunciation": "/ˈʌtməʊst/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Greatest or most extreme in amount or degree."],
+    "examples": [
+      "This matter must be handled with the utmost care.",
+      "The safety of our passengers is of utmost importance."
+    ]
+  },
+  {
+    "id": "utopia",
+    "word": "utopia",
+    "pronunciation": "/juˈtəʊpiə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["An imagined place or society where everything is perfect."],
+    "examples": [
+      "The founders dreamed of building a utopia in the countryside.",
+      "A city with no traffic jams sounds like a commuter's utopia."
+    ]
+  },
+  {
+    "id": "utter",
+    "word": "utter",
+    "pronunciation": "/ˈʌtə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make a sound or say something aloud."],
+    "examples": [
+      "He sat through the whole meeting without saying a word or uttering a sound.",
+      "She was so shocked that she couldn't utter a single word."
+    ]
+  },
+  {
+    "id": "uxorious",
+    "word": "uxorious",
+    "pronunciation": "/ʌkˈsɔːriəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Showing an excessive or foolish devotion to one's wife."],
+    "examples": [
+      "Friends teased him for being uxorious, as he never went out without his wife.",
+      "The play pokes fun at an uxorious husband who obeys his wife's every whim."
+    ]
+  }
+]

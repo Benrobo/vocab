@@ -1,0 +1,987 @@
+[
+  {
+    "id": "habit",
+    "word": "habit",
+    "pronunciation": "/ˈhæbɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something you do regularly, often without thinking about it."
+    ],
+    "examples": [
+      "I've got into the habit of checking my phone as soon as I wake up.",
+      "Biting your nails is a hard habit to break."
+    ]
+  },
+  {
+    "id": "hackneyed",
+    "word": "hackneyed",
+    "pronunciation": "/ˈhæknid/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Used so often that it has become dull and lost its effect."],
+    "examples": [
+      "The film relies on a hackneyed plot about a detective with one last case.",
+      "Try to avoid hackneyed phrases like thinking outside the box in your cover letter."
+    ]
+  },
+  {
+    "id": "hagiography",
+    "word": "hagiography",
+    "pronunciation": "/ˌhægiˈɒgrəfi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A biography that praises its subject too much and ignores their faults.",
+      "A written account of the life of a saint."
+    ],
+    "examples": [
+      "Critics dismissed the book as a hagiography written by the singer's own manager.",
+      "The monastery library holds a medieval hagiography of its founder."
+    ]
+  },
+  {
+    "id": "haircut",
+    "word": "haircut",
+    "pronunciation": "/ˈheəkʌt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An act of having your hair cut, or the style in which it is cut."
+    ],
+    "examples": [
+      "I need a haircut before the wedding next Saturday.",
+      "Do you like my new haircut, or is it too short?"
+    ]
+  },
+  {
+    "id": "halcyon",
+    "word": "halcyon",
+    "pronunciation": "/ˈhælsiən/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Describing a happy, peaceful time in the past, remembered with longing."
+    ],
+    "examples": [
+      "She often talks about the halcyon days of her childhood by the sea.",
+      "Those halcyon summers before the war seemed to last forever."
+    ]
+  },
+  {
+    "id": "hammer",
+    "word": "hammer",
+    "pronunciation": "/ˈhæmə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A tool with a heavy metal head on a handle, used for hitting nails."
+    ],
+    "examples": [
+      "Pass me the hammer so I can hang this picture.",
+      "He hit his thumb with the hammer and dropped the nail."
+    ]
+  },
+  {
+    "id": "hamper",
+    "word": "hamper",
+    "pronunciation": "/ˈhæmpə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make it difficult for someone or something to move or make progress."
+    ],
+    "examples": [
+      "Heavy snow continued to hamper the search for the missing climbers.",
+      "The project was hampered by a lack of money and staff."
+    ]
+  },
+  {
+    "id": "handle",
+    "word": "handle",
+    "pronunciation": "/ˈhændl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To deal with a situation, problem or person successfully.",
+      "To touch, hold or pick something up with your hands."
+    ],
+    "examples": [
+      "She handled the angry customer calmly and politely.",
+      "Please handle the glasses carefully, because they break easily."
+    ]
+  },
+  {
+    "id": "handsome",
+    "word": "handsome",
+    "pronunciation": "/ˈhænsəm/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Physically attractive, used especially of men.",
+      "Large in amount or value."
+    ],
+    "examples": [
+      "Her grandfather was a very handsome man when he was young.",
+      "They sold the old farmhouse for a handsome profit."
+    ]
+  },
+  {
+    "id": "handy",
+    "word": "handy",
+    "pronunciation": "/ˈhændi/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Useful and easy to use.",
+      "Near and easy to reach when needed.",
+      "Good at making or repairing things with your hands."
+    ],
+    "examples": [
+      "This little torch is really handy when the power goes off.",
+      "Keep a pen handy so you can write down the address."
+    ]
+  },
+  {
+    "id": "haphazard",
+    "word": "haphazard",
+    "pronunciation": "/hæpˈhæzəd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Done without any order, plan or system."],
+    "examples": [
+      "Books were stacked in haphazard piles all over the floor.",
+      "The council's haphazard approach to road repairs has annoyed residents."
+    ]
+  },
+  {
+    "id": "harangue",
+    "word": "harangue",
+    "pronunciation": "/həˈræŋ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To speak to someone loudly and angrily for a long time, criticising or urging them."
+    ],
+    "examples": [
+      "The coach harangued his players at half time for their lazy defending.",
+      "A man stood on a box to harangue passers-by about the evils of the city."
+    ]
+  },
+  {
+    "id": "harbinger",
+    "word": "harbinger",
+    "pronunciation": "/ˈhɑːbɪndʒə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A sign that something, often something important, is about to happen."
+    ],
+    "examples": [
+      "The first swallows are a welcome harbinger of summer.",
+      "Some economists saw the falling house prices as a harbinger of recession."
+    ]
+  },
+  {
+    "id": "harbour",
+    "word": "harbour",
+    "pronunciation": "/ˈhɑːbə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A sheltered area of water near the coast where ships and boats can stay safely."
+    ],
+    "examples": [
+      "Fishing boats were tied up in the harbour during the storm.",
+      "We ate fish and chips on a bench overlooking the harbour."
+    ]
+  },
+  {
+    "id": "hardy",
+    "word": "hardy",
+    "pronunciation": "/ˈhɑːdi/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Strong enough to survive difficult conditions such as cold or hard work."
+    ],
+    "examples": [
+      "These hardy plants will survive even a frosty winter outdoors.",
+      "Only a few hardy swimmers took a dip in the sea on New Year's Day."
+    ]
+  },
+  {
+    "id": "harmony",
+    "word": "harmony",
+    "pronunciation": "/ˈhɑːməni/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A peaceful situation in which people agree and live well together.",
+      "A pleasant combination of musical notes played or sung at the same time."
+    ],
+    "examples": [
+      "The two communities have lived in harmony for centuries.",
+      "The choir sang the final verse in perfect harmony."
+    ]
+  },
+  {
+    "id": "harsh",
+    "word": "harsh",
+    "pronunciation": "/hɑːʃ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Cruel, severe or unkind.",
+      "Very difficult to live in or unpleasant to experience.",
+      "Too strong or bright to be pleasant."
+    ],
+    "examples": [
+      "The judge's harsh sentence surprised everyone in the courtroom.",
+      "Few animals can survive the harsh conditions of the polar winter."
+    ]
+  },
+  {
+    "id": "harvest",
+    "word": "harvest",
+    "pronunciation": "/ˈhɑːvɪst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The time when crops are gathered from the fields.",
+      "The amount of crops gathered in one season."
+    ],
+    "examples": [
+      "Farmers work from dawn until dark during the harvest.",
+      "Thanks to the warm spring, this year's apple harvest was the best in years."
+    ]
+  },
+  {
+    "id": "hassle",
+    "word": "hassle",
+    "pronunciation": "/ˈhæsl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Something annoying that takes a lot of time or effort."],
+    "examples": [
+      "Getting a new passport was a real hassle this year.",
+      "Let's order food in tonight, because cooking is too much hassle."
+    ]
+  },
+  {
+    "id": "haste",
+    "word": "haste",
+    "pronunciation": "/heɪst/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Great speed in doing something, often too much speed."],
+    "examples": [
+      "In his haste to leave, he forgot his keys on the table.",
+      "The law was passed in haste and soon needed to be changed."
+    ]
+  },
+  {
+    "id": "haughty",
+    "word": "haughty",
+    "pronunciation": "/ˈhɔːti/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Behaving in a proud and unfriendly way, as if better than others."
+    ],
+    "examples": [
+      "The haughty receptionist barely looked up when we asked for help.",
+      "She gave him a haughty stare and walked away without answering."
+    ]
+  },
+  {
+    "id": "haunt",
+    "word": "haunt",
+    "pronunciation": "/hɔːnt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To appear in a place as a ghost.",
+      "To keep troubling someone's thoughts for a long time."
+    ],
+    "examples": [
+      "Locals say a lady in grey haunts the old castle.",
+      "The memory of the accident continued to haunt him for years."
+    ]
+  },
+  {
+    "id": "hazard",
+    "word": "hazard",
+    "pronunciation": "/ˈhæzəd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Something that could be dangerous or cause damage."],
+    "examples": [
+      "Wet leaves on the path are a hazard for cyclists in autumn.",
+      "The old wiring in the building is a serious fire hazard."
+    ]
+  },
+  {
+    "id": "headache",
+    "word": "headache",
+    "pronunciation": "/ˈhedeɪk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A pain in your head.",
+      "A problem that causes worry or difficulty."
+    ],
+    "examples": [
+      "I've had a headache all day from staring at the screen.",
+      "Finding parking near the stadium is always a headache."
+    ]
+  },
+  {
+    "id": "headline",
+    "word": "headline",
+    "pronunciation": "/ˈhedlaɪn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The title of a newspaper story, printed in large letters above it.",
+      "One of the main points of the news on radio or television."
+    ],
+    "examples": [
+      "The scandal made the front-page headline in every national paper.",
+      "Here are tonight's headline stories before the full bulletin."
+    ]
+  },
+  {
+    "id": "heal",
+    "word": "heal",
+    "pronunciation": "/hiːl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To become well again after an injury or illness, or to make someone well.",
+      "To end a disagreement or bring people back together."
+    ],
+    "examples": [
+      "The cut on my arm took two weeks to heal properly.",
+      "It took years for the family to heal the rift between the brothers."
+    ]
+  },
+  {
+    "id": "heater",
+    "word": "heater",
+    "pronunciation": "/ˈhiːtə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A machine that makes a room, vehicle or water warm."],
+    "examples": [
+      "Turn the heater on in the car, my hands are freezing.",
+      "We bought a small electric heater for the garden office."
+    ]
+  },
+  {
+    "id": "hectic",
+    "word": "hectic",
+    "pronunciation": "/ˈhektɪk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Full of busy, rushed activity."],
+    "examples": [
+      "It's been a hectic week, with deadlines every single day.",
+      "Mornings in our house are hectic until the children leave for school."
+    ]
+  },
+  {
+    "id": "hedge",
+    "word": "hedge",
+    "pronunciation": "/hedʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A row of bushes growing close together, forming a boundary around a garden or field.",
+      "A way of protecting yourself against possible loss."
+    ],
+    "examples": [
+      "The ball flew over the hedge into our neighbour's garden.",
+      "Some people buy gold as a hedge against rising prices."
+    ]
+  },
+  {
+    "id": "hedonism",
+    "word": "hedonism",
+    "pronunciation": "/ˈhiːdənɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The belief that pleasure is the most important thing in life, or a life devoted to it."
+    ],
+    "examples": [
+      "The resort is famous for its hedonism, with parties every night of the week.",
+      "After years of hedonism in his twenties, he settled into a quiet country life."
+    ]
+  },
+  {
+    "id": "hegemony",
+    "word": "hegemony",
+    "pronunciation": "/hɪˈgeməni/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Control or dominating influence by one country, group or idea over others."
+    ],
+    "examples": [
+      "The treaty marked the end of the empire's hegemony in the region.",
+      "Smaller firms are challenging the hegemony of the two largest suppliers."
+    ]
+  },
+  {
+    "id": "heinous",
+    "word": "heinous",
+    "pronunciation": "/ˈheɪnəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely wicked and shocking."],
+    "examples": [
+      "The court described the attack as a heinous crime against innocent people.",
+      "Forgetting to buy milk is hardly a heinous offence."
+    ]
+  },
+  {
+    "id": "helmet",
+    "word": "helmet",
+    "pronunciation": "/ˈhelmɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A hard hat that protects your head, worn for example by cyclists or builders."
+    ],
+    "examples": [
+      "Always wear a helmet when you ride your bike on the road.",
+      "The builder's helmet had a small torch fixed to the front."
+    ]
+  },
+  {
+    "id": "heresy",
+    "word": "heresy",
+    "pronunciation": "/ˈherəsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A belief that goes against the official teaching of a religion.",
+      "An opinion that strongly disagrees with what most people accept."
+    ],
+    "examples": [
+      "In the sixteenth century, he was put on trial for heresy.",
+      "In this town, saying you don't like football is close to heresy."
+    ]
+  },
+  {
+    "id": "heritage",
+    "word": "heritage",
+    "pronunciation": "/ˈherɪtɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The traditions, buildings and culture passed down from earlier generations."
+    ],
+    "examples": [
+      "The old mill is an important part of the town's industrial heritage.",
+      "She is proud of her Welsh heritage and speaks the language fluently."
+    ]
+  },
+  {
+    "id": "hesitate",
+    "word": "hesitate",
+    "pronunciation": "/ˈhezɪteɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To pause before doing or saying something because you are uncertain or nervous."
+    ],
+    "examples": [
+      "If you have any questions, don't hesitate to call me.",
+      "He hesitated at the edge of the pool before jumping in."
+    ]
+  },
+  {
+    "id": "heterodox",
+    "word": "heterodox",
+    "pronunciation": "/ˈhetərədɒks/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Holding opinions that differ from the accepted or official ones."
+    ],
+    "examples": [
+      "Her heterodox views on economics made her unpopular with senior colleagues.",
+      "The journal welcomes heterodox ideas as long as they are well argued."
+    ]
+  },
+  {
+    "id": "hiatus",
+    "word": "hiatus",
+    "pronunciation": "/haɪˈeɪtəs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A pause or break in an activity or a series of events."],
+    "examples": [
+      "The band returned after a five-year hiatus with a new album.",
+      "There was a brief hiatus in the talks while both sides consulted lawyers."
+    ]
+  },
+  {
+    "id": "hide",
+    "word": "hide",
+    "pronunciation": "/haɪd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To put something where it cannot be seen or found.",
+      "To go somewhere where you cannot be seen or found.",
+      "To keep a feeling or fact secret."
+    ],
+    "examples": [
+      "We used to hide chocolate eggs in the garden for the children.",
+      "She tried to hide her disappointment, but her face gave her away."
+    ]
+  },
+  {
+    "id": "hierarchy",
+    "word": "hierarchy",
+    "pronunciation": "/ˈhaɪərɑːki/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A system in which people or things are arranged in levels of importance."
+    ],
+    "examples": [
+      "In a small start-up, there is very little hierarchy among the staff.",
+      "He worked his way up through the hierarchy of the civil service."
+    ]
+  },
+  {
+    "id": "highlight",
+    "word": "highlight",
+    "pronunciation": "/ˈhaɪlaɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To draw special attention to something.",
+      "To mark words with a bright colour so they stand out."
+    ],
+    "examples": [
+      "The report highlights the need for more teachers in rural areas.",
+      "Highlight any words you don't know and look them up later."
+    ]
+  },
+  {
+    "id": "hike",
+    "word": "hike",
+    "pronunciation": "/haɪk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long walk in the countryside, especially for pleasure.",
+      "A sudden large increase in prices, taxes or wages."
+    ],
+    "examples": [
+      "We went on a six-mile hike along the cliffs.",
+      "Passengers are angry about the latest hike in rail fares."
+    ]
+  },
+  {
+    "id": "hinder",
+    "word": "hinder",
+    "pronunciation": "/ˈhɪndə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make it harder for something to happen or for someone to do something."
+    ],
+    "examples": [
+      "Strong winds hindered the firefighters' efforts to control the blaze.",
+      "Too much screen time can hinder a child's sleep."
+    ]
+  },
+  {
+    "id": "hindsight",
+    "word": "hindsight",
+    "pronunciation": "/ˈhaɪndsaɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The understanding of a situation that you only gain after it has happened."
+    ],
+    "examples": [
+      "With hindsight, we should have booked the tickets months earlier.",
+      "It's easy to criticise the decision in hindsight."
+    ]
+  },
+  {
+    "id": "hint",
+    "word": "hint",
+    "pronunciation": "/hɪnt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Something said in an indirect way to suggest an idea.",
+      "A small piece of practical advice.",
+      "A very small amount of something."
+    ],
+    "examples": [
+      "She kept looking at her watch, but he didn't take the hint and leave.",
+      "The soup had just a hint of ginger."
+    ]
+  },
+  {
+    "id": "hire",
+    "word": "hire",
+    "pronunciation": "/ˈhaɪə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To pay to use something such as a car, bike or hall for a short period.",
+      "To give someone a job."
+    ],
+    "examples": [
+      "We decided to hire bikes and explore the island ourselves.",
+      "The restaurant hired three new chefs for the summer season."
+    ]
+  },
+  {
+    "id": "hirsute",
+    "word": "hirsute",
+    "pronunciation": "/ˈhɜːsjuːt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Having a lot of hair on the face or body."],
+    "examples": [
+      "The novel's hero is a hirsute sailor with a beard down to his chest.",
+      "Some breeds of goat are noticeably more hirsute than others."
+    ]
+  },
+  {
+    "id": "histrionic",
+    "word": "histrionic",
+    "pronunciation": "/ˌhɪstriˈɒnɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Too emotional or dramatic, in a way that seems false or exaggerated."
+    ],
+    "examples": [
+      "His histrionic reaction to a small scratch on the car amused us all.",
+      "The critic found the lead actor's performance histrionic and tiring."
+    ]
+  },
+  {
+    "id": "hoard",
+    "word": "hoard",
+    "pronunciation": "/hɔːd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To collect and store large amounts of something, often secretly or more than needed."
+    ],
+    "examples": [
+      "People began to hoard tinned food when they heard about the shortage.",
+      "Squirrels hoard nuts in autumn to eat during the winter."
+    ]
+  },
+  {
+    "id": "hobby",
+    "word": "hobby",
+    "pronunciation": "/ˈhɒbi/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An activity you do regularly for pleasure in your free time."
+    ],
+    "examples": [
+      "My grandfather's hobby is building model ships.",
+      "Photography started as a hobby, but now it's my job."
+    ]
+  },
+  {
+    "id": "holistic",
+    "word": "holistic",
+    "pronunciation": "/həʊˈlɪstɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Dealing with the whole of something rather than just its separate parts."
+    ],
+    "examples": [
+      "The school takes a holistic approach to education, valuing art as much as maths.",
+      "Doctors are encouraged to take a holistic view of each patient's wellbeing."
+    ]
+  },
+  {
+    "id": "hollow",
+    "word": "hollow",
+    "pronunciation": "/ˈhɒləʊ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Having an empty space inside.",
+      "Without real value, meaning or sincerity."
+    ],
+    "examples": [
+      "The owl was nesting in a hollow tree trunk.",
+      "His promises to cut taxes sounded hollow to most voters."
+    ]
+  },
+  {
+    "id": "homage",
+    "word": "homage",
+    "pronunciation": "/ˈhɒmɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something said or done to show great respect for a person or their work."
+    ],
+    "examples": [
+      "The film is a loving homage to the westerns of the fifties.",
+      "Thousands gathered to pay homage to the soldiers who had died."
+    ]
+  },
+  {
+    "id": "homesick",
+    "word": "homesick",
+    "pronunciation": "/ˈhəʊmsɪk/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Feeling sad because you are away from your family and the place you live."
+    ],
+    "examples": [
+      "I was terribly homesick during my first term at university.",
+      "Many young soldiers feel homesick in their first weeks of training."
+    ]
+  },
+  {
+    "id": "homily",
+    "word": "homily",
+    "pronunciation": "/ˈhɒməli/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A talk on a religious subject, given as part of a church service.",
+      "A boring speech that tells people how they should behave."
+    ],
+    "examples": [
+      "The priest's homily focused on forgiveness.",
+      "We had to sit through a long homily from the manager about punctuality."
+    ]
+  },
+  {
+    "id": "honest",
+    "word": "honest",
+    "pronunciation": "/ˈɒnɪst/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Telling the truth and not cheating or stealing.",
+      "Sincere and direct, even when the truth is unwelcome."
+    ],
+    "examples": [
+      "He was honest enough to hand in the wallet he found.",
+      "To be honest, I didn't enjoy the film very much."
+    ]
+  },
+  {
+    "id": "horizon",
+    "word": "horizon",
+    "pronunciation": "/həˈraɪzn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The line in the distance where the sky seems to meet the land or sea.",
+      "The limit of what someone knows or experiences, often used in the plural."
+    ],
+    "examples": [
+      "We watched the ship slowly disappear over the horizon.",
+      "Travelling abroad really broadened her horizons."
+    ]
+  },
+  {
+    "id": "horrible",
+    "word": "horrible",
+    "pronunciation": "/ˈhɒrəbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Very unpleasant or bad.", "Unkind or rude to other people."],
+    "examples": [
+      "The medicine tasted horrible, but it worked.",
+      "Stop being horrible to your little brother."
+    ]
+  },
+  {
+    "id": "hostile",
+    "word": "hostile",
+    "pronunciation": "/ˈhɒstaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Unfriendly and showing strong dislike or opposition.",
+      "Difficult or dangerous to live or work in."
+    ],
+    "examples": [
+      "The minister faced a hostile audience at the farmers' meeting.",
+      "Explorers had to cross a hostile desert with little water."
+    ]
+  },
+  {
+    "id": "hubris",
+    "word": "hubris",
+    "pronunciation": "/ˈhjuːbrɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Too much pride or confidence, which often leads to failure."],
+    "examples": [
+      "The chief executive's hubris led him to ignore every warning about the merger.",
+      "In Greek tragedy, hubris is usually punished by the gods."
+    ]
+  },
+  {
+    "id": "hug",
+    "word": "hug",
+    "pronunciation": "/hʌg/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To put your arms around someone and hold them close to show love or friendship."
+    ],
+    "examples": [
+      "She ran across the platform to hug her father.",
+      "The boys hugged each other after scoring the winning goal."
+    ]
+  },
+  {
+    "id": "huge",
+    "word": "huge",
+    "pronunciation": "/hjuːdʒ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Extremely large in size, amount or degree."],
+    "examples": [
+      "They live in a huge house with eight bedrooms.",
+      "Winning the scholarship was a huge relief for her parents."
+    ]
+  },
+  {
+    "id": "humble",
+    "word": "humble",
+    "pronunciation": "/ˈhʌmbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not proud, and not thinking you are better than other people.",
+      "Simple and low in social rank or importance."
+    ],
+    "examples": [
+      "Despite her fame, she stayed humble and friendly to everyone.",
+      "He grew up in a humble cottage with no running water."
+    ]
+  },
+  {
+    "id": "humid",
+    "word": "humid",
+    "pronunciation": "/ˈhjuːmɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Warm and damp in a way that feels uncomfortable, used of air or weather."
+    ],
+    "examples": [
+      "It was so humid in the jungle that our clothes never dried.",
+      "Humid summer nights make it hard to sleep."
+    ]
+  },
+  {
+    "id": "humiliate",
+    "word": "humiliate",
+    "pronunciation": "/hjuːˈmɪlieɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make someone feel ashamed and foolish, especially in front of others."
+    ],
+    "examples": [
+      "The teacher never tried to humiliate students who got the answer wrong.",
+      "He felt humiliated when his card was declined at the till."
+    ]
+  },
+  {
+    "id": "hungry",
+    "word": "hungry",
+    "pronunciation": "/ˈhʌŋgri/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Wanting or needing food.",
+      "Having a strong desire for something."
+    ],
+    "examples": [
+      "I skipped lunch, so I'm really hungry now.",
+      "The young team was hungry for success."
+    ]
+  },
+  {
+    "id": "hurry",
+    "word": "hurry",
+    "pronunciation": "/ˈhʌri/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move or do something quickly because there is little time.",
+      "To make someone do something more quickly."
+    ],
+    "examples": [
+      "We'll have to hurry if we want to catch the last bus.",
+      "Please don't hurry me, I need time to think."
+    ]
+  },
+  {
+    "id": "hurt",
+    "word": "hurt",
+    "pronunciation": "/hɜːt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To cause pain or injury to someone or a part of the body.",
+      "To upset someone or make them unhappy."
+    ],
+    "examples": [
+      "I hurt my back lifting the sofa.",
+      "His careless comment really hurt her feelings."
+    ]
+  },
+  {
+    "id": "hypocrisy",
+    "word": "hypocrisy",
+    "pronunciation": "/hɪˈpɒkrəsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Pretending to have beliefs or standards that you do not actually live by."
+    ],
+    "examples": [
+      "Voters were angered by the hypocrisy of ministers who broke their own rules.",
+      "It's hypocrisy to lecture others about waste and then drive to the corner shop."
+    ]
+  },
+  {
+    "id": "hypothesis",
+    "word": "hypothesis",
+    "pronunciation": "/haɪˈpɒθəsɪs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An idea or explanation that has not yet been proved and needs testing."
+    ],
+    "examples": [
+      "The scientists designed an experiment to test their hypothesis.",
+      "One hypothesis is that the birds use the stars to find their way."
+    ]
+  }
+]

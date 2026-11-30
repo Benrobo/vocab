@@ -1,0 +1,127 @@
+[
+  {
+    "id": "zany",
+    "word": "zany",
+    "pronunciation": "/ˈzeɪni/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Amusingly strange, silly or unpredictable."],
+    "examples": [
+      "The show is famous for its zany characters and absurd plots.",
+      "My uncle wore a zany hat covered in plastic fruit to the wedding."
+    ]
+  },
+  {
+    "id": "zealous",
+    "word": "zealous",
+    "pronunciation": "/ˈzeləs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Showing great energy and enthusiasm for a cause or goal, sometimes too much."
+    ],
+    "examples": [
+      "A zealous security guard checked every bag twice.",
+      "She was a zealous campaigner for cleaner rivers in her town."
+    ]
+  },
+  {
+    "id": "zeitgeist",
+    "word": "zeitgeist",
+    "pronunciation": "/ˈzaɪtgaɪst/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The general mood, ideas and beliefs that are typical of a particular period of time."
+    ],
+    "examples": [
+      "The album captured the zeitgeist of the early nineties perfectly.",
+      "Advertisers spend fortunes trying to tap into the zeitgeist."
+    ]
+  },
+  {
+    "id": "zenith",
+    "word": "zenith",
+    "pronunciation": "/ˈzenɪθ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The time when something is most powerful or successful.",
+      "The point in the sky directly above an observer."
+    ],
+    "examples": [
+      "At the zenith of its power, the empire stretched across three continents.",
+      "The sun reaches its zenith around midday in summer."
+    ]
+  },
+  {
+    "id": "zephyr",
+    "word": "zephyr",
+    "pronunciation": "/ˈzefə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A soft, gentle breeze."],
+    "examples": [
+      "A warm zephyr stirred the curtains on the summer evening.",
+      "The poet describes a zephyr drifting across the meadow at dawn."
+    ]
+  },
+  {
+    "id": "zest",
+    "word": "zest",
+    "pronunciation": "/zest/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Great enthusiasm and energy.",
+      "The thin outer skin of a lemon, orange or lime, used to add flavour."
+    ],
+    "examples": [
+      "Even in her eighties, she approached life with tremendous zest.",
+      "Add the zest of one lemon to the cake mixture."
+    ]
+  },
+  {
+    "id": "zigzag",
+    "word": "zigzag",
+    "pronunciation": "/ˈzɪgzæg/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move forward by turning sharply from one side to the other."
+    ],
+    "examples": [
+      "The path zigzags up the steep hill to the castle.",
+      "The rabbit zigzagged across the field to escape the dog."
+    ]
+  },
+  {
+    "id": "zodiac",
+    "word": "zodiac",
+    "pronunciation": "/ˈzəʊdiæk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "In astrology, an imaginary band of sky divided into twelve signs, each linked to a period of the year."
+    ],
+    "examples": [
+      "She reads about her zodiac sign in the magazine every week.",
+      "There are twelve signs of the zodiac, starting with Aries."
+    ]
+  },
+  {
+    "id": "zoom",
+    "word": "zoom",
+    "pronunciation": "/zuːm/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move or travel very quickly.",
+      "To make an image on a camera or screen appear closer and larger."
+    ],
+    "examples": [
+      "Motorbikes zoomed past us on the motorway.",
+      "You can zoom in on the map to see each street name."
+    ]
+  }
+]

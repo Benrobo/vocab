@@ -1,0 +1,215 @@
+[
+  {
+    "id": "keen",
+    "word": "keen",
+    "pronunciation": "/kiːn/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Wanting very much to do something or showing great interest in it.",
+      "Highly developed and quick to notice things, as of the senses or mind."
+    ],
+    "examples": [
+      "My little brother is keen to learn the guitar this summer.",
+      "Owls have keen eyesight that lets them hunt in near darkness."
+    ]
+  },
+  {
+    "id": "kernel",
+    "word": "kernel",
+    "pronunciation": "/ˈkɜːnl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The soft inner part of a nut or seed, or a whole grain of corn.",
+      "The central and most important part of an idea or argument."
+    ],
+    "examples": [
+      "A few unpopped kernels were left at the bottom of the bowl.",
+      "There is a kernel of truth in his complaint, even if he exaggerates."
+    ]
+  },
+  {
+    "id": "kettle",
+    "word": "kettle",
+    "pronunciation": "/ˈketl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A container with a lid, handle and spout, used for boiling water."
+    ],
+    "examples": [
+      "Could you put the kettle on while I find some biscuits?",
+      "The kettle clicked off just as the phone started ringing."
+    ]
+  },
+  {
+    "id": "kidnap",
+    "word": "kidnap",
+    "pronunciation": "/ˈkɪdnæp/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To take someone away illegally by force, often to demand money for their return."
+    ],
+    "examples": [
+      "The gang planned to kidnap the banker's son and demand a ransom.",
+      "Police said the journalist had been kidnapped on her way to the airport."
+    ]
+  },
+  {
+    "id": "kindle",
+    "word": "kindle",
+    "pronunciation": "/ˈkɪndl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To start a fire burning by lighting small pieces of wood or paper.",
+      "To make a feeling, interest or idea begin to grow in someone."
+    ],
+    "examples": [
+      "We used dry leaves and twigs to kindle a small campfire.",
+      "A school trip to the museum kindled her lifelong love of history."
+    ]
+  },
+  {
+    "id": "kinetic",
+    "word": "kinetic",
+    "pronunciation": "/kɪˈnetɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Relating to movement or produced by motion.",
+      "Full of energy and lively action."
+    ],
+    "examples": [
+      "A moving car has kinetic energy that the brakes turn into heat.",
+      "The dancers gave a kinetic performance that left the audience breathless."
+    ]
+  },
+  {
+    "id": "kinship",
+    "word": "kinship",
+    "pronunciation": "/ˈkɪnʃɪp/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The relationship between members of the same family.",
+      "A feeling of closeness with someone because you share qualities or experiences."
+    ],
+    "examples": [
+      "In many villages, ties of kinship decide who inherits the land.",
+      "She felt an immediate kinship with the other volunteers."
+    ]
+  },
+  {
+    "id": "kiosk",
+    "word": "kiosk",
+    "pronunciation": "/ˈkiːɒsk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A small open booth where newspapers, snacks or tickets are sold.",
+      "A machine with a screen that lets people get information or pay for things themselves."
+    ],
+    "examples": [
+      "I bought a bottle of water from the kiosk outside the station.",
+      "You can print your boarding pass at the kiosk near the entrance."
+    ]
+  },
+  {
+    "id": "kitsch",
+    "word": "kitsch",
+    "pronunciation": "/kɪtʃ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Art or objects considered cheap, showy and in poor taste, sometimes enjoyed ironically."
+    ],
+    "examples": [
+      "Her flat is full of seventies kitsch, from lava lamps to plastic flamingos.",
+      "Some critics dismissed the film's ending as sentimental kitsch."
+    ]
+  },
+  {
+    "id": "kleptomania",
+    "word": "kleptomania",
+    "pronunciation": "/ˌkleptəˈmeɪniə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A mental condition in which a person has a strong, repeated urge to steal things they do not need."
+    ],
+    "examples": [
+      "Her lawyer argued that kleptomania, not greed, explained the thefts.",
+      "People with kleptomania often feel deep shame after taking something."
+    ]
+  },
+  {
+    "id": "knack",
+    "word": "knack",
+    "pronunciation": "/næk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A natural skill or clever way of doing something well."],
+    "examples": [
+      "He has a knack for making nervous guests feel at home.",
+      "Folding the map is tricky until you get the knack of it."
+    ]
+  },
+  {
+    "id": "knead",
+    "word": "knead",
+    "pronunciation": "/niːd/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To press and fold dough or clay firmly with the hands.",
+      "To rub and squeeze tired muscles with the fingers."
+    ],
+    "examples": [
+      "Knead the dough for ten minutes until it feels smooth and stretchy.",
+      "She kneaded her stiff neck after hours at the computer."
+    ]
+  },
+  {
+    "id": "kneel",
+    "word": "kneel",
+    "pronunciation": "/niːl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To go down into or stay in a position with one or both knees on the ground."
+    ],
+    "examples": [
+      "You will need to kneel on the floor to reach under the bed.",
+      "The gardener used a cushion so she could kneel comfortably while weeding."
+    ]
+  },
+  {
+    "id": "knowledgeable",
+    "word": "knowledgeable",
+    "pronunciation": "/ˈnɒlɪdʒəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Knowing a great deal about a subject or about many things."],
+    "examples": [
+      "Our guide was very knowledgeable about the history of the castle.",
+      "Ask Sam about wine, because he is surprisingly knowledgeable."
+    ]
+  },
+  {
+    "id": "kowtow",
+    "word": "kowtow",
+    "pronunciation": "/ˌkaʊˈtaʊ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To behave with excessive respect and obedience towards someone powerful."
+    ],
+    "examples": [
+      "The new editor refused to kowtow to the paper's wealthy owners.",
+      "Voters are tired of politicians who kowtow to big donors."
+    ]
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "waive",
+    "word": "waive",
+    "pronunciation": "/weɪv/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To choose not to insist on a right, rule or payment in a particular case."
+    ],
+    "examples": [
+      "The hotel agreed to waive the cancellation fee because of the storm.",
+      "He waived his right to a lawyer and answered the questions himself."
+    ]
+  },
+  {
+    "id": "wallet",
+    "word": "wallet",
+    "pronunciation": "/ˈwɒlɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small flat case for carrying money and cards, usually kept in a pocket."
+    ],
+    "examples": [
+      "I left my wallet at home, so could you pay for the coffees?",
+      "Someone handed my lost wallet in to the police station."
+    ]
+  },
+  {
+    "id": "wander",
+    "word": "wander",
+    "pronunciation": "/ˈwɒndə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To walk around slowly without a particular purpose or direction.",
+      "To stop paying attention and start thinking about other things."
+    ],
+    "examples": [
+      "We spent the afternoon wandering around the old streets of the town.",
+      "My mind began to wander during the long presentation."
+    ]
+  },
+  {
+    "id": "wane",
+    "word": "wane",
+    "pronunciation": "/weɪn/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To become gradually weaker, smaller or less important.",
+      "To appear to get smaller each night, used of the moon."
+    ],
+    "examples": [
+      "Interest in the show began to wane after its second series.",
+      "As the moon starts to wane, the nights become darker."
+    ]
+  },
+  {
+    "id": "wanton",
+    "word": "wanton",
+    "pronunciation": "/ˈwɒntən/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Deliberately cruel or destructive, and done for no good reason."
+    ],
+    "examples": [
+      "The vandals' wanton destruction of the park benches shocked residents.",
+      "The report condemned the wanton waste of public money on the project."
+    ]
+  },
+  {
+    "id": "wardrobe",
+    "word": "wardrobe",
+    "pronunciation": "/ˈwɔːdrəʊb/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A tall cupboard in which you hang clothes.",
+      "All the clothes that a person owns."
+    ],
+    "examples": [
+      "Hang your coat in the wardrobe so it doesn't get creased.",
+      "She updated her whole wardrobe before starting her new job."
+    ]
+  },
+  {
+    "id": "warn",
+    "word": "warn",
+    "pronunciation": "/wɔːn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To tell someone about a possible danger or problem so they can avoid it."
+    ],
+    "examples": [
+      "The signs warn drivers about falling rocks on this stretch of road.",
+      "I did warn you that the soup was hot."
+    ]
+  },
+  {
+    "id": "warrant",
+    "word": "warrant",
+    "pronunciation": "/ˈwɒrənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An official document from a court that allows the police to do something.",
+      "A good reason for doing or believing something."
+    ],
+    "examples": [
+      "Police arrived with a warrant to search the flat.",
+      "There is no warrant for such a harsh punishment."
+    ]
+  },
+  {
+    "id": "wary",
+    "word": "wary",
+    "pronunciation": "/ˈweəri/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Careful and slightly suspicious because something might be dangerous or dishonest."
+    ],
+    "examples": [
+      "Be wary of emails asking for your bank details.",
+      "The cat was wary of the new dog for several weeks."
+    ]
+  },
+  {
+    "id": "waste",
+    "word": "waste",
+    "pronunciation": "/weɪst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A careless or useless use of money, time or materials.",
+      "Material that is no longer wanted and is thrown away."
+    ],
+    "examples": [
+      "That meeting was a complete waste of time.",
+      "The factory has been fined for dumping waste in the river."
+    ]
+  },
+  {
+    "id": "wave",
+    "word": "wave",
+    "pronunciation": "/weɪv/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move your hand from side to side to greet someone or say goodbye.",
+      "To move something in the air from side to side."
+    ],
+    "examples": [
+      "The children ran to the window to wave at the passing train.",
+      "Fans waved flags as the cyclists sped past."
+    ]
+  },
+  {
+    "id": "wealthy",
+    "word": "wealthy",
+    "pronunciation": "/ˈwelθi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Having a lot of money or valuable possessions."],
+    "examples": [
+      "She comes from a wealthy family that owns several hotels.",
+      "The new tax will mostly affect wealthy homeowners."
+    ]
+  },
+  {
+    "id": "weary",
+    "word": "weary",
+    "pronunciation": "/ˈwɪəri/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very tired, especially after a long effort.",
+      "No longer interested in something because it has gone on too long."
+    ],
+    "examples": [
+      "The weary travellers finally reached the hostel after midnight.",
+      "Voters are growing weary of endless arguments about the new road."
+    ]
+  },
+  {
+    "id": "wedding",
+    "word": "wedding",
+    "pronunciation": "/ˈwedɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A ceremony at which two people get married, often with a celebration afterwards."
+    ],
+    "examples": [
+      "My cousin's wedding is in June, and I'm one of the bridesmaids.",
+      "They held their wedding in a small church by the sea."
+    ]
+  },
+  {
+    "id": "weigh",
+    "word": "weigh",
+    "pronunciation": "/weɪ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To have a particular heaviness.",
+      "To measure how heavy something is.",
+      "To think carefully about something before making a decision."
+    ],
+    "examples": [
+      "The suitcase must not weigh more than twenty kilos.",
+      "We need to weigh the costs against the benefits before we decide."
+    ]
+  },
+  {
+    "id": "weird",
+    "word": "weird",
+    "pronunciation": "/wɪəd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very strange or unusual, and sometimes difficult to explain."
+    ],
+    "examples": [
+      "I heard a weird noise coming from the attic last night.",
+      "It feels weird to be back at school after so many years."
+    ]
+  },
+  {
+    "id": "welfare",
+    "word": "welfare",
+    "pronunciation": "/ˈwelfeə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The health, happiness and safety of a person or group.",
+      "Help given by the state to people who need it, such as money or housing."
+    ],
+    "examples": [
+      "The charity works to improve the welfare of farm animals.",
+      "Spending on welfare has risen sharply during the recession."
+    ]
+  },
+  {
+    "id": "welter",
+    "word": "welter",
+    "pronunciation": "/ˈweltə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A large and confusing mixture or number of things."],
+    "examples": [
+      "Investors were faced with a welter of conflicting advice.",
+      "The truth was lost in a welter of rumours and accusations."
+    ]
+  },
+  {
+    "id": "wheedle",
+    "word": "wheedle",
+    "pronunciation": "/ˈwiːdl/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To persuade someone to do or give something by flattering or pleading."
+    ],
+    "examples": [
+      "The boy tried to wheedle an extra pound of pocket money out of his grandmother.",
+      "She wheedled her way into the party without an invitation."
+    ]
+  },
+  {
+    "id": "wheel",
+    "word": "wheel",
+    "pronunciation": "/wiːl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A round object that turns on a central bar, used to help vehicles move.",
+      "The round part a driver turns to control the direction of a vehicle."
+    ],
+    "examples": [
+      "One wheel came off the shopping trolley as I pushed it.",
+      "My dad never lets anyone else take the wheel on long journeys."
+    ]
+  },
+  {
+    "id": "whereas",
+    "word": "whereas",
+    "pronunciation": "/weərˈæz/",
+    "partOfSpeech": "conjunction",
+    "level": "intermediate",
+    "meanings": ["Used to compare two facts and show how they are different."],
+    "examples": [
+      "My brother loves spicy food, whereas I can't eat anything hot.",
+      "Some trains stop at every station, whereas others go straight to the city."
+    ]
+  },
+  {
+    "id": "whimsical",
+    "word": "whimsical",
+    "pronunciation": "/ˈwɪmzɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Playful and unusual in a way that is amusing or charming."],
+    "examples": [
+      "The café is decorated with whimsical drawings of cats in hats.",
+      "Her novels have a whimsical humour that children and adults both enjoy."
+    ]
+  },
+  {
+    "id": "whisper",
+    "word": "whisper",
+    "pronunciation": "/ˈwɪspə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To speak very quietly, using your breath instead of your full voice."
+    ],
+    "examples": [
+      "Please whisper, because the baby is asleep.",
+      "She leaned over and whispered the answer in my ear."
+    ]
+  },
+  {
+    "id": "wholesale",
+    "word": "wholesale",
+    "pronunciation": "/ˈhəʊlseɪl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Relating to the sale of goods in large amounts to shops rather than to the public.",
+      "Affecting almost everything or everyone, often in an excessive way."
+    ],
+    "examples": [
+      "The bakery buys its flour at wholesale prices.",
+      "Staff fear the new owners are planning wholesale changes to the company."
+    ]
+  },
+  {
+    "id": "widespread",
+    "word": "widespread",
+    "pronunciation": "/ˈwaɪdspred/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Happening in many places or among many people."],
+    "examples": [
+      "The storm caused widespread damage across the north of the country.",
+      "There is widespread support for a ban on plastic bags."
+    ]
+  },
+  {
+    "id": "wilderness",
+    "word": "wilderness",
+    "pronunciation": "/ˈwɪldənəs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A large natural area of land that has not been farmed or built on."
+    ],
+    "examples": [
+      "They spent a week hiking through the Canadian wilderness.",
+      "The old garden had turned into a wilderness of weeds and brambles."
+    ]
+  },
+  {
+    "id": "willing",
+    "word": "willing",
+    "pronunciation": "/ˈwɪlɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Happy or ready to do something if needed.",
+      "Done or given eagerly and without being forced."
+    ],
+    "examples": [
+      "Are you willing to work weekends during the busy season?",
+      "The charity relies on a team of willing volunteers."
+    ]
+  },
+  {
+    "id": "wily",
+    "word": "wily",
+    "pronunciation": "/ˈwaɪli/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Clever at getting what you want, especially by tricking people."
+    ],
+    "examples": [
+      "The wily old trader always managed to get the best price.",
+      "A wily fox had found a gap under the henhouse door."
+    ]
+  },
+  {
+    "id": "wince",
+    "word": "wince",
+    "pronunciation": "/wɪns/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make a quick expression of pain or embarrassment with your face."
+    ],
+    "examples": [
+      "She winced as the nurse pulled off the plaster.",
+      "I still wince when I remember what I said at that party."
+    ]
+  },
+  {
+    "id": "winsome",
+    "word": "winsome",
+    "pronunciation": "/ˈwɪnsəm/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Attractive and charming in an innocent, appealing way."],
+    "examples": [
+      "The little girl gave the shopkeeper a winsome smile and got a free sweet.",
+      "The film's winsome charm hides a surprisingly sad story."
+    ]
+  },
+  {
+    "id": "wipe",
+    "word": "wipe",
+    "pronunciation": "/waɪp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To clean or dry something by rubbing it with a cloth or your hand.",
+      "To remove data or recordings completely from a device."
+    ],
+    "examples": [
+      "Please wipe the table after you've finished eating.",
+      "The phone was wiped before it was sold."
+    ]
+  },
+  {
+    "id": "wise",
+    "word": "wise",
+    "pronunciation": "/waɪz/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Able to make good decisions because of knowledge and experience.",
+      "Sensible and likely to lead to a good result."
+    ],
+    "examples": [
+      "My grandmother was a wise woman who always gave good advice.",
+      "It would be wise to book a table before we go."
+    ]
+  },
+  {
+    "id": "wistful",
+    "word": "wistful",
+    "pronunciation": "/ˈwɪstfl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Feeling a gentle sadness and longing, especially for something in the past."
+    ],
+    "examples": [
+      "He gave a wistful smile as he looked at the photos of his old band.",
+      "There was a wistful tone in her voice when she spoke about home."
+    ]
+  },
+  {
+    "id": "withdraw",
+    "word": "withdraw",
+    "pronunciation": "/wɪðˈdrɔː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To take money out of a bank account.",
+      "To remove or take something back, or to stop taking part.",
+      "To move back or away from a place."
+    ],
+    "examples": [
+      "I need to withdraw some cash before we get to the market.",
+      "She had to withdraw from the race because of an injury."
+    ]
+  },
+  {
+    "id": "withstand",
+    "word": "withstand",
+    "pronunciation": "/wɪðˈstænd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To be strong enough to survive or resist something without being damaged."
+    ],
+    "examples": [
+      "The new sea wall is designed to withstand the worst winter storms.",
+      "Few small businesses could withstand such a sharp rise in rent."
+    ]
+  },
+  {
+    "id": "witness",
+    "word": "witness",
+    "pronunciation": "/ˈwɪtnəs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who sees an event happen, especially a crime or accident.",
+      "A person who gives evidence in a court of law."
+    ],
+    "examples": [
+      "Police are appealing for any witness to the crash to come forward.",
+      "The witness was questioned for two hours by the defence lawyer."
+    ]
+  },
+  {
+    "id": "wizened",
+    "word": "wizened",
+    "pronunciation": "/ˈwɪznd/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Thin and lined with wrinkles because of age."],
+    "examples": [
+      "A wizened old man sat on the bench feeding the pigeons.",
+      "The apples left in the store all winter had become small and wizened."
+    ]
+  },
+  {
+    "id": "woeful",
+    "word": "woeful",
+    "pronunciation": "/ˈwəʊfl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very bad or disappointing, often shockingly so.",
+      "Looking or sounding very sad and unhappy."
+    ],
+    "examples": [
+      "The team's woeful defending cost them the match.",
+      "The puppy looked up at us with woeful eyes."
+    ]
+  },
+  {
+    "id": "wool",
+    "word": "wool",
+    "pronunciation": "/wʊl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The soft, thick hair of sheep and some other animals.",
+      "Thread or cloth made from this hair, used for knitting or clothing."
+    ],
+    "examples": [
+      "The farmer sells the wool from his sheep every spring.",
+      "My aunt bought blue wool to knit me a scarf."
+    ]
+  },
+  {
+    "id": "workforce",
+    "word": "workforce",
+    "pronunciation": "/ˈwɜːkfɔːs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "All the people who work for a company or in a country or industry."
+    ],
+    "examples": [
+      "Women now make up more than half of the company's workforce.",
+      "The region needs a more skilled workforce to attract new investment."
+    ]
+  },
+  {
+    "id": "worried",
+    "word": "worried",
+    "pronunciation": "/ˈwʌrid/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Unhappy and anxious because you think something bad might happen."
+    ],
+    "examples": [
+      "I was worried when you didn't answer your phone all evening.",
+      "Many farmers are worried about the lack of rain this spring."
+    ]
+  },
+  {
+    "id": "worship",
+    "word": "worship",
+    "pronunciation": "/ˈwɜːʃɪp/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To show respect and love for a god, especially by praying.",
+      "To admire and love someone very much."
+    ],
+    "examples": [
+      "People have come to worship in this little chapel for eight hundred years.",
+      "He worships his older sister and copies everything she does."
+    ]
+  },
+  {
+    "id": "wrangle",
+    "word": "wrangle",
+    "pronunciation": "/ˈræŋgl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To argue in a long, complicated and often angry way."],
+    "examples": [
+      "The two companies wrangled for months over who owned the design.",
+      "Politicians continue to wrangle about how to pay for the new hospital."
+    ]
+  },
+  {
+    "id": "wrap",
+    "word": "wrap",
+    "pronunciation": "/ræp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To cover something by folding paper or cloth around it.",
+      "To put something such as your arms or a scarf around someone or something."
+    ],
+    "examples": [
+      "I still need to wrap the presents before the party.",
+      "She wrapped a blanket around the shivering child."
+    ]
+  },
+  {
+    "id": "wrath",
+    "word": "wrath",
+    "pronunciation": "/rɒθ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Extreme anger, especially from someone with power."],
+    "examples": [
+      "The players feared the wrath of their manager after such a poor result.",
+      "The decision to close the library brought down the wrath of local parents."
+    ]
+  },
+  {
+    "id": "wreck",
+    "word": "wreck",
+    "pronunciation": "/rek/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To damage or destroy something completely.",
+      "To spoil something such as a plan or a relationship."
+    ],
+    "examples": [
+      "The storm wrecked dozens of boats in the harbour.",
+      "One careless remark could wreck years of careful negotiations."
+    ]
+  },
+  {
+    "id": "wrinkle",
+    "word": "wrinkle",
+    "pronunciation": "/ˈrɪŋkl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A small line or fold in the skin, often caused by age.",
+      "A small fold in cloth or paper."
+    ],
+    "examples": [
+      "My grandfather says every wrinkle on his face tells a story.",
+      "She ironed out a wrinkle in the tablecloth before the guests arrived."
+    ]
+  },
+  {
+    "id": "wrist",
+    "word": "wrist",
+    "pronunciation": "/rɪst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The joint between your hand and your arm."],
+    "examples": [
+      "He broke his wrist when he fell off his skateboard.",
+      "She wore a thin silver bracelet on her left wrist."
+    ]
+  },
+  {
+    "id": "writ",
+    "word": "writ",
+    "pronunciation": "/rɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A formal legal document from a court ordering someone to do or stop doing something."
+    ],
+    "examples": [
+      "The company served a writ on the newspaper for libel.",
+      "Lawyers applied to the High Court for a writ to stop the demolition."
+    ]
+  },
+  {
+    "id": "wry",
+    "word": "wry",
+    "pronunciation": "/raɪ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Showing amusement mixed with mild irony or disappointment."],
+    "examples": [
+      "He gave a wry smile when he heard his flight was delayed again.",
+      "Her book is a wry look at life in a small seaside town."
+    ]
+  }
+]

@@ -1,0 +1,2764 @@
+[
+  {
+    "id": "sacred",
+    "word": "sacred",
+    "pronunciation": "/ˈseɪkrɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Connected with a god or religion and treated with deep respect.",
+      "Considered so important that it should never be changed or ignored."
+    ],
+    "examples": [
+      "The river is sacred to the people who live along its banks.",
+      "In our family, Sunday lunch together is a sacred tradition."
+    ]
+  },
+  {
+    "id": "sacrifice",
+    "word": "sacrifice",
+    "pronunciation": "/ˈsækrɪfaɪs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The act of giving up something you value to help someone or achieve a goal.",
+      "An offering of an animal or object made to a god."
+    ],
+    "examples": [
+      "Her parents made a huge sacrifice to pay for her university fees.",
+      "Moving abroad meant a sacrifice of time with old friends."
+    ]
+  },
+  {
+    "id": "saddle",
+    "word": "saddle",
+    "pronunciation": "/ˈsædl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A leather seat fastened to the back of a horse for a rider.",
+      "The seat on a bicycle or motorbike."
+    ],
+    "examples": [
+      "She tightened the saddle before riding the horse into the hills.",
+      "My bike saddle was too high, so my legs ached after the ride."
+    ]
+  },
+  {
+    "id": "safeguard",
+    "word": "safeguard",
+    "pronunciation": "/ˈseɪfgɑːd/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To protect something or someone from harm, loss or damage."],
+    "examples": [
+      "The new law is meant to safeguard the privacy of patients.",
+      "Back up your photos regularly to safeguard them against a broken phone."
+    ]
+  },
+  {
+    "id": "sagacious",
+    "word": "sagacious",
+    "pronunciation": "/səˈgeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Showing good judgement and deep understanding, especially from experience."
+    ],
+    "examples": [
+      "The sagacious old judge could spot a weak argument at once.",
+      "Investors trusted her sagacious advice during the market crash."
+    ]
+  },
+  {
+    "id": "salary",
+    "word": "salary",
+    "pronunciation": "/ˈsæləri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A fixed amount of money paid to an employee, usually every month."
+    ],
+    "examples": [
+      "He was offered a higher salary to join the rival company.",
+      "Her salary is paid into her bank account at the end of each month."
+    ]
+  },
+  {
+    "id": "salient",
+    "word": "salient",
+    "pronunciation": "/ˈseɪliənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Most noticeable or important among a group of things."],
+    "examples": [
+      "The report summarises the salient points in the first two pages.",
+      "Rising rents were the salient issue in the local election."
+    ]
+  },
+  {
+    "id": "salutary",
+    "word": "salutary",
+    "pronunciation": "/ˈsæljətri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Unpleasant but useful because it teaches a valuable lesson.",
+      "Producing a good or healthy effect."
+    ],
+    "examples": [
+      "Failing the first exam was a salutary experience that made him study harder.",
+      "The flood was a salutary reminder of how fragile the town's defences were."
+    ]
+  },
+  {
+    "id": "salvage",
+    "word": "salvage",
+    "pronunciation": "/ˈsælvɪdʒ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To save goods or property from being destroyed in a disaster.",
+      "To rescue something useful from a situation that has gone badly."
+    ],
+    "examples": [
+      "Firefighters managed to salvage a few paintings from the burning house.",
+      "The team scored late to salvage a draw from a poor performance."
+    ]
+  },
+  {
+    "id": "sanction",
+    "word": "sanction",
+    "pronunciation": "/ˈsæŋkʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An official order limiting trade or contact with a country, used as punishment.",
+      "Official permission or approval for an action.",
+      "A penalty for breaking a rule or law."
+    ],
+    "examples": [
+      "The trade sanction has made imported medicine very hard to find.",
+      "The project went ahead without the sanction of the council."
+    ]
+  },
+  {
+    "id": "sanctuary",
+    "word": "sanctuary",
+    "pronunciation": "/ˈsæŋktʃuəri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A place where people or animals are protected from danger.",
+      "A peaceful place where someone can escape stress or noise."
+    ],
+    "examples": [
+      "The bird sanctuary attracts thousands of visitors each spring.",
+      "After a long shift, her garden was a sanctuary from the noise of the city."
+    ]
+  },
+  {
+    "id": "sandwich",
+    "word": "sandwich",
+    "pronunciation": "/ˈsænwɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Two slices of bread with a filling such as cheese or meat between them."
+    ],
+    "examples": [
+      "I usually take a cheese sandwich and an apple to work.",
+      "We bought a sandwich at the station before the train left."
+    ]
+  },
+  {
+    "id": "sanguine",
+    "word": "sanguine",
+    "pronunciation": "/ˈsæŋgwɪn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Hopeful and confident about the future, even in a difficult situation."
+    ],
+    "examples": [
+      "The manager remained sanguine about the team's chances despite the injuries.",
+      "Economists are less sanguine about growth than they were last year."
+    ]
+  },
+  {
+    "id": "sarcastic",
+    "word": "sarcastic",
+    "pronunciation": "/sɑːˈkæstɪk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Saying the opposite of what you mean in order to mock or criticise someone."
+    ],
+    "examples": [
+      "\"Great job,\" he said in a sarcastic voice when I dropped the plates.",
+      "Her sarcastic comments in meetings upset several of her colleagues."
+    ]
+  },
+  {
+    "id": "sardonic",
+    "word": "sardonic",
+    "pronunciation": "/sɑːˈdɒnɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Mocking in a cold, superior way that suggests you are not impressed."
+    ],
+    "examples": [
+      "He gave a sardonic smile when the boss announced another restructuring.",
+      "The novel is narrated in a dry, sardonic tone that many readers love."
+    ]
+  },
+  {
+    "id": "satchel",
+    "word": "satchel",
+    "pronunciation": "/ˈsætʃəl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A bag with a long strap, often used for carrying school books."
+    ],
+    "examples": [
+      "The boy swung his satchel over his shoulder and ran to school.",
+      "She keeps her notebooks and laptop in a brown leather satchel."
+    ]
+  },
+  {
+    "id": "satisfy",
+    "word": "satisfy",
+    "pronunciation": "/ˈsætɪsfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To make someone pleased by giving them what they want or need.",
+      "To meet a particular need, rule or condition."
+    ],
+    "examples": [
+      "Nothing I cooked seemed to satisfy my fussy younger brother.",
+      "Applicants must satisfy all the entry requirements before the interview."
+    ]
+  },
+  {
+    "id": "saturate",
+    "word": "saturate",
+    "pronunciation": "/ˈsætʃəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make something completely wet.",
+      "To fill something so fully that no more can be added."
+    ],
+    "examples": [
+      "The heavy rain will saturate the fields and delay the harvest.",
+      "Cheap phones have saturated the market, so prices keep falling."
+    ]
+  },
+  {
+    "id": "saunter",
+    "word": "saunter",
+    "pronunciation": "/ˈsɔːntə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To walk in a slow, relaxed way, often without a clear purpose."
+    ],
+    "examples": [
+      "He sauntered into class twenty minutes late, as if nothing were wrong.",
+      "We liked to saunter along the seafront after dinner."
+    ]
+  },
+  {
+    "id": "savage",
+    "word": "savage",
+    "pronunciation": "/ˈsævɪdʒ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Extremely violent, cruel or fierce.",
+      "Very harsh or severe in criticism or effect."
+    ],
+    "examples": [
+      "The farmer was injured in a savage attack by a wild dog.",
+      "The film received savage reviews from almost every critic."
+    ]
+  },
+  {
+    "id": "savour",
+    "word": "savour",
+    "pronunciation": "/ˈseɪvə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To eat or drink something slowly in order to enjoy it fully.",
+      "To enjoy an experience for as long as possible."
+    ],
+    "examples": [
+      "She ate slowly to savour every bite of the chocolate cake.",
+      "The players paused to savour the moment before lifting the trophy."
+    ]
+  },
+  {
+    "id": "scarce",
+    "word": "scarce",
+    "pronunciation": "/skeəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Available only in small amounts and not enough for what is needed."
+    ],
+    "examples": [
+      "Fresh water becomes scarce in the village during the dry season.",
+      "Good builders are scarce, so you may wait months for one."
+    ]
+  },
+  {
+    "id": "scathing",
+    "word": "scathing",
+    "pronunciation": "/ˈskeɪðɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Criticising someone or something in a very harsh and severe way."
+    ],
+    "examples": [
+      "The inspectors wrote a scathing report on the hospital's hygiene.",
+      "She made a scathing remark about his lack of preparation."
+    ]
+  },
+  {
+    "id": "scatter",
+    "word": "scatter",
+    "pronunciation": "/ˈskætə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To throw or drop things so that they spread over a wide area.",
+      "To move quickly away in different directions."
+    ],
+    "examples": [
+      "Scatter the seeds evenly over the soil and water them gently.",
+      "The pigeons scattered when the dog ran across the square."
+    ]
+  },
+  {
+    "id": "scenery",
+    "word": "scenery",
+    "pronunciation": "/ˈsiːnəri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The natural features of an area, such as hills, rivers and forests.",
+      "The painted backgrounds and objects used on a theatre stage."
+    ],
+    "examples": [
+      "The train journey through the mountains has wonderful scenery.",
+      "Students spent the weekend painting the scenery for the school play."
+    ]
+  },
+  {
+    "id": "scent",
+    "word": "scent",
+    "pronunciation": "/sent/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A pleasant smell, especially one that comes from flowers or food.",
+      "The smell left by a person or animal that others can follow."
+    ],
+    "examples": [
+      "The scent of fresh bread drifted out of the bakery.",
+      "The police dog picked up the scent near the river."
+    ]
+  },
+  {
+    "id": "sceptical",
+    "word": "sceptical",
+    "pronunciation": "/ˈskeptɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Having doubts about whether something is true, useful or likely to happen."
+    ],
+    "examples": [
+      "Many scientists are sceptical about the claims made in the advert.",
+      "I was sceptical at first, but the new system really does save time."
+    ]
+  },
+  {
+    "id": "schedule",
+    "word": "schedule",
+    "pronunciation": "/ˈʃedjuːl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A plan listing the times when events or tasks will happen.",
+      "A list showing when buses, trains or planes leave and arrive."
+    ],
+    "examples": [
+      "My schedule is very busy this week, but I can meet on Friday.",
+      "The building work is two weeks behind schedule."
+    ]
+  },
+  {
+    "id": "scheme",
+    "word": "scheme",
+    "pronunciation": "/skiːm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An official plan or system for doing something.",
+      "A clever and often dishonest plan to get something."
+    ],
+    "examples": [
+      "The council launched a scheme to help families insulate their homes.",
+      "He lost his savings in a scheme that promised quick profits."
+    ]
+  },
+  {
+    "id": "schism",
+    "word": "schism",
+    "pronunciation": "/ˈskɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A serious split within a group or organisation caused by disagreement."
+    ],
+    "examples": [
+      "The debate over the merger caused a deep schism within the party.",
+      "A bitter schism divided the church for more than a century."
+    ]
+  },
+  {
+    "id": "scholar",
+    "word": "scholar",
+    "pronunciation": "/ˈskɒlə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who studies a subject in great depth, especially at a university.",
+      "A student who has been given money to help pay for their education."
+    ],
+    "examples": [
+      "She is a respected scholar of medieval history.",
+      "As a scholar at the college, he received free accommodation."
+    ]
+  },
+  {
+    "id": "scissors",
+    "word": "scissors",
+    "pronunciation": "/ˈsɪzəz/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A tool with two crossing blades joined in the middle, used for cutting."
+    ],
+    "examples": [
+      "Can you pass me the scissors so I can open this parcel?",
+      "Children should use safety scissors with rounded ends."
+    ]
+  },
+  {
+    "id": "scold",
+    "word": "scold",
+    "pronunciation": "/skəʊld/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To speak angrily to someone, especially a child, because they behaved badly."
+    ],
+    "examples": [
+      "My mum would scold us for leaving muddy boots in the hall.",
+      "The teacher scolded the boys for talking during the test."
+    ]
+  },
+  {
+    "id": "scorch",
+    "word": "scorch",
+    "pronunciation": "/skɔːtʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To burn the surface of something slightly with heat.",
+      "To make plants or ground dry and brown through intense heat."
+    ],
+    "examples": [
+      "Keep the iron moving or you will scorch the shirt.",
+      "Weeks of sun had scorched the lawns across the city."
+    ]
+  },
+  {
+    "id": "scramble",
+    "word": "scramble",
+    "pronunciation": "/ˈskræmbl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To climb or move quickly and awkwardly, often using your hands.",
+      "To compete or hurry in a disorganised way to get something."
+    ],
+    "examples": [
+      "We had to scramble over the rocks to reach the beach.",
+      "Shoppers scrambled for the last few discounted televisions."
+    ]
+  },
+  {
+    "id": "scrap",
+    "word": "scrap",
+    "pronunciation": "/skræp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small piece of something, such as paper, cloth or food.",
+      "Old metal or machines that are no longer used and can be recycled."
+    ],
+    "examples": [
+      "She wrote his number on a scrap of paper and lost it.",
+      "The old car was sold for scrap after the accident."
+    ]
+  },
+  {
+    "id": "scrape",
+    "word": "scrape",
+    "pronunciation": "/skreɪp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To remove something from a surface by rubbing it with a hard edge.",
+      "To rub against a rough surface and get slightly damaged."
+    ],
+    "examples": [
+      "Scrape the ice off the windscreen before you drive.",
+      "He scraped his knee when he fell off his skateboard."
+    ]
+  },
+  {
+    "id": "scribble",
+    "word": "scribble",
+    "pronunciation": "/ˈskrɪbl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To write or draw something quickly and carelessly."],
+    "examples": [
+      "I scribbled her address on the back of my hand.",
+      "The toddler loves to scribble on any paper he can find."
+    ]
+  },
+  {
+    "id": "scrupulous",
+    "word": "scrupulous",
+    "pronunciation": "/ˈskruːpjələs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very careful to be honest and to do what is morally right.",
+      "Done with great care and attention to every detail."
+    ],
+    "examples": [
+      "She is scrupulous about declaring every expense she claims.",
+      "The restorers worked with scrupulous care on the old painting."
+    ]
+  },
+  {
+    "id": "scrutinise",
+    "word": "scrutinise",
+    "pronunciation": "/ˈskruːtənaɪz/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To examine something very carefully in order to find details or faults."
+    ],
+    "examples": [
+      "Lawyers will scrutinise the contract before anyone signs it.",
+      "The border guard scrutinised my passport for a long time."
+    ]
+  },
+  {
+    "id": "sculpture",
+    "word": "sculpture",
+    "pronunciation": "/ˈskʌlptʃə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A work of art made by shaping stone, wood, metal or clay.",
+      "The art of making three-dimensional figures or shapes."
+    ],
+    "examples": [
+      "A huge bronze sculpture stands in the middle of the park.",
+      "She studied sculpture at art school before becoming a designer."
+    ]
+  },
+  {
+    "id": "seamless",
+    "word": "seamless",
+    "pronunciation": "/ˈsiːmləs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Happening so smoothly that there are no obvious breaks or problems."
+    ],
+    "examples": [
+      "The move to the new software was almost seamless.",
+      "The film makes a seamless switch between past and present."
+    ]
+  },
+  {
+    "id": "secluded",
+    "word": "secluded",
+    "pronunciation": "/sɪˈkluːdɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Quiet, private and far away from other people or buildings."],
+    "examples": [
+      "They found a secluded beach that could only be reached by boat.",
+      "The cottage sits in a secluded valley with no neighbours for miles."
+    ]
+  },
+  {
+    "id": "sedentary",
+    "word": "sedentary",
+    "pronunciation": "/ˈsedntri/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Involving a lot of sitting and very little physical exercise."
+    ],
+    "examples": [
+      "Office workers with sedentary jobs should take regular walking breaks.",
+      "A sedentary lifestyle increases the risk of heart disease."
+    ]
+  },
+  {
+    "id": "sedition",
+    "word": "sedition",
+    "pronunciation": "/sɪˈdɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Speech or actions intended to encourage people to rebel against the government."
+    ],
+    "examples": [
+      "The journalist was arrested and charged with sedition.",
+      "Critics argue that the old sedition law is used to silence protest."
+    ]
+  },
+  {
+    "id": "seize",
+    "word": "seize",
+    "pronunciation": "/siːz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To take hold of something suddenly and firmly.",
+      "To take control of something by force or with legal power.",
+      "To use an opportunity quickly and eagerly."
+    ],
+    "examples": [
+      "Customs officers seized a large quantity of illegal drugs at the port.",
+      "You should seize the chance to study abroad while you can."
+    ]
+  },
+  {
+    "id": "seldom",
+    "word": "seldom",
+    "pronunciation": "/ˈseldəm/",
+    "partOfSpeech": "adverb",
+    "level": "intermediate",
+    "meanings": ["Not often; only on rare occasions."],
+    "examples": [
+      "We seldom see snow in this part of the country.",
+      "He seldom talks about his time in the army."
+    ]
+  },
+  {
+    "id": "semblance",
+    "word": "semblance",
+    "pronunciation": "/ˈsembləns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An outward appearance of something, often when the reality is different.",
+      "A small amount of something that makes a situation seem normal."
+    ],
+    "examples": [
+      "After the storm, the town slowly returned to some semblance of normal life.",
+      "The chairman tried to keep a semblance of order in the noisy meeting."
+    ]
+  },
+  {
+    "id": "sensible",
+    "word": "sensible",
+    "pronunciation": "/ˈsensəbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Showing good judgement and making practical decisions.",
+      "Practical and suitable rather than fashionable or attractive."
+    ],
+    "examples": [
+      "It would be sensible to book the tickets before prices rise.",
+      "Wear sensible shoes, because we will be walking all day."
+    ]
+  },
+  {
+    "id": "sententious",
+    "word": "sententious",
+    "pronunciation": "/senˈtenʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Giving moral advice in a pompous and annoying way."],
+    "examples": [
+      "The film is spoilt by a sententious speech in the final scene.",
+      "His sententious lectures about hard work bored the younger staff."
+    ]
+  },
+  {
+    "id": "sentimental",
+    "word": "sentimental",
+    "pronunciation": "/ˌsentɪˈmentl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Connected with feelings and memories rather than practical value.",
+      "Showing tender emotions in a way that seems too strong or silly."
+    ],
+    "examples": [
+      "The ring is not worth much, but it has great sentimental value.",
+      "I always get sentimental when I look at old school photos."
+    ]
+  },
+  {
+    "id": "sequester",
+    "word": "sequester",
+    "pronunciation": "/sɪˈkwestə/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To keep a person or group apart from others, often for legal reasons.",
+      "To take legal possession of property until a debt is paid."
+    ],
+    "examples": [
+      "The jury was sequestered in a hotel until it reached a verdict.",
+      "The court ordered the bank to sequester the company's assets."
+    ]
+  },
+  {
+    "id": "serendipity",
+    "word": "serendipity",
+    "pronunciation": "/ˌserənˈdɪpəti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The luck of finding something good or useful without looking for it."
+    ],
+    "examples": [
+      "It was pure serendipity that we sat next to each other on the flight.",
+      "Many scientific discoveries owe as much to serendipity as to planning."
+    ]
+  },
+  {
+    "id": "serene",
+    "word": "serene",
+    "pronunciation": "/səˈriːn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Calm, peaceful and untroubled."],
+    "examples": [
+      "The lake looked serene in the early morning light.",
+      "Despite the chaos around her, she remained serene and focused."
+    ]
+  },
+  {
+    "id": "servile",
+    "word": "servile",
+    "pronunciation": "/ˈsɜːvaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Too eager to obey or please others, in a way that lacks self-respect."
+    ],
+    "examples": [
+      "The minister's servile praise of the president embarrassed his colleagues.",
+      "He hated the servile way staff behaved whenever the owner visited."
+    ]
+  },
+  {
+    "id": "settle",
+    "word": "settle",
+    "pronunciation": "/ˈsetl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To end an argument or problem by reaching an agreement.",
+      "To start living permanently in a new place.",
+      "To pay money that you owe."
+    ],
+    "examples": [
+      "The two neighbours finally settled their dispute over the fence.",
+      "My grandparents settled in Manchester after the war."
+    ]
+  },
+  {
+    "id": "severe",
+    "word": "severe",
+    "pronunciation": "/sɪˈvɪə/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very serious, harmful or unpleasant.",
+      "Strict or harsh in the way someone treats others."
+    ],
+    "examples": [
+      "The region was hit by severe flooding last winter.",
+      "The punishment seemed too severe for such a small mistake."
+    ]
+  },
+  {
+    "id": "shabby",
+    "word": "shabby",
+    "pronunciation": "/ˈʃæbi/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Old and in poor condition from long use.",
+      "Unfair or unkind in the way someone is treated."
+    ],
+    "examples": [
+      "He wore a shabby coat with holes in both elbows.",
+      "It was shabby of them to cancel the party without telling us."
+    ]
+  },
+  {
+    "id": "shallow",
+    "word": "shallow",
+    "pronunciation": "/ˈʃæləʊ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Having only a short distance from the top to the bottom.",
+      "Not showing serious thought or real feeling."
+    ],
+    "examples": [
+      "Young children should swim in the shallow end of the pool.",
+      "The characters in the novel felt shallow and hard to believe."
+    ]
+  },
+  {
+    "id": "shelter",
+    "word": "shelter",
+    "pronunciation": "/ˈʃeltə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A place or building that gives protection from bad weather or danger.",
+      "Protection from rain, wind, cold or harm."
+    ],
+    "examples": [
+      "We waited in the bus shelter until the rain stopped.",
+      "The hikers took shelter under a large rock during the storm."
+    ]
+  },
+  {
+    "id": "shiver",
+    "word": "shiver",
+    "pronunciation": "/ˈʃɪvə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To shake slightly because you are cold, frightened or excited."
+    ],
+    "examples": [
+      "The children began to shiver as soon as they got out of the sea.",
+      "She shivered when she heard the strange noise downstairs."
+    ]
+  },
+  {
+    "id": "shortage",
+    "word": "shortage",
+    "pronunciation": "/ˈʃɔːtɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A situation in which there is not enough of something that people need."
+    ],
+    "examples": [
+      "There is a shortage of nurses in many rural hospitals.",
+      "The fuel shortage led to long queues at petrol stations."
+    ]
+  },
+  {
+    "id": "shrewd",
+    "word": "shrewd",
+    "pronunciation": "/ʃruːd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Clever at understanding situations and making good decisions, especially for your own benefit."
+    ],
+    "examples": [
+      "She is a shrewd negotiator who rarely accepts the first offer.",
+      "Buying the land before the railway arrived was a shrewd move."
+    ]
+  },
+  {
+    "id": "shrink",
+    "word": "shrink",
+    "pronunciation": "/ʃrɪŋk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To become smaller, or to make something smaller.",
+      "To move back or away because you are afraid or shy."
+    ],
+    "examples": [
+      "Wool jumpers can shrink if you wash them in hot water.",
+      "The company's profits continued to shrink last year."
+    ]
+  },
+  {
+    "id": "shrug",
+    "word": "shrug",
+    "pronunciation": "/ʃrʌg/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To raise your shoulders briefly to show that you do not know or care."
+    ],
+    "examples": [
+      "When I asked where the keys were, he just shrugged.",
+      "Don't shrug at me, just tell me what happened."
+    ]
+  },
+  {
+    "id": "shudder",
+    "word": "shudder",
+    "pronunciation": "/ˈʃʌdə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To shake suddenly because of fear, cold or disgust.",
+      "To shake violently, as a machine or vehicle might."
+    ],
+    "examples": [
+      "I shudder to think how much that repair will cost.",
+      "The old lift shuddered and stopped between two floors."
+    ]
+  },
+  {
+    "id": "shuffle",
+    "word": "shuffle",
+    "pronunciation": "/ˈʃʌfl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To walk slowly without lifting your feet properly off the ground.",
+      "To mix playing cards into a random order."
+    ],
+    "examples": [
+      "He shuffled into the kitchen in his slippers.",
+      "Shuffle the cards well before you deal them."
+    ]
+  },
+  {
+    "id": "shy",
+    "word": "shy",
+    "pronunciation": "/ʃaɪ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Nervous and uncomfortable when meeting or talking to other people."
+    ],
+    "examples": [
+      "She was too shy to ask the teacher for help.",
+      "Our new puppy is shy with strangers at first."
+    ]
+  },
+  {
+    "id": "siege",
+    "word": "siege",
+    "pronunciation": "/siːdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A military operation in which an army surrounds a place to force it to surrender.",
+      "A situation in which police surround a building where someone is hiding."
+    ],
+    "examples": [
+      "The city survived a siege that lasted nearly two years.",
+      "The siege ended peacefully when the gunman gave himself up."
+    ]
+  },
+  {
+    "id": "sightseeing",
+    "word": "sightseeing",
+    "pronunciation": "/ˈsaɪtsiːɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The activity of visiting famous or interesting places as a tourist."
+    ],
+    "examples": [
+      "We spent the morning sightseeing and the afternoon at the beach.",
+      "The bus tour is a cheap way to do some sightseeing in the capital."
+    ]
+  },
+  {
+    "id": "signature",
+    "word": "signature",
+    "pronunciation": "/ˈsɪgnətʃə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Your name written in your own special way, used on documents.",
+      "A feature that makes someone's style easy to recognise."
+    ],
+    "examples": [
+      "The bank needs your signature on the bottom of this form.",
+      "Spicy tomato soup is the chef's signature dish."
+    ]
+  },
+  {
+    "id": "simmer",
+    "word": "simmer",
+    "pronunciation": "/ˈsɪmə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To cook something gently in liquid that is just below boiling point.",
+      "To have a strong feeling, especially anger, that you do not fully show."
+    ],
+    "examples": [
+      "Let the sauce simmer for twenty minutes, stirring now and then.",
+      "Tension had been simmering in the office for weeks before the argument."
+    ]
+  },
+  {
+    "id": "sincere",
+    "word": "sincere",
+    "pronunciation": "/sɪnˈsɪə/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Honest and meaning what you say or feel."],
+    "examples": [
+      "Please accept our sincere apologies for the delay.",
+      "His offer of help seemed sincere, so I accepted it."
+    ]
+  },
+  {
+    "id": "sinecure",
+    "word": "sinecure",
+    "pronunciation": "/ˈsɪnɪkjʊə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A paid position that requires little or no real work."],
+    "examples": [
+      "Critics called the advisory role a sinecure for retired politicians.",
+      "He had hoped for a sinecure, but the job turned out to be exhausting."
+    ]
+  },
+  {
+    "id": "sinister",
+    "word": "sinister",
+    "pronunciation": "/ˈsɪnɪstə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Seeming evil or threatening, as if something bad is about to happen."
+    ],
+    "examples": [
+      "There was something sinister about the empty house at the end of the lane.",
+      "Police do not believe there was anything sinister behind his disappearance."
+    ]
+  },
+  {
+    "id": "skilful",
+    "word": "skilful",
+    "pronunciation": "/ˈskɪlfl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Good at doing something, especially something that needs practice or ability."
+    ],
+    "examples": [
+      "She is a skilful player who can pass the ball with either foot.",
+      "It took a skilful surgeon to repair the damage to his hand."
+    ]
+  },
+  {
+    "id": "skim",
+    "word": "skim",
+    "pronunciation": "/skɪm/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To read something quickly to get the main ideas without studying every word.",
+      "To remove a layer of fat or other substance from the surface of a liquid.",
+      "To move quickly just above or along a surface."
+    ],
+    "examples": [
+      "I only had time to skim the report before the meeting.",
+      "Skim the fat off the soup before you serve it."
+    ]
+  },
+  {
+    "id": "slander",
+    "word": "slander",
+    "pronunciation": "/ˈslɑːndə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A false spoken statement that damages someone's reputation."],
+    "examples": [
+      "The actor sued the presenter for slander after the live interview.",
+      "Spreading that rumour about her is pure slander."
+    ]
+  },
+  {
+    "id": "sleeve",
+    "word": "sleeve",
+    "pronunciation": "/sliːv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The part of a piece of clothing that covers all or part of your arm.",
+      "A paper or card cover that protects a record."
+    ],
+    "examples": [
+      "He rolled up his sleeve so the nurse could take his blood pressure.",
+      "The album sleeve was designed by a local artist."
+    ]
+  },
+  {
+    "id": "slipper",
+    "word": "slipper",
+    "pronunciation": "/ˈslɪpə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A soft, comfortable shoe that you wear indoors."],
+    "examples": [
+      "The dog chewed my left slipper while I was at work.",
+      "Grandad wears a slipper on his bad foot because shoes hurt it."
+    ]
+  },
+  {
+    "id": "slippery",
+    "word": "slippery",
+    "pronunciation": "/ˈslɪpəri/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Smooth, wet or icy, so that it is difficult to hold or stand on.",
+      "Not able to be trusted and hard to pin down."
+    ],
+    "examples": [
+      "Be careful, the bathroom floor is slippery after a shower.",
+      "The fish was so slippery that it jumped out of my hands."
+    ]
+  },
+  {
+    "id": "sluggish",
+    "word": "sluggish",
+    "pronunciation": "/ˈslʌgɪʃ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Moving or working more slowly than usual.",
+      "Lacking energy and feeling tired."
+    ],
+    "examples": [
+      "Sales have been sluggish since the start of the year.",
+      "I always feel sluggish after a big lunch."
+    ]
+  },
+  {
+    "id": "smother",
+    "word": "smother",
+    "pronunciation": "/ˈsmʌðə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To kill someone or put out a fire by covering it so no air reaches it.",
+      "To cover something completely with a thick layer.",
+      "To give someone so much love or attention that they feel trapped."
+    ],
+    "examples": [
+      "She used a damp towel to smother the flames in the pan.",
+      "He likes to smother his chips in ketchup."
+    ]
+  },
+  {
+    "id": "smug",
+    "word": "smug",
+    "pronunciation": "/smʌg/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Too pleased with yourself and your achievements in an annoying way."
+    ],
+    "examples": [
+      "He gave a smug grin after correcting the teacher's mistake.",
+      "There is no need to look so smug just because you were right."
+    ]
+  },
+  {
+    "id": "snack",
+    "word": "snack",
+    "pronunciation": "/snæk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small amount of food eaten between main meals."],
+    "examples": [
+      "I had a banana as a snack on the way to the gym.",
+      "The children are always hungry for a snack after school."
+    ]
+  },
+  {
+    "id": "sneeze",
+    "word": "sneeze",
+    "pronunciation": "/sniːz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To force air out of your nose and mouth suddenly and noisily."
+    ],
+    "examples": [
+      "Dust always makes me sneeze when I clean the attic.",
+      "Cover your mouth when you sneeze, please."
+    ]
+  },
+  {
+    "id": "snore",
+    "word": "snore",
+    "pronunciation": "/snɔː/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To breathe noisily through your nose and mouth while you are asleep."
+    ],
+    "examples": [
+      "My brother snores so loudly that I can hear him through the wall.",
+      "Lying on your back can make you snore more."
+    ]
+  },
+  {
+    "id": "sober",
+    "word": "sober",
+    "pronunciation": "/ˈsəʊbə/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not affected by alcohol.",
+      "Serious, sensible and calm in manner or judgement.",
+      "Plain and not bright in colour or style."
+    ],
+    "examples": [
+      "He stayed sober all evening because he was driving.",
+      "The report offers a sober assessment of the risks ahead."
+    ]
+  },
+  {
+    "id": "sociable",
+    "word": "sociable",
+    "pronunciation": "/ˈsəʊʃəbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Friendly and enjoying spending time with other people."],
+    "examples": [
+      "Our new neighbours are very sociable and often invite us round.",
+      "I was not feeling very sociable, so I left the party early."
+    ]
+  },
+  {
+    "id": "sofa",
+    "word": "sofa",
+    "pronunciation": "/ˈsəʊfə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long, soft seat with a back and arms, big enough for two or more people."
+    ],
+    "examples": [
+      "We fell asleep on the sofa watching a film.",
+      "The cat has scratched one arm of the new sofa."
+    ]
+  },
+  {
+    "id": "solace",
+    "word": "solace",
+    "pronunciation": "/ˈsɒləs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Comfort or relief when you are sad or worried."],
+    "examples": [
+      "After her divorce, she found solace in long walks by the sea.",
+      "Music was his only solace during the long months in hospital."
+    ]
+  },
+  {
+    "id": "solemn",
+    "word": "solemn",
+    "pronunciation": "/ˈsɒləm/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very serious and without humour.",
+      "Done in a formal and sincere way, often as part of a ceremony."
+    ],
+    "examples": [
+      "The crowd stood in solemn silence to remember the victims.",
+      "He made a solemn promise never to lie to her again."
+    ]
+  },
+  {
+    "id": "solicit",
+    "word": "solicit",
+    "pronunciation": "/səˈlɪsɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To ask someone formally for money, help or information."],
+    "examples": [
+      "The charity is soliciting donations to rebuild the flooded school.",
+      "The council will solicit views from residents before making a decision."
+    ]
+  },
+  {
+    "id": "solitary",
+    "word": "solitary",
+    "pronunciation": "/ˈsɒlətri/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Done or existing alone, without other people.",
+      "Being the only one of its kind in a place."
+    ],
+    "examples": [
+      "Writing can be a solitary job, so she works in a café some days.",
+      "A solitary tree stood in the middle of the field."
+    ]
+  },
+  {
+    "id": "soothe",
+    "word": "soothe",
+    "pronunciation": "/suːð/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make someone feel calmer when they are upset or angry.",
+      "To make pain or soreness less severe."
+    ],
+    "examples": [
+      "The father sang quietly to soothe the crying baby.",
+      "This cream will soothe the itching from insect bites."
+    ]
+  },
+  {
+    "id": "sophisticated",
+    "word": "sophisticated",
+    "pronunciation": "/səˈfɪstɪkeɪtɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Advanced and complicated in design or method.",
+      "Having experience of the world and knowledge of culture, fashion and good taste."
+    ],
+    "examples": [
+      "The bank uses sophisticated software to detect fraud.",
+      "She looked very sophisticated in her black dress and pearls."
+    ]
+  },
+  {
+    "id": "sophistry",
+    "word": "sophistry",
+    "pronunciation": "/ˈsɒfɪstri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The use of clever but false arguments to deceive people."],
+    "examples": [
+      "The minister's defence of the policy was dismissed as mere sophistry.",
+      "Behind the sophistry of his lawyers, the facts remained simple."
+    ]
+  },
+  {
+    "id": "sore",
+    "word": "sore",
+    "pronunciation": "/sɔː/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Painful, especially because of an injury, infection or too much use.",
+      "Upset or annoyed because you feel you were treated unfairly."
+    ],
+    "examples": [
+      "My legs were sore for days after the marathon.",
+      "I have a sore throat, so I will stay at home today."
+    ]
+  },
+  {
+    "id": "sour",
+    "word": "sour",
+    "pronunciation": "/ˈsaʊə/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Having a sharp, acid taste like that of a lemon.",
+      "No longer fresh, especially of milk.",
+      "Unfriendly, unhappy or bad-tempered in manner."
+    ],
+    "examples": [
+      "These green apples are too sour to eat without sugar.",
+      "Their friendship turned sour after an argument about money."
+    ]
+  },
+  {
+    "id": "souvenir",
+    "word": "souvenir",
+    "pronunciation": "/ˌsuːvəˈnɪə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something you buy or keep to remind you of a place or event."
+    ],
+    "examples": [
+      "I bought a small wooden boat as a souvenir of our holiday.",
+      "The ticket from the final is a souvenir he will always keep."
+    ]
+  },
+  {
+    "id": "sovereign",
+    "word": "sovereign",
+    "pronunciation": "/ˈsɒvrɪn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Fully independent and governing itself without outside control.",
+      "Having the highest power or authority."
+    ],
+    "examples": [
+      "The island became a sovereign state in the nineteen sixties.",
+      "Parliament is the sovereign body that makes the country's laws."
+    ]
+  },
+  {
+    "id": "spacious",
+    "word": "spacious",
+    "pronunciation": "/ˈspeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Large, with plenty of room to move around in."],
+    "examples": [
+      "The flat has a spacious living room with large windows.",
+      "The new car is more spacious than our old one."
+    ]
+  },
+  {
+    "id": "sparse",
+    "word": "sparse",
+    "pronunciation": "/spɑːs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Small in number or amount and spread over a wide area."],
+    "examples": [
+      "Vegetation is sparse in the desert, with only a few hardy shrubs.",
+      "Information about the crash remains sparse."
+    ]
+  },
+  {
+    "id": "specious",
+    "word": "specious",
+    "pronunciation": "/ˈspiːʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Seeming reasonable or true at first, but actually wrong or misleading."
+    ],
+    "examples": [
+      "The company offered a specious excuse for the late payments.",
+      "Her argument sounds convincing, but it rests on specious reasoning."
+    ]
+  },
+  {
+    "id": "spectacular",
+    "word": "spectacular",
+    "pronunciation": "/spekˈtækjələ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Extremely impressive, exciting or beautiful to see."],
+    "examples": [
+      "From the top of the hill, the views are spectacular.",
+      "The goalkeeper made a spectacular save in the last minute."
+    ]
+  },
+  {
+    "id": "speculate",
+    "word": "speculate",
+    "pronunciation": "/ˈspekjuleɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To guess possible causes or results without having all the facts.",
+      "To buy property or shares in the hope of selling them later at a profit."
+    ],
+    "examples": [
+      "Journalists continue to speculate about who will become the next manager.",
+      "He lost a fortune trying to speculate on the price of gold."
+    ]
+  },
+  {
+    "id": "spendthrift",
+    "word": "spendthrift",
+    "pronunciation": "/ˈspendθrɪft/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A person who wastes money by spending it carelessly."],
+    "examples": [
+      "Her brother is a spendthrift who is always broke before payday.",
+      "The government was accused of being a spendthrift with public money."
+    ]
+  },
+  {
+    "id": "spicy",
+    "word": "spicy",
+    "pronunciation": "/ˈspaɪsi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Having a strong, hot flavour from added seasonings such as chilli or pepper."
+    ],
+    "examples": [
+      "This curry is too spicy for the children.",
+      "I love spicy food, the hotter the better."
+    ]
+  },
+  {
+    "id": "spill",
+    "word": "spill",
+    "pronunciation": "/spɪl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To let a liquid flow over the edge of its container by accident.",
+      "To spread out of a place in large numbers."
+    ],
+    "examples": [
+      "Try not to spill coffee on the new carpet.",
+      "Fans spilled onto the pitch when the final whistle blew."
+    ]
+  },
+  {
+    "id": "spoil",
+    "word": "spoil",
+    "pronunciation": "/spɔɪl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To ruin something or make it less enjoyable.",
+      "To give a child too much of what they want, so they behave badly.",
+      "To go bad and become unfit to eat."
+    ],
+    "examples": [
+      "Don't tell me the ending, or you will spoil the film.",
+      "Grandparents often spoil their grandchildren with sweets and presents."
+    ]
+  },
+  {
+    "id": "sponge",
+    "word": "sponge",
+    "pronunciation": "/spʌndʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A soft object full of small holes, used for washing or cleaning.",
+      "A light cake made from eggs, sugar and flour."
+    ],
+    "examples": [
+      "Wipe the table with a damp sponge.",
+      "She baked a lemon sponge for her mother's birthday."
+    ]
+  },
+  {
+    "id": "spontaneous",
+    "word": "spontaneous",
+    "pronunciation": "/spɒnˈteɪniəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Happening naturally and suddenly, without being planned.",
+      "Tending to act on sudden impulses rather than careful plans."
+    ],
+    "examples": [
+      "The audience burst into spontaneous applause.",
+      "We took a spontaneous trip to the coast last weekend."
+    ]
+  },
+  {
+    "id": "sporadic",
+    "word": "sporadic",
+    "pronunciation": "/spəˈrædɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Happening only now and then, at irregular intervals."],
+    "examples": [
+      "There has been sporadic fighting along the border all week.",
+      "Her attendance at the gym has been sporadic since the new job started."
+    ]
+  },
+  {
+    "id": "sprint",
+    "word": "sprint",
+    "pronunciation": "/sprɪnt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To run as fast as you can over a short distance."],
+    "examples": [
+      "I had to sprint to catch the last bus home.",
+      "The runners sprinted towards the finish line."
+    ]
+  },
+  {
+    "id": "spurious",
+    "word": "spurious",
+    "pronunciation": "/ˈspjʊəriəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "False or fake, although made to seem genuine.",
+      "Based on faulty reasoning and therefore not valid."
+    ],
+    "examples": [
+      "The insurer rejected the claim as spurious.",
+      "The study found a spurious link between coffee and intelligence."
+    ]
+  },
+  {
+    "id": "squander",
+    "word": "squander",
+    "pronunciation": "/ˈskwɒndə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To waste money, time or opportunities in a careless or foolish way."
+    ],
+    "examples": [
+      "He squandered his inheritance on fast cars and gambling.",
+      "Don't squander the chance to learn from such an experienced coach."
+    ]
+  },
+  {
+    "id": "squeeze",
+    "word": "squeeze",
+    "pronunciation": "/skwiːz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To press something firmly, especially with your hands.",
+      "To force something or someone into a small space."
+    ],
+    "examples": [
+      "Squeeze the lemon over the fish just before serving.",
+      "Six of us managed to squeeze into the back of the taxi."
+    ]
+  },
+  {
+    "id": "stable",
+    "word": "stable",
+    "pronunciation": "/ˈsteɪbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Firmly fixed and not likely to move, fall or change.",
+      "Calm and reasonable, and not easily upset."
+    ],
+    "examples": [
+      "Make sure the ladder is stable before you climb it.",
+      "The patient's condition is now stable after the operation."
+    ]
+  },
+  {
+    "id": "stagnant",
+    "word": "stagnant",
+    "pronunciation": "/ˈstægnənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not flowing and often smelling unpleasant, of water or air.",
+      "Not growing, changing or developing."
+    ],
+    "examples": [
+      "Mosquitoes breed in stagnant pools of water.",
+      "Wages have remained stagnant for most of the decade."
+    ]
+  },
+  {
+    "id": "stain",
+    "word": "stain",
+    "pronunciation": "/steɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A dirty mark that is difficult to remove.",
+      "Something that damages a person's reputation."
+    ],
+    "examples": [
+      "There's a coffee stain on the front of your shirt.",
+      "The scandal left a lasting stain on the club's reputation."
+    ]
+  },
+  {
+    "id": "stale",
+    "word": "stale",
+    "pronunciation": "/steɪl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "No longer fresh, especially of bread or cake.",
+      "Boring because it has been done or heard too many times."
+    ],
+    "examples": [
+      "The bread has gone stale, so let's feed it to the ducks.",
+      "After ten years in the same job, she felt stale and needed a change."
+    ]
+  },
+  {
+    "id": "stalemate",
+    "word": "stalemate",
+    "pronunciation": "/ˈsteɪlmeɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A situation in which neither side in a disagreement can make progress.",
+      "A position in chess where a player cannot move but is not in check."
+    ],
+    "examples": [
+      "Talks between the union and management ended in stalemate.",
+      "The war had reached a bloody stalemate by the second winter."
+    ]
+  },
+  {
+    "id": "stamina",
+    "word": "stamina",
+    "pronunciation": "/ˈstæmɪnə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The physical or mental strength to keep doing something for a long time."
+    ],
+    "examples": [
+      "Long-distance runners need great stamina to finish a race.",
+      "Caring for twins takes a lot of patience and stamina."
+    ]
+  },
+  {
+    "id": "stammer",
+    "word": "stammer",
+    "pronunciation": "/ˈstæmə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To speak with pauses and repeated sounds because of nerves or a speech difficulty."
+    ],
+    "examples": [
+      "He began to stammer when the police asked where he had been.",
+      "She stammered an apology and hurried out of the room."
+    ]
+  },
+  {
+    "id": "startle",
+    "word": "startle",
+    "pronunciation": "/ˈstɑːtl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To surprise someone suddenly so that they feel slightly frightened."
+    ],
+    "examples": [
+      "Sorry, I didn't mean to startle you.",
+      "The loud bang startled the horses in the field."
+    ]
+  },
+  {
+    "id": "starve",
+    "word": "starve",
+    "pronunciation": "/stɑːv/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To suffer or die because you do not have enough food.",
+      "To deprive someone of something they need."
+    ],
+    "examples": [
+      "Thousands of animals starve each winter when snow covers the grass.",
+      "Many rural schools are starved of funding and teachers."
+    ]
+  },
+  {
+    "id": "staunch",
+    "word": "staunch",
+    "pronunciation": "/stɔːntʃ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very loyal and firm in your support for a person, team or belief."
+    ],
+    "examples": [
+      "He has been a staunch supporter of the club since childhood.",
+      "She remained a staunch defender of free speech throughout her career."
+    ]
+  },
+  {
+    "id": "steady",
+    "word": "steady",
+    "pronunciation": "/ˈstedi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Developing or happening at a regular, even rate.",
+      "Firmly in position and not shaking or moving."
+    ],
+    "examples": [
+      "There has been a steady rise in house prices this year.",
+      "Hold the camera steady while I take the photo."
+    ]
+  },
+  {
+    "id": "steep",
+    "word": "steep",
+    "pronunciation": "/stiːp/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Rising or falling sharply, so that it is hard to climb.",
+      "Large and sudden, of an increase or decrease.",
+      "Too expensive or more than is reasonable."
+    ],
+    "examples": [
+      "The path up to the castle is very steep.",
+      "The restaurant is lovely, but the prices are a bit steep."
+    ]
+  },
+  {
+    "id": "stifle",
+    "word": "stifle",
+    "pronunciation": "/ˈstaɪfl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To stop something from happening, developing or being expressed.",
+      "To feel unable to breathe properly because of heat or lack of air."
+    ],
+    "examples": [
+      "She had to stifle a laugh when he tripped over the rug.",
+      "Too many rules can stifle creativity in the workplace."
+    ]
+  },
+  {
+    "id": "stingy",
+    "word": "stingy",
+    "pronunciation": "/ˈstɪndʒi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Not willing to spend or give money, even when you can afford to."
+    ],
+    "examples": [
+      "He is too stingy to buy anyone a drink.",
+      "The hotel was stingy with towels, giving us only one each."
+    ]
+  },
+  {
+    "id": "stipend",
+    "word": "stipend",
+    "pronunciation": "/ˈstaɪpend/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A fixed regular payment, especially to a student, trainee or member of the clergy."
+    ],
+    "examples": [
+      "Research students receive a monthly stipend to cover living costs.",
+      "The internship comes with a small stipend but no salary."
+    ]
+  },
+  {
+    "id": "stipulate",
+    "word": "stipulate",
+    "pronunciation": "/ˈstɪpjuleɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To state clearly that something must be done, especially in an agreement."
+    ],
+    "examples": [
+      "The contract stipulates that rent must be paid on the first of the month.",
+      "Her will stipulated that the house should go to her nephew."
+    ]
+  },
+  {
+    "id": "stoic",
+    "word": "stoic",
+    "pronunciation": "/ˈstəʊɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Accepting pain or difficulty calmly, without complaining or showing feelings."
+    ],
+    "examples": [
+      "She remained stoic throughout her long illness.",
+      "The fans were stoic about another defeat in the rain."
+    ]
+  },
+  {
+    "id": "straightforward",
+    "word": "straightforward",
+    "pronunciation": "/ˌstreɪtˈfɔːwəd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Easy to understand or do, without complications.",
+      "Honest and direct in the way you speak or behave."
+    ],
+    "examples": [
+      "Setting up the printer was more straightforward than I expected.",
+      "I appreciate a straightforward answer, even if it is bad news."
+    ]
+  },
+  {
+    "id": "strenuous",
+    "word": "strenuous",
+    "pronunciation": "/ˈstrenjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Needing a lot of physical effort or energy.",
+      "Done with great determination and energy."
+    ],
+    "examples": [
+      "Avoid strenuous exercise for a week after the operation.",
+      "Despite strenuous efforts, rescuers could not reach the trapped miners."
+    ]
+  },
+  {
+    "id": "stretch",
+    "word": "stretch",
+    "pronunciation": "/stretʃ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To make something longer or wider by pulling it.",
+      "To straighten your arms, legs or body to their full length.",
+      "To cover a large area or distance."
+    ],
+    "examples": [
+      "Always stretch your legs before you go for a run.",
+      "The forest stretches for miles along the coast."
+    ]
+  },
+  {
+    "id": "strict",
+    "word": "strict",
+    "pronunciation": "/strɪkt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Demanding that rules are obeyed and behaviour is correct.",
+      "Exact and precise in meaning."
+    ],
+    "examples": [
+      "My parents were very strict about bedtime on school nights.",
+      "The club has strict rules about what members can wear."
+    ]
+  },
+  {
+    "id": "stringent",
+    "word": "stringent",
+    "pronunciation": "/ˈstrɪndʒənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very strict and demanding, especially of rules or standards."
+    ],
+    "examples": [
+      "Food factories must meet stringent hygiene standards.",
+      "The new visa rules are far more stringent than before."
+    ]
+  },
+  {
+    "id": "stroll",
+    "word": "stroll",
+    "pronunciation": "/strəʊl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To walk somewhere slowly and in a relaxed way."],
+    "examples": [
+      "We strolled through the park eating ice cream.",
+      "On Sunday afternoons they like to stroll along the river."
+    ]
+  },
+  {
+    "id": "stubborn",
+    "word": "stubborn",
+    "pronunciation": "/ˈstʌbən/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Refusing to change your opinion or behaviour, even when you should.",
+      "Difficult to remove, treat or deal with."
+    ],
+    "examples": [
+      "He is too stubborn to admit he made a mistake.",
+      "This spray will remove even the most stubborn stains."
+    ]
+  },
+  {
+    "id": "stumble",
+    "word": "stumble",
+    "pronunciation": "/ˈstʌmbl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To nearly fall because you hit your foot on something.",
+      "To make mistakes when speaking or reading aloud.",
+      "To find something by chance."
+    ],
+    "examples": [
+      "She stumbled on the stairs and dropped her shopping.",
+      "I stumbled across this café while I was looking for the museum."
+    ]
+  },
+  {
+    "id": "stupendous",
+    "word": "stupendous",
+    "pronunciation": "/stjuːˈpendəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely large, impressive or surprising."],
+    "examples": [
+      "The new bridge was built at stupendous cost.",
+      "She gave a stupendous performance in the final act."
+    ]
+  },
+  {
+    "id": "sturdy",
+    "word": "sturdy",
+    "pronunciation": "/ˈstɜːdi/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Strong and solid, so not easily broken or damaged.",
+      "Physically strong and healthy."
+    ],
+    "examples": [
+      "You will need sturdy boots for the mountain path.",
+      "We bought a sturdy wooden table that should last for years."
+    ]
+  },
+  {
+    "id": "subdue",
+    "word": "subdue",
+    "pronunciation": "/səbˈdjuː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To bring someone or something under control, often by force.",
+      "To make a feeling or reaction less strong."
+    ],
+    "examples": [
+      "It took three officers to subdue the man.",
+      "She tried to subdue her excitement until the results were official."
+    ]
+  },
+  {
+    "id": "subjugate",
+    "word": "subjugate",
+    "pronunciation": "/ˈsʌbdʒugeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To defeat a people or country and keep them under strict control."
+    ],
+    "examples": [
+      "The empire tried to subjugate the tribes of the northern hills.",
+      "The novel shows how one group subjugated another for centuries."
+    ]
+  },
+  {
+    "id": "sublime",
+    "word": "sublime",
+    "pronunciation": "/səˈblaɪm/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Of such great beauty or excellence that it fills you with wonder."
+    ],
+    "examples": [
+      "The view of the glacier at sunrise was sublime.",
+      "The pianist gave a sublime performance of the slow movement."
+    ]
+  },
+  {
+    "id": "subordinate",
+    "word": "subordinate",
+    "pronunciation": "/səˈbɔːdɪnət/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who has a lower position than someone else at work."
+    ],
+    "examples": [
+      "A good manager listens to every subordinate, not just the senior staff.",
+      "She treated each subordinate with fairness and respect."
+    ]
+  },
+  {
+    "id": "subpoena",
+    "word": "subpoena",
+    "pronunciation": "/səˈpiːnə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A legal order requiring someone to appear in court or provide documents."
+    ],
+    "examples": [
+      "The accountant received a subpoena to give evidence at the trial.",
+      "The committee issued a subpoena for the company's emails."
+    ]
+  },
+  {
+    "id": "subsequent",
+    "word": "subsequent",
+    "pronunciation": "/ˈsʌbsɪkwənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Happening or coming after something else."],
+    "examples": [
+      "The first edition sold well, and subsequent editions sold even better.",
+      "The storm and the subsequent floods destroyed hundreds of homes."
+    ]
+  },
+  {
+    "id": "subside",
+    "word": "subside",
+    "pronunciation": "/səbˈsaɪd/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To become less strong, loud or severe.",
+      "To sink to a lower level, of land or buildings."
+    ],
+    "examples": [
+      "We waited for the wind to subside before setting off.",
+      "The swelling should subside within a few days."
+    ]
+  },
+  {
+    "id": "subsidy",
+    "word": "subsidy",
+    "pronunciation": "/ˈsʌbsədi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Money paid by a government to reduce the cost of a product or service."
+    ],
+    "examples": [
+      "Farmers receive a subsidy to keep food prices low.",
+      "The bus service would close without a subsidy from the council."
+    ]
+  },
+  {
+    "id": "substantial",
+    "word": "substantial",
+    "pronunciation": "/səbˈstænʃl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Large in amount, size or importance.",
+      "Strongly built and solid."
+    ],
+    "examples": [
+      "She received a substantial pay rise after her promotion.",
+      "There is substantial evidence that the drug works."
+    ]
+  },
+  {
+    "id": "subterfuge",
+    "word": "subterfuge",
+    "pronunciation": "/ˈsʌbtəfjuːdʒ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A secret, dishonest trick used to achieve something."],
+    "examples": [
+      "The spies used every kind of subterfuge to get into the building.",
+      "She got the tickets by subterfuge, pretending to be a journalist."
+    ]
+  },
+  {
+    "id": "subtle",
+    "word": "subtle",
+    "pronunciation": "/ˈsʌtl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not obvious and therefore difficult to notice or describe.",
+      "Clever and indirect in the way something is done."
+    ],
+    "examples": [
+      "There is a subtle difference between the two shades of blue.",
+      "He dropped a few subtle hints about what he wanted for his birthday."
+    ]
+  },
+  {
+    "id": "suburb",
+    "word": "suburb",
+    "pronunciation": "/ˈsʌbɜːb/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An area where people live on the edge of a city or large town."
+    ],
+    "examples": [
+      "They moved to a quiet suburb when their first child was born.",
+      "It takes forty minutes to drive from the suburb into the city centre."
+    ]
+  },
+  {
+    "id": "succinct",
+    "word": "succinct",
+    "pronunciation": "/səkˈsɪŋkt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Clearly expressed in few words."],
+    "examples": [
+      "Keep your answer succinct, because you only have two minutes.",
+      "The guide gives a succinct summary of each period of history."
+    ]
+  },
+  {
+    "id": "succumb",
+    "word": "succumb",
+    "pronunciation": "/səˈkʌm/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To stop resisting pressure, temptation or a strong desire.",
+      "To die from an illness or injury."
+    ],
+    "examples": [
+      "I tried to diet but succumbed to a slice of chocolate cake.",
+      "Many small shops have succumbed to competition from online sellers."
+    ]
+  },
+  {
+    "id": "suffocate",
+    "word": "suffocate",
+    "pronunciation": "/ˈsʌfəkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To die or make someone die because there is not enough air to breathe.",
+      "To feel trapped and unable to develop freely."
+    ],
+    "examples": [
+      "Plastic bags can suffocate small children, so keep them out of reach.",
+      "She felt suffocated by her parents' constant rules."
+    ]
+  },
+  {
+    "id": "suitcase",
+    "word": "suitcase",
+    "pronunciation": "/ˈsuːtkeɪs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large case with a handle, used for carrying clothes when travelling."
+    ],
+    "examples": [
+      "My suitcase was too heavy, so I had to pay extra at the airport.",
+      "She packed her suitcase the night before the trip."
+    ]
+  },
+  {
+    "id": "sulk",
+    "word": "sulk",
+    "pronunciation": "/sʌlk/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To be silent and bad-tempered because you are annoyed about something."
+    ],
+    "examples": [
+      "He went to his room to sulk after losing the game.",
+      "There's no point sulking, we can't change the decision now."
+    ]
+  },
+  {
+    "id": "sullen",
+    "word": "sullen",
+    "pronunciation": "/ˈsʌlən/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Bad-tempered and unwilling to talk or be friendly.",
+      "Dark and gloomy, of the sky or weather."
+    ],
+    "examples": [
+      "The teenager gave a sullen shrug when asked about school.",
+      "A sullen grey sky hung over the town all day."
+    ]
+  },
+  {
+    "id": "summon",
+    "word": "summon",
+    "pronunciation": "/ˈsʌmən/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To officially order someone to come to a place.",
+      "To make a great effort to find a quality such as courage or strength."
+    ],
+    "examples": [
+      "The head teacher summoned both boys to her office.",
+      "She finally summoned the courage to ask for a pay rise."
+    ]
+  },
+  {
+    "id": "sumptuous",
+    "word": "sumptuous",
+    "pronunciation": "/ˈsʌmptʃuəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very expensive, rich and impressive."],
+    "examples": [
+      "The guests were served a sumptuous feast of seven courses.",
+      "The hotel lobby is decorated with sumptuous velvet and gold."
+    ]
+  },
+  {
+    "id": "sunburn",
+    "word": "sunburn",
+    "pronunciation": "/ˈsʌnbɜːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Red, sore skin caused by spending too long in strong sunlight."
+    ],
+    "examples": [
+      "Wear a hat and cream to avoid sunburn at the beach.",
+      "I had such bad sunburn that I couldn't sleep."
+    ]
+  },
+  {
+    "id": "supercilious",
+    "word": "supercilious",
+    "pronunciation": "/ˌsuːpəˈsɪliəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Behaving as if you think you are better than other people."],
+    "examples": [
+      "The waiter gave us a supercilious look when we asked for tap water.",
+      "His supercilious manner made him unpopular with the other students."
+    ]
+  },
+  {
+    "id": "superfluous",
+    "word": "superfluous",
+    "pronunciation": "/suːˈpɜːfluəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["More than is needed, and therefore unnecessary."],
+    "examples": [
+      "Cut any superfluous words from your essay to keep it clear.",
+      "With satellite navigation, paper maps can seem superfluous."
+    ]
+  },
+  {
+    "id": "supersede",
+    "word": "supersede",
+    "pronunciation": "/ˌsuːpəˈsiːd/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To take the place of something older or less effective."],
+    "examples": [
+      "These guidelines supersede all previous advice on the subject.",
+      "Streaming has largely superseded the rental of films on disc."
+    ]
+  },
+  {
+    "id": "supplant",
+    "word": "supplant",
+    "pronunciation": "/səˈplɑːnt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To replace someone or something, often by force or cunning."],
+    "examples": [
+      "Electric cars may eventually supplant petrol vehicles entirely.",
+      "The young striker has supplanted the captain as the team's top scorer."
+    ]
+  },
+  {
+    "id": "supple",
+    "word": "supple",
+    "pronunciation": "/ˈsʌpl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Able to bend and move easily, of a body or muscles.",
+      "Soft and bending easily without cracking."
+    ],
+    "examples": [
+      "Regular yoga keeps your body strong and supple.",
+      "The gloves are made from supple leather."
+    ]
+  },
+  {
+    "id": "surly",
+    "word": "surly",
+    "pronunciation": "/ˈsɜːli/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Rude, unfriendly and bad-tempered."],
+    "examples": [
+      "The surly receptionist barely looked up when we arrived.",
+      "He became surly whenever anyone asked about his past."
+    ]
+  },
+  {
+    "id": "surmise",
+    "word": "surmise",
+    "pronunciation": "/səˈmaɪz/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To guess that something is true from the limited evidence available."
+    ],
+    "examples": [
+      "From the empty glasses, I surmised that the party had ended late.",
+      "We can only surmise what the ancient builders intended."
+    ]
+  },
+  {
+    "id": "surplus",
+    "word": "surplus",
+    "pronunciation": "/ˈsɜːpləs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An amount that is more than what is needed or used.",
+      "The amount by which income is greater than spending."
+    ],
+    "examples": [
+      "The farm sells its surplus of eggs at the local market.",
+      "The country recorded a trade surplus for the third year in a row."
+    ]
+  },
+  {
+    "id": "surrender",
+    "word": "surrender",
+    "pronunciation": "/səˈrendə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To stop fighting and admit that you have been defeated.",
+      "To give something up because you are forced to."
+    ],
+    "examples": [
+      "The rebels agreed to surrender their weapons.",
+      "After a long chase, the suspect surrendered to police."
+    ]
+  },
+  {
+    "id": "surreptitious",
+    "word": "surreptitious",
+    "pronunciation": "/ˌsʌrəpˈtɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Done secretly because it would not be approved of."],
+    "examples": [
+      "She took a surreptitious glance at her phone during the meeting.",
+      "The boys made a surreptitious trip to the fridge after midnight."
+    ]
+  },
+  {
+    "id": "surround",
+    "word": "surround",
+    "pronunciation": "/səˈraʊnd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To be all around something or someone.",
+      "To move into position all around a place or person."
+    ],
+    "examples": [
+      "High walls surround the old prison.",
+      "Fans surrounded the singer as she left the hotel."
+    ]
+  },
+  {
+    "id": "survey",
+    "word": "survey",
+    "pronunciation": "/ˈsɜːveɪ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A set of questions asked to many people to find out their opinions.",
+      "A detailed inspection of a building, usually before someone buys it."
+    ],
+    "examples": [
+      "A recent survey found that most workers want a four-day week.",
+      "The survey showed that the roof needed urgent repairs."
+    ]
+  },
+  {
+    "id": "susceptible",
+    "word": "susceptible",
+    "pronunciation": "/səˈseptəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Easily affected or harmed by something.",
+      "Easily influenced by other people's ideas or feelings."
+    ],
+    "examples": [
+      "Older people are more susceptible to infections in winter.",
+      "Young viewers are especially susceptible to advertising."
+    ]
+  },
+  {
+    "id": "suspend",
+    "word": "suspend",
+    "pronunciation": "/səˈspend/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To stop something for a period of time.",
+      "To ban someone from school or work for a time as a punishment.",
+      "To hang something from above."
+    ],
+    "examples": [
+      "Train services were suspended because of the flooding.",
+      "The player was suspended for three matches after the fight."
+    ]
+  },
+  {
+    "id": "suspicious",
+    "word": "suspicious",
+    "pronunciation": "/səˈspɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Feeling that someone may have done something wrong or dishonest.",
+      "Making you think that something illegal or wrong is happening."
+    ],
+    "examples": [
+      "Please report any suspicious bags to station staff.",
+      "My dad became suspicious when the house was unusually quiet."
+    ]
+  },
+  {
+    "id": "sustain",
+    "word": "sustain",
+    "pronunciation": "/səˈsteɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To keep something going over a period of time.",
+      "To suffer an injury, damage or loss.",
+      "To provide enough food or support for someone to live."
+    ],
+    "examples": [
+      "It is hard to sustain such fast growth for many years.",
+      "The driver sustained minor injuries in the crash."
+    ]
+  },
+  {
+    "id": "swagger",
+    "word": "swagger",
+    "pronunciation": "/ˈswægə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To walk or behave in a very confident way that shows you think you are important."
+    ],
+    "examples": [
+      "The champion swaggered into the ring to loud cheers.",
+      "He likes to swagger around the office as if he owns it."
+    ]
+  },
+  {
+    "id": "swallow",
+    "word": "swallow",
+    "pronunciation": "/ˈswɒləʊ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To make food or drink go down your throat into your stomach.",
+      "To accept something unpleasant without complaining.",
+      "To believe something that is not true."
+    ],
+    "examples": [
+      "Chew your food properly before you swallow it.",
+      "It was hard to swallow my pride and ask for help."
+    ]
+  },
+  {
+    "id": "swap",
+    "word": "swap",
+    "pronunciation": "/swɒp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To give one thing and take another in its place, often informally.",
+      "To replace one thing with another."
+    ],
+    "examples": [
+      "Do you want to swap seats so you can sit by the window?",
+      "I swapped my old phone for a newer model."
+    ]
+  },
+  {
+    "id": "sweat",
+    "word": "sweat",
+    "pronunciation": "/swet/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To produce clear liquid through your skin when you are hot, ill or nervous.",
+      "To work very hard or worry about something."
+    ],
+    "examples": [
+      "I always sweat a lot when I run in the summer.",
+      "Don't sweat the small details, just finish the first draft."
+    ]
+  },
+  {
+    "id": "sweep",
+    "word": "sweep",
+    "pronunciation": "/swiːp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To clean a floor or surface using a brush.",
+      "To move quickly and with force across an area."
+    ],
+    "examples": [
+      "Could you sweep the kitchen floor after dinner?",
+      "A wave of protests began to sweep across the country."
+    ]
+  },
+  {
+    "id": "swell",
+    "word": "swell",
+    "pronunciation": "/swel/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To become larger and rounder than normal, often because of injury.",
+      "To increase in size, number or strength."
+    ],
+    "examples": [
+      "My ankle began to swell after I twisted it.",
+      "The crowd continued to swell as news of the concert spread."
+    ]
+  },
+  {
+    "id": "swift",
+    "word": "swift",
+    "pronunciation": "/swɪft/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Happening or done quickly and immediately.",
+      "Able to move very fast."
+    ],
+    "examples": [
+      "The council promised swift action to repair the road.",
+      "Thanks to the swift response of the crew, nobody was hurt."
+    ]
+  },
+  {
+    "id": "swindle",
+    "word": "swindle",
+    "pronunciation": "/ˈswɪndl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To get money from someone by cheating or tricking them."],
+    "examples": [
+      "The fake builder swindled pensioners out of thousands of pounds.",
+      "They tried to swindle us by charging twice for the same repair."
+    ]
+  },
+  {
+    "id": "sycophant",
+    "word": "sycophant",
+    "pronunciation": "/ˈsɪkəfænt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A person who praises powerful people too much in order to gain an advantage."
+    ],
+    "examples": [
+      "The king was surrounded by every sycophant at court.",
+      "Only a sycophant would laugh at all of the boss's terrible jokes."
+    ]
+  },
+  {
+    "id": "symmetry",
+    "word": "symmetry",
+    "pronunciation": "/ˈsɪmətri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The quality of having two halves that match each other exactly.",
+      "A pleasing balance between the different parts of something."
+    ],
+    "examples": [
+      "The building is admired for the perfect symmetry of its front.",
+      "There is a neat symmetry in starting and ending the story at the same place."
+    ]
+  },
+  {
+    "id": "sympathy",
+    "word": "sympathy",
+    "pronunciation": "/ˈsɪmpəθi/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A feeling of being sorry for someone who is suffering or in trouble.",
+      "Support for or agreement with an idea or group."
+    ],
+    "examples": [
+      "We sent a card to express our sympathy after her father died.",
+      "I have some sympathy for the workers who went on strike."
+    ]
+  },
+  {
+    "id": "symptom",
+    "word": "symptom",
+    "pronunciation": "/ˈsɪmptəm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A change in the body that shows a person has an illness.",
+      "A sign that a serious problem exists."
+    ],
+    "examples": [
+      "A high temperature is a common symptom of flu.",
+      "Empty shops are a symptom of a struggling local economy."
+    ]
+  },
+  {
+    "id": "synthesis",
+    "word": "synthesis",
+    "pronunciation": "/ˈsɪnθəsɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The combining of separate ideas or parts to form a connected whole.",
+      "The production of a substance by chemical or biological processes."
+    ],
+    "examples": [
+      "Her book is a brilliant synthesis of history and economics.",
+      "Plants use sunlight for the synthesis of sugars."
+    ]
+  }
+]

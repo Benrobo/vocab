@@ -1,0 +1,853 @@
+[
+  {
+    "id": "gadget",
+    "word": "gadget",
+    "pronunciation": "/ˈgædʒɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A small, clever device or tool designed to do a particular job."
+    ],
+    "examples": [
+      "My uncle loves any kitchen gadget that promises to save him a few minutes.",
+      "This little gadget lets you charge your phone from a bicycle wheel."
+    ]
+  },
+  {
+    "id": "gainsay",
+    "word": "gainsay",
+    "pronunciation": "/ˌgeɪnˈseɪ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To deny or contradict something, especially a claim that seems true."
+    ],
+    "examples": [
+      "No one could gainsay the evidence that the bridge had been poorly maintained.",
+      "Her talent is impossible to gainsay, whatever you think of her manners."
+    ]
+  },
+  {
+    "id": "gallery",
+    "word": "gallery",
+    "pronunciation": "/ˈgæləri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A room or building where paintings and other works of art are shown.",
+      "A raised area along the inside wall of a hall, theatre or church."
+    ],
+    "examples": [
+      "We spent a rainy afternoon wandering round the new art gallery by the river.",
+      "From the top gallery of the theatre, the actors looked tiny."
+    ]
+  },
+  {
+    "id": "galvanise",
+    "word": "galvanise",
+    "pronunciation": "/ˈgælvənaɪz/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To shock or excite people into taking sudden action.",
+      "To coat iron or steel with zinc to protect it from rust."
+    ],
+    "examples": [
+      "The closure of the library helped galvanise the whole village into campaigning.",
+      "The fence posts were galvanised so they would last for decades outdoors."
+    ]
+  },
+  {
+    "id": "gambit",
+    "word": "gambit",
+    "pronunciation": "/ˈgæmbɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A carefully planned move or remark made to gain an advantage.",
+      "An opening in chess in which a piece is given up for a better position."
+    ],
+    "examples": [
+      "Offering to resign was a risky gambit, but it won him the board's support.",
+      "She surprised her opponent with an old gambit that sacrificed a pawn."
+    ]
+  },
+  {
+    "id": "gamble",
+    "word": "gamble",
+    "pronunciation": "/ˈgæmbl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To bet money on the result of a game, race or other uncertain event.",
+      "To take a risk in the hope of getting a good result."
+    ],
+    "examples": [
+      "He promised his family he would never gamble away their savings again.",
+      "We decided to gamble on the weather and booked the picnic for Sunday."
+    ]
+  },
+  {
+    "id": "garage",
+    "word": "garage",
+    "pronunciation": "/ˈgærɑːʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A building beside a house where a car is kept.",
+      "A business that repairs cars and sometimes sells fuel."
+    ],
+    "examples": [
+      "Our garage is so full of boxes that the car has to stay on the drive.",
+      "I took the van to the garage because the brakes were squeaking."
+    ]
+  },
+  {
+    "id": "garish",
+    "word": "garish",
+    "pronunciation": "/ˈgeərɪʃ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Unpleasantly bright, colourful or showy."],
+    "examples": [
+      "The hotel lobby was decorated in garish shades of orange and purple.",
+      "He wore a garish tie that clashed with everything else he had on."
+    ]
+  },
+  {
+    "id": "garrulous",
+    "word": "garrulous",
+    "pronunciation": "/ˈgærələs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Talking a great deal, especially about unimportant things."],
+    "examples": [
+      "A garrulous passenger kept me awake for the entire overnight train journey.",
+      "After a glass of wine, my normally quiet aunt becomes quite garrulous."
+    ]
+  },
+  {
+    "id": "gather",
+    "word": "gather",
+    "pronunciation": "/ˈgæðə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To come together in a group, or to bring people or things together.",
+      "To understand something from what you have heard or seen."
+    ],
+    "examples": [
+      "A small crowd began to gather outside the bakery before it opened.",
+      "I gather from your message that the meeting has been cancelled."
+    ]
+  },
+  {
+    "id": "gauge",
+    "word": "gauge",
+    "pronunciation": "/geɪdʒ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To judge or estimate something, such as a feeling or an amount.",
+      "To measure something accurately using an instrument."
+    ],
+    "examples": [
+      "It was hard to gauge whether the audience had enjoyed the speech.",
+      "Engineers use sensors to gauge how much the tower moves in strong winds."
+    ]
+  },
+  {
+    "id": "generate",
+    "word": "generate",
+    "pronunciation": "/ˈdʒenəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To produce or create something, such as energy, income or interest."
+    ],
+    "examples": [
+      "The wind farm can generate enough electricity for thirty thousand homes.",
+      "The new café has generated a lot of excitement in the neighbourhood."
+    ]
+  },
+  {
+    "id": "generous",
+    "word": "generous",
+    "pronunciation": "/ˈdʒenərəs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Happy to give money, time or help to others.",
+      "Larger or more plentiful than usual."
+    ],
+    "examples": [
+      "It was very generous of you to drive us all the way to the airport.",
+      "The restaurant serves generous portions, so we shared one dessert."
+    ]
+  },
+  {
+    "id": "genial",
+    "word": "genial",
+    "pronunciation": "/ˈdʒiːniəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Friendly, cheerful and pleasant to be with."],
+    "examples": [
+      "Our genial host made sure every guest had a drink and someone to talk to.",
+      "Despite the long delay, the pilot remained genial and kept us informed."
+    ]
+  },
+  {
+    "id": "gentle",
+    "word": "gentle",
+    "pronunciation": "/ˈdʒentl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Kind and calm, and careful not to hurt or upset anyone.",
+      "Not strong, rough or extreme."
+    ],
+    "examples": [
+      "The nurse was very gentle when she changed the bandage on my knee.",
+      "A gentle breeze came in through the open window."
+    ]
+  },
+  {
+    "id": "genuine",
+    "word": "genuine",
+    "pronunciation": "/ˈdʒenjuɪn/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Truly what it appears to be, and not a copy or fake.",
+      "Sincere and honest in feelings or behaviour."
+    ],
+    "examples": [
+      "The expert confirmed that the old map was genuine and very valuable.",
+      "She showed a genuine interest in the problems of her students."
+    ]
+  },
+  {
+    "id": "germane",
+    "word": "germane",
+    "pronunciation": "/dʒɜːˈmeɪn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Closely connected to the subject being discussed."],
+    "examples": [
+      "The judge ruled that the witness's private life was not germane to the case.",
+      "Please keep your questions germane to the budget we are reviewing today."
+    ]
+  },
+  {
+    "id": "gerrymander",
+    "word": "gerrymander",
+    "pronunciation": "/ˈdʒerimændə/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To change the boundaries of voting areas unfairly to help one party win."
+    ],
+    "examples": [
+      "Critics accused the ruling party of trying to gerrymander the new districts.",
+      "The court found that the map had been gerrymandered to weaken certain communities."
+    ]
+  },
+  {
+    "id": "gesticulate",
+    "word": "gesticulate",
+    "pronunciation": "/dʒeˈstɪkjuleɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To move your hands and arms about while speaking, often to stress a point."
+    ],
+    "examples": [
+      "He tends to gesticulate wildly whenever he talks about football.",
+      "The driver gesticulated angrily at the cyclist who had cut in front of him."
+    ]
+  },
+  {
+    "id": "gesture",
+    "word": "gesture",
+    "pronunciation": "/ˈdʒestʃə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A movement of the hand, head or body that expresses a meaning.",
+      "An action done to show a feeling or intention, especially kindness."
+    ],
+    "examples": [
+      "With a quick gesture, the teacher told us to sit down.",
+      "Sending flowers to the neighbours was a thoughtful gesture after their loss."
+    ]
+  },
+  {
+    "id": "giggle",
+    "word": "giggle",
+    "pronunciation": "/ˈgɪgl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To laugh in a quiet, silly way, often because you are nervous or amused."
+    ],
+    "examples": [
+      "The children began to giggle when the puppy licked the teacher's shoe.",
+      "Try not to giggle when the headteacher reads out the school rules."
+    ]
+  },
+  {
+    "id": "gist",
+    "word": "gist",
+    "pronunciation": "/dʒɪst/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The main point or general meaning of something said or written."
+    ],
+    "examples": [
+      "I didn't catch every word, but I got the gist of what she was saying.",
+      "Can you give me the gist of the report before the meeting starts?"
+    ]
+  },
+  {
+    "id": "glance",
+    "word": "glance",
+    "pronunciation": "/glɑːns/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To look at someone or something quickly and briefly.",
+      "To read something very quickly without paying close attention."
+    ],
+    "examples": [
+      "She didn't even glance at the menu before ordering the usual.",
+      "I only had time to glance through the notes on the bus."
+    ]
+  },
+  {
+    "id": "glib",
+    "word": "glib",
+    "pronunciation": "/glɪb/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Speaking or said too easily and confidently, without real thought or sincerity."
+    ],
+    "examples": [
+      "His glib answers made the interview panel doubt his experience.",
+      "It would be glib to say that money alone will fix the hospital's problems."
+    ]
+  },
+  {
+    "id": "glimpse",
+    "word": "glimpse",
+    "pronunciation": "/glɪmps/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A quick, incomplete view of someone or something.",
+      "A brief experience that helps you understand something better."
+    ],
+    "examples": [
+      "Fans waited for hours just to catch a glimpse of the band.",
+      "The exhibition offers a glimpse of daily life in a medieval town."
+    ]
+  },
+  {
+    "id": "global",
+    "word": "global",
+    "pronunciation": "/ˈgləʊbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Affecting or involving the whole world.",
+      "Covering all parts of a situation or system."
+    ],
+    "examples": [
+      "Rising sea levels are a global problem that no country can solve alone.",
+      "The company is expanding its global network of warehouses."
+    ]
+  },
+  {
+    "id": "gloomy",
+    "word": "gloomy",
+    "pronunciation": "/ˈgluːmi/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Dark and dull, in a way that makes you feel sad.",
+      "Feeling unhappy and without hope about the future."
+    ],
+    "examples": [
+      "The house felt gloomy until we painted the walls a pale yellow.",
+      "Economists were gloomy about the chances of a quick recovery."
+    ]
+  },
+  {
+    "id": "glory",
+    "word": "glory",
+    "pronunciation": "/ˈglɔːri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Great praise and honour won by a famous achievement.",
+      "Great beauty that makes a strong impression."
+    ],
+    "examples": [
+      "The team returned home in glory after winning the cup.",
+      "We watched the sunset over the bay in all its glory."
+    ]
+  },
+  {
+    "id": "glove",
+    "word": "glove",
+    "pronunciation": "/glʌv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A covering for the hand with a separate part for each finger."
+    ],
+    "examples": [
+      "I lost a glove on the way home, so my left hand was freezing.",
+      "Always wear a thick glove when you take a tray out of the oven."
+    ]
+  },
+  {
+    "id": "glue",
+    "word": "glue",
+    "pronunciation": "/gluː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A sticky substance used for joining things together."],
+    "examples": [
+      "We fixed the broken handle of the mug with a little strong glue.",
+      "The children made a mess with paper, scissors and glue."
+    ]
+  },
+  {
+    "id": "goal",
+    "word": "goal",
+    "pronunciation": "/gəʊl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something you hope to achieve through effort.",
+      "A point scored in games such as football, or the frame the ball must enter."
+    ],
+    "examples": [
+      "My goal this year is to run a half marathon.",
+      "She scored the winning goal in the last minute of the match."
+    ]
+  },
+  {
+    "id": "gorgeous",
+    "word": "gorgeous",
+    "pronunciation": "/ˈgɔːdʒəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very beautiful or attractive.",
+      "Very pleasant or enjoyable."
+    ],
+    "examples": [
+      "The bride looked gorgeous in her grandmother's silk dress.",
+      "We had gorgeous weather for the whole week in the mountains."
+    ]
+  },
+  {
+    "id": "gossip",
+    "word": "gossip",
+    "pronunciation": "/ˈgɒsɪp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Talk about other people's private lives, which may be unkind or untrue.",
+      "A person who enjoys talking about other people's private affairs."
+    ],
+    "examples": [
+      "There's a lot of gossip in the office about who will get the promotion.",
+      "Don't tell him your secret, because he's a terrible gossip."
+    ]
+  },
+  {
+    "id": "govern",
+    "word": "govern",
+    "pronunciation": "/ˈgʌvn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To officially control and run a country, region or organisation.",
+      "To control or strongly influence how something happens."
+    ],
+    "examples": [
+      "The coalition struggled to govern because its members disagreed so often.",
+      "Strict rules govern how the museum handles its oldest documents."
+    ]
+  },
+  {
+    "id": "grab",
+    "word": "grab",
+    "pronunciation": "/græb/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To take hold of something suddenly and roughly.",
+      "To get or take something quickly, often because you are busy."
+    ],
+    "examples": [
+      "The toddler tried to grab the cat's tail.",
+      "Let's grab a sandwich before the train leaves."
+    ]
+  },
+  {
+    "id": "gradual",
+    "word": "gradual",
+    "pronunciation": "/ˈgrædʒuəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Happening slowly over a long period rather than suddenly.",
+      "Not steep, rising or falling by small amounts."
+    ],
+    "examples": [
+      "There has been a gradual improvement in her health since the operation.",
+      "The path makes a gradual climb up the side of the valley."
+    ]
+  },
+  {
+    "id": "grandiloquent",
+    "word": "grandiloquent",
+    "pronunciation": "/grænˈdɪləkwənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Using long, impressive words in order to sound important."],
+    "examples": [
+      "The mayor gave a grandiloquent speech that said almost nothing about the floods.",
+      "His grandiloquent letters made even a simple request sound like a royal decree."
+    ]
+  },
+  {
+    "id": "grasp",
+    "word": "grasp",
+    "pronunciation": "/grɑːsp/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To hold something firmly in your hand.",
+      "To understand something, especially something difficult."
+    ],
+    "examples": [
+      "She grasped the rope with both hands and pulled herself up.",
+      "It took me a while to grasp how the new tax rules worked."
+    ]
+  },
+  {
+    "id": "grateful",
+    "word": "grateful",
+    "pronunciation": "/ˈgreɪtfl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Feeling thankful to someone for their kindness or help."],
+    "examples": [
+      "I'm really grateful to my neighbours for feeding the cat while I was away.",
+      "We would be grateful if you could reply by Friday."
+    ]
+  },
+  {
+    "id": "gratuitous",
+    "word": "gratuitous",
+    "pronunciation": "/grəˈtjuːɪtəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Done or included without any good reason, and often harmful or offensive."
+    ],
+    "examples": [
+      "Many viewers complained about the gratuitous violence in the final episode.",
+      "His speech was full of gratuitous insults aimed at his former colleagues."
+    ]
+  },
+  {
+    "id": "gravitas",
+    "word": "gravitas",
+    "pronunciation": "/ˈgrævɪtæs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A serious and dignified manner that makes people respect you."
+    ],
+    "examples": [
+      "The new chair brought real gravitas to a committee that had lost its way.",
+      "Some critics felt the young actor lacked the gravitas to play a king."
+    ]
+  },
+  {
+    "id": "greedy",
+    "word": "greedy",
+    "pronunciation": "/ˈgriːdi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Wanting much more food, money or other things than you need."
+    ],
+    "examples": [
+      "Don't be greedy, leave some biscuits for your sister.",
+      "The landlord was accused of being greedy when he doubled the rent."
+    ]
+  },
+  {
+    "id": "greet",
+    "word": "greet",
+    "pronunciation": "/griːt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To say hello to someone or welcome them when they arrive.",
+      "To react to something in a particular way."
+    ],
+    "examples": [
+      "Our dog always runs to the door to greet us when we come home.",
+      "The announcement was greeted with loud cheers from the staff."
+    ]
+  },
+  {
+    "id": "gregarious",
+    "word": "gregarious",
+    "pronunciation": "/grɪˈgeəriəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Enjoying the company of other people and liking to be with them.",
+      "Living naturally in groups, used of animals."
+    ],
+    "examples": [
+      "My gregarious brother knows everyone in the street by name.",
+      "Sheep are gregarious animals and become stressed when kept alone."
+    ]
+  },
+  {
+    "id": "grief",
+    "word": "grief",
+    "pronunciation": "/griːf/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Deep sadness, especially after someone has died."],
+    "examples": [
+      "The whole town shared the family's grief after the accident.",
+      "Writing a diary helped her cope with her grief."
+    ]
+  },
+  {
+    "id": "grievance",
+    "word": "grievance",
+    "pronunciation": "/ˈgriːvns/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A complaint about being treated unfairly, or a feeling of having been wronged."
+    ],
+    "examples": [
+      "Workers raised a formal grievance about the unpaid overtime.",
+      "He has nursed a grievance against his old school for years."
+    ]
+  },
+  {
+    "id": "grim",
+    "word": "grim",
+    "pronunciation": "/grɪm/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very serious, unpleasant or worrying.",
+      "Looking stern and unfriendly."
+    ],
+    "examples": [
+      "The doctors gave us grim news about his chances of walking again.",
+      "She wore a grim expression as she read the letter from the bank."
+    ]
+  },
+  {
+    "id": "grimace",
+    "word": "grimace",
+    "pronunciation": "/ˈgrɪməs/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To twist your face in an ugly way because of pain, disgust or disapproval."
+    ],
+    "examples": [
+      "He grimaced as the physiotherapist bent his injured knee.",
+      "I saw her grimace when she tasted the cold coffee."
+    ]
+  },
+  {
+    "id": "grip",
+    "word": "grip",
+    "pronunciation": "/grɪp/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To hold something very tightly.",
+      "To hold someone's attention or interest completely."
+    ],
+    "examples": [
+      "Grip the handrail firmly when you go down these steep stairs.",
+      "The story gripped me from the first page to the last."
+    ]
+  },
+  {
+    "id": "grocery",
+    "word": "grocery",
+    "pronunciation": "/ˈgrəʊsəri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A shop that sells food and household goods.",
+      "Food and other items bought for the home, usually used in the plural."
+    ],
+    "examples": [
+      "There's a small grocery on the corner that stays open until midnight.",
+      "Can you help me carry the grocery bags in from the car?"
+    ]
+  },
+  {
+    "id": "gruelling",
+    "word": "gruelling",
+    "pronunciation": "/ˈgruːəlɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very tiring and demanding, needing great effort over a long time."
+    ],
+    "examples": [
+      "After a gruelling twelve-hour shift, the nurses were exhausted.",
+      "The race finishes with a gruelling climb up the mountain pass."
+    ]
+  },
+  {
+    "id": "grumpy",
+    "word": "grumpy",
+    "pronunciation": "/ˈgrʌmpi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Bad-tempered and easily annoyed."],
+    "examples": [
+      "I'm always grumpy in the morning until I've had a cup of tea.",
+      "The grumpy old man next door shouts if our ball goes over his fence."
+    ]
+  },
+  {
+    "id": "guarantee",
+    "word": "guarantee",
+    "pronunciation": "/ˌgærənˈtiː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To promise firmly that something will happen or is true.",
+      "To promise formally that a product will be repaired or replaced if faulty."
+    ],
+    "examples": [
+      "I can't guarantee that the parcel will arrive before Christmas.",
+      "The manufacturer guarantees the washing machine for five years."
+    ]
+  },
+  {
+    "id": "gubernatorial",
+    "word": "gubernatorial",
+    "pronunciation": "/ˌguːbənəˈtɔːriəl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Relating to a governor or to the office of governor."],
+    "examples": [
+      "She announced her gubernatorial campaign on the steps of the state library.",
+      "The gubernatorial election was decided by fewer than two thousand votes."
+    ]
+  },
+  {
+    "id": "guess",
+    "word": "guess",
+    "pronunciation": "/ges/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To give an answer or opinion without knowing all the facts.",
+      "To find the right answer to something by chance or reasoning."
+    ],
+    "examples": [
+      "If you don't know the answer, just guess and move on to the next question.",
+      "You'll never guess who I bumped into at the station."
+    ]
+  },
+  {
+    "id": "guest",
+    "word": "guest",
+    "pronunciation": "/gest/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A person invited to visit your home or attend an event.",
+      "A person staying at a hotel or appearing on a programme."
+    ],
+    "examples": [
+      "We have a guest staying with us this weekend, so the spare room is taken.",
+      "Every guest at the hotel receives a free breakfast."
+    ]
+  },
+  {
+    "id": "guide",
+    "word": "guide",
+    "pronunciation": "/gaɪd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A person who shows visitors around a place and tells them about it.",
+      "A book or piece of information that helps you understand or do something."
+    ],
+    "examples": [
+      "Our guide told us funny stories about the castle's former owners.",
+      "I bought a pocket guide to the birds of the coast."
+    ]
+  },
+  {
+    "id": "guile",
+    "word": "guile",
+    "pronunciation": "/gaɪl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Clever but dishonest behaviour used to trick people."],
+    "examples": [
+      "The fox in the story uses guile to steal the farmer's chickens.",
+      "She won the argument through patience and honesty rather than guile."
+    ]
+  },
+  {
+    "id": "guilty",
+    "word": "guilty",
+    "pronunciation": "/ˈgɪlti/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Feeling bad because you have done something wrong.",
+      "Officially judged to have committed a crime."
+    ],
+    "examples": [
+      "I felt guilty for forgetting my best friend's birthday.",
+      "The jury found him guilty of fraud after a two-week trial."
+    ]
+  },
+  {
+    "id": "gullible",
+    "word": "gullible",
+    "pronunciation": "/ˈgʌləbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Too ready to believe what people say, and so easily tricked."
+    ],
+    "examples": [
+      "Scammers often target gullible people with promises of easy money.",
+      "I was gullible enough to believe him when he said the exam was cancelled."
+    ]
+  }
+]

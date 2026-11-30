@@ -1,0 +1,534 @@
+@import "tailwindcss";
+
+@custom-variant dark {
+  &:where([data-appearance="dark"], [data-appearance="dark"] *) {
+    @slot;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:where(
+        :root:not([data-appearance="light"]),
+        :root:not([data-appearance="light"]) *
+      ) {
+      @slot;
+    }
+  }
+}
+
+@custom-variant short (@media (height < 44rem));
+
+@custom-variant data-open {
+  &:where([data-state="open"]),
+  &:where([data-open]:not([data-open="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-closed {
+  &:where([data-state="closed"]),
+  &:where([data-closed]:not([data-closed="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-checked {
+  &:where([data-state="checked"]),
+  &:where([data-checked]:not([data-checked="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-unchecked {
+  &:where([data-state="unchecked"]),
+  &:where([data-unchecked]:not([data-unchecked="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-selected {
+  &:where([data-selected="true"]) {
+    @slot;
+  }
+}
+
+@custom-variant data-disabled {
+  &:where([data-disabled="true"]),
+  &:where([data-disabled]:not([data-disabled="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-active {
+  &:where([data-state="active"]),
+  &:where([data-active]:not([data-active="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-horizontal {
+  &:where([data-orientation="horizontal"]) {
+    @slot;
+  }
+}
+
+@custom-variant data-vertical {
+  &:where([data-orientation="vertical"]) {
+    @slot;
+  }
+}
+
+@theme {
+  --color-*: initial;
+  --color-background: light-dark(#f2f0ed, #0d0c0b);
+  --color-foreground: light-dark(#16120e, #f5f2ed);
+  --color-card: light-dark(#ffffff, #1b1917);
+  --color-card-foreground: var(--color-foreground);
+  --color-popover: light-dark(#ffffff, #1e1c1a);
+  --color-popover-foreground: var(--color-foreground);
+  --color-primary: light-dark(#1b1612, #f5f2ed);
+  --color-primary-foreground: light-dark(#ffffff, #16120e);
+  --color-secondary: light-dark(
+    rgb(30 22 14 / 0.055),
+    rgb(255 248 238 / 0.075)
+  );
+  --color-secondary-foreground: var(--color-foreground);
+  --color-muted: var(--color-secondary);
+  --color-muted-foreground: light-dark(#6c645a, #a69e94);
+  --color-faint: light-dark(#a39a8f, #6d665e);
+  --color-accent: light-dark(rgb(30 22 14 / 0.1), rgb(255 248 238 / 0.12));
+  --color-accent-foreground: var(--color-foreground);
+  --color-destructive: light-dark(#b3261e, #f2b8b5);
+  --color-border: light-dark(rgb(30 22 14 / 0.08), rgb(255 248 238 / 0.09));
+  --color-input: light-dark(rgb(30 22 14 / 0.18), rgb(255 248 238 / 0.2));
+  --color-ring: var(--color-brand);
+  --color-brand: #ff5a2c;
+  --color-brand-soft: light-dark(rgb(255 90 44 / 0.12), rgb(255 90 44 / 0.16));
+  --color-brand-foreground: #ffffff;
+  --color-brand-ink: light-dark(#c2390f, #ff8b63);
+  --color-tint: light-dark(
+    color-mix(in oklab, #ff5a2c 13%, #f2f0ed),
+    color-mix(in oklab, #ff5a2c 17%, #0d0c0b)
+  );
+  --color-example: light-dark(#f3f0ec, #272421);
+  --color-glass: light-dark(rgb(255 255 255 / 0.6), rgb(50 47 44 / 0.6));
+  --color-glass-edge: light-dark(
+    rgb(255 255 255 / 0.9),
+    rgb(255 255 255 / 0.1)
+  );
+  --color-glass-highlight: light-dark(
+    rgb(255 255 255 / 0.95),
+    rgb(255 255 255 / 0.14)
+  );
+  --color-scrim: light-dark(rgb(20 14 8 / 0.34), rgb(0 0 0 / 0.55));
+  --color-raised: light-dark(#ffffff, #252320);
+  --color-knock: light-dark(#ffffff, #2a2724);
+  --color-mascot-ink: #1d1712;
+  --color-mascot-cream: #fffdfa;
+  --color-mascot-shade: #eee6da;
+  --color-mascot-blush: #ff8c78;
+  --color-mascot-mark: var(--color-brand);
+  --color-mascot-limb: light-dark(
+    var(--color-mascot-ink),
+    var(--color-mascot-cream)
+  );
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+    "Helvetica Neue", system-ui, sans-serif;
+
+  --text-large-title: 2.125rem;
+  --text-large-title--line-height: 2.5625rem;
+  --text-large-title--letter-spacing: -0.026em;
+  --text-large-title--font-weight: 700;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.125rem;
+  --radius-xl: 1.375rem;
+  --radius-2xl: 1.625rem;
+  --radius-3xl: 2rem;
+  --radius-sheet: 2.625rem;
+
+  --shadow-card:
+    0 1px 2px light-dark(rgb(48 32 16 / 0.04), transparent),
+    0 14px 34px -20px light-dark(rgb(48 32 16 / 0.18), transparent),
+    inset 0 0 0 0.5px light-dark(transparent, rgb(255 255 255 / 0.05));
+  --shadow-glass:
+    0 12px 30px -14px light-dark(rgb(48 32 16 / 0.26), rgb(0 0 0 / 0.6)),
+    0 2px 6px -2px light-dark(rgb(48 32 16 / 0.08), transparent),
+    inset 0 0 0 0.5px var(--color-glass-edge),
+    inset 0 1px 0 var(--color-glass-highlight);
+  --shadow-press:
+    inset 0 1px 0 light-dark(rgb(255 255 255 / 0.16), #ffffff),
+    inset 0 -2.5px 0 light-dark(rgb(0 0 0 / 0.32), rgb(0 0 0 / 0.16)),
+    0 10px 20px -12px light-dark(rgb(24 16 8 / 0.6), transparent);
+  --shadow-raised:
+    inset 0 0 0 1px light-dark(rgb(30 22 14 / 0.08), transparent),
+    inset 0 -2.5px 0 light-dark(rgb(30 22 14 / 0.055), rgb(0 0 0 / 0.3)),
+    0 1px 2px light-dark(rgb(24 16 8 / 0.04), transparent);
+  --shadow-selected:
+    var(--shadow-card), inset 0 0 0 2px var(--color-foreground);
+  --shadow-thumb:
+    0 3px 10px -3px light-dark(rgb(48 32 16 / 0.18), transparent),
+    0 0 0 0.5px light-dark(rgb(48 32 16 / 0.06), rgb(255 255 255 / 0.06));
+  --shadow-knob: inset 0 -2px 0 rgb(0 0 0 / 0.14);
+  --shadow-sheet: 0 -10px 40px -20px rgb(0 0 0 / 0.25);
+  --shadow-toast: 0 14px 30px -14px rgb(0 0 0 / 0.5);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-spring: linear(
+    0,
+    0.009,
+    0.035 2.1%,
+    0.141,
+    0.281 6.7%,
+    0.723 12.9%,
+    0.938 16.7%,
+    1.017,
+    1.077,
+    1.121,
+    1.149 24.3%,
+    1.159,
+    1.163,
+    1.161,
+    1.154 29.9%,
+    1.129 32.8%,
+    1.051 39.6%,
+    1.017 43.1%,
+    0.991,
+    0.977 51%,
+    0.974 53.8%,
+    0.975 57.1%,
+    0.997 69.8%,
+    1.003 76.9%,
+    1
+  );
+  --ease-spring-soft: linear(
+    0,
+    0.006,
+    0.025 2.8%,
+    0.101 6.1%,
+    0.539 18.9%,
+    0.721 25.3%,
+    0.849 31.5%,
+    0.937 38.1%,
+    0.968 41.8%,
+    0.991 45.7%,
+    1.006 50.1%,
+    1.015 55%,
+    1.017 63.9%,
+    1.001 85.9%,
+    1
+  );
+
+  --animate-speak-ring: speak-ring 1s var(--ease-out-soft) 2;
+  --animate-speak-waves: speak-waves 0.5s ease-in-out infinite alternate;
+  --animate-speak-bar: speak-bar 1.1s var(--ease-out-soft) both;
+  --animate-roll-in-up: roll-in-up 420ms var(--ease-out-soft);
+  --animate-roll-in-down: roll-in-down 420ms var(--ease-out-soft);
+  --animate-roll-out-up: roll-out-up 420ms var(--ease-out-soft) forwards;
+  --animate-roll-out-down: roll-out-down 420ms var(--ease-out-soft) forwards;
+  --animate-dialog-in: dialog-in 320ms var(--ease-out-soft);
+  --animate-dialog-out: dialog-out 180ms ease-in;
+  --animate-fade-in: fade-in 240ms ease;
+  --animate-fade-out: fade-out 180ms ease;
+  --animate-doze: doze 2.6s ease-in-out infinite;
+  --animate-breathe: breathe 4.2s ease-in-out infinite;
+  --animate-blink: blink 8s ease-in-out infinite;
+  --animate-wave: wave 0.6s ease-in-out 0.9s 4;
+  --animate-vee-in: vee-in 760ms var(--ease-spring) backwards;
+  --animate-welcome-out: welcome-out 340ms ease-in forwards;
+  --animate-message-in: message-in 440ms var(--ease-spring-soft) backwards;
+  --animate-message-grow: message-grow 520ms var(--ease-out-soft) backwards;
+  --animate-message-reveal: message-reveal 360ms ease-out 120ms backwards;
+  --animate-typing: typing 1s ease-in-out infinite;
+
+  @keyframes speak-ring {
+    0% {
+      opacity: 0.55;
+      box-shadow: 0 0 0 0 var(--color-brand);
+    }
+    100% {
+      opacity: 0;
+      box-shadow: 0 0 0 14px var(--color-brand);
+    }
+  }
+
+  @keyframes speak-waves {
+    to {
+      opacity: 0.2;
+    }
+  }
+
+  @keyframes speak-bar {
+    0% {
+      opacity: 0.32;
+      scale: 1 1;
+    }
+    35% {
+      opacity: 1;
+      scale: 1 1.45;
+    }
+    100% {
+      opacity: 1;
+      scale: 1 1;
+    }
+  }
+
+  @keyframes roll-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+  }
+
+  @keyframes roll-in-down {
+    from {
+      opacity: 0;
+      transform: translateY(-100%);
+    }
+  }
+
+  @keyframes roll-out-up {
+    to {
+      opacity: 0;
+      transform: translateY(-100%);
+    }
+  }
+
+  @keyframes roll-out-down {
+    to {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+  }
+
+  @keyframes dialog-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px) scale(0.97);
+    }
+  }
+
+  @keyframes dialog-out {
+    to {
+      opacity: 0;
+      transform: translateY(8px) scale(0.98);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+
+  @keyframes doze {
+    0%,
+    100% {
+      opacity: 0.35;
+      transform: translateY(0);
+    }
+    50% {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+  }
+
+  @keyframes wave {
+    50% {
+      rotate: 16deg;
+    }
+  }
+
+  @keyframes vee-in {
+    from {
+      opacity: 0;
+      transform: translateY(28px) scale(0.7);
+    }
+  }
+
+  @keyframes welcome-out {
+    to {
+      opacity: 0;
+      transform: translateY(-16px) scale(0.97);
+    }
+  }
+
+  @keyframes message-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px) scale(0.96);
+    }
+  }
+
+  @keyframes message-grow {
+    from {
+      clip-path: inset(
+        calc(100% - 2.3125rem) calc(100% - 3.8125rem) 0 0 round 1.25rem 1.25rem
+          1.25rem 0.4375rem
+      );
+    }
+    to {
+      clip-path: inset(0 -2.5rem -2.5rem -2.5rem round 1.5rem);
+    }
+  }
+
+  @keyframes message-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+
+  @keyframes typing {
+    0%,
+    60%,
+    100% {
+      opacity: 0.35;
+      transform: translateY(0);
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+  }
+
+  @keyframes breathe {
+    50% {
+      scale: 1.012 1.028;
+    }
+  }
+
+  @keyframes blink {
+    0%,
+    20.75%,
+    23.25%,
+    62.75%,
+    65.25%,
+    66.25%,
+    68.75%,
+    100% {
+      scale: 1 1;
+    }
+    22%,
+    64%,
+    67.5% {
+      scale: 1 0.1;
+    }
+  }
+}
+
+@theme inline {
+  --text-word: min(
+    var(--word-max, 3rem),
+    calc((100cqi - var(--word-reserve, 4.5rem)) * 1.72 / var(--word-length, 8))
+  );
+  --text-word--line-height: 1.04;
+  --text-word--letter-spacing: -0.03em;
+  --text-word--font-weight: 700;
+}
+
+@utility press {
+  transition-property: scale, background-color, color, box-shadow, opacity;
+  transition-duration: 460ms, 200ms, 200ms, 200ms, 200ms;
+  transition-timing-function: var(--ease-spring), ease, ease, ease, ease;
+
+  &:active:not(:disabled) {
+    scale: 0.96;
+    transition-duration: 110ms, 200ms, 200ms, 200ms, 200ms;
+    transition-timing-function: var(--ease-out-soft), ease, ease, ease, ease;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition-duration: 1ms;
+
+    &:active:not(:disabled) {
+      scale: 1;
+    }
+  }
+}
+
+@utility fluid-page {
+  --spacing: clamp(
+    0.25rem,
+    min(
+      (
+        100svh -
+        env(safe-area-inset-top) -
+        env(safe-area-inset-bottom) -
+        11rem
+      ) *
+      0.0064,
+      1.2vw
+    ),
+    0.34375rem
+  );
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+[data-appearance="light"] {
+  color-scheme: light;
+}
+
+[data-appearance="dark"] {
+  color-scheme: dark;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-border);
+  }
+
+  html {
+    background-color: var(--color-background);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    letter-spacing: -0.012em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-soft);
+    color: var(--color-foreground);
+  }
+
+  :focus-visible {
+    outline: 2.5px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}

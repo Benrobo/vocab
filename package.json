@@ -1,0 +1,24 @@
+{
+  "name": "vocab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@10.29.3",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @vocab/app dev",
+    "build": "pnpm --recursive run build",
+    "preview": "pnpm --filter @vocab/app preview",
+    "type-check": "pnpm --recursive run type-check",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "test": "pnpm --recursive run test",
+    "vocabulary:check": "pnpm --filter @vocab/app vocabulary:check"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9"
+  }
+}

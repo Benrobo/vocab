@@ -1,0 +1,1319 @@
+[
+  {
+    "id": "iconoclast",
+    "word": "iconoclast",
+    "pronunciation": "/aɪˈkɒnəklæst/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A person who attacks or rejects widely accepted beliefs, traditions or institutions."
+    ],
+    "examples": [
+      "The young architect was seen as an iconoclast who refused to follow classical rules.",
+      "As a critic, she enjoyed her reputation as an iconoclast who mocked sacred reputations."
+    ]
+  },
+  {
+    "id": "icy",
+    "word": "icy",
+    "pronunciation": "/ˈaɪsi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Covered with frozen water, or extremely cold.",
+      "Unfriendly and showing no warmth of feeling."
+    ],
+    "examples": [
+      "Drive slowly this morning because the roads are still icy after the night frost.",
+      "She gave him an icy stare when he arrived an hour late."
+    ]
+  },
+  {
+    "id": "ideal",
+    "word": "ideal",
+    "pronunciation": "/aɪˈdɪəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Perfect, or the most suitable possible for a particular purpose.",
+      "Existing only as an imagined standard rather than in reality."
+    ],
+    "examples": [
+      "The quiet village is an ideal place to write a novel.",
+      "In an ideal world, every child would have a good teacher."
+    ]
+  },
+  {
+    "id": "identical",
+    "word": "identical",
+    "pronunciation": "/aɪˈdentɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Exactly the same as something else in every detail."],
+    "examples": [
+      "The twins wore identical coats, so their teacher kept mixing them up.",
+      "Both shops sell identical phones, but one is much cheaper."
+    ]
+  },
+  {
+    "id": "identify",
+    "word": "identify",
+    "pronunciation": "/aɪˈdentɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To recognise someone or something and say who or what they are.",
+      "To discover or find a problem, cause or need."
+    ],
+    "examples": [
+      "Can you identify the man in this photograph?",
+      "The report helps managers identify the main causes of delay."
+    ]
+  },
+  {
+    "id": "idiosyncratic",
+    "word": "idiosyncratic",
+    "pronunciation": "/ˌɪdiəsɪŋˈkrætɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Peculiar to one person or thing and unusual in an individual way."
+    ],
+    "examples": [
+      "His idiosyncratic spelling made the old letters hard to read.",
+      "The band has an idiosyncratic style that mixes folk tunes with electronic noise."
+    ]
+  },
+  {
+    "id": "idle",
+    "word": "idle",
+    "pronunciation": "/ˈaɪdl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not working, moving or being used.",
+      "Avoiding work or effort; lazy.",
+      "Having no real purpose, basis or effect."
+    ],
+    "examples": [
+      "The factory machines stood idle during the long strike.",
+      "Don't worry about his threats, they are just idle talk."
+    ]
+  },
+  {
+    "id": "ignominious",
+    "word": "ignominious",
+    "pronunciation": "/ˌɪgnəˈmɪniəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Causing deep public shame or humiliation."],
+    "examples": [
+      "The champions suffered an ignominious defeat against the bottom team.",
+      "His career came to an ignominious end after the fraud was exposed."
+    ]
+  },
+  {
+    "id": "ignorant",
+    "word": "ignorant",
+    "pronunciation": "/ˈɪgnərənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Lacking knowledge or awareness of something.",
+      "Rude or thoughtless because of a lack of understanding or manners."
+    ],
+    "examples": [
+      "Many voters were ignorant of the new rules until polling day.",
+      "It was an ignorant comment that upset everyone at the table."
+    ]
+  },
+  {
+    "id": "ignore",
+    "word": "ignore",
+    "pronunciation": "/ɪgˈnɔː/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To pay no attention to someone or something on purpose."],
+    "examples": [
+      "She tried to ignore the noise from the party next door.",
+      "He ignored my advice and bought the cheapest tyres he could find."
+    ]
+  },
+  {
+    "id": "illegal",
+    "word": "illegal",
+    "pronunciation": "/ɪˈliːgl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Not allowed by law."],
+    "examples": [
+      "It is illegal to drive without insurance in this country.",
+      "Police found illegal weapons hidden in the back of the van."
+    ]
+  },
+  {
+    "id": "illicit",
+    "word": "illicit",
+    "pronunciation": "/ɪˈlɪsɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Forbidden by law, rules or custom.",
+      "Kept secret because others would disapprove of it."
+    ],
+    "examples": [
+      "Customs officers seized a shipment of illicit cigarettes at the port.",
+      "The novel follows an illicit romance between two rival families."
+    ]
+  },
+  {
+    "id": "illness",
+    "word": "illness",
+    "pronunciation": "/ˈɪlnəs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A disease or a period of being unwell."],
+    "examples": [
+      "He missed three weeks of school because of a serious illness.",
+      "My grandmother recovered quickly from her illness last winter."
+    ]
+  },
+  {
+    "id": "illusion",
+    "word": "illusion",
+    "pronunciation": "/ɪˈluːʒn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A false idea or belief about something.",
+      "Something that seems real or true to the senses but is not."
+    ],
+    "examples": [
+      "She was under the illusion that the job would be easy.",
+      "Mirrors on the walls create the illusion of a much larger room."
+    ]
+  },
+  {
+    "id": "illustrate",
+    "word": "illustrate",
+    "pronunciation": "/ˈɪləstreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To explain or make something clear by giving examples.",
+      "To add pictures or drawings to a book or article."
+    ],
+    "examples": [
+      "These figures illustrate how quickly prices have risen.",
+      "Her brother agreed to illustrate the children's book she had written."
+    ]
+  },
+  {
+    "id": "illustrious",
+    "word": "illustrious",
+    "pronunciation": "/ɪˈlʌstriəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Famous and greatly admired because of past achievements."],
+    "examples": [
+      "The college has produced many illustrious scientists over the centuries.",
+      "She retired after an illustrious career in the theatre."
+    ]
+  },
+  {
+    "id": "imagine",
+    "word": "imagine",
+    "pronunciation": "/ɪˈmædʒɪn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To form a picture or idea of something in your mind.",
+      "To believe or suppose that something is probably true."
+    ],
+    "examples": [
+      "Imagine living on a boat with no internet for a whole year.",
+      "I imagine they will be tired after such a long flight."
+    ]
+  },
+  {
+    "id": "immaculate",
+    "word": "immaculate",
+    "pronunciation": "/ɪˈmækjələt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Perfectly clean and tidy.",
+      "Without any mistakes or faults."
+    ],
+    "examples": [
+      "The hotel room was immaculate when we arrived.",
+      "The orchestra gave an immaculate performance of the symphony."
+    ]
+  },
+  {
+    "id": "immediate",
+    "word": "immediate",
+    "pronunciation": "/ɪˈmiːdiət/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Happening or done at once, without delay.",
+      "Nearest in time, place or relationship."
+    ],
+    "examples": [
+      "The new manager made an immediate change to the rota.",
+      "Only immediate family were invited to the small wedding."
+    ]
+  },
+  {
+    "id": "immense",
+    "word": "immense",
+    "pronunciation": "/ɪˈmens/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["So large or great that it is hard to measure or imagine."],
+    "examples": [
+      "Building the bridge took an immense amount of time and money.",
+      "She felt immense relief when the test results came back clear."
+    ]
+  },
+  {
+    "id": "immigrant",
+    "word": "immigrant",
+    "pronunciation": "/ˈɪmɪgrənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who comes to live permanently in a foreign country."
+    ],
+    "examples": [
+      "Her grandfather arrived as an immigrant with one suitcase and no English.",
+      "The city's food markets reflect generations of immigrant communities."
+    ]
+  },
+  {
+    "id": "imminent",
+    "word": "imminent",
+    "pronunciation": "/ˈɪmɪnənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Likely to happen very soon, often in a threatening way."],
+    "examples": [
+      "Dark clouds warned the hikers that a storm was imminent.",
+      "Staff were told that an announcement about job cuts was imminent."
+    ]
+  },
+  {
+    "id": "immutable",
+    "word": "immutable",
+    "pronunciation": "/ɪˈmjuːtəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Unable to be changed over time or under any circumstances."],
+    "examples": [
+      "The philosopher argued that moral truths are immutable.",
+      "Once written, each record in the ledger is immutable and cannot be edited."
+    ]
+  },
+  {
+    "id": "impact",
+    "word": "impact",
+    "pronunciation": "/ˈɪmpækt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A strong effect or influence on a situation or person.",
+      "The force of one object hitting another."
+    ],
+    "examples": [
+      "The new motorway has had a huge impact on local businesses.",
+      "The car's bonnet was crushed by the impact of the collision."
+    ]
+  },
+  {
+    "id": "impartial",
+    "word": "impartial",
+    "pronunciation": "/ɪmˈpɑːʃl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Treating all sides fairly and not supporting any one of them."
+    ],
+    "examples": [
+      "A judge must remain impartial throughout the trial.",
+      "We need impartial advice from someone with nothing to gain."
+    ]
+  },
+  {
+    "id": "impeccable",
+    "word": "impeccable",
+    "pronunciation": "/ɪmˈpekəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Without any fault or flaw; perfect."],
+    "examples": [
+      "The waiter had impeccable manners and remembered every order.",
+      "Her timing was impeccable, as she arrived just as the doors opened."
+    ]
+  },
+  {
+    "id": "impecunious",
+    "word": "impecunious",
+    "pronunciation": "/ˌɪmpɪˈkjuːniəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Having very little money; poor."],
+    "examples": [
+      "As an impecunious student, he lived on toast and tinned soup.",
+      "The impecunious poet often paid for his dinner with a sonnet."
+    ]
+  },
+  {
+    "id": "imperative",
+    "word": "imperative",
+    "pronunciation": "/ɪmˈperətɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely important and needing urgent attention."],
+    "examples": [
+      "It is imperative that patients take the full course of medicine.",
+      "Clear communication is imperative during an emergency."
+    ]
+  },
+  {
+    "id": "impetus",
+    "word": "impetus",
+    "pronunciation": "/ˈɪmpɪtəs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something that encourages a process or activity to happen or move faster."
+    ],
+    "examples": [
+      "The flood gave fresh impetus to plans for better drainage.",
+      "Winning the grant provided the impetus the project badly needed."
+    ]
+  },
+  {
+    "id": "implicit",
+    "word": "implicit",
+    "pronunciation": "/ɪmˈplɪsɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Suggested or understood without being stated directly.",
+      "Complete and without any doubt."
+    ],
+    "examples": [
+      "There was an implicit threat in his polite request.",
+      "The climbers had implicit trust in their guide."
+    ]
+  },
+  {
+    "id": "imply",
+    "word": "imply",
+    "pronunciation": "/ɪmˈplaɪ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To suggest something without saying it directly.",
+      "To make something seem likely or necessary as a result."
+    ],
+    "examples": [
+      "Are you trying to imply that I was lying?",
+      "Rising sales imply that the advertising campaign is working."
+    ]
+  },
+  {
+    "id": "impose",
+    "word": "impose",
+    "pronunciation": "/ɪmˈpəʊz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To officially force a rule, tax or punishment on people.",
+      "To expect someone to do something for you that is inconvenient for them."
+    ],
+    "examples": [
+      "The council plans to impose a fee for parking in the town centre.",
+      "I don't want to impose on you, but could I stay one more night?"
+    ]
+  },
+  {
+    "id": "impress",
+    "word": "impress",
+    "pronunciation": "/ɪmˈpres/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To make someone feel admiration and respect."],
+    "examples": [
+      "He cooked a three-course meal to impress his new girlfriend.",
+      "The young pianist impressed the judges with her confident playing."
+    ]
+  },
+  {
+    "id": "improve",
+    "word": "improve",
+    "pronunciation": "/ɪmˈpruːv/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To become better, or to make something better."],
+    "examples": [
+      "Reading every day will improve your vocabulary.",
+      "The weather improved in the afternoon, so we went to the beach."
+    ]
+  },
+  {
+    "id": "impugn",
+    "word": "impugn",
+    "pronunciation": "/ɪmˈpjuːn/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To question or attack the honesty, truth or value of something."
+    ],
+    "examples": [
+      "The lawyer tried to impugn the witness's credibility.",
+      "No one would dare impugn her motives after years of charity work."
+    ]
+  },
+  {
+    "id": "impulse",
+    "word": "impulse",
+    "pronunciation": "/ˈɪmpʌls/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A sudden strong wish to do something without thinking about it.",
+      "A short signal of electrical energy, especially in nerves."
+    ],
+    "examples": [
+      "On impulse, she booked a weekend trip to the coast.",
+      "Shops place sweets near the till to encourage impulse buying."
+    ]
+  },
+  {
+    "id": "inadvertent",
+    "word": "inadvertent",
+    "pronunciation": "/ˌɪnədˈvɜːtənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Done without meaning to, often through carelessness."],
+    "examples": [
+      "An inadvertent click sent the email to the whole company.",
+      "The delay was caused by an inadvertent error in the paperwork."
+    ]
+  },
+  {
+    "id": "incentive",
+    "word": "incentive",
+    "pronunciation": "/ɪnˈsentɪv/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Something that encourages a person to act or work harder."],
+    "examples": [
+      "The bonus is an incentive for staff to meet their targets.",
+      "Lower taxes give people an incentive to buy electric cars."
+    ]
+  },
+  {
+    "id": "incessant",
+    "word": "incessant",
+    "pronunciation": "/ɪnˈsesnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Continuing without stopping, usually in an annoying way."],
+    "examples": [
+      "The incessant barking of the neighbour's dog kept us awake.",
+      "She grew tired of his incessant complaints about the food."
+    ]
+  },
+  {
+    "id": "inchoate",
+    "word": "inchoate",
+    "pronunciation": "/ɪnˈkəʊeɪt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Just beginning to form and not yet fully developed or clear."
+    ],
+    "examples": [
+      "He had only an inchoate idea of what the book would be about.",
+      "The protest movement was still inchoate and lacked clear leaders."
+    ]
+  },
+  {
+    "id": "incident",
+    "word": "incident",
+    "pronunciation": "/ˈɪnsɪdənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An event, especially an unusual, violent or unpleasant one."],
+    "examples": [
+      "Police are investigating an incident outside the stadium.",
+      "The flight landed safely and without incident."
+    ]
+  },
+  {
+    "id": "include",
+    "word": "include",
+    "pronunciation": "/ɪnˈkluːd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To contain something as one part of a whole.",
+      "To make someone or something part of a group or activity."
+    ],
+    "examples": [
+      "Does the price of the room include breakfast?",
+      "Please include your phone number on the form."
+    ]
+  },
+  {
+    "id": "income",
+    "word": "income",
+    "pronunciation": "/ˈɪnkʌm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Money that a person or organisation receives regularly from work or investments."
+    ],
+    "examples": [
+      "Rent takes up almost half of their monthly income.",
+      "The farm earns extra income by renting cottages to tourists."
+    ]
+  },
+  {
+    "id": "incongruous",
+    "word": "incongruous",
+    "pronunciation": "/ɪnˈkɒŋgruəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Strange because it does not fit well with its surroundings."],
+    "examples": [
+      "A huge glass tower looks incongruous among the old stone cottages.",
+      "His cheerful whistling seemed incongruous at such a sad occasion."
+    ]
+  },
+  {
+    "id": "increase",
+    "word": "increase",
+    "pronunciation": "/ɪnˈkriːs/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To become larger in number, amount or size, or to make something larger."
+    ],
+    "examples": [
+      "The bus company will increase fares next month.",
+      "Visitor numbers increased sharply after the new museum opened."
+    ]
+  },
+  {
+    "id": "indefatigable",
+    "word": "indefatigable",
+    "pronunciation": "/ˌɪndɪˈfætɪgəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Never appearing to get tired, however much work is done."],
+    "examples": [
+      "The indefatigable volunteers worked through the night to fill sandbags.",
+      "She was an indefatigable campaigner for cleaner rivers."
+    ]
+  },
+  {
+    "id": "indicate",
+    "word": "indicate",
+    "pronunciation": "/ˈɪndɪkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To show or suggest that something is true or exists.",
+      "To point to someone or something.",
+      "To signal that a vehicle is going to turn."
+    ],
+    "examples": [
+      "Early results indicate that the treatment is working.",
+      "Always indicate before you change lanes on the motorway."
+    ]
+  },
+  {
+    "id": "indifferent",
+    "word": "indifferent",
+    "pronunciation": "/ɪnˈdɪfrənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Having no interest in or sympathy for something.",
+      "Of only average or rather poor quality."
+    ],
+    "examples": [
+      "Most passengers seemed indifferent to the safety announcement.",
+      "The restaurant served an indifferent meal at a very high price."
+    ]
+  },
+  {
+    "id": "indignant",
+    "word": "indignant",
+    "pronunciation": "/ɪnˈdɪgnənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Angry because of something that seems unfair or insulting."],
+    "examples": [
+      "She was indignant when the waiter suggested she hadn't paid.",
+      "Indignant residents packed the hall to protest about the closure."
+    ]
+  },
+  {
+    "id": "indoor",
+    "word": "indoor",
+    "pronunciation": "/ˈɪndɔː/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Happening, used or located inside a building."],
+    "examples": [
+      "The hotel has an indoor pool for guests.",
+      "On rainy days the children play indoor games like chess and cards."
+    ]
+  },
+  {
+    "id": "indulge",
+    "word": "indulge",
+    "pronunciation": "/ɪnˈdʌldʒ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To allow yourself to enjoy something pleasant, especially to excess.",
+      "To let someone have or do whatever they want."
+    ],
+    "examples": [
+      "After the exam, I decided to indulge in a long hot bath.",
+      "His grandparents indulge him with sweets every time he visits."
+    ]
+  },
+  {
+    "id": "inevitable",
+    "word": "inevitable",
+    "pronunciation": "/ɪnˈevɪtəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Certain to happen and impossible to avoid."],
+    "examples": [
+      "With so little rain, water shortages this summer seem inevitable.",
+      "Some mistakes are inevitable when you learn a new skill."
+    ]
+  },
+  {
+    "id": "infection",
+    "word": "infection",
+    "pronunciation": "/ɪnˈfekʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An illness caused by bacteria or a virus entering the body."],
+    "examples": [
+      "Keep the cut clean to prevent infection.",
+      "The doctor prescribed antibiotics for her ear infection."
+    ]
+  },
+  {
+    "id": "inflation",
+    "word": "inflation",
+    "pronunciation": "/ɪnˈfleɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A general and continuing rise in prices across an economy."],
+    "examples": [
+      "High inflation means our savings buy less every year.",
+      "The central bank raised interest rates to bring inflation down."
+    ]
+  },
+  {
+    "id": "influence",
+    "word": "influence",
+    "pronunciation": "/ˈɪnfluəns/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The power to affect how someone thinks or behaves, or how something develops.",
+      "A person or thing that has this power."
+    ],
+    "examples": [
+      "Her grandmother had a strong influence on her taste in music.",
+      "He was arrested for driving under the influence of alcohol."
+    ]
+  },
+  {
+    "id": "inform",
+    "word": "inform",
+    "pronunciation": "/ɪnˈfɔːm/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To tell someone officially about a fact or event."],
+    "examples": [
+      "Please inform reception if you need a late checkout.",
+      "We were informed that the train had been cancelled."
+    ]
+  },
+  {
+    "id": "ingredient",
+    "word": "ingredient",
+    "pronunciation": "/ɪnˈgriːdiənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "One of the foods used to make a particular dish.",
+      "One of the parts or qualities that make something successful."
+    ],
+    "examples": [
+      "Flour is the main ingredient in this bread.",
+      "Patience is an important ingredient of good teaching."
+    ]
+  },
+  {
+    "id": "inherent",
+    "word": "inherent",
+    "pronunciation": "/ɪnˈhɪərənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Existing as a natural and permanent part of something."],
+    "examples": [
+      "There are risks inherent in any kind of mountain climbing.",
+      "The design has an inherent weakness that engineers missed."
+    ]
+  },
+  {
+    "id": "inimical",
+    "word": "inimical",
+    "pronunciation": "/ɪˈnɪmɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Harmful to something, or tending to prevent it from developing.",
+      "Unfriendly or hostile towards someone."
+    ],
+    "examples": [
+      "Constant noise is inimical to serious concentration.",
+      "The explorers found the desert climate inimical to human life."
+    ]
+  },
+  {
+    "id": "initial",
+    "word": "initial",
+    "pronunciation": "/ɪˈnɪʃl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Happening at the beginning; first."],
+    "examples": [
+      "My initial reaction was shock, but then I started to laugh.",
+      "The initial cost is high, but the solar panels save money later."
+    ]
+  },
+  {
+    "id": "injury",
+    "word": "injury",
+    "pronunciation": "/ˈɪndʒəri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Physical harm or damage done to a person or animal."],
+    "examples": [
+      "The striker is out for a month with a knee injury.",
+      "Luckily, nobody suffered a serious injury in the crash."
+    ]
+  },
+  {
+    "id": "ink",
+    "word": "ink",
+    "pronunciation": "/ɪŋk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Coloured liquid used for writing, drawing or printing."],
+    "examples": [
+      "My pen leaked and left blue ink all over my shirt pocket.",
+      "The printer has run out of black ink again."
+    ]
+  },
+  {
+    "id": "innate",
+    "word": "innate",
+    "pronunciation": "/ɪˈneɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Present in a person or animal from birth rather than learned."
+    ],
+    "examples": [
+      "She has an innate sense of rhythm and never needed dance lessons.",
+      "Some scientists believe humans have an innate ability to learn language."
+    ]
+  },
+  {
+    "id": "innocent",
+    "word": "innocent",
+    "pronunciation": "/ˈɪnəsnt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not guilty of a crime or wrongdoing.",
+      "Having little experience of the world and its bad side.",
+      "Harmless and not intended to cause offence."
+    ],
+    "examples": [
+      "The jury decided he was innocent and he walked free.",
+      "It was an innocent question, but she seemed offended."
+    ]
+  },
+  {
+    "id": "insect",
+    "word": "insect",
+    "pronunciation": "/ˈɪnsekt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A very small creature with six legs and often wings."],
+    "examples": [
+      "A strange insect with bright green wings landed on my arm.",
+      "Bees are the most important insect for pollinating crops."
+    ]
+  },
+  {
+    "id": "insidious",
+    "word": "insidious",
+    "pronunciation": "/ɪnˈsɪdiəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Spreading gradually and unnoticed while causing serious harm."
+    ],
+    "examples": [
+      "High blood pressure is insidious because it rarely causes symptoms.",
+      "The insidious spread of rumours slowly destroyed trust in the team."
+    ]
+  },
+  {
+    "id": "insight",
+    "word": "insight",
+    "pronunciation": "/ˈɪnsaɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A deep and accurate understanding of a person or situation."],
+    "examples": [
+      "The documentary gives a fascinating insight into life on a submarine.",
+      "Her years as a nurse gave her real insight into patients' fears."
+    ]
+  },
+  {
+    "id": "inspect",
+    "word": "inspect",
+    "pronunciation": "/ɪnˈspekt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To look at something carefully to check its condition or quality.",
+      "To officially visit a place to check that rules are being followed."
+    ],
+    "examples": [
+      "Always inspect a used car carefully before you buy it.",
+      "Health officers will inspect the restaurant kitchen next week."
+    ]
+  },
+  {
+    "id": "inspire",
+    "word": "inspire",
+    "pronunciation": "/ɪnˈspaɪə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To give someone the desire and confidence to do something.",
+      "To give someone an idea for a piece of creative work."
+    ],
+    "examples": [
+      "Good teachers inspire their students to keep asking questions.",
+      "The film was inspired by a true story from the war."
+    ]
+  },
+  {
+    "id": "install",
+    "word": "install",
+    "pronunciation": "/ɪnˈstɔːl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To put a machine or system in place so that it is ready to use.",
+      "To put software onto a computer or phone."
+    ],
+    "examples": [
+      "A plumber is coming tomorrow to install the new boiler.",
+      "You need to install the latest update before the app will open."
+    ]
+  },
+  {
+    "id": "instant",
+    "word": "instant",
+    "pronunciation": "/ˈɪnstənt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Happening immediately, without any delay.",
+      "Describing food or drink that can be prepared very quickly."
+    ],
+    "examples": [
+      "The new comedy was an instant success with audiences.",
+      "There is only instant coffee in the office kitchen."
+    ]
+  },
+  {
+    "id": "instinct",
+    "word": "instinct",
+    "pronunciation": "/ˈɪnstɪŋkt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A natural way of behaving or reacting that is not learned.",
+      "A feeling that makes you act without thinking it through."
+    ],
+    "examples": [
+      "Birds build nests by instinct rather than by learning.",
+      "My first instinct was to run, but I stayed calm."
+    ]
+  },
+  {
+    "id": "instruction",
+    "word": "instruction",
+    "pronunciation": "/ɪnˈstrʌkʃn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Detailed information that tells you how to do or use something.",
+      "An order or direction given by someone in authority."
+    ],
+    "examples": [
+      "Read every instruction carefully before you assemble the shelves.",
+      "The pilot followed the instruction from air traffic control."
+    ]
+  },
+  {
+    "id": "instrument",
+    "word": "instrument",
+    "pronunciation": "/ˈɪnstrəmənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An object such as a piano or violin used to make music.",
+      "A tool or device used for precise or scientific work."
+    ],
+    "examples": [
+      "Do you play a musical instrument?",
+      "The surgeon asked the nurse for a smaller instrument."
+    ]
+  },
+  {
+    "id": "insurance",
+    "word": "insurance",
+    "pronunciation": "/ɪnˈʃʊərəns/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An arrangement in which you pay a company regularly and it pays you if something bad happens."
+    ],
+    "examples": [
+      "Our travel insurance covered the cost of the cancelled flights.",
+      "Car insurance is much more expensive for young drivers."
+    ]
+  },
+  {
+    "id": "intelligent",
+    "word": "intelligent",
+    "pronunciation": "/ɪnˈtelɪdʒənt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Able to learn, understand and think clearly and quickly."],
+    "examples": [
+      "Dolphins are highly intelligent animals that can solve puzzles.",
+      "She asked some very intelligent questions during the meeting."
+    ]
+  },
+  {
+    "id": "intense",
+    "word": "intense",
+    "pronunciation": "/ɪnˈtens/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very great, strong or extreme.",
+      "Having or showing very strong feelings or seriousness."
+    ],
+    "examples": [
+      "The intense heat made it impossible to work outside at noon.",
+      "He is an intense young man who rarely smiles."
+    ]
+  },
+  {
+    "id": "interfere",
+    "word": "interfere",
+    "pronunciation": "/ˌɪntəˈfɪə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To get involved in a situation where you are not wanted.",
+      "To prevent something from working or happening properly."
+    ],
+    "examples": [
+      "My parents try not to interfere in my decisions.",
+      "Don't let your social life interfere with your studies."
+    ]
+  },
+  {
+    "id": "international",
+    "word": "international",
+    "pronunciation": "/ˌɪntəˈnæʃnəl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Involving or happening between two or more countries."],
+    "examples": [
+      "The airport handles both domestic and international flights.",
+      "Our school has students from more than thirty countries, so it feels very international."
+    ]
+  },
+  {
+    "id": "interpret",
+    "word": "interpret",
+    "pronunciation": "/ɪnˈtɜːprɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To decide what the meaning of something is.",
+      "To translate spoken words from one language into another."
+    ],
+    "examples": [
+      "It is difficult to interpret these results without more data.",
+      "Her son had to interpret for her at the doctor's surgery."
+    ]
+  },
+  {
+    "id": "interrupt",
+    "word": "interrupt",
+    "pronunciation": "/ˌɪntəˈrʌpt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To stop someone while they are speaking or doing something.",
+      "To make a process or activity stop for a short time."
+    ],
+    "examples": [
+      "Sorry to interrupt, but your taxi has arrived.",
+      "The match was interrupted twice because of heavy rain."
+    ]
+  },
+  {
+    "id": "interview",
+    "word": "interview",
+    "pronunciation": "/ˈɪntəvjuː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A formal meeting where someone is asked questions to see if they suit a job or course.",
+      "A conversation in which a journalist asks someone questions."
+    ],
+    "examples": [
+      "I have a job interview at the bank on Thursday morning.",
+      "The singer gave a rare interview to a local radio station."
+    ]
+  },
+  {
+    "id": "intransigent",
+    "word": "intransigent",
+    "pronunciation": "/ɪnˈtrænzɪdʒənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Refusing to change your views or behaviour, even when this is unreasonable."
+    ],
+    "examples": [
+      "Talks collapsed because both unions remained intransigent.",
+      "The landlord took an intransigent position on the rent increase."
+    ]
+  },
+  {
+    "id": "intricate",
+    "word": "intricate",
+    "pronunciation": "/ˈɪntrɪkət/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Having many small parts or details arranged in a complicated way."
+    ],
+    "examples": [
+      "The carpet was woven with an intricate pattern of birds and flowers.",
+      "The film has an intricate plot that rewards careful viewers."
+    ]
+  },
+  {
+    "id": "introduce",
+    "word": "introduce",
+    "pronunciation": "/ˌɪntrəˈdjuːs/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To tell people each other's names when they meet for the first time.",
+      "To bring in something new, such as a law or product."
+    ],
+    "examples": [
+      "Let me introduce you to my colleague from the London office.",
+      "The school plans to introduce a new uniform next year."
+    ]
+  },
+  {
+    "id": "intuitive",
+    "word": "intuitive",
+    "pronunciation": "/ɪnˈtjuːɪtɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Based on feelings rather than facts or careful reasoning.",
+      "Easy to use or understand without needing instructions."
+    ],
+    "examples": [
+      "She had an intuitive sense that something was wrong at home.",
+      "The new software is so intuitive that nobody needed training."
+    ]
+  },
+  {
+    "id": "invent",
+    "word": "invent",
+    "pronunciation": "/ɪnˈvent/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To design or create something that has never existed before.",
+      "To make up a story or excuse that is not true."
+    ],
+    "examples": [
+      "Nobody knows exactly who first invented the wheel.",
+      "He had to invent an excuse for missing the meeting."
+    ]
+  },
+  {
+    "id": "invest",
+    "word": "invest",
+    "pronunciation": "/ɪnˈvest/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To put money into something in the hope of making a profit.",
+      "To spend time or effort on something to make it succeed."
+    ],
+    "examples": [
+      "She decided to invest her savings in a small bakery.",
+      "We have invested a lot of energy in this project."
+    ]
+  },
+  {
+    "id": "invite",
+    "word": "invite",
+    "pronunciation": "/ɪnˈvaɪt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To ask someone to come to a social event or place.",
+      "To formally ask someone to do something."
+    ],
+    "examples": [
+      "We want to invite all our neighbours to the barbecue.",
+      "Readers are invited to send their comments to the editor."
+    ]
+  },
+  {
+    "id": "irascible",
+    "word": "irascible",
+    "pronunciation": "/ɪˈræsəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Easily made angry; having a quick temper."],
+    "examples": [
+      "The irascible old farmer shouted at anyone who crossed his field.",
+      "Lack of sleep made the normally calm chef irascible."
+    ]
+  },
+  {
+    "id": "irate",
+    "word": "irate",
+    "pronunciation": "/aɪˈreɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very angry, especially about how you have been treated."],
+    "examples": [
+      "Irate passengers crowded the desk after the flight was cancelled.",
+      "The manager received an irate phone call from a customer."
+    ]
+  },
+  {
+    "id": "iron",
+    "word": "iron",
+    "pronunciation": "/ˈaɪən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A strong, hard grey metal used to make steel.",
+      "A heated electrical device used to make clothes smooth."
+    ],
+    "examples": [
+      "The old gates are made of iron and have rusted badly.",
+      "Be careful, the iron is still hot."
+    ]
+  },
+  {
+    "id": "island",
+    "word": "island",
+    "pronunciation": "/ˈaɪlənd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A piece of land completely surrounded by water."],
+    "examples": [
+      "We took a ferry to a small island with only one village.",
+      "The island has no cars, so everyone travels by bicycle."
+    ]
+  },
+  {
+    "id": "isolate",
+    "word": "isolate",
+    "pronunciation": "/ˈaɪsəleɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To separate someone or something from others.",
+      "To identify one thing so it can be examined on its own."
+    ],
+    "examples": [
+      "Doctors had to isolate the patient to stop the disease spreading.",
+      "Engineers tried to isolate the fault in the wiring."
+    ]
+  },
+  {
+    "id": "issue",
+    "word": "issue",
+    "pronunciation": "/ˈɪʃuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An important topic or problem that people are discussing.",
+      "A single edition of a magazine or newspaper."
+    ],
+    "examples": [
+      "Climate change is a key issue in the election.",
+      "The latest issue of the magazine has a long article about bees."
+    ]
+  },
+  {
+    "id": "item",
+    "word": "item",
+    "pronunciation": "/ˈaɪtəm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A single thing, especially one that is part of a list or collection."
+    ],
+    "examples": [
+      "Every item in the shop is half price this weekend.",
+      "The first item on the agenda is the new budget."
+    ]
+  }
+]

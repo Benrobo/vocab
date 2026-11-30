@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Learn new English words every day, with clear meanings, pronunciation and examples."
+    />
+    <meta
+      name="theme-color"
+      media="(prefers-color-scheme: light)"
+      content="#f2f0ed"
+    />
+    <meta
+      name="theme-color"
+      media="(prefers-color-scheme: dark)"
+      content="#0d0c0b"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Vocab</title>
+    <script>
+      try {
+        const storedAppearance = JSON.parse(
+          localStorage.getItem("vocab:appearance")
+        );
+        if (storedAppearance === "light" || storedAppearance === "dark") {
+          document.documentElement.setAttribute(
+            "data-appearance",
+            storedAppearance
+          );
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,1239 @@
+[
+  {
+    "id": "fabric",
+    "word": "fabric",
+    "pronunciation": "/ˈfæbrɪk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Cloth made by weaving or knitting threads together.",
+      "The basic structure that holds a society or building together."
+    ],
+    "examples": [
+      "She chose a soft cotton fabric for the new curtains.",
+      "Local shops and markets are part of the fabric of village life."
+    ]
+  },
+  {
+    "id": "facade",
+    "word": "facade",
+    "pronunciation": "/fəˈsɑːd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The front wall of a building, especially a grand or decorated one.",
+      "A false outward appearance that hides how things really are."
+    ],
+    "examples": [
+      "The hotel's marble facade was cleaned for the first time in decades.",
+      "Behind his cheerful facade, he was deeply worried about money."
+    ]
+  },
+  {
+    "id": "facetious",
+    "word": "facetious",
+    "pronunciation": "/fəˈsiːʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Trying to be funny about a serious matter in a way that seems out of place."
+    ],
+    "examples": [
+      "His facetious remarks during the safety briefing annoyed the instructor.",
+      "I was only being facetious when I suggested we move to the moon."
+    ]
+  },
+  {
+    "id": "facilitate",
+    "word": "facilitate",
+    "pronunciation": "/fəˈsɪlɪteɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make a process or action easier or more likely to happen."
+    ],
+    "examples": [
+      "A new bridge will facilitate trade between the two towns.",
+      "Her job is to facilitate discussions so that everyone gets a chance to speak."
+    ]
+  },
+  {
+    "id": "factor",
+    "word": "factor",
+    "pronunciation": "/ˈfæktə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["One of the things that helps cause or influence a result."],
+    "examples": [
+      "Price was the main factor in our choice of hotel.",
+      "Lack of sleep can be a factor in many road accidents."
+    ]
+  },
+  {
+    "id": "factory",
+    "word": "factory",
+    "pronunciation": "/ˈfæktəri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A building where goods are made in large numbers, usually by machines."
+    ],
+    "examples": [
+      "My uncle has worked at the car factory for over twenty years.",
+      "The old chocolate factory has been turned into flats."
+    ]
+  },
+  {
+    "id": "factotum",
+    "word": "factotum",
+    "pronunciation": "/fækˈtəʊtəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A servant or employee who does all kinds of different jobs."],
+    "examples": [
+      "As the estate's factotum, he fixed fences, drove guests and fed the horses.",
+      "The small theatre relies on one tireless factotum to keep everything running."
+    ]
+  },
+  {
+    "id": "fail",
+    "word": "fail",
+    "pronunciation": "/feɪl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To not succeed in doing or achieving something.",
+      "To stop working properly."
+    ],
+    "examples": [
+      "He was worried he would fail his maths exam.",
+      "If the brakes fail, steer the car towards the side of the road."
+    ]
+  },
+  {
+    "id": "fair",
+    "word": "fair",
+    "pronunciation": "/feə/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Treating everyone equally and in a way that is right.",
+      "Having a light colour, used of skin or hair."
+    ],
+    "examples": [
+      "It isn't fair that she has to do all the washing-up.",
+      "The baby has fair hair and bright blue eyes."
+    ]
+  },
+  {
+    "id": "fallacy",
+    "word": "fallacy",
+    "pronunciation": "/ˈfæləsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A belief that many people hold but that is actually false.",
+      "A mistake in reasoning that makes an argument unsound."
+    ],
+    "examples": [
+      "It is a fallacy that you lose most of your body heat through your head.",
+      "Her essay pointed out the fallacy at the heart of his argument."
+    ]
+  },
+  {
+    "id": "familiar",
+    "word": "familiar",
+    "pronunciation": "/fəˈmɪliə/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Easy to recognise because you have seen or heard it before.",
+      "Knowing something well because you have studied or used it."
+    ],
+    "examples": [
+      "There was something familiar about the woman at the bus stop.",
+      "Are you familiar with the rules of chess?"
+    ]
+  },
+  {
+    "id": "famous",
+    "word": "famous",
+    "pronunciation": "/ˈfeɪməs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Known and recognised by a great many people."],
+    "examples": [
+      "The town is famous for its cheese and its Sunday market.",
+      "She dreamed of becoming a famous singer one day."
+    ]
+  },
+  {
+    "id": "fare",
+    "word": "fare",
+    "pronunciation": "/feə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The money you pay to travel on a bus, train, plane or taxi."],
+    "examples": [
+      "The bus fare into town has gone up again.",
+      "He didn't have enough cash to pay the taxi fare."
+    ]
+  },
+  {
+    "id": "fascinate",
+    "word": "fascinate",
+    "pronunciation": "/ˈfæsɪneɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To attract and hold someone's interest very strongly."],
+    "examples": [
+      "Old maps have always seemed to fascinate my grandfather.",
+      "The children were fascinated by the giant tortoise at the zoo."
+    ]
+  },
+  {
+    "id": "fashion",
+    "word": "fashion",
+    "pronunciation": "/ˈfæʃn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A style of clothes, hair or behaviour that is popular at a particular time.",
+      "The business of designing and selling clothes."
+    ],
+    "examples": [
+      "Wide trousers have come back into fashion this year.",
+      "She studied fashion in college and now designs her own dresses."
+    ]
+  },
+  {
+    "id": "fastidious",
+    "word": "fastidious",
+    "pronunciation": "/fæˈstɪdiəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very careful about small details and wanting everything to be clean and correct."
+    ],
+    "examples": [
+      "He is fastidious about his kitchen and wipes every surface twice.",
+      "The fastidious editor checked every comma in the manuscript."
+    ]
+  },
+  {
+    "id": "fathom",
+    "word": "fathom",
+    "pronunciation": "/ˈfæðəm/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To understand something difficult or puzzling after thinking about it."
+    ],
+    "examples": [
+      "I still can't fathom why she left without saying goodbye.",
+      "Scientists are trying to fathom how the birds find their way home."
+    ]
+  },
+  {
+    "id": "fatigue",
+    "word": "fatigue",
+    "pronunciation": "/fəˈtiːg/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A feeling of great tiredness, usually after hard work or illness."
+    ],
+    "examples": [
+      "Drivers are told to take regular breaks to avoid fatigue.",
+      "Weeks of night shifts left the nurses suffering from fatigue."
+    ]
+  },
+  {
+    "id": "fatuous",
+    "word": "fatuous",
+    "pronunciation": "/ˈfætʃuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Silly and pointless in a way that shows a lack of thought."],
+    "examples": [
+      "The interviewer kept asking fatuous questions about the actor's shoes.",
+      "It was a fatuous plan that nobody took seriously."
+    ]
+  },
+  {
+    "id": "fault",
+    "word": "fault",
+    "pronunciation": "/fɔːlt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Responsibility for a mistake or for something bad that has happened.",
+      "A weakness or problem in something or someone."
+    ],
+    "examples": [
+      "It was my fault that we missed the train.",
+      "Engineers found a fault in the wiring of the lift."
+    ]
+  },
+  {
+    "id": "favour",
+    "word": "favour",
+    "pronunciation": "/ˈfeɪvə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A kind act that you do to help someone.",
+      "Approval or support for someone or something."
+    ],
+    "examples": [
+      "Could you do me a favour and feed the cat this weekend?",
+      "Most of the committee voted in favour of the new park."
+    ]
+  },
+  {
+    "id": "feasible",
+    "word": "feasible",
+    "pronunciation": "/ˈfiːzəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Possible to do or achieve in practice."],
+    "examples": [
+      "Building a tunnel under the river is not financially feasible.",
+      "Is it feasible to finish the whole report by Friday?"
+    ]
+  },
+  {
+    "id": "feather",
+    "word": "feather",
+    "pronunciation": "/ˈfeðə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["One of the light, soft parts that cover a bird's body."],
+    "examples": [
+      "The child found a long white feather on the beach.",
+      "This pillow is filled with goose feather and down."
+    ]
+  },
+  {
+    "id": "feature",
+    "word": "feature",
+    "pronunciation": "/ˈfiːtʃə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An important or typical part or quality of something.",
+      "A special article or programme about a particular subject."
+    ],
+    "examples": [
+      "The best feature of the flat is its large sunny balcony.",
+      "The magazine ran a long feature on small family farms."
+    ]
+  },
+  {
+    "id": "feckless",
+    "word": "feckless",
+    "pronunciation": "/ˈfekləs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Lacking energy, purpose or a sense of responsibility."],
+    "examples": [
+      "Her feckless brother borrowed money and never paid it back.",
+      "Critics called the council's response to the floods feckless and slow."
+    ]
+  },
+  {
+    "id": "fecund",
+    "word": "fecund",
+    "pronunciation": "/ˈfekənd/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Producing many crops, plants or young.",
+      "Producing many new ideas or works."
+    ],
+    "examples": [
+      "The fecund river valley has fed the region for centuries.",
+      "It was the most fecund period of the composer's career."
+    ]
+  },
+  {
+    "id": "feeble",
+    "word": "feeble",
+    "pronunciation": "/ˈfiːbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Physically weak, especially because of age or illness.",
+      "Not good enough to be effective or convincing."
+    ],
+    "examples": [
+      "The old dog was too feeble to climb the stairs.",
+      "He gave a feeble excuse about losing his homework on the bus."
+    ]
+  },
+  {
+    "id": "felicitous",
+    "word": "felicitous",
+    "pronunciation": "/fəˈlɪsɪtəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Well chosen or suitable for the occasion, often describing words."
+    ],
+    "examples": [
+      "The translator found a felicitous phrase that kept the joke alive.",
+      "Placing the bench beneath the old cherry tree was a felicitous choice."
+    ]
+  },
+  {
+    "id": "fence",
+    "word": "fence",
+    "pronunciation": "/fens/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A wooden or metal barrier around a garden, field or other area."
+    ],
+    "examples": [
+      "The neighbour's dog dug a hole under our fence.",
+      "We painted the garden fence a pale green."
+    ]
+  },
+  {
+    "id": "fervent",
+    "word": "fervent",
+    "pronunciation": "/ˈfɜːvənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Having or showing very strong and sincere feelings about something."
+    ],
+    "examples": [
+      "She is a fervent supporter of cycling lanes in the city.",
+      "It is my fervent hope that the two sides can reach a deal."
+    ]
+  },
+  {
+    "id": "festival",
+    "word": "festival",
+    "pronunciation": "/ˈfestɪvl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A special day or period when people celebrate something.",
+      "An organised series of events such as concerts or films."
+    ],
+    "examples": [
+      "The village holds a harvest festival every October.",
+      "We camped for three nights at a music festival in the countryside."
+    ]
+  },
+  {
+    "id": "fever",
+    "word": "fever",
+    "pronunciation": "/ˈfiːvə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A body temperature higher than normal, usually caused by illness."
+    ],
+    "examples": [
+      "She stayed home from school with a fever and a sore throat.",
+      "Give him plenty of water until the fever goes down."
+    ]
+  },
+  {
+    "id": "fickle",
+    "word": "fickle",
+    "pronunciation": "/ˈfɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Changing opinions, feelings or loyalties often and without warning."
+    ],
+    "examples": [
+      "Football fans can be fickle, cheering a player one week and booing him the next.",
+      "The fickle spring weather switched from sunshine to hail in minutes."
+    ]
+  },
+  {
+    "id": "fiduciary",
+    "word": "fiduciary",
+    "pronunciation": "/fɪˈdjuːʃəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Relating to a legal duty to manage money or property in another person's interest."
+    ],
+    "examples": [
+      "Trustees have a fiduciary duty to act in the best interests of the charity.",
+      "The adviser was sued for breaching his fiduciary responsibilities to clients."
+    ]
+  },
+  {
+    "id": "fierce",
+    "word": "fierce",
+    "pronunciation": "/fɪəs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Angry, violent and likely to attack.",
+      "Very strong or intense."
+    ],
+    "examples": [
+      "A fierce dog barked at us from behind the gate.",
+      "There is fierce competition for places at the music school."
+    ]
+  },
+  {
+    "id": "figurative",
+    "word": "figurative",
+    "pronunciation": "/ˈfɪgərətɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Using words in an imaginative way rather than with their usual literal sense."
+    ],
+    "examples": [
+      "When he said he was drowning in work, he was speaking in a figurative sense.",
+      "Poetry often relies on figurative language to create strong images."
+    ]
+  },
+  {
+    "id": "filibuster",
+    "word": "filibuster",
+    "pronunciation": "/ˈfɪlɪbʌstə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A very long speech made in a parliament to delay or block a vote."
+    ],
+    "examples": [
+      "The senator's filibuster lasted for more than twelve hours.",
+      "Opponents threatened a filibuster to stop the bill from passing."
+    ]
+  },
+  {
+    "id": "finance",
+    "word": "finance",
+    "pronunciation": "/ˈfaɪnæns/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The management of large amounts of money by banks, companies or governments.",
+      "Money needed to pay for a project or activity."
+    ],
+    "examples": [
+      "She got a job in finance after studying economics.",
+      "The club is still looking for finance to build a new stand."
+    ]
+  },
+  {
+    "id": "finesse",
+    "word": "finesse",
+    "pronunciation": "/fɪˈnes/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Great skill and delicacy in handling a task or situation."],
+    "examples": [
+      "The pianist played the difficult passage with remarkable finesse.",
+      "Handling angry customers requires a certain amount of finesse."
+    ]
+  },
+  {
+    "id": "flagrant",
+    "word": "flagrant",
+    "pronunciation": "/ˈfleɪgrənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Shockingly obvious and done without any attempt to hide it."],
+    "examples": [
+      "The referee sent him off for a flagrant foul.",
+      "Parking across three spaces was a flagrant breach of the rules."
+    ]
+  },
+  {
+    "id": "flamboyant",
+    "word": "flamboyant",
+    "pronunciation": "/flæmˈbɔɪənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Confident, colourful and showy in a way that attracts attention."
+    ],
+    "examples": [
+      "The flamboyant chef wore a purple jacket and sang while he cooked.",
+      "Her flamboyant hats became famous at every wedding she attended."
+    ]
+  },
+  {
+    "id": "flavour",
+    "word": "flavour",
+    "pronunciation": "/ˈfleɪvə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The particular taste of a food or drink."],
+    "examples": [
+      "Which flavour of ice cream would you like?",
+      "Fresh herbs give the sauce a lovely flavour."
+    ]
+  },
+  {
+    "id": "flaw",
+    "word": "flaw",
+    "pronunciation": "/flɔː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A mistake or weakness that makes something less perfect or effective."
+    ],
+    "examples": [
+      "There is a small flaw in the glass of this vase.",
+      "The main flaw in the plan is that it costs too much."
+    ]
+  },
+  {
+    "id": "fledgling",
+    "word": "fledgling",
+    "pronunciation": "/ˈfledʒlɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["New and still developing, with little experience."],
+    "examples": [
+      "The grant helped several fledgling businesses survive their first year.",
+      "The country's fledgling democracy held its second election in peace."
+    ]
+  },
+  {
+    "id": "flee",
+    "word": "flee",
+    "pronunciation": "/fliː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To run away quickly from danger or a difficult situation."],
+    "examples": [
+      "Thousands of people had to flee their homes as the river rose.",
+      "The thieves tried to flee on a motorbike but were soon caught."
+    ]
+  },
+  {
+    "id": "flexible",
+    "word": "flexible",
+    "pronunciation": "/ˈfleksəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Able to bend easily without breaking.",
+      "Able to change easily to suit new conditions."
+    ],
+    "examples": [
+      "The tent poles are made of a light, flexible metal.",
+      "My job has flexible hours, so I can collect the children from school."
+    ]
+  },
+  {
+    "id": "flight",
+    "word": "flight",
+    "pronunciation": "/flaɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A journey made by plane.",
+      "A set of stairs between two floors."
+    ],
+    "examples": [
+      "Our flight to Lisbon was delayed by two hours.",
+      "She carried the heavy box up three flights of stairs to her new flat."
+    ]
+  },
+  {
+    "id": "flippant",
+    "word": "flippant",
+    "pronunciation": "/ˈflɪpənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not showing the seriousness or respect that a situation deserves."
+    ],
+    "examples": [
+      "His flippant answer upset the family of the injured man.",
+      "Don't be flippant; this is a serious problem for the whole team."
+    ]
+  },
+  {
+    "id": "flood",
+    "word": "flood",
+    "pronunciation": "/flʌd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large amount of water covering land that is usually dry.",
+      "A very large number of things or people arriving at once."
+    ],
+    "examples": [
+      "The flood destroyed crops across the whole valley.",
+      "The radio station received a flood of complaints about the new presenter."
+    ]
+  },
+  {
+    "id": "flourish",
+    "word": "flourish",
+    "pronunciation": "/ˈflʌrɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To grow or develop in a healthy and successful way.",
+      "To wave something around in a way that draws attention."
+    ],
+    "examples": [
+      "Tomatoes flourish in a warm, sunny greenhouse.",
+      "The magician would flourish his hat before pulling out a rabbit."
+    ]
+  },
+  {
+    "id": "fluctuate",
+    "word": "fluctuate",
+    "pronunciation": "/ˈflʌktʃueɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To keep changing in level, amount or value, often in an irregular way."
+    ],
+    "examples": [
+      "Petrol prices tend to fluctuate from week to week.",
+      "Her mood seemed to fluctuate wildly during the exam season."
+    ]
+  },
+  {
+    "id": "focus",
+    "word": "focus",
+    "pronunciation": "/ˈfəʊkəs/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To give all your attention to one particular thing.",
+      "To adjust a lens or your eyes so that you can see clearly."
+    ],
+    "examples": [
+      "It's hard to focus on homework with the television on.",
+      "Wait a moment for the camera to focus before you take the picture."
+    ]
+  },
+  {
+    "id": "foment",
+    "word": "foment",
+    "pronunciation": "/fəʊˈment/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To deliberately stir up trouble, violence or discontent."],
+    "examples": [
+      "The rebels were accused of trying to foment unrest in the capital.",
+      "Rumours spread online helped foment anger among the workers."
+    ]
+  },
+  {
+    "id": "forbearance",
+    "word": "forbearance",
+    "pronunciation": "/fɔːˈbeərəns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Patient self-control and a willingness to forgive or hold back."
+    ],
+    "examples": [
+      "The teacher showed great forbearance with the noisy class.",
+      "The bank agreed to a period of forbearance while she looked for work."
+    ]
+  },
+  {
+    "id": "forbid",
+    "word": "forbid",
+    "pronunciation": "/fəˈbɪd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To order that something must not be done."],
+    "examples": [
+      "The rules forbid swimming in the lake after dark.",
+      "Her parents forbid her to stay out past ten on school nights."
+    ]
+  },
+  {
+    "id": "forecast",
+    "word": "forecast",
+    "pronunciation": "/ˈfɔːkɑːst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A statement about what is likely to happen, especially with the weather."
+    ],
+    "examples": [
+      "The forecast says it will rain all weekend.",
+      "Sales were much higher than the company's forecast."
+    ]
+  },
+  {
+    "id": "foresee",
+    "word": "foresee",
+    "pronunciation": "/fɔːˈsiː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To know or expect that something will happen before it does."
+    ],
+    "examples": [
+      "Nobody could foresee how popular the little café would become.",
+      "I don't foresee any problems with the delivery date."
+    ]
+  },
+  {
+    "id": "forest",
+    "word": "forest",
+    "pronunciation": "/ˈfɒrɪst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large area of land thickly covered with trees."],
+    "examples": [
+      "We followed a narrow path through the forest to the waterfall.",
+      "Deer are often seen at the edge of the forest at dawn."
+    ]
+  },
+  {
+    "id": "forgive",
+    "word": "forgive",
+    "pronunciation": "/fəˈgɪv/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To stop being angry with someone for something wrong they have done."
+    ],
+    "examples": [
+      "I hope you can forgive me for forgetting your birthday.",
+      "It took her years to forgive her brother for selling the family house."
+    ]
+  },
+  {
+    "id": "forlorn",
+    "word": "forlorn",
+    "pronunciation": "/fəˈlɔːn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Looking sad and lonely, as if left behind.",
+      "Very unlikely to succeed, used of a hope or attempt."
+    ],
+    "examples": [
+      "A forlorn little dog sat outside the shop waiting for its owner.",
+      "They made a forlorn attempt to save the match in the final minute."
+    ]
+  },
+  {
+    "id": "formal",
+    "word": "formal",
+    "pronunciation": "/ˈfɔːml/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Suitable for serious or official occasions rather than relaxed ones.",
+      "Done according to official rules or procedures."
+    ],
+    "examples": [
+      "Guests are expected to wear formal dress at the dinner.",
+      "The company has received a formal complaint from a customer."
+    ]
+  },
+  {
+    "id": "former",
+    "word": "former",
+    "pronunciation": "/ˈfɔːmə/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Having been a particular thing or held a particular role in the past."
+    ],
+    "examples": [
+      "The museum is in a former railway station.",
+      "She met a former classmate on the train to work."
+    ]
+  },
+  {
+    "id": "formidable",
+    "word": "formidable",
+    "pronunciation": "/ˈfɔːmɪdəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Causing fear or respect because of being very powerful, large or difficult."
+    ],
+    "examples": [
+      "The visiting team faced a formidable opponent in the final.",
+      "Climbing the north face is a formidable challenge even for experts."
+    ]
+  },
+  {
+    "id": "fortuitous",
+    "word": "fortuitous",
+    "pronunciation": "/fɔːˈtjuːɪtəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Happening by chance, often in a lucky way."],
+    "examples": [
+      "Our fortuitous meeting at the station led to a lifelong friendship.",
+      "The timing of the rain was fortuitous for the struggling farmers."
+    ]
+  },
+  {
+    "id": "fortune",
+    "word": "fortune",
+    "pronunciation": "/ˈfɔːtʃuːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A very large amount of money.",
+      "Chance or luck and the effect it has on people's lives."
+    ],
+    "examples": [
+      "He made a fortune selling old furniture online.",
+      "By good fortune, a doctor was sitting in the next row."
+    ]
+  },
+  {
+    "id": "foster",
+    "word": "foster",
+    "pronunciation": "/ˈfɒstə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To encourage the growth or development of something.",
+      "To look after another person's child in your home for a time."
+    ],
+    "examples": [
+      "The club aims to foster a love of reading in young children.",
+      "They decided to foster two brothers while their mother was in hospital."
+    ]
+  },
+  {
+    "id": "fountain",
+    "word": "fountain",
+    "pronunciation": "/ˈfaʊntən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A structure that sends a stream of water into the air, often for decoration."
+    ],
+    "examples": [
+      "Children splashed in the fountain on the hottest day of the year.",
+      "We sat by the fountain in the square and ate our sandwiches."
+    ]
+  },
+  {
+    "id": "fragile",
+    "word": "fragile",
+    "pronunciation": "/ˈfrædʒaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Easily broken or damaged.",
+      "Weak and likely to fail or collapse."
+    ],
+    "examples": [
+      "Please pack the glasses carefully, as they are very fragile.",
+      "The peace between the two groups remains fragile."
+    ]
+  },
+  {
+    "id": "fragment",
+    "word": "fragment",
+    "pronunciation": "/ˈfrægmənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A small piece that has broken off or is part of something larger."
+    ],
+    "examples": [
+      "Archaeologists found a fragment of pottery near the old wall.",
+      "I only heard a fragment of their conversation through the door."
+    ]
+  },
+  {
+    "id": "frank",
+    "word": "frank",
+    "pronunciation": "/fræŋk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Honest and direct in what you say, even if it is unwelcome."],
+    "examples": [
+      "To be frank, I don't think the plan will work.",
+      "We had a frank discussion about the problems in the team."
+    ]
+  },
+  {
+    "id": "fraud",
+    "word": "fraud",
+    "pronunciation": "/frɔːd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The crime of tricking people to get money or goods.",
+      "A person who pretends to be something they are not."
+    ],
+    "examples": [
+      "The manager was jailed for fraud after stealing from the company.",
+      "The so-called doctor turned out to be a fraud with no training at all."
+    ]
+  },
+  {
+    "id": "freeze",
+    "word": "freeze",
+    "pronunciation": "/friːz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To become hard and solid because of cold, or to make something do so.",
+      "To suddenly stop moving, often from fear or surprise."
+    ],
+    "examples": [
+      "You can freeze the leftover soup and eat it next week.",
+      "When the deer saw our headlights, it seemed to freeze in the road."
+    ]
+  },
+  {
+    "id": "frequent",
+    "word": "frequent",
+    "pronunciation": "/ˈfriːkwənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Happening often or many times."],
+    "examples": [
+      "There are frequent trains between the two cities.",
+      "He is a frequent visitor to the library on Saturday mornings."
+    ]
+  },
+  {
+    "id": "fridge",
+    "word": "fridge",
+    "pronunciation": "/frɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A kitchen appliance that keeps food and drink cold."],
+    "examples": [
+      "Put the milk back in the fridge when you've finished.",
+      "There's nothing in the fridge except some cheese and a lemon."
+    ]
+  },
+  {
+    "id": "frighten",
+    "word": "frighten",
+    "pronunciation": "/ˈfraɪtn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To make someone feel afraid."],
+    "examples": [
+      "Loud fireworks often frighten dogs and cats.",
+      "I didn't mean to frighten you by knocking so late."
+    ]
+  },
+  {
+    "id": "frivolous",
+    "word": "frivolous",
+    "pronunciation": "/ˈfrɪvələs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not serious or important, or not treating things seriously enough."
+    ],
+    "examples": [
+      "The judge dismissed the case as a frivolous waste of the court's time.",
+      "Spending all his savings on a gold watch seemed rather frivolous."
+    ]
+  },
+  {
+    "id": "frost",
+    "word": "frost",
+    "pronunciation": "/frɒst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A thin white layer of ice that forms on surfaces when it is very cold."
+    ],
+    "examples": [
+      "There was a heavy frost on the car windows this morning.",
+      "Cover the young plants at night to protect them from frost."
+    ]
+  },
+  {
+    "id": "frugal",
+    "word": "frugal",
+    "pronunciation": "/ˈfruːgl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Careful to spend very little money and avoid waste."],
+    "examples": [
+      "Living a frugal life allowed them to buy a house without a loan.",
+      "We had a frugal supper of bread, soup and apples."
+    ]
+  },
+  {
+    "id": "frustrated",
+    "word": "frustrated",
+    "pronunciation": "/frʌˈstreɪtɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Feeling annoyed because you cannot do or achieve what you want."
+    ],
+    "examples": [
+      "He grew frustrated after waiting an hour on the phone.",
+      "Many parents feel frustrated by the lack of local nursery places."
+    ]
+  },
+  {
+    "id": "fuel",
+    "word": "fuel",
+    "pronunciation": "/ˈfjuːəl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A material such as petrol, coal or wood that is burned to produce heat or power."
+    ],
+    "examples": [
+      "We stopped at the motorway services to buy fuel.",
+      "The cost of fuel has made heating the house very expensive."
+    ]
+  },
+  {
+    "id": "fulfil",
+    "word": "fulfil",
+    "pronunciation": "/fʊlˈfɪl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To do what was promised, needed or expected.",
+      "To achieve something you have hoped for."
+    ],
+    "examples": [
+      "The builders failed to fulfil the terms of the contract.",
+      "She finally got to fulfil her dream of sailing around the islands."
+    ]
+  },
+  {
+    "id": "fulminate",
+    "word": "fulminate",
+    "pronunciation": "/ˈfʊlmɪneɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To protest loudly and angrily about something."],
+    "examples": [
+      "Local papers continue to fulminate against the new parking charges.",
+      "He would fulminate for hours about the state of the railways."
+    ]
+  },
+  {
+    "id": "fund",
+    "word": "fund",
+    "pronunciation": "/fʌnd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An amount of money saved or collected for a particular purpose."
+    ],
+    "examples": [
+      "The school set up a fund to help families pay for trips.",
+      "Part of every ticket sale goes into a fund for repairing the theatre."
+    ]
+  },
+  {
+    "id": "fundamental",
+    "word": "fundamental",
+    "pronunciation": "/ˌfʌndəˈmentl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Forming the most basic and important part of something."],
+    "examples": [
+      "Clean water is a fundamental need for every community.",
+      "There is a fundamental difference between their two approaches."
+    ]
+  },
+  {
+    "id": "funeral",
+    "word": "funeral",
+    "pronunciation": "/ˈfjuːnərəl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A ceremony held after someone dies, before the body is buried or burned."
+    ],
+    "examples": [
+      "The whole village came to the old teacher's funeral.",
+      "She flew home to attend her grandmother's funeral."
+    ]
+  },
+  {
+    "id": "fungible",
+    "word": "fungible",
+    "pronunciation": "/ˈfʌndʒəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Able to be exchanged for another item of the same kind and value."
+    ],
+    "examples": [
+      "Money is fungible, so one pound coin is as good as any other.",
+      "Grain and oil are traded as fungible goods on world markets."
+    ]
+  },
+  {
+    "id": "furious",
+    "word": "furious",
+    "pronunciation": "/ˈfjʊəriəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Feeling extremely angry about something.",
+      "Done with great energy, speed or force."
+    ],
+    "examples": [
+      "She was furious when she found her car had been scratched.",
+      "The cyclists set off at a furious pace."
+    ]
+  },
+  {
+    "id": "furniture",
+    "word": "furniture",
+    "pronunciation": "/ˈfɜːnɪtʃə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Movable objects such as chairs, tables and beds used in a room."
+    ],
+    "examples": [
+      "We need to buy some furniture before we move into the new flat.",
+      "All the furniture in the cottage was made by a local carpenter."
+    ]
+  },
+  {
+    "id": "furtive",
+    "word": "furtive",
+    "pronunciation": "/ˈfɜːtɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Done secretly and nervously, as if trying not to be noticed."
+    ],
+    "examples": [
+      "He gave a furtive glance over his shoulder before opening the drawer.",
+      "The pupils exchanged furtive notes during the test."
+    ]
+  },
+  {
+    "id": "futile",
+    "word": "futile",
+    "pronunciation": "/ˈfjuːtaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Having no chance of success and therefore pointless."],
+    "examples": [
+      "It was futile to argue with him once he had made up his mind.",
+      "Rescuers made a futile attempt to reach the boat before it sank."
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "xenon",
+    "word": "xenon",
+    "pronunciation": "/ˈzenɒn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A colourless, odourless gas found in tiny amounts in the air and used in bright lamps."
+    ],
+    "examples": [
+      "Some car headlights use xenon to produce an intense white beam.",
+      "Like neon, xenon rarely reacts with other chemical elements."
+    ]
+  },
+  {
+    "id": "xenophobia",
+    "word": "xenophobia",
+    "pronunciation": "/ˌzenəˈfəʊbiə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A strong dislike or fear of people from other countries or cultures."
+    ],
+    "examples": [
+      "The charity runs school workshops to challenge racism and xenophobia.",
+      "Economic hardship can sometimes fuel xenophobia towards new arrivals."
+    ]
+  },
+  {
+    "id": "xylophone",
+    "word": "xylophone",
+    "pronunciation": "/ˈzaɪləfəʊn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A musical instrument with a row of wooden bars that you hit with small hammers."
+    ],
+    "examples": [
+      "The children took turns playing a simple tune on the xylophone.",
+      "A cheerful xylophone melody opens the theme song of the cartoon."
+    ]
+  }
+]

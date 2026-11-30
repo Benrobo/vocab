@@ -1,0 +1,685 @@
+[
+  {
+    "id": "nadir",
+    "word": "nadir",
+    "pronunciation": "/ˈneɪdɪə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The lowest or worst point in a situation, career or period of time."
+    ],
+    "examples": [
+      "Losing the final at home was the nadir of the club's worst season in decades.",
+      "Looking back, she sees that lonely winter as the nadir of her time abroad."
+    ]
+  },
+  {
+    "id": "nap",
+    "word": "nap",
+    "pronunciation": "/næp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A short sleep, usually taken during the day."],
+    "examples": [
+      "The baby usually has a nap for an hour after lunch.",
+      "I was so tired after the night shift that I took a nap on the sofa."
+    ]
+  },
+  {
+    "id": "napkin",
+    "word": "napkin",
+    "pronunciation": "/ˈnæpkɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small piece of cloth or paper used to wipe your mouth and hands while eating."
+    ],
+    "examples": [
+      "The waiter placed a folded napkin beside each plate.",
+      "He wrote her phone number on a paper napkin from the café."
+    ]
+  },
+  {
+    "id": "narrate",
+    "word": "narrate",
+    "pronunciation": "/nəˈreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To tell a story or describe events, often in a book or film.",
+      "To provide the spoken commentary for a documentary or programme."
+    ],
+    "examples": [
+      "The novel is narrated by a young girl growing up on a farm.",
+      "A well-known actor agreed to narrate the series about ocean life."
+    ]
+  },
+  {
+    "id": "narrow",
+    "word": "narrow",
+    "pronunciation": "/ˈnærəʊ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Small in width compared with length.",
+      "Only just achieved, with very little difference between winning and losing."
+    ],
+    "examples": [
+      "The streets in the old town are too narrow for buses.",
+      "The team won by a narrow margin after a tense second half."
+    ]
+  },
+  {
+    "id": "nascent",
+    "word": "nascent",
+    "pronunciation": "/ˈnæsnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Just beginning to exist or develop and showing signs of future potential."
+    ],
+    "examples": [
+      "The country's nascent film industry has produced several surprising hits.",
+      "Investors were eager to back the nascent technology before its rivals caught up."
+    ]
+  },
+  {
+    "id": "naughty",
+    "word": "naughty",
+    "pronunciation": "/ˈnɔːti/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Behaving badly or not doing what you are told, used mainly of children."
+    ],
+    "examples": [
+      "The naughty puppy chewed through one of my favourite shoes.",
+      "He was sent to his room for being naughty at dinner."
+    ]
+  },
+  {
+    "id": "navigate",
+    "word": "navigate",
+    "pronunciation": "/ˈnævɪgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To find the way to a place, especially using a map or instruments.",
+      "To deal successfully with a difficult or complicated situation."
+    ],
+    "examples": [
+      "Sailors once used the stars to navigate across the open sea.",
+      "New students often need help to navigate the university's enrolment system."
+    ]
+  },
+  {
+    "id": "nearby",
+    "word": "nearby",
+    "pronunciation": "/ˌnɪəˈbaɪ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Not far away from a particular place."],
+    "examples": [
+      "We had lunch at a nearby restaurant before the film started.",
+      "Residents of nearby villages heard the explosion clearly."
+    ]
+  },
+  {
+    "id": "neat",
+    "word": "neat",
+    "pronunciation": "/niːt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Tidy and carefully arranged, with everything in its proper place.",
+      "Clever and simple in a way that works well."
+    ],
+    "examples": [
+      "Her desk is always neat, even at the end of a busy week.",
+      "That is a neat trick for opening a jar without a tool."
+    ]
+  },
+  {
+    "id": "nebulous",
+    "word": "nebulous",
+    "pronunciation": "/ˈnebjələs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Vague and unclear, without a definite form or meaning."],
+    "examples": [
+      "The manager's plans for growth remained nebulous and hard to judge.",
+      "Terms like wellbeing can feel nebulous unless you explain what you mean."
+    ]
+  },
+  {
+    "id": "necklace",
+    "word": "necklace",
+    "pronunciation": "/ˈnekləs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of jewellery worn around the neck, such as a chain or string of beads."
+    ],
+    "examples": [
+      "She wore her grandmother's pearl necklace to the wedding.",
+      "The clasp on my silver necklace broke while I was dancing."
+    ]
+  },
+  {
+    "id": "needle",
+    "word": "needle",
+    "pronunciation": "/ˈniːdl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A thin pointed piece of metal with a hole at one end, used for sewing.",
+      "A very thin hollow tube with a sharp point, used to give injections."
+    ],
+    "examples": [
+      "Could you thread this needle for me? My eyesight is not what it was.",
+      "The nurse told him the needle would only sting for a second."
+    ]
+  },
+  {
+    "id": "nefarious",
+    "word": "nefarious",
+    "pronunciation": "/nɪˈfeəriəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Wicked or criminal, especially in a secret or scheming way."],
+    "examples": [
+      "The detective suspected the charity was a front for nefarious activities.",
+      "Hackers can use stolen passwords for all kinds of nefarious purposes."
+    ]
+  },
+  {
+    "id": "neglect",
+    "word": "neglect",
+    "pronunciation": "/nɪˈglekt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To fail to give enough care or attention to someone or something.",
+      "To fail to do something, often through carelessness."
+    ],
+    "examples": [
+      "The garden had been neglected for years and was full of weeds.",
+      "He neglected to mention that the car had been in an accident."
+    ]
+  },
+  {
+    "id": "negligible",
+    "word": "negligible",
+    "pronunciation": "/ˈneglɪdʒəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["So small or unimportant that it is not worth considering."],
+    "examples": [
+      "The difference in price between the two models is negligible.",
+      "Doctors said the risk of side effects from the vaccine was negligible."
+    ]
+  },
+  {
+    "id": "negotiate",
+    "word": "negotiate",
+    "pronunciation": "/nɪˈgəʊʃieɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To discuss something formally in order to reach an agreement.",
+      "To get past or through an obstacle or difficult route."
+    ],
+    "examples": [
+      "The union is trying to negotiate a better pay deal for nurses.",
+      "The driver carefully negotiated the steep bends on the mountain road."
+    ]
+  },
+  {
+    "id": "neighbour",
+    "word": "neighbour",
+    "pronunciation": "/ˈneɪbə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A person who lives next door to you or very near you."],
+    "examples": [
+      "Our neighbour waters the plants whenever we go on holiday.",
+      "I borrowed a ladder from the neighbour across the road."
+    ]
+  },
+  {
+    "id": "nemesis",
+    "word": "nemesis",
+    "pronunciation": "/ˈneməsɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A long-standing rival or enemy who is very hard to defeat.",
+      "Something that causes a person's downfall or repeated failure."
+    ],
+    "examples": [
+      "The champion finally beat his old nemesis in the semi-final.",
+      "Maths was always my nemesis at school, no matter how hard I studied."
+    ]
+  },
+  {
+    "id": "neologism",
+    "word": "neologism",
+    "pronunciation": "/niˈɒlədʒɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A newly invented word or expression, or an old word used in a new sense."
+    ],
+    "examples": [
+      "Staycation began as a neologism but is now an everyday word.",
+      "The report was full of corporate jargon and the odd clumsy neologism."
+    ]
+  },
+  {
+    "id": "nephew",
+    "word": "nephew",
+    "pronunciation": "/ˈnefjuː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A son of your brother or sister, or of your husband's or wife's brother or sister."
+    ],
+    "examples": [
+      "My nephew is staying with us for the summer holidays.",
+      "She bought her nephew a football for his seventh birthday."
+    ]
+  },
+  {
+    "id": "nepotism",
+    "word": "nepotism",
+    "pronunciation": "/ˈnepətɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The unfair practice of giving jobs or advantages to relatives or friends by those in power."
+    ],
+    "examples": [
+      "Critics accused the mayor of nepotism after his son was given the contract.",
+      "The company introduced strict hiring rules to prevent any suspicion of nepotism."
+    ]
+  },
+  {
+    "id": "nervous",
+    "word": "nervous",
+    "pronunciation": "/ˈnɜːvəs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Feeling worried or slightly afraid about something that is going to happen."
+    ],
+    "examples": [
+      "I always get nervous before speaking in front of a large audience.",
+      "The nervous passenger gripped the armrest as the plane took off."
+    ]
+  },
+  {
+    "id": "nest",
+    "word": "nest",
+    "pronunciation": "/nest/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A structure that a bird builds from twigs, grass or mud to lay its eggs in."
+    ],
+    "examples": [
+      "A pair of robins built a nest in the hedge outside our kitchen.",
+      "We watched the chicks leave the nest for the first time."
+    ]
+  },
+  {
+    "id": "neutral",
+    "word": "neutral",
+    "pronunciation": "/ˈnjuːtrəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not supporting either side in an argument, competition or war.",
+      "Having no strong colour, often pale grey, beige or cream."
+    ],
+    "examples": [
+      "The referee must stay neutral, whatever the crowd thinks.",
+      "They painted the living room in neutral shades to make it feel bigger."
+    ]
+  },
+  {
+    "id": "nexus",
+    "word": "nexus",
+    "pronunciation": "/ˈneksəs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A central point where several things meet or are closely connected.",
+      "A connection or series of links between people, ideas or events."
+    ],
+    "examples": [
+      "The port city became a nexus of trade between Europe and Asia.",
+      "The study explores the nexus between poverty, housing and poor health."
+    ]
+  },
+  {
+    "id": "niche",
+    "word": "niche",
+    "pronunciation": "/niːʃ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A role, job or activity that suits someone perfectly.",
+      "A small, specialised part of a market with its own particular customers.",
+      "A shallow recess in a wall, often used to display an ornament."
+    ],
+    "examples": [
+      "After years of trying different jobs, she found her niche in teaching.",
+      "The shop has carved out a profitable niche selling vintage cameras."
+    ]
+  },
+  {
+    "id": "niece",
+    "word": "niece",
+    "pronunciation": "/niːs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A daughter of your brother or sister, or of your husband's or wife's brother or sister."
+    ],
+    "examples": [
+      "My niece has just started her first year at university.",
+      "He taught his niece how to ride a bike in the park."
+    ]
+  },
+  {
+    "id": "nimble",
+    "word": "nimble",
+    "pronunciation": "/ˈnɪmbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Able to move quickly, lightly and easily.",
+      "Quick and clever in thinking or understanding."
+    ],
+    "examples": [
+      "The goat was nimble enough to climb the rocky cliff with ease.",
+      "Small businesses can be more nimble than large firms when markets change."
+    ]
+  },
+  {
+    "id": "nod",
+    "word": "nod",
+    "pronunciation": "/nɒd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move your head down and up, usually to show agreement or greeting."
+    ],
+    "examples": [
+      "When I asked if she was ready, she just nodded and smiled.",
+      "He gave a quick nod to the guard as he walked through the gate."
+    ]
+  },
+  {
+    "id": "noisome",
+    "word": "noisome",
+    "pronunciation": "/ˈnɔɪsəm/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Having an extremely unpleasant smell, or harmful and offensive in general."
+    ],
+    "examples": [
+      "A noisome odour rose from the stagnant canal in the summer heat.",
+      "The report described the prison's noisome and overcrowded cells."
+    ]
+  },
+  {
+    "id": "noisy",
+    "word": "noisy",
+    "pronunciation": "/ˈnɔɪzi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Making a lot of loud or unpleasant sound."],
+    "examples": [
+      "The café was too noisy for us to have a proper conversation.",
+      "Our noisy neighbours were playing music until two in the morning."
+    ]
+  },
+  {
+    "id": "nomadic",
+    "word": "nomadic",
+    "pronunciation": "/nəʊˈmædɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Moving from place to place rather than living in one fixed home."
+    ],
+    "examples": [
+      "The tribe followed a nomadic way of life, moving with their herds each season.",
+      "Working remotely has allowed him to lead a nomadic life across several countries."
+    ]
+  },
+  {
+    "id": "nomenclature",
+    "word": "nomenclature",
+    "pronunciation": "/nəˈmenklətʃə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A system of names or terms used in a particular science, art or field."
+    ],
+    "examples": [
+      "Botanists follow a strict nomenclature when naming newly discovered plants.",
+      "The new software uses confusing nomenclature for its basic features."
+    ]
+  },
+  {
+    "id": "nominate",
+    "word": "nominate",
+    "pronunciation": "/ˈnɒmɪneɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To formally suggest someone for a job, position or prize.",
+      "To choose someone officially to do a particular task."
+    ],
+    "examples": [
+      "Her colleagues nominated her for the teacher of the year award.",
+      "Each team must nominate a captain before the tournament begins."
+    ]
+  },
+  {
+    "id": "nonchalant",
+    "word": "nonchalant",
+    "pronunciation": "/ˈnɒnʃələnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Appearing calm and relaxed, as if not worried or very interested."
+    ],
+    "examples": [
+      "He tried to look nonchalant as he waited for the exam results.",
+      "Her nonchalant reply suggested she had expected the offer all along."
+    ]
+  },
+  {
+    "id": "nondescript",
+    "word": "nondescript",
+    "pronunciation": "/ˈnɒndɪskrɪpt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very ordinary and lacking any interesting or distinctive features."
+    ],
+    "examples": [
+      "The company's headquarters is a nondescript office block near the motorway.",
+      "He wore a nondescript grey coat so that nobody would notice him."
+    ]
+  },
+  {
+    "id": "noodle",
+    "word": "noodle",
+    "pronunciation": "/ˈnuːdl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long thin strip of pasta or dough, usually boiled and eaten in soup or with sauce."
+    ],
+    "examples": [
+      "We ordered a big bowl of noodle soup with chicken and spring onions.",
+      "She slurped up the last noodle and asked for the bill."
+    ]
+  },
+  {
+    "id": "nostalgia",
+    "word": "nostalgia",
+    "pronunciation": "/nɒˈstældʒə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A sad but pleasant feeling of longing for happy times in the past."
+    ],
+    "examples": [
+      "Hearing that old song filled him with nostalgia for his student days.",
+      "The museum's toy exhibition attracts adults seeking a dose of nostalgia."
+    ]
+  },
+  {
+    "id": "notable",
+    "word": "notable",
+    "pronunciation": "/ˈnəʊtəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Important or interesting enough to deserve attention."],
+    "examples": [
+      "The town is notable for its well-preserved medieval walls.",
+      "One notable exception to the rule is the small island in the north."
+    ]
+  },
+  {
+    "id": "notice",
+    "word": "notice",
+    "pronunciation": "/ˈnəʊtɪs/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To see, hear or become aware of something."],
+    "examples": [
+      "Did you notice that the shop has changed its opening hours?",
+      "I noticed a small scratch on the side of the new car."
+    ]
+  },
+  {
+    "id": "notorious",
+    "word": "notorious",
+    "pronunciation": "/nəʊˈtɔːriəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Famous for something bad, such as a crime, failing or danger."
+    ],
+    "examples": [
+      "This stretch of motorway is notorious for traffic jams on Fridays.",
+      "The hotel was once owned by a notorious smuggler."
+    ]
+  },
+  {
+    "id": "nourish",
+    "word": "nourish",
+    "pronunciation": "/ˈnʌrɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To give a person, animal or plant the food needed to grow and stay healthy.",
+      "To support a feeling, idea or belief so that it grows stronger."
+    ],
+    "examples": [
+      "A balanced diet will nourish your body and help you recover faster.",
+      "Her parents nourished her love of music from an early age."
+    ]
+  },
+  {
+    "id": "novice",
+    "word": "novice",
+    "pronunciation": "/ˈnɒvɪs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who is new to an activity and has little skill or experience."
+    ],
+    "examples": [
+      "This climbing route is too difficult for a complete novice.",
+      "As a novice at chess, he lost every game in the first month."
+    ]
+  },
+  {
+    "id": "nuance",
+    "word": "nuance",
+    "pronunciation": "/ˈnjuːɑːns/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A very slight difference in meaning, feeling, colour or sound."
+    ],
+    "examples": [
+      "A good translator captures every nuance of the original text.",
+      "The debate lacked nuance, with each side simply repeating its slogans."
+    ]
+  },
+  {
+    "id": "nugatory",
+    "word": "nugatory",
+    "pronunciation": "/ˈnjuːgətəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Of no real value or importance.",
+      "Having no legal force or effect."
+    ],
+    "examples": [
+      "The committee dismissed the objections as nugatory and moved on.",
+      "Without a signature, the clause would be rendered nugatory."
+    ]
+  },
+  {
+    "id": "nuisance",
+    "word": "nuisance",
+    "pronunciation": "/ˈnjuːsns/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person, thing or situation that is annoying or causes trouble."
+    ],
+    "examples": [
+      "The pigeons on the balcony have become a real nuisance.",
+      "It is a nuisance having to change trains twice to get to work."
+    ]
+  },
+  {
+    "id": "numerous",
+    "word": "numerous",
+    "pronunciation": "/ˈnjuːmərəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Existing in large numbers; many."],
+    "examples": [
+      "The author has won numerous awards for her children's books.",
+      "We made numerous attempts to contact the landlord, but he never replied."
+    ]
+  },
+  {
+    "id": "nurture",
+    "word": "nurture",
+    "pronunciation": "/ˈnɜːtʃə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To care for and protect a child, plant or young animal while it grows.",
+      "To help someone or something develop and succeed over time."
+    ],
+    "examples": [
+      "The charity works to nurture young talent in poorer neighbourhoods.",
+      "She nurtured the seedlings on her windowsill until spring."
+    ]
+  }
+]

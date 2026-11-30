@@ -1,0 +1,1636 @@
+[
+  {
+    "id": "rabbit",
+    "word": "rabbit",
+    "pronunciation": "/ˈræbɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small furry animal with long ears and a short tail that lives in holes in the ground."
+    ],
+    "examples": [
+      "A rabbit ran across the lane in front of our car.",
+      "The children feed their pet rabbit carrots and fresh hay every morning."
+    ]
+  },
+  {
+    "id": "radical",
+    "word": "radical",
+    "pronunciation": "/ˈrædɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Very new and different from what is usual, affecting the basic nature of something.",
+      "Believing in or supporting extreme political or social change."
+    ],
+    "examples": [
+      "The new manager made radical changes to the way the office was run.",
+      "As a student he joined a radical group that wanted to abolish the monarchy."
+    ]
+  },
+  {
+    "id": "railway",
+    "word": "railway",
+    "pronunciation": "/ˈreɪlweɪ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A track made of metal rails on which trains travel.",
+      "A system of trains, tracks and stations, and the organisation that runs it."
+    ],
+    "examples": [
+      "Our house is close to the railway, so we hear trains all night.",
+      "My grandfather worked on the railway for over forty years."
+    ]
+  },
+  {
+    "id": "rainbow",
+    "word": "rainbow",
+    "pronunciation": "/ˈreɪnbəʊ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A curved band of different colours that appears in the sky when sun shines through rain."
+    ],
+    "examples": [
+      "After the storm, a bright rainbow appeared over the hills.",
+      "The little boy painted a rainbow with every colour in his paint box."
+    ]
+  },
+  {
+    "id": "rampant",
+    "word": "rampant",
+    "pronunciation": "/ˈræmpənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Spreading or growing quickly and in a way that cannot be controlled."
+    ],
+    "examples": [
+      "Corruption was rampant in the city government during those years.",
+      "Weeds grew rampant in the garden while the house stood empty."
+    ]
+  },
+  {
+    "id": "random",
+    "word": "random",
+    "pronunciation": "/ˈrændəm/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Happening or chosen without any plan, pattern or reason.",
+      "Strange or unexpected and not connected to what is happening."
+    ],
+    "examples": [
+      "The winners were picked in a random draw from all the entries.",
+      "A random stranger started telling me about his holiday on the bus."
+    ]
+  },
+  {
+    "id": "rapacious",
+    "word": "rapacious",
+    "pronunciation": "/rəˈpeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Greedy and aggressive in taking money or goods from others."],
+    "examples": [
+      "Tenants complained bitterly about their rapacious landlord and his rising rents.",
+      "The novel paints a dark picture of rapacious traders exploiting the colony."
+    ]
+  },
+  {
+    "id": "rapport",
+    "word": "rapport",
+    "pronunciation": "/ræˈpɔː/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A friendly relationship in which people understand each other and communicate well."
+    ],
+    "examples": [
+      "She quickly built a good rapport with her new students.",
+      "A strong rapport between doctor and patient makes treatment easier."
+    ]
+  },
+  {
+    "id": "rapture",
+    "word": "rapture",
+    "pronunciation": "/ˈræptʃə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A feeling of intense joy, delight or excitement."],
+    "examples": [
+      "The audience listened in rapture as the choir began to sing.",
+      "He described the view from the summit with something close to rapture."
+    ]
+  },
+  {
+    "id": "rarely",
+    "word": "rarely",
+    "pronunciation": "/ˈreəli/",
+    "partOfSpeech": "adverb",
+    "level": "beginner",
+    "meanings": ["Not often, or only on a few occasions."],
+    "examples": [
+      "My brother lives abroad, so I rarely see him these days.",
+      "It rarely snows in this part of the country."
+    ]
+  },
+  {
+    "id": "ratify",
+    "word": "ratify",
+    "pronunciation": "/ˈrætɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make an agreement or treaty official by formally approving or signing it."
+    ],
+    "examples": [
+      "Parliament must ratify the treaty before it can come into force.",
+      "Union members met to ratify the new pay deal."
+    ]
+  },
+  {
+    "id": "rational",
+    "word": "rational",
+    "pronunciation": "/ˈræʃnəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Based on clear thinking and reason rather than emotion.",
+      "Able to think clearly and make sensible judgements."
+    ],
+    "examples": [
+      "There must be a rational explanation for the strange noises in the attic.",
+      "It is hard to stay rational when you are frightened."
+    ]
+  },
+  {
+    "id": "raucous",
+    "word": "raucous",
+    "pronunciation": "/ˈrɔːkəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Making or containing a loud, harsh and unpleasant noise."],
+    "examples": [
+      "Raucous laughter came from the pub across the street.",
+      "The raucous cries of seagulls woke us early every morning."
+    ]
+  },
+  {
+    "id": "rebuke",
+    "word": "rebuke",
+    "pronunciation": "/rɪˈbjuːk/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To speak to someone sharply because you disapprove of what they have done."
+    ],
+    "examples": [
+      "The judge rebuked the lawyer for interrupting the witness.",
+      "She did not rebuke the child but calmly explained why it was wrong."
+    ]
+  },
+  {
+    "id": "recalcitrant",
+    "word": "recalcitrant",
+    "pronunciation": "/rɪˈkælsɪtrənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Stubbornly refusing to obey rules or accept authority."],
+    "examples": [
+      "The new head teacher was determined to win over even the most recalcitrant pupils.",
+      "A few recalcitrant members of the party voted against their own leader."
+    ]
+  },
+  {
+    "id": "receipt",
+    "word": "receipt",
+    "pronunciation": "/rɪˈsiːt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of paper showing that you have paid for something.",
+      "The act of getting something that has been sent or given."
+    ],
+    "examples": [
+      "Keep your receipt in case you need to return the shoes.",
+      "Please confirm receipt of this letter by email."
+    ]
+  },
+  {
+    "id": "recidivism",
+    "word": "recidivism",
+    "pronunciation": "/rɪˈsɪdɪvɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The tendency of a convicted criminal to commit further crimes."
+    ],
+    "examples": [
+      "Education programmes in prisons have been shown to reduce recidivism.",
+      "The report compared rates of recidivism among young and adult offenders."
+    ]
+  },
+  {
+    "id": "recipe",
+    "word": "recipe",
+    "pronunciation": "/ˈresəpi/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A set of instructions explaining how to cook a particular dish.",
+      "A method or set of conditions likely to lead to a particular result."
+    ],
+    "examples": [
+      "This recipe for chocolate cake has been in our family for generations.",
+      "Too much work and too little sleep is a recipe for disaster."
+    ]
+  },
+  {
+    "id": "reckless",
+    "word": "reckless",
+    "pronunciation": "/ˈrekləs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Doing something dangerous without caring about the possible results."
+    ],
+    "examples": [
+      "He was fined for reckless driving on the motorway.",
+      "Spending all your savings on lottery tickets would be reckless."
+    ]
+  },
+  {
+    "id": "recluse",
+    "word": "recluse",
+    "pronunciation": "/rɪˈkluːs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person who lives alone and avoids contact with other people."
+    ],
+    "examples": [
+      "After his wife died, the old painter became a recluse.",
+      "Locals described her as a recluse who rarely left her farmhouse."
+    ]
+  },
+  {
+    "id": "recognise",
+    "word": "recognise",
+    "pronunciation": "/ˈrekəgnaɪz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To know who or what someone or something is because you have seen or heard them before.",
+      "To accept officially that something is true, legal or important."
+    ],
+    "examples": [
+      "I didn't recognise you with your new haircut.",
+      "The award recognises her many years of work for the charity."
+    ]
+  },
+  {
+    "id": "recommend",
+    "word": "recommend",
+    "pronunciation": "/ˌrekəˈmend/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To suggest that someone or something would be good or suitable.",
+      "To advise someone that they should do something."
+    ],
+    "examples": [
+      "Can you recommend a good restaurant near the station?",
+      "Doctors recommend drinking plenty of water in hot weather."
+    ]
+  },
+  {
+    "id": "reconcile",
+    "word": "reconcile",
+    "pronunciation": "/ˈrekənsaɪl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make two people or groups friendly again after a disagreement.",
+      "To find a way for two ideas or facts that seem opposed to exist together."
+    ],
+    "examples": [
+      "The brothers were finally reconciled after years of not speaking.",
+      "It is hard to reconcile her generous words with her selfish actions."
+    ]
+  },
+  {
+    "id": "recondite",
+    "word": "recondite",
+    "pronunciation": "/ˈrekəndaɪt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Little known and understood only by people with specialist knowledge."
+    ],
+    "examples": [
+      "The lecture strayed into recondite details of medieval tax law.",
+      "His essays are full of recondite references that few readers recognise."
+    ]
+  },
+  {
+    "id": "recover",
+    "word": "recover",
+    "pronunciation": "/rɪˈkʌvə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To become well again after an illness or injury.",
+      "To get back something that was lost or stolen.",
+      "To return to a normal state after a period of difficulty."
+    ],
+    "examples": [
+      "It took her several weeks to recover from the operation.",
+      "Police recovered most of the stolen paintings from a warehouse."
+    ]
+  },
+  {
+    "id": "recruit",
+    "word": "recruit",
+    "pronunciation": "/rɪˈkruːt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To find new people to join a company, organisation or the armed forces."
+    ],
+    "examples": [
+      "The hospital is struggling to recruit enough nurses.",
+      "We recruited three volunteers to help run the stall at the fair."
+    ]
+  },
+  {
+    "id": "rectify",
+    "word": "rectify",
+    "pronunciation": "/ˈrektɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To put right something that is wrong or a mistake."],
+    "examples": [
+      "The company promised to rectify the fault at no extra cost.",
+      "We need to rectify this error before the report goes to the board."
+    ]
+  },
+  {
+    "id": "recycle",
+    "word": "recycle",
+    "pronunciation": "/ˌriːˈsaɪkl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To treat used materials such as paper, glass or plastic so they can be used again."
+    ],
+    "examples": [
+      "We recycle all our bottles and newspapers every week.",
+      "This bench is made entirely from recycled plastic."
+    ]
+  },
+  {
+    "id": "redolent",
+    "word": "redolent",
+    "pronunciation": "/ˈredələnt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Strongly suggesting or bringing to mind a particular time, place or feeling.",
+      "Having a strong and pleasant smell of something."
+    ],
+    "examples": [
+      "The old cinema is redolent of the glamour of the nineteen fifties.",
+      "The kitchen was redolent with the scent of fresh bread and cinnamon."
+    ]
+  },
+  {
+    "id": "reduce",
+    "word": "reduce",
+    "pronunciation": "/rɪˈdjuːs/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To make something smaller in size, amount, number or price."],
+    "examples": [
+      "Cycling to work helps reduce traffic and pollution.",
+      "All winter coats have been reduced by half in the sale."
+    ]
+  },
+  {
+    "id": "redundant",
+    "word": "redundant",
+    "pronunciation": "/rɪˈdʌndənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "No longer employed because your job is no longer needed.",
+      "Not needed or useful any more."
+    ],
+    "examples": [
+      "Two hundred workers were made redundant when the factory closed.",
+      "Delete the redundant sentences and the paragraph will read much better."
+    ]
+  },
+  {
+    "id": "reform",
+    "word": "reform",
+    "pronunciation": "/rɪˈfɔːm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A change made to a system, law or organisation in order to improve it."
+    ],
+    "examples": [
+      "The government has promised a major reform of the tax system.",
+      "Campaigners have spent decades calling for prison reform."
+    ]
+  },
+  {
+    "id": "refractory",
+    "word": "refractory",
+    "pronunciation": "/rɪˈfræktəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Stubborn and difficult to control or manage.",
+      "Not responding to medical treatment."
+    ],
+    "examples": [
+      "The farmer struggled to load the refractory mule onto the trailer.",
+      "Specialists were called in to treat the patient's refractory infection."
+    ]
+  },
+  {
+    "id": "refuge",
+    "word": "refuge",
+    "pronunciation": "/ˈrefjuːdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Protection or shelter from danger, trouble or bad weather.",
+      "A place that provides such protection."
+    ],
+    "examples": [
+      "The walkers took refuge in a barn when the storm broke.",
+      "The library became a quiet refuge for her during exam season."
+    ]
+  },
+  {
+    "id": "refund",
+    "word": "refund",
+    "pronunciation": "/ˈriːfʌnd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An amount of money given back to you, for example when you return something you bought."
+    ],
+    "examples": [
+      "The concert was cancelled, so everyone received a full refund.",
+      "I took the broken kettle back to the shop and asked for a refund."
+    ]
+  },
+  {
+    "id": "refuse",
+    "word": "refuse",
+    "pronunciation": "/rɪˈfjuːz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To say or show that you will not do, give or accept something."
+    ],
+    "examples": [
+      "He refused to answer any questions about his private life.",
+      "It was such a generous offer that I couldn't refuse."
+    ]
+  },
+  {
+    "id": "refute",
+    "word": "refute",
+    "pronunciation": "/rɪˈfjuːt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To prove that a statement, theory or accusation is wrong.",
+      "To say firmly that something is not true."
+    ],
+    "examples": [
+      "New research appears to refute the idea that the disease is inherited.",
+      "The minister refuted claims that she had misled parliament."
+    ]
+  },
+  {
+    "id": "regret",
+    "word": "regret",
+    "pronunciation": "/rɪˈgret/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To feel sorry or sad about something you did or did not do."],
+    "examples": [
+      "I regret not learning to swim when I was younger.",
+      "She has never regretted moving to the coast."
+    ]
+  },
+  {
+    "id": "regulate",
+    "word": "regulate",
+    "pronunciation": "/ˈregjuleɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To control an activity or process using rules.",
+      "To control the speed, temperature or amount of something so it works properly."
+    ],
+    "examples": [
+      "A new agency will regulate the sale of medicines online.",
+      "Sweating helps the body regulate its temperature."
+    ]
+  },
+  {
+    "id": "rehearse",
+    "word": "rehearse",
+    "pronunciation": "/rɪˈhɜːs/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To practise a play, piece of music or speech before performing it in public."
+    ],
+    "examples": [
+      "The cast will rehearse every evening for the next two weeks.",
+      "He rehearsed his speech in front of the mirror until he knew it by heart."
+    ]
+  },
+  {
+    "id": "reinforce",
+    "word": "reinforce",
+    "pronunciation": "/ˌriːɪnˈfɔːs/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make an idea, belief or feeling stronger.",
+      "To make a structure or material stronger by adding extra support."
+    ],
+    "examples": [
+      "The film only reinforces old stereotypes about older people.",
+      "Builders used steel bars to reinforce the concrete walls."
+    ]
+  },
+  {
+    "id": "reject",
+    "word": "reject",
+    "pronunciation": "/rɪˈdʒekt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To refuse to accept, believe in or agree to something.",
+      "To refuse to give someone a job, place or opportunity."
+    ],
+    "examples": [
+      "The council rejected the plan to build flats on the playing field.",
+      "Her first novel was rejected by twelve publishers."
+    ]
+  },
+  {
+    "id": "rejoinder",
+    "word": "rejoinder",
+    "pronunciation": "/rɪˈdʒɔɪndə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A quick, clever or critical reply to a remark."],
+    "examples": [
+      "She silenced the heckler with a sharp rejoinder.",
+      "His article was written as a rejoinder to critics of the policy."
+    ]
+  },
+  {
+    "id": "relative",
+    "word": "relative",
+    "pronunciation": "/ˈrelətɪv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A member of your family, such as an aunt, cousin or grandparent."
+    ],
+    "examples": [
+      "We spent the holidays visiting relatives in the north.",
+      "She is a distant relative on my mother's side."
+    ]
+  },
+  {
+    "id": "relax",
+    "word": "relax",
+    "pronunciation": "/rɪˈlæks/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To rest and become calm, especially after work or worry.",
+      "To make a rule or control less strict."
+    ],
+    "examples": [
+      "After a long day, I like to relax with a book and a cup of tea.",
+      "The school has relaxed its rules about uniform."
+    ]
+  },
+  {
+    "id": "relentless",
+    "word": "relentless",
+    "pronunciation": "/rɪˈlentləs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Continuing strongly without stopping or becoming less intense.",
+      "Determined and never giving up, sometimes in a harsh way."
+    ],
+    "examples": [
+      "The relentless rain flooded several roads in the valley.",
+      "Her relentless questioning finally forced him to admit the truth."
+    ]
+  },
+  {
+    "id": "relevant",
+    "word": "relevant",
+    "pronunciation": "/ˈreləvənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Closely connected with the subject or situation being discussed.",
+      "Useful or important to people in their lives today."
+    ],
+    "examples": [
+      "Please attach any relevant documents to your application.",
+      "Teachers try to make history feel relevant to young people."
+    ]
+  },
+  {
+    "id": "reliable",
+    "word": "reliable",
+    "pronunciation": "/rɪˈlaɪəbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Able to be trusted to work well or behave as expected.",
+      "Likely to be correct or true."
+    ],
+    "examples": [
+      "My old car isn't fast, but it's very reliable.",
+      "We need more reliable information before we make a decision."
+    ]
+  },
+  {
+    "id": "relinquish",
+    "word": "relinquish",
+    "pronunciation": "/rɪˈlɪŋkwɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To give up power, control or a right, often unwillingly."],
+    "examples": [
+      "The founder was reluctant to relinquish control of the company.",
+      "He finally relinquished his seat on the board after twenty years."
+    ]
+  },
+  {
+    "id": "reluctant",
+    "word": "reluctant",
+    "pronunciation": "/rɪˈlʌktənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Not willing to do something and therefore slow to do it."],
+    "examples": [
+      "Many witnesses were reluctant to speak to the police.",
+      "She was reluctant to leave the party so early."
+    ]
+  },
+  {
+    "id": "remark",
+    "word": "remark",
+    "pronunciation": "/rɪˈmɑːk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Something that you say to express an opinion or comment on something."
+    ],
+    "examples": [
+      "He made a rude remark about my cooking and then asked for seconds.",
+      "The minister later apologised for her remark about teachers."
+    ]
+  },
+  {
+    "id": "remedy",
+    "word": "remedy",
+    "pronunciation": "/ˈremədi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A treatment or medicine that cures an illness or relieves pain.",
+      "A way of solving or correcting a problem."
+    ],
+    "examples": [
+      "Honey and lemon is a popular home remedy for a sore throat.",
+      "There is no simple remedy for the city's housing shortage."
+    ]
+  },
+  {
+    "id": "remind",
+    "word": "remind",
+    "pronunciation": "/rɪˈmaɪnd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To make someone remember something they need to do or know.",
+      "To make someone think of a similar person, place or thing."
+    ],
+    "examples": [
+      "Please remind me to buy milk on the way home.",
+      "The smell of the sea always reminds me of childhood holidays."
+    ]
+  },
+  {
+    "id": "reminisce",
+    "word": "reminisce",
+    "pronunciation": "/ˌremɪˈnɪs/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To talk or think about pleasant events from the past."],
+    "examples": [
+      "Old school friends gathered to reminisce about their teenage years.",
+      "My grandmother loves to reminisce about dancing in the town hall."
+    ]
+  },
+  {
+    "id": "remonstrate",
+    "word": "remonstrate",
+    "pronunciation": "/ˈremənstreɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To complain or protest strongly to someone about something they have done."
+    ],
+    "examples": [
+      "Several players surrounded the referee to remonstrate about the penalty.",
+      "She remonstrated with the manager over the way staff had been treated."
+    ]
+  },
+  {
+    "id": "remorse",
+    "word": "remorse",
+    "pronunciation": "/rɪˈmɔːs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A strong feeling of guilt and sadness about something wrong you have done."
+    ],
+    "examples": [
+      "The defendant showed no remorse for the harm he had caused.",
+      "Filled with remorse, she wrote a long letter of apology."
+    ]
+  },
+  {
+    "id": "remote",
+    "word": "remote",
+    "pronunciation": "/rɪˈməʊt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Far away from towns and other places where people live.",
+      "Done or controlled from a distance, often using technology.",
+      "Very small or unlikely."
+    ],
+    "examples": [
+      "They spent a week in a remote cabin with no phone signal.",
+      "There is only a remote chance that the flight will leave on time."
+    ]
+  },
+  {
+    "id": "remunerate",
+    "word": "remunerate",
+    "pronunciation": "/rɪˈmjuːnəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To pay someone for work or services they have provided."],
+    "examples": [
+      "Directors will be remunerated according to the company's performance.",
+      "The charity cannot afford to remunerate its trustees."
+    ]
+  },
+  {
+    "id": "renew",
+    "word": "renew",
+    "pronunciation": "/rɪˈnjuː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To extend the period for which an official document or agreement is valid.",
+      "To start doing something again after a pause."
+    ],
+    "examples": [
+      "Don't forget to renew your passport before it expires.",
+      "The two sides renewed their efforts to reach a peace deal."
+    ]
+  },
+  {
+    "id": "rent",
+    "word": "rent",
+    "pronunciation": "/rent/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To pay money regularly to use a house, flat or other property that belongs to someone else.",
+      "To pay to use something for a short time."
+    ],
+    "examples": [
+      "We rent a small flat above a bakery in the town centre.",
+      "You can rent bikes by the hour near the beach."
+    ]
+  },
+  {
+    "id": "repair",
+    "word": "repair",
+    "pronunciation": "/rɪˈpeə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To fix something that is broken, damaged or not working."],
+    "examples": [
+      "How much will it cost to repair the roof?",
+      "My uncle repairs old clocks as a hobby."
+    ]
+  },
+  {
+    "id": "repercussion",
+    "word": "repercussion",
+    "pronunciation": "/ˌriːpəˈkʌʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "An effect of an action or event, usually unwanted and felt for some time afterwards."
+    ],
+    "examples": [
+      "The closure of the mine had serious repercussions for the whole town.",
+      "Nobody fully considered the repercussion of cutting the bus service."
+    ]
+  },
+  {
+    "id": "replace",
+    "word": "replace",
+    "pronunciation": "/rɪˈpleɪs/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To take the place of someone or something.",
+      "To put something new in the place of something old, broken or lost."
+    ],
+    "examples": [
+      "Computers have replaced typewriters in almost every office.",
+      "I need to replace the battery in my watch."
+    ]
+  },
+  {
+    "id": "replenish",
+    "word": "replenish",
+    "pronunciation": "/rɪˈplenɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To fill something up again or bring a supply back to its former level."
+    ],
+    "examples": [
+      "Runners should replenish their fluids after a long race.",
+      "The shop replenishes its shelves every night after closing."
+    ]
+  },
+  {
+    "id": "reprimand",
+    "word": "reprimand",
+    "pronunciation": "/ˈreprɪmɑːnd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To tell someone officially that they have done something wrong."
+    ],
+    "examples": [
+      "The officer was reprimanded for leaving his post without permission.",
+      "Her manager decided to reprimand her privately rather than in front of the team."
+    ]
+  },
+  {
+    "id": "reprobate",
+    "word": "reprobate",
+    "pronunciation": "/ˈreprəbeɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A person who behaves in an immoral or dishonest way, often described with mild humour."
+    ],
+    "examples": [
+      "Her uncle was a charming old reprobate who gambled away his inheritance.",
+      "The hero of the novel is a reprobate who slowly learns to care for others."
+    ]
+  },
+  {
+    "id": "repudiate",
+    "word": "repudiate",
+    "pronunciation": "/rɪˈpjuːdieɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To refuse to accept or be connected with something or someone.",
+      "To deny formally that a claim or accusation is true."
+    ],
+    "examples": [
+      "The party leader moved quickly to repudiate the candidate's comments.",
+      "The company repudiated the contract, claiming it had never been properly signed."
+    ]
+  },
+  {
+    "id": "reputation",
+    "word": "reputation",
+    "pronunciation": "/ˌrepjuˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The general opinion that people have about someone or something, based on past behaviour."
+    ],
+    "examples": [
+      "The restaurant has a reputation for excellent seafood.",
+      "One careless mistake could damage his reputation for years."
+    ]
+  },
+  {
+    "id": "rescind",
+    "word": "rescind",
+    "pronunciation": "/rɪˈsɪnd/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To cancel a law, order or agreement officially so that it no longer applies."
+    ],
+    "examples": [
+      "After the protests, the council voted to rescind the parking charges.",
+      "The university rescinded its offer when it discovered the false references."
+    ]
+  },
+  {
+    "id": "rescue",
+    "word": "rescue",
+    "pronunciation": "/ˈreskjuː/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To save someone or something from danger, harm or a difficult situation."
+    ],
+    "examples": [
+      "Lifeguards rescued two swimmers who were caught in the current.",
+      "The charity rescues dogs that have been abandoned by their owners."
+    ]
+  },
+  {
+    "id": "resemble",
+    "word": "resemble",
+    "pronunciation": "/rɪˈzembl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To look like or be similar to someone or something."],
+    "examples": [
+      "She closely resembles her grandmother at the same age.",
+      "From a distance, the rock formation resembles a sleeping lion."
+    ]
+  },
+  {
+    "id": "resent",
+    "word": "resent",
+    "pronunciation": "/rɪˈzent/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To feel angry or upset about something you think is unfair."],
+    "examples": [
+      "I resent being told what to do by people half my age.",
+      "He resented his brother for always getting the attention."
+    ]
+  },
+  {
+    "id": "reservation",
+    "word": "reservation",
+    "pronunciation": "/ˌrezəˈveɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An arrangement to keep a table, room or seat for someone to use later.",
+      "A feeling of doubt about whether something is good or right."
+    ],
+    "examples": [
+      "I've made a reservation for four people at eight o'clock.",
+      "Some parents still have reservations about the new timetable."
+    ]
+  },
+  {
+    "id": "resident",
+    "word": "resident",
+    "pronunciation": "/ˈrezɪdənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A person who lives in a particular place or building."],
+    "examples": [
+      "Local residents complained about the noise from the new bar.",
+      "Parking on this street is for residents only."
+    ]
+  },
+  {
+    "id": "resign",
+    "word": "resign",
+    "pronunciation": "/rɪˈzaɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To leave a job or position officially and of your own choice."
+    ],
+    "examples": [
+      "The coach decided to resign after the team's worst season in decades.",
+      "She resigned from the committee because she no longer had time."
+    ]
+  },
+  {
+    "id": "resilient",
+    "word": "resilient",
+    "pronunciation": "/rɪˈzɪliənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Able to recover quickly from difficulties, shocks or illness.",
+      "Able to return to its original shape after being bent or pressed."
+    ],
+    "examples": [
+      "Children are often more resilient than adults expect.",
+      "The local economy proved surprisingly resilient during the recession."
+    ]
+  },
+  {
+    "id": "resist",
+    "word": "resist",
+    "pronunciation": "/rɪˈzɪst/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To stop yourself from doing or having something you want.",
+      "To fight against or refuse to accept something."
+    ],
+    "examples": [
+      "I couldn't resist another slice of chocolate cake.",
+      "Workers resisted the plans to cut their holiday allowance."
+    ]
+  },
+  {
+    "id": "resolve",
+    "word": "resolve",
+    "pronunciation": "/rɪˈzɒlv/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To find a solution to a problem or end a disagreement.",
+      "To make a firm decision to do something."
+    ],
+    "examples": [
+      "The two neighbours finally resolved their argument over the fence.",
+      "After the scare, he resolved to give up smoking for good."
+    ]
+  },
+  {
+    "id": "resonate",
+    "word": "resonate",
+    "pronunciation": "/ˈrezəneɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To seem meaningful or familiar to people because it matches their own feelings or experience.",
+      "To produce or be filled with a deep, continuing sound."
+    ],
+    "examples": [
+      "Her speech about rising prices resonated with many voters.",
+      "The church bells resonated through the narrow streets."
+    ]
+  },
+  {
+    "id": "respect",
+    "word": "respect",
+    "pronunciation": "/rɪˈspekt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A feeling of admiration for someone because of their qualities or achievements.",
+      "Polite and careful behaviour towards someone or something considered important."
+    ],
+    "examples": [
+      "She earned the respect of her colleagues through years of hard work.",
+      "Visitors are asked to show respect by staying quiet in the temple."
+    ]
+  },
+  {
+    "id": "respite",
+    "word": "respite",
+    "pronunciation": "/ˈrespaɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A short period of rest or relief from something difficult or unpleasant."
+    ],
+    "examples": [
+      "The afternoon shower brought a welcome respite from the heat.",
+      "Carers need occasional respite from looking after their relatives."
+    ]
+  },
+  {
+    "id": "restitution",
+    "word": "restitution",
+    "pronunciation": "/ˌrestɪˈtjuːʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The return of something lost or stolen to its proper owner.",
+      "Payment made to someone for loss, damage or injury they have suffered."
+    ],
+    "examples": [
+      "The museum agreed to make restitution of the stolen artworks.",
+      "The court ordered him to pay restitution to the families he had cheated."
+    ]
+  },
+  {
+    "id": "restore",
+    "word": "restore",
+    "pronunciation": "/rɪˈstɔː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To repair an old building or object so that it looks as it did originally.",
+      "To bring back a situation, feeling or system that existed before."
+    ],
+    "examples": [
+      "Volunteers spent five years working to restore the old steam engine.",
+      "Engineers worked through the night to restore power to the area."
+    ]
+  },
+  {
+    "id": "restrict",
+    "word": "restrict",
+    "pronunciation": "/rɪˈstrɪkt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To limit the size, amount or range of something.",
+      "To control what someone can do or where they can go."
+    ],
+    "examples": [
+      "The new rules restrict the number of cars allowed in the city centre.",
+      "Access to the beach is restricted during the nesting season."
+    ]
+  },
+  {
+    "id": "retain",
+    "word": "retain",
+    "pronunciation": "/rɪˈteɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To keep or continue to have something.",
+      "To keep facts or information in your memory."
+    ],
+    "examples": [
+      "The village has retained much of its old character.",
+      "I read the chapter twice but couldn't retain any of the dates."
+    ]
+  },
+  {
+    "id": "reticent",
+    "word": "reticent",
+    "pronunciation": "/ˈretɪsnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Unwilling to share your thoughts or feelings or to talk about yourself."
+    ],
+    "examples": [
+      "He is usually reticent about his years in the army.",
+      "The normally reticent author spoke openly at the festival."
+    ]
+  },
+  {
+    "id": "retire",
+    "word": "retire",
+    "pronunciation": "/rɪˈtaɪə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To stop working, usually because you have reached a certain age.",
+      "To leave a place, especially to go somewhere quieter or to bed."
+    ],
+    "examples": [
+      "My parents plan to retire to a cottage by the sea.",
+      "She retired from professional tennis at the age of thirty."
+    ]
+  },
+  {
+    "id": "reveal",
+    "word": "reveal",
+    "pronunciation": "/rɪˈviːl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make known something that was secret or unknown.",
+      "To allow something hidden to be seen."
+    ],
+    "examples": [
+      "The survey revealed that most people sleep less than seven hours.",
+      "When the curtain rose, it revealed a stage covered in snow."
+    ]
+  },
+  {
+    "id": "revenue",
+    "word": "revenue",
+    "pronunciation": "/ˈrevənjuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The money that a business or government receives, especially from sales or taxes."
+    ],
+    "examples": [
+      "Advertising is the main source of revenue for the website.",
+      "The tax on fuel brings in billions in revenue every year."
+    ]
+  },
+  {
+    "id": "revere",
+    "word": "revere",
+    "pronunciation": "/rɪˈvɪə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To feel deep respect and admiration for someone or something."
+    ],
+    "examples": [
+      "Many musicians still revere him as the greatest guitarist of his generation.",
+      "The ancient forest is revered by the people who live around it."
+    ]
+  },
+  {
+    "id": "reward",
+    "word": "reward",
+    "pronunciation": "/rɪˈwɔːd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something given to someone in return for good behaviour, work or help.",
+      "Money offered for information or for finding something lost."
+    ],
+    "examples": [
+      "The children got ice cream as a reward for tidying their rooms.",
+      "Police are offering a reward for information about the robbery."
+    ]
+  },
+  {
+    "id": "rhetoric",
+    "word": "rhetoric",
+    "pronunciation": "/ˈretərɪk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Speech or writing meant to persuade or impress, often lacking sincerity or substance.",
+      "The art of using language effectively to persuade people."
+    ],
+    "examples": [
+      "Voters are tired of empty rhetoric and want real action on housing.",
+      "Students of rhetoric learn how great speeches are structured."
+    ]
+  },
+  {
+    "id": "rhythm",
+    "word": "rhythm",
+    "pronunciation": "/ˈrɪðəm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A regular, repeated pattern of sounds or beats in music.",
+      "A regular pattern of movement or activity."
+    ],
+    "examples": [
+      "The audience clapped along to the rhythm of the drums.",
+      "It took me a few weeks to get used to the rhythm of night shifts."
+    ]
+  },
+  {
+    "id": "ribbon",
+    "word": "ribbon",
+    "pronunciation": "/ˈrɪbən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long narrow strip of cloth used to tie things or for decoration."
+    ],
+    "examples": [
+      "She tied her hair back with a red ribbon.",
+      "The mayor cut the ribbon to open the new bridge."
+    ]
+  },
+  {
+    "id": "rigid",
+    "word": "rigid",
+    "pronunciation": "/ˈrɪdʒɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Stiff and not able to bend or be bent easily.",
+      "Strict and very difficult to change."
+    ],
+    "examples": [
+      "The tent is held up by a rigid metal frame.",
+      "The school had rigid rules about what pupils could wear."
+    ]
+  },
+  {
+    "id": "ripe",
+    "word": "ripe",
+    "pronunciation": "/raɪp/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Fully grown and ready to be eaten.",
+      "Ready or suitable for something to happen."
+    ],
+    "examples": [
+      "Leave the bananas for a few more days until they are ripe.",
+      "The old factory site is ripe for development."
+    ]
+  },
+  {
+    "id": "risk",
+    "word": "risk",
+    "pronunciation": "/rɪsk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The possibility that something bad or dangerous might happen.",
+      "Something or someone likely to cause harm or loss."
+    ],
+    "examples": [
+      "Wearing a helmet reduces the risk of serious head injury.",
+      "Investing all your money in one company is a big risk."
+    ]
+  },
+  {
+    "id": "ritual",
+    "word": "ritual",
+    "pronunciation": "/ˈrɪtʃuəl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A set of actions performed in a fixed order, especially as part of a religious ceremony.",
+      "Something a person does regularly in the same way."
+    ],
+    "examples": [
+      "The wedding included an ancient ritual of sharing bread and salt.",
+      "Reading the newspaper over breakfast is my Sunday ritual."
+    ]
+  },
+  {
+    "id": "rival",
+    "word": "rival",
+    "pronunciation": "/ˈraɪvl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person, team or business competing with another for the same thing."
+    ],
+    "examples": [
+      "The two clubs have been bitter rivals for over a century.",
+      "The company lost many customers to a cheaper rival."
+    ]
+  },
+  {
+    "id": "roast",
+    "word": "roast",
+    "pronunciation": "/rəʊst/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To cook food such as meat or vegetables in an oven or over a fire."
+    ],
+    "examples": [
+      "We usually roast a chicken with potatoes on Sundays.",
+      "They roasted chestnuts over the campfire."
+    ]
+  },
+  {
+    "id": "robust",
+    "word": "robust",
+    "pronunciation": "/rəʊˈbʌst/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Strong and healthy, or unlikely to break or fail.",
+      "Strong and determined in expressing opinions or taking action."
+    ],
+    "examples": [
+      "These robust plastic chairs can be left outside all year.",
+      "The government faced robust criticism over its handling of the floods."
+    ]
+  },
+  {
+    "id": "rotate",
+    "word": "rotate",
+    "pronunciation": "/rəʊˈteɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To turn in a circle around a central point.",
+      "To take turns doing a job or to change things in a regular order."
+    ],
+    "examples": [
+      "The earth rotates once every twenty four hours.",
+      "The nurses rotate between day and night shifts each month."
+    ]
+  },
+  {
+    "id": "rough",
+    "word": "rough",
+    "pronunciation": "/rʌf/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Having a surface that is not smooth or even.",
+      "Not exact or detailed.",
+      "Violent, wild or unpleasant."
+    ],
+    "examples": [
+      "The bark of the old tree felt rough under my hand.",
+      "Can you give me a rough idea of how much it will cost?"
+    ]
+  },
+  {
+    "id": "route",
+    "word": "route",
+    "pronunciation": "/ruːt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A way of getting from one place to another.",
+      "A fixed path regularly followed by a bus, train or delivery service."
+    ],
+    "examples": [
+      "We took the coastal route because the views are better.",
+      "This bus route has been cancelled during the roadworks."
+    ]
+  },
+  {
+    "id": "routine",
+    "word": "routine",
+    "pronunciation": "/ruːˈtiːn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The usual order and way in which you regularly do things.",
+      "A set series of movements or jokes that form part of a performance."
+    ],
+    "examples": [
+      "Going for a run before work is part of my daily routine.",
+      "The gymnasts practised their routine until every move was perfect."
+    ]
+  },
+  {
+    "id": "rubbish",
+    "word": "rubbish",
+    "pronunciation": "/ˈrʌbɪʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Things that are no longer wanted or needed and are thrown away.",
+      "Something that is nonsense or of very poor quality."
+    ],
+    "examples": [
+      "Please put your rubbish in the bin before you leave.",
+      "Don't talk rubbish, you know that isn't true."
+    ]
+  },
+  {
+    "id": "rubric",
+    "word": "rubric",
+    "pronunciation": "/ˈruːbrɪk/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A set of instructions or rules, especially at the top of an exam paper.",
+      "A guide listing the standards used to assess a piece of work."
+    ],
+    "examples": [
+      "Read the rubric carefully before you start answering the questions.",
+      "Teachers marked every essay against the same detailed rubric."
+    ]
+  },
+  {
+    "id": "rude",
+    "word": "rude",
+    "pronunciation": "/ruːd/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Not polite and showing no respect for other people."],
+    "examples": [
+      "It's rude to look at your phone while someone is talking to you.",
+      "The waiter was so rude that we left without ordering."
+    ]
+  },
+  {
+    "id": "rudimentary",
+    "word": "rudimentary",
+    "pronunciation": "/ˌruːdɪˈmentri/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Dealing with only the most basic facts or principles.",
+      "Simple and not highly developed."
+    ],
+    "examples": [
+      "I have only a rudimentary knowledge of Spanish.",
+      "The early settlers lived in rudimentary huts made of mud and straw."
+    ]
+  },
+  {
+    "id": "ruin",
+    "word": "ruin",
+    "pronunciation": "/ˈruːɪn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To spoil or destroy something completely.",
+      "To cause someone to lose all their money or position."
+    ],
+    "examples": [
+      "The heavy rain ruined our plans for a picnic.",
+      "Don't let one bad comment ruin your whole day."
+    ]
+  },
+  {
+    "id": "ruminate",
+    "word": "ruminate",
+    "pronunciation": "/ˈruːmɪneɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To think deeply and carefully about something for a long time."
+    ],
+    "examples": [
+      "He sat by the window to ruminate on what his boss had said.",
+      "There is no point trying to ruminate over mistakes you can't change."
+    ]
+  },
+  {
+    "id": "rural",
+    "word": "rural",
+    "pronunciation": "/ˈrʊərəl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Relating to the countryside rather than towns and cities."],
+    "examples": [
+      "Many rural areas still have very slow internet connections.",
+      "She swapped city life for a quiet rural village."
+    ]
+  },
+  {
+    "id": "rush",
+    "word": "rush",
+    "pronunciation": "/rʌʃ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move or do something very quickly, often too quickly.",
+      "To take someone or something somewhere urgently."
+    ],
+    "examples": [
+      "There's plenty of time, so you don't need to rush.",
+      "The injured cyclist was rushed to hospital."
+    ]
+  },
+  {
+    "id": "rusty",
+    "word": "rusty",
+    "pronunciation": "/ˈrʌsti/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Covered with the reddish brown coating that forms on iron when it gets wet.",
+      "Less good at something than before because you have not practised it."
+    ],
+    "examples": [
+      "The gate was so rusty that it squeaked every time we opened it.",
+      "My French is a bit rusty, but I can still order a meal."
+    ]
+  },
+  {
+    "id": "ruthless",
+    "word": "ruthless",
+    "pronunciation": "/ˈruːθləs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Willing to hurt others in order to get what you want, without feeling pity."
+    ],
+    "examples": [
+      "The film's villain is a ruthless businessman who will stop at nothing.",
+      "She was ruthless in cutting anything unnecessary from the budget."
+    ]
+  }
+]

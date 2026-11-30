@@ -1,0 +1,285 @@
+[
+  {
+    "id": "jaded",
+    "word": "jaded",
+    "pronunciation": "/ˈdʒeɪdɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Tired, bored or no longer enthusiastic because of having had too much of something."
+    ],
+    "examples": [
+      "After twenty years in the industry, she had become jaded about new marketing trends.",
+      "Even jaded critics admitted that the young pianist's performance was remarkable."
+    ]
+  },
+  {
+    "id": "jargon",
+    "word": "jargon",
+    "pronunciation": "/ˈdʒɑːgən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Special words used by a particular group or profession that outsiders find hard to understand."
+    ],
+    "examples": [
+      "The contract was so full of legal jargon that I had to ask a friend to explain it.",
+      "Good teachers avoid jargon when they introduce a new subject to beginners."
+    ]
+  },
+  {
+    "id": "jealous",
+    "word": "jealous",
+    "pronunciation": "/ˈdʒeləs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Unhappy and resentful because someone has something you want.",
+      "Worried that someone you love may prefer another person."
+    ],
+    "examples": [
+      "My little brother was jealous when I got a new bike for my birthday.",
+      "He gets jealous whenever his girlfriend talks to other men at parties."
+    ]
+  },
+  {
+    "id": "jejune",
+    "word": "jejune",
+    "pronunciation": "/dʒɪˈdʒuːn/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Naive and simplistic in a way that suggests a lack of experience.",
+      "Dull and lacking in interest or substance."
+    ],
+    "examples": [
+      "The reviewer dismissed the novel's view of politics as jejune and sentimental.",
+      "His early essays now strike him as jejune, though they were praised at the time."
+    ]
+  },
+  {
+    "id": "jeopardise",
+    "word": "jeopardise",
+    "pronunciation": "/ˈdʒepədaɪz/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To put something such as a plan, a job or someone's safety at risk."
+    ],
+    "examples": [
+      "One careless mistake could jeopardise the whole project.",
+      "She refused to say anything that might jeopardise the investigation."
+    ]
+  },
+  {
+    "id": "jewellery",
+    "word": "jewellery",
+    "pronunciation": "/ˈdʒuːəlri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Decorative objects such as rings, necklaces and bracelets worn on the body."
+    ],
+    "examples": [
+      "She keeps her grandmother's jewellery in a small wooden box.",
+      "The market stall sells handmade jewellery and leather bags."
+    ]
+  },
+  {
+    "id": "jog",
+    "word": "jog",
+    "pronunciation": "/dʒɒg/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To run at a slow, steady pace, usually for exercise.",
+      "To knock or push something lightly by accident."
+    ],
+    "examples": [
+      "I like to jog around the park before work.",
+      "Try not to jog the table while I'm pouring the tea."
+    ]
+  },
+  {
+    "id": "jolt",
+    "word": "jolt",
+    "pronunciation": "/dʒəʊlt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A sudden rough movement or shake.",
+      "A sudden shock or surprise that affects you strongly."
+    ],
+    "examples": [
+      "The train stopped with a jolt, and several passengers lost their balance.",
+      "The bad exam result gave him a jolt and made him study harder."
+    ]
+  },
+  {
+    "id": "journey",
+    "word": "journey",
+    "pronunciation": "/ˈdʒɜːni/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An act of travelling from one place to another, especially over a long distance."
+    ],
+    "examples": [
+      "The journey from London to Edinburgh takes about four hours by train.",
+      "We stopped twice for snacks during the long journey to the coast."
+    ]
+  },
+  {
+    "id": "jovial",
+    "word": "jovial",
+    "pronunciation": "/ˈdʒəʊviəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Cheerful, friendly and good-humoured."],
+    "examples": [
+      "Our jovial landlord always had a funny story to tell.",
+      "The mood at the reunion was jovial, with plenty of laughter."
+    ]
+  },
+  {
+    "id": "judgement",
+    "word": "judgement",
+    "pronunciation": "/ˈdʒʌdʒmənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The ability to make sensible decisions or form wise opinions.",
+      "An official decision made by a court or a judge."
+    ],
+    "examples": [
+      "I trust her judgement when it comes to hiring new staff.",
+      "The court will deliver its judgement next Thursday."
+    ]
+  },
+  {
+    "id": "judicious",
+    "word": "judicious",
+    "pronunciation": "/dʒuˈdɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Showing good sense and careful thought in making decisions."],
+    "examples": [
+      "With judicious use of the budget, the school bought new computers and books.",
+      "A judicious editor cut the chapter without losing its best ideas."
+    ]
+  },
+  {
+    "id": "juggle",
+    "word": "juggle",
+    "pronunciation": "/ˈdʒʌgl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To keep several objects moving in the air by throwing and catching them.",
+      "To manage several tasks or responsibilities at the same time."
+    ],
+    "examples": [
+      "The clown could juggle five oranges while riding a unicycle.",
+      "Many parents have to juggle work and childcare every day."
+    ]
+  },
+  {
+    "id": "juicy",
+    "word": "juicy",
+    "pronunciation": "/ˈdʒuːsi/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Full of liquid and pleasant to eat.",
+      "Interesting and exciting, especially because of scandalous details."
+    ],
+    "examples": [
+      "These peaches are so juicy that they drip down your chin.",
+      "She couldn't wait to share the juicy gossip about her neighbours."
+    ]
+  },
+  {
+    "id": "jumper",
+    "word": "jumper",
+    "pronunciation": "/ˈdʒʌmpə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A warm knitted piece of clothing with sleeves, worn on the upper body."
+    ],
+    "examples": [
+      "Take a jumper with you because it gets cold in the evening.",
+      "My aunt knitted me a red jumper for the winter."
+    ]
+  },
+  {
+    "id": "junk",
+    "word": "junk",
+    "pronunciation": "/dʒʌŋk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Old or unwanted things that have little use or value."],
+    "examples": [
+      "The garage is full of junk that nobody has touched for years.",
+      "We sold most of our junk at a car boot sale."
+    ]
+  },
+  {
+    "id": "jurisprudence",
+    "word": "jurisprudence",
+    "pronunciation": "/ˌdʒʊərɪsˈpruːdns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The theory and philosophy of law.",
+      "A body of law developed through the decisions of courts."
+    ],
+    "examples": [
+      "She studied jurisprudence before specialising in human rights law.",
+      "The ruling marked a turning point in the country's employment jurisprudence."
+    ]
+  },
+  {
+    "id": "justify",
+    "word": "justify",
+    "pronunciation": "/ˈdʒʌstɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To show or explain that a decision or action is reasonable or right."
+    ],
+    "examples": [
+      "How can the council justify spending so much on a new office?",
+      "You don't need to justify your choices to anyone."
+    ]
+  },
+  {
+    "id": "juvenile",
+    "word": "juvenile",
+    "pronunciation": "/ˈdʒuːvənaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Relating to young people who are not yet adults.",
+      "Silly and childish in a way that is annoying in an adult."
+    ],
+    "examples": [
+      "The charity works with juvenile offenders to help them find jobs.",
+      "His juvenile jokes made the meeting drag on much longer than necessary."
+    ]
+  },
+  {
+    "id": "juxtapose",
+    "word": "juxtapose",
+    "pronunciation": "/ˌdʒʌkstəˈpəʊz/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To place two things side by side so that their differences stand out."
+    ],
+    "examples": [
+      "The exhibition will juxtapose ancient pottery with modern sculpture.",
+      "The film likes to juxtapose scenes of great wealth and extreme poverty."
+    ]
+  }
+]

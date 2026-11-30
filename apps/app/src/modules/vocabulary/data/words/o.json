@@ -1,0 +1,827 @@
+[
+  {
+    "id": "obdurate",
+    "word": "obdurate",
+    "pronunciation": "/ˈɒbdjərət/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Stubbornly refusing to change an opinion or course of action, despite argument or persuasion."
+    ],
+    "examples": [
+      "The minister remained obdurate in the face of mounting public criticism.",
+      "Months of negotiation failed to soften the obdurate landlord."
+    ]
+  },
+  {
+    "id": "obey",
+    "word": "obey",
+    "pronunciation": "/əˈbeɪ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To do what a person, rule or law tells you to do."],
+    "examples": [
+      "Drivers must obey the speed limit near schools.",
+      "The puppy finally obeyed when I told it to sit."
+    ]
+  },
+  {
+    "id": "obfuscate",
+    "word": "obfuscate",
+    "pronunciation": "/ˈɒbfʌskeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To make something deliberately unclear or difficult to understand."
+    ],
+    "examples": [
+      "The report seemed designed to obfuscate the true cost of the scheme.",
+      "Politicians sometimes obfuscate rather than admit a mistake."
+    ]
+  },
+  {
+    "id": "objective",
+    "word": "objective",
+    "pronunciation": "/əbˈdʒektɪv/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Something that you plan or hope to achieve."],
+    "examples": [
+      "Our main objective this year is to reduce waiting times.",
+      "The team achieved every objective set out in the plan."
+    ]
+  },
+  {
+    "id": "obligation",
+    "word": "obligation",
+    "pronunciation": "/ˌɒblɪˈgeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Something you must do because of a law, a promise or a sense of duty."
+    ],
+    "examples": [
+      "Employers have a legal obligation to keep their staff safe.",
+      "You are under no obligation to buy anything after the free trial."
+    ]
+  },
+  {
+    "id": "oblivious",
+    "word": "oblivious",
+    "pronunciation": "/əˈblɪviəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not aware of what is happening around you."],
+    "examples": [
+      "He sat reading, completely oblivious to the noise in the room.",
+      "Tourists wandered past, oblivious of the history beneath their feet."
+    ]
+  },
+  {
+    "id": "obscure",
+    "word": "obscure",
+    "pronunciation": "/əbˈskjʊə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not well known or famous.",
+      "Hard to understand or not clearly expressed."
+    ],
+    "examples": [
+      "The film was based on an obscure novel from the nineteenth century.",
+      "For some obscure reason, the meeting was moved to Saturday."
+    ]
+  },
+  {
+    "id": "obsequious",
+    "word": "obsequious",
+    "pronunciation": "/əbˈsiːkwiəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Too eager to please or obey people, in a way that seems insincere."
+    ],
+    "examples": [
+      "The obsequious waiter kept refilling our glasses and praising our choices.",
+      "She was tired of obsequious assistants who agreed with everything she said."
+    ]
+  },
+  {
+    "id": "observe",
+    "word": "observe",
+    "pronunciation": "/əbˈzɜːv/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To watch someone or something carefully, especially to learn more.",
+      "To follow a rule, law or custom."
+    ],
+    "examples": [
+      "Scientists observe the birds for several hours each day.",
+      "Visitors are asked to observe a minute's silence at eleven o'clock."
+    ]
+  },
+  {
+    "id": "obsolete",
+    "word": "obsolete",
+    "pronunciation": "/ˈɒbsəliːt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "No longer used because something newer or better has replaced it."
+    ],
+    "examples": [
+      "Video recorders became obsolete once people could stream films online.",
+      "Much of the factory's equipment is now obsolete."
+    ]
+  },
+  {
+    "id": "obstacle",
+    "word": "obstacle",
+    "pronunciation": "/ˈɒbstəkl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Something that blocks your way or makes progress more difficult."
+    ],
+    "examples": [
+      "Lack of money is the biggest obstacle to finishing the project.",
+      "The horse jumped over every obstacle on the course."
+    ]
+  },
+  {
+    "id": "obstinate",
+    "word": "obstinate",
+    "pronunciation": "/ˈɒbstɪnət/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Refusing to change your mind or behaviour, even when it would be sensible."
+    ],
+    "examples": [
+      "My obstinate grandfather still refuses to use a mobile phone.",
+      "The child gave an obstinate shake of the head and folded her arms."
+    ]
+  },
+  {
+    "id": "obtain",
+    "word": "obtain",
+    "pronunciation": "/əbˈteɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To get something, especially through effort or a formal process."
+    ],
+    "examples": [
+      "You need to obtain a visa before you travel.",
+      "The journalist obtained a copy of the secret report."
+    ]
+  },
+  {
+    "id": "obviate",
+    "word": "obviate",
+    "pronunciation": "/ˈɒbvieɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To remove a need or difficulty so that something becomes unnecessary."
+    ],
+    "examples": [
+      "The new software should obviate the need for paper forms.",
+      "Careful planning can obviate many problems before they arise."
+    ]
+  },
+  {
+    "id": "occasion",
+    "word": "occasion",
+    "pronunciation": "/əˈkeɪʒn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A particular time when something happens.",
+      "A special event or celebration."
+    ],
+    "examples": [
+      "I have met her on several occasions at the gym.",
+      "We saved the expensive wine for a special occasion."
+    ]
+  },
+  {
+    "id": "occupy",
+    "word": "occupy",
+    "pronunciation": "/ˈɒkjupaɪ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To fill or use a space, time or position.",
+      "To take control of a place by military force."
+    ],
+    "examples": [
+      "Books and papers occupy most of the shelves in his study.",
+      "Enemy troops began to occupy the town in the spring."
+    ]
+  },
+  {
+    "id": "occur",
+    "word": "occur",
+    "pronunciation": "/əˈkɜː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To happen, especially without being planned.",
+      "To come into someone's mind as an idea."
+    ],
+    "examples": [
+      "The accident occurred just after midnight on the motorway.",
+      "It didn't occur to me that the shop might be closed."
+    ]
+  },
+  {
+    "id": "odd",
+    "word": "odd",
+    "pronunciation": "/ɒd/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Strange or unusual in a surprising way.",
+      "Describing a number that cannot be divided exactly by two."
+    ],
+    "examples": [
+      "It's odd that nobody answered the phone all morning.",
+      "Three, five and seven are odd numbers."
+    ]
+  },
+  {
+    "id": "offend",
+    "word": "offend",
+    "pronunciation": "/əˈfend/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To upset or hurt someone's feelings by being rude or careless."
+    ],
+    "examples": [
+      "I didn't mean to offend you with my comment about your cooking.",
+      "Many viewers were offended by the advert."
+    ]
+  },
+  {
+    "id": "offer",
+    "word": "offer",
+    "pronunciation": "/ˈɒfə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To ask someone whether they would like something.",
+      "To say that you are willing to do something for someone."
+    ],
+    "examples": [
+      "Can I offer you a cup of coffee while you wait?",
+      "My neighbour offered to water the plants while we were away."
+    ]
+  },
+  {
+    "id": "officious",
+    "word": "officious",
+    "pronunciation": "/əˈfɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Too eager to tell people what to do or to enforce minor rules."
+    ],
+    "examples": [
+      "An officious guard insisted on checking every bag twice.",
+      "The new manager's officious manner quickly annoyed the staff."
+    ]
+  },
+  {
+    "id": "offspring",
+    "word": "offspring",
+    "pronunciation": "/ˈɒfsprɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The child or children of a person, or the young of an animal."
+    ],
+    "examples": [
+      "Many birds feed their offspring for weeks after they hatch.",
+      "Parents naturally want the best for their offspring."
+    ]
+  },
+  {
+    "id": "omelette",
+    "word": "omelette",
+    "pronunciation": "/ˈɒmlət/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A dish of beaten eggs cooked in a pan, often folded around a filling."
+    ],
+    "examples": [
+      "I made a cheese omelette for breakfast.",
+      "The café serves a delicious mushroom omelette with toast."
+    ]
+  },
+  {
+    "id": "ominous",
+    "word": "ominous",
+    "pronunciation": "/ˈɒmɪnəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Suggesting that something bad is going to happen."],
+    "examples": [
+      "Ominous dark clouds gathered over the hills.",
+      "There was an ominous silence after the head teacher entered the room."
+    ]
+  },
+  {
+    "id": "onerous",
+    "word": "onerous",
+    "pronunciation": "/ˈəʊnərəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Needing a lot of effort and causing difficulty or worry."],
+    "examples": [
+      "Small businesses complain that the new paperwork is onerous.",
+      "Caring for her sick father became an onerous responsibility."
+    ]
+  },
+  {
+    "id": "ongoing",
+    "word": "ongoing",
+    "pronunciation": "/ˈɒngəʊɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Continuing to exist or happen, without having ended."],
+    "examples": [
+      "Police said the investigation is ongoing.",
+      "The museum has an ongoing programme of repairs."
+    ]
+  },
+  {
+    "id": "onion",
+    "word": "onion",
+    "pronunciation": "/ˈʌnjən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A round vegetable with a strong smell and taste, made of many layers."
+    ],
+    "examples": [
+      "Chop the onion finely and fry it in a little oil.",
+      "Cutting an onion always makes my eyes water."
+    ]
+  },
+  {
+    "id": "opaque",
+    "word": "opaque",
+    "pronunciation": "/əʊˈpeɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not allowing light to pass through, so you cannot see through it.",
+      "Difficult to understand or explain."
+    ],
+    "examples": [
+      "The bathroom window is made of opaque glass.",
+      "The company's pricing rules are opaque even to its own staff."
+    ]
+  },
+  {
+    "id": "opinion",
+    "word": "opinion",
+    "pronunciation": "/əˈpɪnjən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["What you think or believe about something."],
+    "examples": [
+      "In my opinion, the second film was better than the first.",
+      "She asked for my opinion on her new haircut."
+    ]
+  },
+  {
+    "id": "opponent",
+    "word": "opponent",
+    "pronunciation": "/əˈpəʊnənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person you compete against in a game, contest or argument.",
+      "Someone who disagrees with an idea or plan."
+    ],
+    "examples": [
+      "She shook hands with her opponent before the match began.",
+      "He has been a strong opponent of the new airport for years."
+    ]
+  },
+  {
+    "id": "opposite",
+    "word": "opposite",
+    "pronunciation": "/ˈɒpəzɪt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Completely different from something else.",
+      "Facing or on the other side of something."
+    ],
+    "examples": [
+      "My sister and I have opposite tastes in music.",
+      "The bakery is on the opposite side of the road."
+    ]
+  },
+  {
+    "id": "optimistic",
+    "word": "optimistic",
+    "pronunciation": "/ˌɒptɪˈmɪstɪk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Hopeful and confident that good things will happen."],
+    "examples": [
+      "Doctors are optimistic that she will make a full recovery.",
+      "Despite the rain, we were optimistic about the match going ahead."
+    ]
+  },
+  {
+    "id": "opulent",
+    "word": "opulent",
+    "pronunciation": "/ˈɒpjələnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Showing great wealth and luxury."],
+    "examples": [
+      "The hotel lobby was opulent, with marble floors and gold mirrors.",
+      "They lived an opulent lifestyle until the business collapsed."
+    ]
+  },
+  {
+    "id": "orbit",
+    "word": "orbit",
+    "pronunciation": "/ˈɔːbɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The curved path of a planet, moon or satellite around a larger body in space."
+    ],
+    "examples": [
+      "The satellite will stay in orbit for about ten years.",
+      "The Earth takes a year to complete its orbit around the Sun."
+    ]
+  },
+  {
+    "id": "orchestra",
+    "word": "orchestra",
+    "pronunciation": "/ˈɔːkɪstrə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large group of musicians who play classical music together."
+    ],
+    "examples": [
+      "My cousin plays the violin in the school orchestra.",
+      "The orchestra performed in the park on Sunday afternoon."
+    ]
+  },
+  {
+    "id": "ordinary",
+    "word": "ordinary",
+    "pronunciation": "/ˈɔːdnri/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Normal or usual, with nothing special about it."],
+    "examples": [
+      "It was just an ordinary day until the phone rang.",
+      "The book tells the stories of ordinary people during the war."
+    ]
+  },
+  {
+    "id": "organise",
+    "word": "organise",
+    "pronunciation": "/ˈɔːgənaɪz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To plan and arrange an event or activity.",
+      "To put things into a sensible order."
+    ],
+    "examples": [
+      "We need someone to organise the office party this year.",
+      "I spent the weekend trying to organise my wardrobe."
+    ]
+  },
+  {
+    "id": "origin",
+    "word": "origin",
+    "pronunciation": "/ˈɒrɪdʒɪn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The point or place where something begins or comes from.",
+      "A person's family background or the country they come from."
+    ],
+    "examples": [
+      "Nobody knows the exact origin of the old song.",
+      "The city welcomes people of every national origin."
+    ]
+  },
+  {
+    "id": "oscillate",
+    "word": "oscillate",
+    "pronunciation": "/ˈɒsɪleɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To move repeatedly back and forth between two points.",
+      "To keep changing between two opinions, feelings or states."
+    ],
+    "examples": [
+      "The fan blades oscillate slowly from side to side.",
+      "Her mood seemed to oscillate between hope and despair."
+    ]
+  },
+  {
+    "id": "ossify",
+    "word": "ossify",
+    "pronunciation": "/ˈɒsɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To become fixed and unable to change or develop.",
+      "To turn into bone or bony tissue."
+    ],
+    "examples": [
+      "Without fresh ideas, even successful organisations can ossify.",
+      "Cartilage in a baby's skeleton gradually begins to ossify."
+    ]
+  },
+  {
+    "id": "ostensibly",
+    "word": "ostensibly",
+    "pronunciation": "/ɒˈstensəbli/",
+    "partOfSpeech": "adverb",
+    "level": "advanced",
+    "meanings": [
+      "Apparently or according to what is claimed, though perhaps not truly."
+    ],
+    "examples": [
+      "He visited the office ostensibly to collect a parcel, but he really wanted gossip.",
+      "The law was ostensibly passed to protect consumers."
+    ]
+  },
+  {
+    "id": "ostentatious",
+    "word": "ostentatious",
+    "pronunciation": "/ˌɒstenˈteɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Designed to impress people with wealth or importance in a showy way."
+    ],
+    "examples": [
+      "Their ostentatious wedding featured fireworks and a hired orchestra.",
+      "He wore an ostentatious gold watch to every meeting."
+    ]
+  },
+  {
+    "id": "otiose",
+    "word": "otiose",
+    "pronunciation": "/ˈəʊtiəʊs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Serving no practical purpose or having no useful result."],
+    "examples": [
+      "The editor removed several otiose paragraphs from the article.",
+      "Further debate on the matter seemed otiose once the vote had passed."
+    ]
+  },
+  {
+    "id": "oust",
+    "word": "oust",
+    "pronunciation": "/aʊst/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To force someone out of a job or position of power."],
+    "examples": [
+      "Shareholders tried to oust the chairman after the losses.",
+      "The rebels were determined to oust the government."
+    ]
+  },
+  {
+    "id": "outbreak",
+    "word": "outbreak",
+    "pronunciation": "/ˈaʊtbreɪk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The sudden start of something unpleasant, such as a disease or war."
+    ],
+    "examples": [
+      "Health officials are tracking an outbreak of flu in the north.",
+      "Many families fled the region at the outbreak of fighting."
+    ]
+  },
+  {
+    "id": "outcome",
+    "word": "outcome",
+    "pronunciation": "/ˈaʊtkʌm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The final result of an action, process or event."],
+    "examples": [
+      "We are still waiting to hear the outcome of the interview.",
+      "Nobody could predict the outcome of the election."
+    ]
+  },
+  {
+    "id": "outdoor",
+    "word": "outdoor",
+    "pronunciation": "/ˈaʊtdɔː/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Happening, used or located outside rather than in a building."
+    ],
+    "examples": [
+      "The hotel has an outdoor swimming pool.",
+      "Children need plenty of outdoor play to stay healthy."
+    ]
+  },
+  {
+    "id": "outfit",
+    "word": "outfit",
+    "pronunciation": "/ˈaʊtfɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A set of clothes worn together, especially for a special occasion."
+    ],
+    "examples": [
+      "She bought a new outfit for her friend's wedding.",
+      "His cowboy outfit was the best costume at the party."
+    ]
+  },
+  {
+    "id": "outlandish",
+    "word": "outlandish",
+    "pronunciation": "/aʊtˈlændɪʃ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very strange or unusual in a way that seems silly."],
+    "examples": [
+      "He told an outlandish story about being chased by a goat.",
+      "The designer is famous for her outlandish hats."
+    ]
+  },
+  {
+    "id": "outrage",
+    "word": "outrage",
+    "pronunciation": "/ˈaʊtreɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A strong feeling of anger and shock at something unfair or wrong."
+    ],
+    "examples": [
+      "The decision to close the hospital caused public outrage.",
+      "There was outrage when ticket prices doubled overnight."
+    ]
+  },
+  {
+    "id": "outstanding",
+    "word": "outstanding",
+    "pronunciation": "/aʊtˈstændɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Extremely good and much better than others.",
+      "Not yet paid, done or settled."
+    ],
+    "examples": [
+      "She received an award for her outstanding work with refugees.",
+      "You still have an outstanding bill of forty pounds."
+    ]
+  },
+  {
+    "id": "oven",
+    "word": "oven",
+    "pronunciation": "/ˈʌvn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An enclosed cooking appliance that heats food, used for baking or roasting."
+    ],
+    "examples": [
+      "Put the cake in the oven for forty minutes.",
+      "Be careful, the oven door is very hot."
+    ]
+  },
+  {
+    "id": "overlook",
+    "word": "overlook",
+    "pronunciation": "/ˌəʊvəˈlʊk/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To fail to notice or consider something.",
+      "To have a view of a place from above."
+    ],
+    "examples": [
+      "It's easy to overlook small mistakes when you are tired.",
+      "Our bedroom windows overlook the harbour."
+    ]
+  },
+  {
+    "id": "overseas",
+    "word": "overseas",
+    "pronunciation": "/ˌəʊvəˈsiːz/",
+    "partOfSpeech": "adverb",
+    "level": "beginner",
+    "meanings": ["In or to a foreign country, especially one across the sea."],
+    "examples": [
+      "My brother has been working overseas for three years.",
+      "Many students travel overseas during their gap year."
+    ]
+  },
+  {
+    "id": "oversleep",
+    "word": "oversleep",
+    "pronunciation": "/ˌəʊvəˈsliːp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To sleep longer than you intended and wake up late."],
+    "examples": [
+      "Set two alarms so you don't oversleep on the day of the exam.",
+      "I tend to oversleep on Mondays after a busy weekend."
+    ]
+  },
+  {
+    "id": "overt",
+    "word": "overt",
+    "pronunciation": "/əʊˈvɜːt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Done or shown openly rather than secretly."],
+    "examples": [
+      "There was no overt hostility, but the atmosphere was tense.",
+      "The report found overt discrimination in the hiring process."
+    ]
+  },
+  {
+    "id": "overtake",
+    "word": "overtake",
+    "pronunciation": "/ˌəʊvəˈteɪk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To go past a vehicle or person moving in the same direction.",
+      "To become greater or more successful than someone else."
+    ],
+    "examples": [
+      "Never overtake another car on a sharp bend.",
+      "Online sales are expected to overtake shop sales next year."
+    ]
+  },
+  {
+    "id": "overwhelm",
+    "word": "overwhelm",
+    "pronunciation": "/ˌəʊvəˈwelm/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To affect someone so strongly that they find it hard to cope.",
+      "To defeat or overpower completely, usually by greater numbers."
+    ],
+    "examples": [
+      "She felt overwhelmed by the amount of homework.",
+      "The sudden rush of patients threatened to overwhelm the small clinic."
+    ]
+  },
+  {
+    "id": "owe",
+    "word": "owe",
+    "pronunciation": "/əʊ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To need to pay back money that someone has lent you.",
+      "To have something because of the help of someone else."
+    ],
+    "examples": [
+      "I still owe my sister twenty pounds from last week.",
+      "He says he owes his success to his first teacher."
+    ]
+  },
+  {
+    "id": "oxygen",
+    "word": "oxygen",
+    "pronunciation": "/ˈɒksɪdʒən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A gas in the air that has no colour or smell and that people and animals need to breathe."
+    ],
+    "examples": [
+      "Plants release oxygen into the air during the day.",
+      "Climbers often carry oxygen when they go above eight thousand metres."
+    ]
+  }
+]

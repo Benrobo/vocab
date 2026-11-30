@@ -1,0 +1,1707 @@
+[
+  {
+    "id": "abandon",
+    "word": "abandon",
+    "pronunciation": "/əˈbændən/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To leave a person, animal or place without intending to return.",
+      "To stop doing or planning something before it is finished."
+    ],
+    "examples": [
+      "Someone had abandoned a kitten in a box outside the shop.",
+      "The match was abandoned after twenty minutes because of heavy rain."
+    ]
+  },
+  {
+    "id": "abate",
+    "word": "abate",
+    "pronunciation": "/əˈbeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To become less strong, severe or intense."],
+    "examples": [
+      "We waited in the hut until the storm began to abate.",
+      "Public anger has not abated since the decision was announced."
+    ]
+  },
+  {
+    "id": "aberration",
+    "word": "aberration",
+    "pronunciation": "/ˌæbəˈreɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something that differs from what is normal or expected, usually in an unwelcome way."
+    ],
+    "examples": [
+      "The coach called the heavy defeat an aberration in an otherwise strong season.",
+      "One bad review is an aberration, not a sign the restaurant is failing."
+    ]
+  },
+  {
+    "id": "abhor",
+    "word": "abhor",
+    "pronunciation": "/əbˈhɔː/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To hate something strongly, especially for moral reasons."],
+    "examples": [
+      "I abhor cruelty to animals in any form.",
+      "Most of the villagers abhorred the idea of a motorway through the valley."
+    ]
+  },
+  {
+    "id": "abjure",
+    "word": "abjure",
+    "pronunciation": "/əbˈdʒʊə/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To formally and publicly give up a belief, claim or way of behaving."
+    ],
+    "examples": [
+      "The rebel leader agreed to abjure violence as part of the peace deal.",
+      "He abjured his former views in a long letter to the newspaper."
+    ]
+  },
+  {
+    "id": "abrasive",
+    "word": "abrasive",
+    "pronunciation": "/əˈbreɪsɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Rough enough to rub away a surface or clean it by scraping.",
+      "Rude and harsh in a way that upsets other people."
+    ],
+    "examples": [
+      "Do not use abrasive cleaners on the glass hob or it will scratch.",
+      "Her abrasive manner made meetings tense, though her ideas were good."
+    ]
+  },
+  {
+    "id": "abroad",
+    "word": "abroad",
+    "pronunciation": "/əˈbrɔːd/",
+    "partOfSpeech": "adverb",
+    "level": "beginner",
+    "meanings": ["In or to a foreign country."],
+    "examples": [
+      "My sister is studying abroad in Spain for a year.",
+      "Many families go abroad for their summer holidays."
+    ]
+  },
+  {
+    "id": "abrogate",
+    "word": "abrogate",
+    "pronunciation": "/ˈæbrəgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To officially end or cancel a law, agreement or right."],
+    "examples": [
+      "The new government threatened to abrogate the trade treaty.",
+      "Critics argued that the emergency law abrogated basic civil liberties."
+    ]
+  },
+  {
+    "id": "absent",
+    "word": "absent",
+    "pronunciation": "/ˈæbsənt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Not present in a place where you are expected to be.",
+      "Not existing in something where it would normally be found."
+    ],
+    "examples": [
+      "Three pupils were absent from school today with flu.",
+      "Any sense of humour was completely absent from his speech."
+    ]
+  },
+  {
+    "id": "absorb",
+    "word": "absorb",
+    "pronunciation": "/əbˈzɔːb/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To take in a liquid, gas or other substance.",
+      "To learn and understand information fully."
+    ],
+    "examples": [
+      "A good towel should absorb water quickly.",
+      "There was too much new vocabulary for me to absorb in one lesson."
+    ]
+  },
+  {
+    "id": "abstain",
+    "word": "abstain",
+    "pronunciation": "/əbˈsteɪn/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To choose not to do something you would enjoy, such as drinking alcohol.",
+      "To choose not to vote either for or against something."
+    ],
+    "examples": [
+      "He decided to abstain from sugar for the whole of January.",
+      "Two members of the committee abstained in the final vote."
+    ]
+  },
+  {
+    "id": "abstruse",
+    "word": "abstruse",
+    "pronunciation": "/əbˈstruːs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Difficult to understand because it is obscure or highly complicated."
+    ],
+    "examples": [
+      "The lecture drifted into abstruse theories that lost most of the audience.",
+      "Her abstruse prose style limits the book's appeal to specialists."
+    ]
+  },
+  {
+    "id": "absurd",
+    "word": "absurd",
+    "pronunciation": "/əbˈsɜːd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Completely unreasonable, foolish or silly."],
+    "examples": [
+      "It is absurd to charge five pounds for a cup of tea.",
+      "The plot of the film was so absurd that we laughed all the way through."
+    ]
+  },
+  {
+    "id": "abundant",
+    "word": "abundant",
+    "pronunciation": "/əˈbʌndənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Existing in large quantities, more than enough."],
+    "examples": [
+      "Fish are abundant in the cold waters off the coast.",
+      "The region has abundant sunshine, which makes it ideal for solar farms."
+    ]
+  },
+  {
+    "id": "accelerate",
+    "word": "accelerate",
+    "pronunciation": "/əkˈseləreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To begin to move more quickly.",
+      "To make a process happen faster or earlier."
+    ],
+    "examples": [
+      "The car accelerated sharply as it joined the motorway.",
+      "The company hopes new software will accelerate the hiring process."
+    ]
+  },
+  {
+    "id": "accident",
+    "word": "accident",
+    "pronunciation": "/ˈæksɪdənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An unexpected event that causes damage or injury.",
+      "Something that happens without being planned or intended."
+    ],
+    "examples": [
+      "There was a serious accident on the bridge this morning.",
+      "I deleted the file by accident and had to start again."
+    ]
+  },
+  {
+    "id": "accolade",
+    "word": "accolade",
+    "pronunciation": "/ˈækəleɪd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Praise or an award given to someone for an achievement."],
+    "examples": [
+      "The novel received every major literary accolade that year.",
+      "Being chosen as captain was the highest accolade the club could offer him."
+    ]
+  },
+  {
+    "id": "accommodate",
+    "word": "accommodate",
+    "pronunciation": "/əˈkɒmədeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To provide someone with a place to stay or enough space.",
+      "To change plans or arrangements to help someone or meet their needs."
+    ],
+    "examples": [
+      "The hotel can accommodate up to two hundred guests.",
+      "The school tries to accommodate pupils with different learning needs."
+    ]
+  },
+  {
+    "id": "accomplish",
+    "word": "accomplish",
+    "pronunciation": "/əˈkʌmplɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To succeed in doing or completing something, especially after effort."
+    ],
+    "examples": [
+      "We accomplished a lot during our first week in the new office.",
+      "She has accomplished more by thirty than most people do in a lifetime."
+    ]
+  },
+  {
+    "id": "accumulate",
+    "word": "accumulate",
+    "pronunciation": "/əˈkjuːmjəleɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To gradually collect or increase in amount over time."],
+    "examples": [
+      "Dust had accumulated on the shelves while we were away.",
+      "Over the years he accumulated a huge collection of old maps."
+    ]
+  },
+  {
+    "id": "accurate",
+    "word": "accurate",
+    "pronunciation": "/ˈækjərət/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Correct and exact in every detail."],
+    "examples": [
+      "Make sure the figures in your report are accurate.",
+      "The weather forecast was surprisingly accurate this week."
+    ]
+  },
+  {
+    "id": "accuse",
+    "word": "accuse",
+    "pronunciation": "/əˈkjuːz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To say that someone has done something wrong or illegal."],
+    "examples": [
+      "She accused her flatmate of eating her food without asking.",
+      "The two men were accused of stealing cars from the airport."
+    ]
+  },
+  {
+    "id": "acerbic",
+    "word": "acerbic",
+    "pronunciation": "/əˈsɜːbɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Sharp, critical and clever in a way that can hurt, as of remarks or wit."
+    ],
+    "examples": [
+      "The critic was known for his acerbic reviews of new restaurants.",
+      "Her acerbic comments about the budget drew nervous laughter from the room."
+    ]
+  },
+  {
+    "id": "ache",
+    "word": "ache",
+    "pronunciation": "/eɪk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To feel a continuous, dull pain in a part of your body.",
+      "To want something or someone very much."
+    ],
+    "examples": [
+      "My legs ache after yesterday's long walk.",
+      "She ached to see her family again after a year away."
+    ]
+  },
+  {
+    "id": "achieve",
+    "word": "achieve",
+    "pronunciation": "/əˈtʃiːv/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To succeed in reaching a goal or result through effort."],
+    "examples": [
+      "If you practise every day, you will achieve your goal.",
+      "The team achieved its best result in ten years."
+    ]
+  },
+  {
+    "id": "acknowledge",
+    "word": "acknowledge",
+    "pronunciation": "/əkˈnɒlɪdʒ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To accept or admit that something is true or exists.",
+      "To show that you have noticed someone or received something."
+    ],
+    "examples": [
+      "The minister acknowledged that mistakes had been made.",
+      "Please acknowledge this email so I know it has arrived."
+    ]
+  },
+  {
+    "id": "acquiesce",
+    "word": "acquiesce",
+    "pronunciation": "/ˌækwiˈes/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To accept or agree to something quietly, often without really wanting to."
+    ],
+    "examples": [
+      "The board eventually acquiesced to the shareholders' demands.",
+      "She would not acquiesce in a plan she thought was unfair."
+    ]
+  },
+  {
+    "id": "acquire",
+    "word": "acquire",
+    "pronunciation": "/əˈkwaɪə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To get or buy something, especially something valuable.",
+      "To gain a skill, habit or quality through effort or experience."
+    ],
+    "examples": [
+      "The museum recently acquired a rare painting from a private collector.",
+      "Young children acquire new languages remarkably quickly."
+    ]
+  },
+  {
+    "id": "acrimony",
+    "word": "acrimony",
+    "pronunciation": "/ˈækrɪməni/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Angry, bitter feelings or words between people."],
+    "examples": [
+      "The partnership ended in acrimony and a long legal battle.",
+      "Despite the divorce, they managed to avoid any acrimony over the children."
+    ]
+  },
+  {
+    "id": "acumen",
+    "word": "acumen",
+    "pronunciation": "/ˈækjʊmən/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The ability to make quick, good judgements, especially in business."
+    ],
+    "examples": [
+      "Her business acumen turned a small market stall into a national chain.",
+      "The job requires political acumen as well as technical skill."
+    ]
+  },
+  {
+    "id": "adamant",
+    "word": "adamant",
+    "pronunciation": "/ˈædəmənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Firmly refusing to change your mind about something."],
+    "examples": [
+      "He was adamant that he had locked the door before leaving.",
+      "Residents are adamant that the old library must not close."
+    ]
+  },
+  {
+    "id": "adapt",
+    "word": "adapt",
+    "pronunciation": "/əˈdæpt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To change your behaviour so that you can deal with a new situation.",
+      "To change something so it can be used in a different way."
+    ],
+    "examples": [
+      "It took the children a few months to adapt to their new school.",
+      "The novel was adapted for television last year."
+    ]
+  },
+  {
+    "id": "adept",
+    "word": "adept",
+    "pronunciation": "/əˈdept/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very skilled at doing something, often something difficult."],
+    "examples": [
+      "She is adept at calming angry customers.",
+      "Foxes have become adept at finding food in city bins."
+    ]
+  },
+  {
+    "id": "adequate",
+    "word": "adequate",
+    "pronunciation": "/ˈædɪkwət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Enough in quantity or good enough in quality for a particular purpose."
+    ],
+    "examples": [
+      "The hostel was basic but adequate for a couple of nights.",
+      "Many workers say they are not given adequate training."
+    ]
+  },
+  {
+    "id": "adjacent",
+    "word": "adjacent",
+    "pronunciation": "/əˈdʒeɪsnt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Next to or very near something else."],
+    "examples": [
+      "We booked adjacent rooms so the children could be close by.",
+      "The car park adjacent to the station is always full by eight."
+    ]
+  },
+  {
+    "id": "adjudicate",
+    "word": "adjudicate",
+    "pronunciation": "/əˈdʒuːdɪkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To make an official decision about a dispute or competing claims.",
+      "To act as a judge in a competition."
+    ],
+    "examples": [
+      "An independent panel will adjudicate the dispute between the two firms.",
+      "Three local musicians adjudicated the school's talent show."
+    ]
+  },
+  {
+    "id": "admire",
+    "word": "admire",
+    "pronunciation": "/ədˈmaɪə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To respect and approve of someone or their qualities.",
+      "To look at something with pleasure."
+    ],
+    "examples": [
+      "I really admire the way she stays calm under pressure.",
+      "We stopped on the bridge to admire the view of the river."
+    ]
+  },
+  {
+    "id": "admonish",
+    "word": "admonish",
+    "pronunciation": "/ədˈmɒnɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To tell someone firmly that they have done something wrong."],
+    "examples": [
+      "The judge admonished the lawyer for interrupting the witness.",
+      "Our teacher would gently admonish anyone who arrived late."
+    ]
+  },
+  {
+    "id": "adolescent",
+    "word": "adolescent",
+    "pronunciation": "/ˌædəˈlesnt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A young person who is developing from a child into an adult."
+    ],
+    "examples": [
+      "The clinic offers support to adolescents struggling with anxiety.",
+      "Every adolescent needs enough sleep to cope with a busy school day."
+    ]
+  },
+  {
+    "id": "adroit",
+    "word": "adroit",
+    "pronunciation": "/əˈdrɔɪt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Clever and skilful, especially in handling people or difficult situations."
+    ],
+    "examples": [
+      "Her adroit handling of the press saved the campaign.",
+      "He was adroit at steering awkward conversations towards safer topics."
+    ]
+  },
+  {
+    "id": "adventure",
+    "word": "adventure",
+    "pronunciation": "/ədˈventʃə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An unusual, exciting and sometimes dangerous experience."],
+    "examples": [
+      "Sailing around the islands was the adventure of a lifetime.",
+      "The children love stories full of pirates and adventure."
+    ]
+  },
+  {
+    "id": "adversity",
+    "word": "adversity",
+    "pronunciation": "/ədˈvɜːsəti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A difficult or unlucky situation or period of life."],
+    "examples": [
+      "She showed great courage in the face of adversity.",
+      "The team has grown stronger through years of adversity."
+    ]
+  },
+  {
+    "id": "advice",
+    "word": "advice",
+    "pronunciation": "/ədˈvaɪs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An opinion or suggestion about what someone should do."],
+    "examples": [
+      "Can you give me some advice about buying a used car?",
+      "My doctor's advice was to rest and drink plenty of water."
+    ]
+  },
+  {
+    "id": "advocate",
+    "word": "advocate",
+    "pronunciation": "/ˈædvəkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To publicly support or recommend a particular idea or policy."
+    ],
+    "examples": [
+      "Many doctors advocate a shorter working week for nurses.",
+      "The group advocates cycling as a cheap and healthy way to commute."
+    ]
+  },
+  {
+    "id": "aesthetic",
+    "word": "aesthetic",
+    "pronunciation": "/iːsˈθetɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Relating to beauty and the appreciation of beautiful things."
+    ],
+    "examples": [
+      "The new bridge was chosen for practical as well as aesthetic reasons.",
+      "For him, the aesthetic appeal of a car matters more than its speed."
+    ]
+  },
+  {
+    "id": "affable",
+    "word": "affable",
+    "pronunciation": "/ˈæfəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Friendly, relaxed and easy to talk to."],
+    "examples": [
+      "The new manager is an affable man who knows everyone by name.",
+      "Despite her fame, she was affable and chatted with fans for an hour."
+    ]
+  },
+  {
+    "id": "affection",
+    "word": "affection",
+    "pronunciation": "/əˈfekʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A feeling of fondness and gentle love for someone or something."
+    ],
+    "examples": [
+      "She spoke of her old teacher with great affection.",
+      "The dog shows its affection by following me everywhere."
+    ]
+  },
+  {
+    "id": "affluent",
+    "word": "affluent",
+    "pronunciation": "/ˈæfluənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Having plenty of money and a comfortable way of life."],
+    "examples": [
+      "House prices are highest in the affluent suburbs north of the city.",
+      "The charity works in both poor and affluent neighbourhoods."
+    ]
+  },
+  {
+    "id": "afford",
+    "word": "afford",
+    "pronunciation": "/əˈfɔːd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To have enough money to pay for something.",
+      "To be able to do something without risking serious problems."
+    ],
+    "examples": [
+      "We can't afford a holiday abroad this year.",
+      "The team cannot afford to lose another match."
+    ]
+  },
+  {
+    "id": "afraid",
+    "word": "afraid",
+    "pronunciation": "/əˈfreɪd/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Feeling fear or worried that something bad will happen."],
+    "examples": [
+      "My little cousin is afraid of the dark.",
+      "Don't be afraid to ask questions if you don't understand."
+    ]
+  },
+  {
+    "id": "aggressive",
+    "word": "aggressive",
+    "pronunciation": "/əˈgresɪv/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Behaving in an angry, threatening way that may lead to attack.",
+      "Using forceful methods and determination to succeed."
+    ],
+    "examples": [
+      "The dog became aggressive whenever strangers came near the gate.",
+      "The firm ran an aggressive advertising campaign to win new customers."
+    ]
+  },
+  {
+    "id": "agile",
+    "word": "agile",
+    "pronunciation": "/ˈædʒaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Able to move quickly and easily.",
+      "Able to think quickly and respond to change."
+    ],
+    "examples": [
+      "Goats are agile climbers that can stand on narrow ledges.",
+      "Small companies are often more agile than large ones."
+    ]
+  },
+  {
+    "id": "agree",
+    "word": "agree",
+    "pronunciation": "/əˈgriː/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To have the same opinion as someone else.",
+      "To say yes to a suggestion, request or plan."
+    ],
+    "examples": [
+      "I agree with you that the film was too long.",
+      "My parents finally agreed to let me go on the trip."
+    ]
+  },
+  {
+    "id": "alacrity",
+    "word": "alacrity",
+    "pronunciation": "/əˈlækrəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Eager and cheerful readiness to do something."],
+    "examples": [
+      "She accepted the invitation with alacrity.",
+      "The staff responded to the new proposal with surprising alacrity."
+    ]
+  },
+  {
+    "id": "alarm",
+    "word": "alarm",
+    "pronunciation": "/əˈlɑːm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A device that makes a loud noise to warn people or wake them up.",
+      "A sudden feeling of fear or worry that something bad may happen."
+    ],
+    "examples": [
+      "I set my alarm for six so I wouldn't miss the train.",
+      "There was some alarm when the lights suddenly went out."
+    ]
+  },
+  {
+    "id": "alive",
+    "word": "alive",
+    "pronunciation": "/əˈlaɪv/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Living and not dead.",
+      "Full of energy, activity or interest."
+    ],
+    "examples": [
+      "The firefighters found the cat alive under the floorboards.",
+      "The market comes alive on Saturday mornings."
+    ]
+  },
+  {
+    "id": "alleviate",
+    "word": "alleviate",
+    "pronunciation": "/əˈliːvieɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make pain, suffering or a problem less severe."],
+    "examples": [
+      "The new bypass should alleviate traffic in the town centre.",
+      "Gentle exercise can help alleviate back pain."
+    ]
+  },
+  {
+    "id": "allocate",
+    "word": "allocate",
+    "pronunciation": "/ˈæləkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To officially give money, time or resources to someone for a purpose."
+    ],
+    "examples": [
+      "The council has allocated extra money to repair local roads.",
+      "Each team was allocated a room for the afternoon workshop."
+    ]
+  },
+  {
+    "id": "allow",
+    "word": "allow",
+    "pronunciation": "/əˈlaʊ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To let someone do something or let something happen.",
+      "To make time, money or space available for a purpose."
+    ],
+    "examples": [
+      "Dogs are not allowed inside the restaurant.",
+      "Allow at least an hour to get to the airport."
+    ]
+  },
+  {
+    "id": "aloof",
+    "word": "aloof",
+    "pronunciation": "/əˈluːf/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Unfriendly and distant, not wanting to become involved with others."
+    ],
+    "examples": [
+      "New colleagues thought him aloof, but he was simply shy.",
+      "The cat remained aloof, watching the party from the top of the stairs."
+    ]
+  },
+  {
+    "id": "altruism",
+    "word": "altruism",
+    "pronunciation": "/ˈæltruɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Concern for the happiness and needs of others rather than yourself."
+    ],
+    "examples": [
+      "Giving a kidney to a stranger is an extraordinary act of altruism.",
+      "Some scientists study whether altruism exists among animals."
+    ]
+  },
+  {
+    "id": "amazing",
+    "word": "amazing",
+    "pronunciation": "/əˈmeɪzɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Extremely surprising, especially in a good way."],
+    "examples": [
+      "The view from the top of the mountain was amazing.",
+      "It's amazing how much the town has changed in ten years."
+    ]
+  },
+  {
+    "id": "ambiguous",
+    "word": "ambiguous",
+    "pronunciation": "/æmˈbɪgjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Having more than one possible meaning, so not clear."],
+    "examples": [
+      "The wording of the contract was ambiguous, which led to a dispute.",
+      "His reply was so ambiguous that nobody knew if he was coming."
+    ]
+  },
+  {
+    "id": "ambition",
+    "word": "ambition",
+    "pronunciation": "/æmˈbɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A strong wish to achieve something particular.",
+      "Determination to be successful, rich or powerful."
+    ],
+    "examples": [
+      "Her ambition is to open her own bakery one day.",
+      "He is talented but seems to lack ambition."
+    ]
+  },
+  {
+    "id": "ambivalent",
+    "word": "ambivalent",
+    "pronunciation": "/æmˈbɪvələnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Having mixed or opposing feelings about something."],
+    "examples": [
+      "I feel ambivalent about moving, because I love the city but miss the countryside.",
+      "Voters remain ambivalent about the proposed tax changes."
+    ]
+  },
+  {
+    "id": "amend",
+    "word": "amend",
+    "pronunciation": "/əˈmend/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make small changes to a text, law or plan, often to improve it."
+    ],
+    "examples": [
+      "Parliament voted to amend the law on noise pollution.",
+      "Please amend the date on the invoice before sending it."
+    ]
+  },
+  {
+    "id": "amiable",
+    "word": "amiable",
+    "pronunciation": "/ˈeɪmiəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Pleasant, friendly and good-natured."],
+    "examples": [
+      "The two rivals had an amiable chat before the debate.",
+      "Our landlord is an amiable old man who loves gardening."
+    ]
+  },
+  {
+    "id": "amortise",
+    "word": "amortise",
+    "pronunciation": "/əˈmɔːtaɪz/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To pay off a debt gradually through regular instalments.",
+      "To spread the cost of an asset across the years it will be used."
+    ],
+    "examples": [
+      "The loan will be amortised over twenty years.",
+      "The company chose to amortise the cost of the software over five years."
+    ]
+  },
+  {
+    "id": "amplify",
+    "word": "amplify",
+    "pronunciation": "/ˈæmplɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make a sound louder, especially using electronic equipment.",
+      "To make a feeling, effect or problem stronger."
+    ],
+    "examples": [
+      "Speakers on each side of the stage amplify the band's sound.",
+      "Social media can amplify rumours faster than anyone can correct them."
+    ]
+  },
+  {
+    "id": "analyse",
+    "word": "analyse",
+    "pronunciation": "/ˈænəlaɪz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To study or examine something in detail to understand or explain it."
+    ],
+    "examples": [
+      "Scientists analysed water samples from the lake.",
+      "We need to analyse why sales fell last quarter."
+    ]
+  },
+  {
+    "id": "anathema",
+    "word": "anathema",
+    "pronunciation": "/əˈnæθəmə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something or someone that a person strongly dislikes or totally rejects."
+    ],
+    "examples": [
+      "The idea of raising taxes is anathema to the party's members.",
+      "For a perfectionist like her, sloppy work is anathema."
+    ]
+  },
+  {
+    "id": "ancient",
+    "word": "ancient",
+    "pronunciation": "/ˈeɪnʃənt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Belonging to a time very long ago in history.",
+      "Very old, often humorously."
+    ],
+    "examples": [
+      "We visited the ruins of an ancient temple on the hill.",
+      "My dad still uses an ancient phone with buttons."
+    ]
+  },
+  {
+    "id": "anecdote",
+    "word": "anecdote",
+    "pronunciation": "/ˈænɪkdəʊt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A short, amusing or interesting story about a real person or event."
+    ],
+    "examples": [
+      "She opened her speech with an anecdote about her first job.",
+      "My grandfather has an anecdote for every street in the town."
+    ]
+  },
+  {
+    "id": "angry",
+    "word": "angry",
+    "pronunciation": "/ˈæŋgri/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Having a strong feeling of annoyance or displeasure about something."
+    ],
+    "examples": [
+      "Passengers were angry about the long delay.",
+      "Mum was angry with me for coming home so late."
+    ]
+  },
+  {
+    "id": "announce",
+    "word": "announce",
+    "pronunciation": "/əˈnaʊns/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To tell people something officially or publicly."],
+    "examples": [
+      "The school announced that it would close early because of snow.",
+      "They plan to announce the winner on Friday evening."
+    ]
+  },
+  {
+    "id": "annoy",
+    "word": "annoy",
+    "pronunciation": "/əˈnɔɪ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To make someone feel slightly angry or impatient."],
+    "examples": [
+      "It really annoys me when people talk during films.",
+      "The constant noise from the building site annoyed the neighbours."
+    ]
+  },
+  {
+    "id": "anomaly",
+    "word": "anomaly",
+    "pronunciation": "/əˈnɒməli/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Something that is different from what is usual or expected."],
+    "examples": [
+      "The auditors spotted an anomaly in the company's accounts.",
+      "A warm week in February is an anomaly in this part of the country."
+    ]
+  },
+  {
+    "id": "anticipate",
+    "word": "anticipate",
+    "pronunciation": "/ænˈtɪsɪpeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To expect something and often prepare for it."],
+    "examples": [
+      "We did not anticipate so many people at the meeting.",
+      "Good drivers anticipate what other road users might do."
+    ]
+  },
+  {
+    "id": "anxious",
+    "word": "anxious",
+    "pronunciation": "/ˈæŋkʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Worried and nervous about something that may happen.",
+      "Wanting something very much."
+    ],
+    "examples": [
+      "She was anxious about her driving test all week.",
+      "The new owners are anxious to make a good impression."
+    ]
+  },
+  {
+    "id": "apathy",
+    "word": "apathy",
+    "pronunciation": "/ˈæpəθi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A lack of interest, enthusiasm or concern."],
+    "examples": [
+      "Low turnout was blamed on voter apathy.",
+      "The coach tried to shake the players out of their apathy."
+    ]
+  },
+  {
+    "id": "apocryphal",
+    "word": "apocryphal",
+    "pronunciation": "/əˈpɒkrɪfl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Widely repeated but probably not true, as of a story."],
+    "examples": [
+      "The tale of the founder selling his car to start the firm is probably apocryphal.",
+      "Many apocryphal stories have grown up around the old castle."
+    ]
+  },
+  {
+    "id": "apologise",
+    "word": "apologise",
+    "pronunciation": "/əˈpɒlədʒaɪz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To say you are sorry for something you have done."],
+    "examples": [
+      "I apologised to my friend for forgetting her birthday.",
+      "The airline apologised for the delay and offered free meals."
+    ]
+  },
+  {
+    "id": "apparent",
+    "word": "apparent",
+    "pronunciation": "/əˈpærənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Clear or obvious, especially once you notice it.",
+      "Seeming to be true, although it may not be."
+    ],
+    "examples": [
+      "It soon became apparent that we were lost.",
+      "Despite his apparent calm, he was very nervous."
+    ]
+  },
+  {
+    "id": "appear",
+    "word": "appear",
+    "pronunciation": "/əˈpɪə/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To start to be seen or to arrive suddenly.",
+      "To seem to be something."
+    ],
+    "examples": [
+      "A small boat appeared on the horizon.",
+      "The shop appears to be closed today."
+    ]
+  },
+  {
+    "id": "appease",
+    "word": "appease",
+    "pronunciation": "/əˈpiːz/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make someone calmer by giving them what they want, often unwisely."
+    ],
+    "examples": [
+      "The manager offered refunds to appease the angry customers.",
+      "Critics said the deal was designed to appease a few powerful donors."
+    ]
+  },
+  {
+    "id": "appetite",
+    "word": "appetite",
+    "pronunciation": "/ˈæpɪtaɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The feeling of wanting to eat food.",
+      "A strong desire for something."
+    ],
+    "examples": [
+      "A long walk always gives me a good appetite.",
+      "There is little appetite among voters for another election."
+    ]
+  },
+  {
+    "id": "applause",
+    "word": "applause",
+    "pronunciation": "/əˈplɔːz/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The sound of people clapping their hands to show approval."],
+    "examples": [
+      "The singer bowed as the applause filled the hall.",
+      "Her speech ended to loud applause from the audience."
+    ]
+  },
+  {
+    "id": "appointment",
+    "word": "appointment",
+    "pronunciation": "/əˈpɔɪntmənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An arrangement to meet someone at a particular time and place.",
+      "The act of choosing someone for a job or official position."
+    ],
+    "examples": [
+      "I have a dental appointment at three this afternoon.",
+      "The appointment of a new head teacher was announced yesterday."
+    ]
+  },
+  {
+    "id": "apposite",
+    "word": "apposite",
+    "pronunciation": "/ˈæpəzɪt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Highly suitable and relevant in the circumstances."],
+    "examples": [
+      "She ended her lecture with an apposite quotation about change.",
+      "His remarks were brief but apposite."
+    ]
+  },
+  {
+    "id": "appreciate",
+    "word": "appreciate",
+    "pronunciation": "/əˈpriːʃieɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To be grateful for something.",
+      "To understand how important or good something is."
+    ],
+    "examples": [
+      "I really appreciate your help with the move.",
+      "You only appreciate clean water when you have to live without it."
+    ]
+  },
+  {
+    "id": "approbation",
+    "word": "approbation",
+    "pronunciation": "/ˌæprəˈbeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Formal approval or praise."],
+    "examples": [
+      "The plan received the full approbation of the board.",
+      "Young actors often seek the approbation of older colleagues."
+    ]
+  },
+  {
+    "id": "approve",
+    "word": "approve",
+    "pronunciation": "/əˈpruːv/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To think that something or someone is good or acceptable.",
+      "To officially accept a plan, request or proposal."
+    ],
+    "examples": [
+      "My grandmother doesn't approve of people using phones at dinner.",
+      "The council approved plans for a new swimming pool."
+    ]
+  },
+  {
+    "id": "approximate",
+    "word": "approximate",
+    "pronunciation": "/əˈprɒksɪmət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Close to the correct number or amount, but not exact."],
+    "examples": [
+      "The approximate cost of the repairs is two thousand pounds.",
+      "Can you give me an approximate time of arrival?"
+    ]
+  },
+  {
+    "id": "arbitrary",
+    "word": "arbitrary",
+    "pronunciation": "/ˈɑːbɪtrəri/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Based on chance or personal choice rather than reason or a system."
+    ],
+    "examples": [
+      "The order of the names on the list is completely arbitrary.",
+      "Workers complained about arbitrary changes to their shifts."
+    ]
+  },
+  {
+    "id": "arduous",
+    "word": "arduous",
+    "pronunciation": "/ˈɑːdjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very difficult and tiring, needing a lot of effort."],
+    "examples": [
+      "The climb to the summit was long and arduous.",
+      "Rebuilding the town after the flood was an arduous task."
+    ]
+  },
+  {
+    "id": "argue",
+    "word": "argue",
+    "pronunciation": "/ˈɑːgjuː/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To speak angrily to someone because you disagree.",
+      "To give reasons to support an opinion or idea."
+    ],
+    "examples": [
+      "My brothers argue about everything, even what to watch on television.",
+      "The report argues that public transport should be free."
+    ]
+  },
+  {
+    "id": "arrange",
+    "word": "arrange",
+    "pronunciation": "/əˈreɪndʒ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To plan or organise something in advance.",
+      "To put things in a particular order or position."
+    ],
+    "examples": [
+      "I've arranged to meet Tom for lunch on Thursday.",
+      "She arranged the flowers in a tall glass vase."
+    ]
+  },
+  {
+    "id": "arrival",
+    "word": "arrival",
+    "pronunciation": "/əˈraɪvl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The act of reaching a place.",
+      "A person or thing that has recently come to a place."
+    ],
+    "examples": [
+      "Please check in at reception on arrival.",
+      "The new arrival at the zoo is a baby giraffe."
+    ]
+  },
+  {
+    "id": "ashamed",
+    "word": "ashamed",
+    "pronunciation": "/əˈʃeɪmd/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Feeling guilty or embarrassed about something you have done."
+    ],
+    "examples": [
+      "He was ashamed of how rudely he had spoken to his mother.",
+      "There's nothing to be ashamed of in asking for help."
+    ]
+  },
+  {
+    "id": "asleep",
+    "word": "asleep",
+    "pronunciation": "/əˈsliːp/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Sleeping and not awake at the moment."],
+    "examples": [
+      "The baby fell asleep in the car on the way home.",
+      "Be quiet, because your father is asleep upstairs."
+    ]
+  },
+  {
+    "id": "assert",
+    "word": "assert",
+    "pronunciation": "/əˈsɜːt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To state firmly that something is true.",
+      "To behave confidently so that others recognise your rights or authority."
+    ],
+    "examples": [
+      "The defendant continued to assert that he was innocent.",
+      "New managers often feel they must assert themselves early on."
+    ]
+  },
+  {
+    "id": "assess",
+    "word": "assess",
+    "pronunciation": "/əˈses/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To judge the quality, value or importance of something."],
+    "examples": [
+      "Engineers are assessing the damage caused by the earthquake.",
+      "Pupils are assessed through coursework as well as exams."
+    ]
+  },
+  {
+    "id": "assiduous",
+    "word": "assiduous",
+    "pronunciation": "/əˈsɪdjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Showing great care, attention and hard work over a long time."
+    ],
+    "examples": [
+      "Her assiduous research uncovered letters nobody had read for a century.",
+      "The garden owes its beauty to years of assiduous care."
+    ]
+  },
+  {
+    "id": "assume",
+    "word": "assume",
+    "pronunciation": "/əˈsjuːm/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To believe something is true without having proof.",
+      "To take on a responsibility or position of power."
+    ],
+    "examples": [
+      "I assumed the shop would be open, but it was closed.",
+      "She will assume the role of director in March."
+    ]
+  },
+  {
+    "id": "astonish",
+    "word": "astonish",
+    "pronunciation": "/əˈstɒnɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To surprise someone very much."],
+    "examples": [
+      "The young pianist's skill astonished the judges.",
+      "It never fails to astonish me how quickly children grow."
+    ]
+  },
+  {
+    "id": "astute",
+    "word": "astute",
+    "pronunciation": "/əˈstjuːt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Clever at understanding situations and people and using this to your advantage."
+    ],
+    "examples": [
+      "Buying the land before the railway arrived was an astute move.",
+      "She is an astute observer of office politics."
+    ]
+  },
+  {
+    "id": "attach",
+    "word": "attach",
+    "pronunciation": "/əˈtætʃ/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To fasten or join one thing to another.",
+      "To add a file to an email or message."
+    ],
+    "examples": [
+      "Attach the label to your suitcase before you check in.",
+      "I've attached the photos from the party to this email."
+    ]
+  },
+  {
+    "id": "attain",
+    "word": "attain",
+    "pronunciation": "/əˈteɪn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To succeed in reaching a level, goal or position, usually after effort."
+    ],
+    "examples": [
+      "Few climbers attain the summit without good weather.",
+      "The school has attained its highest exam results ever."
+    ]
+  },
+  {
+    "id": "attend",
+    "word": "attend",
+    "pronunciation": "/əˈtend/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To go to an event, meeting or place, or to be present there.",
+      "To deal with or take care of someone or something."
+    ],
+    "examples": [
+      "More than five hundred people attended the concert.",
+      "A nurse will attend to you in a few minutes."
+    ]
+  },
+  {
+    "id": "attenuate",
+    "word": "attenuate",
+    "pronunciation": "/əˈtenjueɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To reduce the force, strength or effect of something."],
+    "examples": [
+      "Thick walls attenuate the noise from the street.",
+      "The drug may attenuate symptoms without curing the disease."
+    ]
+  },
+  {
+    "id": "attractive",
+    "word": "attractive",
+    "pronunciation": "/əˈtræktɪv/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Pleasant to look at or physically appealing.",
+      "Interesting or worth having because of its benefits."
+    ],
+    "examples": [
+      "The old town has many attractive squares and cafés.",
+      "The job comes with an attractive salary and long holidays."
+    ]
+  },
+  {
+    "id": "audacious",
+    "word": "audacious",
+    "pronunciation": "/ɔːˈdeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Bold and willing to take risks, sometimes in a shocking way."
+    ],
+    "examples": [
+      "The thieves carried out an audacious robbery in broad daylight.",
+      "It was an audacious plan to cross the desert on bicycles."
+    ]
+  },
+  {
+    "id": "audience",
+    "word": "audience",
+    "pronunciation": "/ˈɔːdiəns/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The group of people watching or listening to a performance or event.",
+      "The people who read, watch or listen to a particular book, programme or website."
+    ],
+    "examples": [
+      "The audience cheered when the band came back on stage.",
+      "The magazine is aimed at a young audience."
+    ]
+  },
+  {
+    "id": "austere",
+    "word": "austere",
+    "pronunciation": "/ɒˈstɪə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Plain and simple, without comfort or decoration.",
+      "Strict and serious in manner or way of living."
+    ],
+    "examples": [
+      "The monks lived in austere rooms with only a bed and a chair.",
+      "Her austere grandfather rarely smiled at the dinner table."
+    ]
+  },
+  {
+    "id": "authentic",
+    "word": "authentic",
+    "pronunciation": "/ɔːˈθentɪk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Real and genuine, not a copy.",
+      "Done in the traditional or original way."
+    ],
+    "examples": [
+      "Experts confirmed that the letter was authentic.",
+      "This little restaurant serves authentic Sicilian food."
+    ]
+  },
+  {
+    "id": "autumn",
+    "word": "autumn",
+    "pronunciation": "/ˈɔːtəm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The season between summer and winter, when leaves fall from the trees."
+    ],
+    "examples": [
+      "The park looks beautiful in autumn when the leaves turn red.",
+      "We're planning to move house next autumn."
+    ]
+  },
+  {
+    "id": "available",
+    "word": "available",
+    "pronunciation": "/əˈveɪləbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Able to be bought, used or obtained.",
+      "Free to see or talk to someone."
+    ],
+    "examples": [
+      "Tickets are available from the box office.",
+      "Is the manager available to speak to me this afternoon?"
+    ]
+  },
+  {
+    "id": "average",
+    "word": "average",
+    "pronunciation": "/ˈævərɪdʒ/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Typical or usual, neither very good nor very bad.",
+      "Found by adding several amounts together and dividing by how many there are."
+    ],
+    "examples": [
+      "It was just an average day at the office.",
+      "The average temperature in July is about twenty degrees."
+    ]
+  },
+  {
+    "id": "avid",
+    "word": "avid",
+    "pronunciation": "/ˈævɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely keen and enthusiastic about a hobby or interest."],
+    "examples": [
+      "My aunt is an avid reader who finishes a novel every week.",
+      "Avid fans queued overnight for tickets."
+    ]
+  },
+  {
+    "id": "avoid",
+    "word": "avoid",
+    "pronunciation": "/əˈvɔɪd/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To stay away from someone or something.",
+      "To prevent something bad from happening."
+    ],
+    "examples": [
+      "We left early to avoid the traffic.",
+      "Wear gloves to avoid cutting your hands on the glass."
+    ]
+  },
+  {
+    "id": "awake",
+    "word": "awake",
+    "pronunciation": "/əˈweɪk/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Not sleeping, or no longer sleeping."],
+    "examples": [
+      "I lay awake for hours worrying about the exam.",
+      "Are you still awake, or should I call back tomorrow?"
+    ]
+  },
+  {
+    "id": "award",
+    "word": "award",
+    "pronunciation": "/əˈwɔːd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A prize or certificate given to someone for an achievement.",
+      "An amount of money given by a court or official body."
+    ],
+    "examples": [
+      "She won an award for her work with homeless young people.",
+      "The court made an award of ten thousand pounds in damages."
+    ]
+  },
+  {
+    "id": "aware",
+    "word": "aware",
+    "pronunciation": "/əˈweə/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Knowing about something or noticing that it exists."],
+    "examples": [
+      "Are you aware that the shop closes early on Sundays?",
+      "I wasn't aware of anyone standing behind me."
+    ]
+  },
+  {
+    "id": "awful",
+    "word": "awful",
+    "pronunciation": "/ˈɔːfl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": [
+      "Very bad or unpleasant.",
+      "Used to emphasise how much or how great something is."
+    ],
+    "examples": [
+      "The weather was awful, so we stayed indoors all weekend.",
+      "That's an awful lot of food for two people."
+    ]
+  },
+  {
+    "id": "awkward",
+    "word": "awkward",
+    "pronunciation": "/ˈɔːkwəd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Making you feel embarrassed or uncomfortable.",
+      "Difficult to use, deal with or do."
+    ],
+    "examples": [
+      "There was an awkward silence after he told the joke.",
+      "The box was an awkward shape to carry up the stairs."
+    ]
+  }
+]

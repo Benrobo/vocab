@@ -1,0 +1,114 @@
+[
+  {
+    "id": "yardstick",
+    "word": "yardstick",
+    "pronunciation": "/ˈjɑːdstɪk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A standard used to judge how good or successful something is."
+    ],
+    "examples": [
+      "Exam results are not the only yardstick of a good school.",
+      "By any yardstick, the charity's first year was a huge success."
+    ]
+  },
+  {
+    "id": "yawn",
+    "word": "yawn",
+    "pronunciation": "/jɔːn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To open your mouth wide and breathe in deeply, usually because you are tired or bored."
+    ],
+    "examples": [
+      "The baby began to yawn and rub his eyes after lunch.",
+      "Half the class yawned through the long video about tax rules."
+    ]
+  },
+  {
+    "id": "yearn",
+    "word": "yearn",
+    "pronunciation": "/jɜːn/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To want something very strongly, especially something hard to get."
+    ],
+    "examples": [
+      "After months at sea, the sailors began to yearn for home.",
+      "She yearned to travel but never had the money to go."
+    ]
+  },
+  {
+    "id": "yell",
+    "word": "yell",
+    "pronunciation": "/jel/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To shout something very loudly, often because of anger, fear or excitement."
+    ],
+    "examples": [
+      "Please don't yell at your sister when she borrows your things.",
+      "The fans yelled with joy when the winning goal went in."
+    ]
+  },
+  {
+    "id": "yield",
+    "word": "yield",
+    "pronunciation": "/jiːld/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To produce something such as a crop, profit or result.",
+      "To finally agree to something or stop resisting it."
+    ],
+    "examples": [
+      "These apple trees yield a large crop every autumn.",
+      "After weeks of protests, the government yielded to public pressure."
+    ]
+  },
+  {
+    "id": "yoke",
+    "word": "yoke",
+    "pronunciation": "/jəʊk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A wooden bar fastened over the necks of two animals so they can pull a load together.",
+      "Something that controls people harshly and limits their freedom."
+    ],
+    "examples": [
+      "The farmer fixed the yoke across the two oxen before ploughing.",
+      "The poem celebrates a nation throwing off the yoke of foreign rule."
+    ]
+  },
+  {
+    "id": "yolk",
+    "word": "yolk",
+    "pronunciation": "/jəʊk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The round yellow part in the middle of an egg."],
+    "examples": [
+      "I like my eggs fried with the yolk still runny.",
+      "Separate the yolk from the white before you beat the eggs."
+    ]
+  },
+  {
+    "id": "youthful",
+    "word": "youthful",
+    "pronunciation": "/ˈjuːθfl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Young, or having the energy, look or qualities of a young person."
+    ],
+    "examples": [
+      "At seventy, my grandmother still has a youthful sense of adventure.",
+      "The team's youthful players made up for their lack of experience with speed."
+    ]
+  }
+]

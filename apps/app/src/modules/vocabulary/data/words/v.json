@@ -1,0 +1,719 @@
+[
+  {
+    "id": "vacillate",
+    "word": "vacillate",
+    "pronunciation": "/ˈvæsəleɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To keep changing your mind between different opinions or choices without settling on one."
+    ],
+    "examples": [
+      "The committee continued to vacillate for months before finally approving the new design.",
+      "She vacillated between studying law and medicine until the application deadline arrived."
+    ]
+  },
+  {
+    "id": "vacuous",
+    "word": "vacuous",
+    "pronunciation": "/ˈvækjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Showing a lack of thought, intelligence or serious purpose.",
+      "Having no real content or meaning behind an impressive surface."
+    ],
+    "examples": [
+      "The interview was full of vacuous answers that avoided every difficult question.",
+      "Critics dismissed the advertising campaign as a vacuous collection of slogans."
+    ]
+  },
+  {
+    "id": "vacuum",
+    "word": "vacuum",
+    "pronunciation": "/ˈvækjuːm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A space from which all air or other matter has been removed.",
+      "An electric machine that cleans floors by sucking up dust and dirt.",
+      "A gap left when something important is missing."
+    ],
+    "examples": [
+      "Sound cannot travel through a vacuum, so space is completely silent.",
+      "I need to run the vacuum over the carpet before our guests arrive."
+    ]
+  },
+  {
+    "id": "vague",
+    "word": "vague",
+    "pronunciation": "/veɪg/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not clearly expressed, described or explained.",
+      "Not clearly seen, felt or remembered."
+    ],
+    "examples": [
+      "His directions were so vague that we drove past the house twice.",
+      "I have only a vague memory of the flat we lived in when I was small."
+    ]
+  },
+  {
+    "id": "valiant",
+    "word": "valiant",
+    "pronunciation": "/ˈvæliənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Showing great courage and determination, especially in a difficult situation."
+    ],
+    "examples": [
+      "Despite a valiant effort in the second half, the team lost by a single goal.",
+      "Firefighters made a valiant attempt to save the old barn from the flames."
+    ]
+  },
+  {
+    "id": "valid",
+    "word": "valid",
+    "pronunciation": "/ˈvælɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Based on sound reasoning or evidence and therefore worth accepting.",
+      "Legally or officially acceptable for use during a stated period."
+    ],
+    "examples": [
+      "You raise a valid point about the cost, so let's look at cheaper options.",
+      "Your passport must be valid for at least six months after you travel."
+    ]
+  },
+  {
+    "id": "valley",
+    "word": "valley",
+    "pronunciation": "/ˈvæli/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long low area of land between hills or mountains, often with a river."
+    ],
+    "examples": [
+      "From the top of the hill we could see the whole valley spread out below us.",
+      "The village sits at the bottom of a narrow valley beside a fast stream."
+    ]
+  },
+  {
+    "id": "valuable",
+    "word": "valuable",
+    "pronunciation": "/ˈvæljuəbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Worth a lot of money.", "Very useful or important."],
+    "examples": [
+      "Keep any valuable jewellery in the hotel safe while you are out.",
+      "Working in a busy shop gave me valuable experience of dealing with customers."
+    ]
+  },
+  {
+    "id": "van",
+    "word": "van",
+    "pronunciation": "/væn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A covered road vehicle, larger than a car, used for carrying goods or people."
+    ],
+    "examples": [
+      "We hired a van for the day to move all our furniture to the new flat.",
+      "The delivery van stopped outside and the driver handed me a parcel."
+    ]
+  },
+  {
+    "id": "vanish",
+    "word": "vanish",
+    "pronunciation": "/ˈvænɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To disappear suddenly or in a way that cannot be explained.",
+      "To stop existing completely."
+    ],
+    "examples": [
+      "The cat seemed to vanish every time we tried to take it to the vet.",
+      "Many small local shops have vanished from the high street in recent years."
+    ]
+  },
+  {
+    "id": "variety",
+    "word": "variety",
+    "pronunciation": "/vəˈraɪəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A number of different types of things within the same general group.",
+      "The quality of not being the same or not always the same.",
+      "A particular type of something, such as a plant or fruit."
+    ],
+    "examples": [
+      "The market sells a wide variety of cheeses from all over the country.",
+      "I enjoy this job because there is so much variety in what I do each day."
+    ]
+  },
+  {
+    "id": "vase",
+    "word": "vase",
+    "pronunciation": "/vɑːz/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A container, usually made of glass or pottery, used for holding cut flowers."
+    ],
+    "examples": [
+      "She put the roses in a tall glass vase on the kitchen table.",
+      "The children knocked over a vase while playing football in the hall."
+    ]
+  },
+  {
+    "id": "vast",
+    "word": "vast",
+    "pronunciation": "/vɑːst/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Extremely large in size, amount or extent."],
+    "examples": [
+      "The desert stretched out before them, vast and empty under the burning sun.",
+      "The vast majority of students passed the exam on their first attempt."
+    ]
+  },
+  {
+    "id": "vegetable",
+    "word": "vegetable",
+    "pronunciation": "/ˈvedʒtəbl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A plant or part of a plant, such as a carrot or cabbage, eaten as food."
+    ],
+    "examples": [
+      "My grandfather grows every vegetable we need in his back garden.",
+      "Try to eat at least one green vegetable with your dinner each evening."
+    ]
+  },
+  {
+    "id": "vehement",
+    "word": "vehement",
+    "pronunciation": "/ˈviːəmənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Showing strong and passionate feeling, especially in disagreement."
+    ],
+    "examples": [
+      "The plan to close the library met with vehement opposition from local residents.",
+      "He was vehement in his denial and insisted he had never seen the letter."
+    ]
+  },
+  {
+    "id": "vehicle",
+    "word": "vehicle",
+    "pronunciation": "/ˈviːəkl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A machine such as a car, bus or lorry that carries people or goods on land.",
+      "A means of expressing ideas or achieving a goal."
+    ],
+    "examples": [
+      "Please do not leave your vehicle parked in front of the gate.",
+      "For the author, the novel was a vehicle for her views on social justice."
+    ]
+  },
+  {
+    "id": "venal",
+    "word": "venal",
+    "pronunciation": "/ˈviːnl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Willing to act dishonestly or unfairly in return for money or other rewards."
+    ],
+    "examples": [
+      "The inquiry exposed a network of venal officials who sold building permits.",
+      "Voters had grown tired of venal politicians who served only their donors."
+    ]
+  },
+  {
+    "id": "venerable",
+    "word": "venerable",
+    "pronunciation": "/ˈvenərəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Deserving respect because of great age, wisdom or long service."
+    ],
+    "examples": [
+      "The venerable old oak in the square is said to be over five hundred years old.",
+      "She joined a venerable law firm that had been founded in the eighteenth century."
+    ]
+  },
+  {
+    "id": "venture",
+    "word": "venture",
+    "pronunciation": "/ˈventʃə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A new business or project that involves some risk.",
+      "A journey or undertaking that is risky or uncertain."
+    ],
+    "examples": [
+      "Their first business venture, a small café, closed after only a year.",
+      "The two companies have formed a joint venture to build electric buses."
+    ]
+  },
+  {
+    "id": "venue",
+    "word": "venue",
+    "pronunciation": "/ˈvenjuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The place where an organised event, such as a concert or match, happens."
+    ],
+    "examples": [
+      "The wedding venue had a large garden overlooking the river.",
+      "Tickets sold so quickly that the band had to move to a bigger venue."
+    ]
+  },
+  {
+    "id": "veracity",
+    "word": "veracity",
+    "pronunciation": "/vəˈræsəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The quality of being true, accurate or honest."],
+    "examples": [
+      "Lawyers for the defence questioned the veracity of the witness statement.",
+      "Journalists must check the veracity of a claim before they publish it."
+    ]
+  },
+  {
+    "id": "verbose",
+    "word": "verbose",
+    "pronunciation": "/vɜːˈbəʊs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Using more words than are needed to express something."],
+    "examples": [
+      "The report was so verbose that nobody managed to read it to the end.",
+      "Try to cut your verbose introduction down to two clear sentences."
+    ]
+  },
+  {
+    "id": "verdict",
+    "word": "verdict",
+    "pronunciation": "/ˈvɜːdɪkt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The decision made by a jury or judge at the end of a trial.",
+      "An opinion or judgement given after testing or considering something."
+    ],
+    "examples": [
+      "The jury took three days to reach a verdict of not guilty.",
+      "So what's your verdict on the new restaurant, worth going back to?"
+    ]
+  },
+  {
+    "id": "verify",
+    "word": "verify",
+    "pronunciation": "/ˈverɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To check or prove that something is true, correct or genuine."
+    ],
+    "examples": [
+      "The bank will send a code to your phone to verify your identity.",
+      "Scientists could not verify the results when they repeated the experiment."
+    ]
+  },
+  {
+    "id": "verisimilitude",
+    "word": "verisimilitude",
+    "pronunciation": "/ˌverɪsɪˈmɪlɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The quality of seeming true or real, especially in a story or work of art."
+    ],
+    "examples": [
+      "The director filmed in real hospitals to give the drama greater verisimilitude.",
+      "Small details about daily life lend the historical novel its verisimilitude."
+    ]
+  },
+  {
+    "id": "version",
+    "word": "version",
+    "pronunciation": "/ˈvɜːʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A particular form of something that differs slightly from other forms of it.",
+      "One person's account of an event, compared with someone else's."
+    ],
+    "examples": [
+      "Make sure you have installed the latest version of the software.",
+      "Her version of the argument was very different from her brother's."
+    ]
+  },
+  {
+    "id": "vertical",
+    "word": "vertical",
+    "pronunciation": "/ˈvɜːtɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Standing or pointing straight up at a right angle to the ground."
+    ],
+    "examples": [
+      "The climbers faced an almost vertical wall of rock near the summit.",
+      "Draw a vertical line down the middle of the page to make two columns."
+    ]
+  },
+  {
+    "id": "vestige",
+    "word": "vestige",
+    "pronunciation": "/ˈvestɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A small remaining part or trace of something that once existed."
+    ],
+    "examples": [
+      "The crumbling wall is the last vestige of the medieval castle.",
+      "He lost every vestige of patience after waiting four hours for the train."
+    ]
+  },
+  {
+    "id": "veteran",
+    "word": "veteran",
+    "pronunciation": "/ˈvetərən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who served in the armed forces, especially during a war.",
+      "A person with long experience in a particular job or activity."
+    ],
+    "examples": [
+      "A war veteran laid a wreath at the memorial during the ceremony.",
+      "As a veteran of twenty election campaigns, she knew exactly what to expect."
+    ]
+  },
+  {
+    "id": "vex",
+    "word": "vex",
+    "pronunciation": "/veks/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make someone feel annoyed, frustrated or worried."],
+    "examples": [
+      "Small delays seemed to vex him far more than serious problems did.",
+      "The question of how to fund the project has vexed the council for years."
+    ]
+  },
+  {
+    "id": "viable",
+    "word": "viable",
+    "pronunciation": "/ˈvaɪəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Able to work successfully or be done in practice.",
+      "Able to survive or grow normally."
+    ],
+    "examples": [
+      "Without more customers, the shop is no longer financially viable.",
+      "Solar power has become a viable alternative to coal in many countries."
+    ]
+  },
+  {
+    "id": "vicissitude",
+    "word": "vicissitude",
+    "pronunciation": "/vɪˈsɪsɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An unwelcome change in circumstances or fortune, usually one beyond your control."
+    ],
+    "examples": [
+      "The family business survived every vicissitude of the twentieth century.",
+      "Her memoir describes the vicissitudes of life as a touring musician."
+    ]
+  },
+  {
+    "id": "victory",
+    "word": "victory",
+    "pronunciation": "/ˈvɪktəri/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Success in a game, competition, election or war."],
+    "examples": [
+      "The fans celebrated the victory long into the night.",
+      "Winning the case was a major victory for the workers and their union."
+    ]
+  },
+  {
+    "id": "view",
+    "word": "view",
+    "pronunciation": "/vjuː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "What you can see from a particular place, especially attractive countryside.",
+      "A personal opinion or belief about something."
+    ],
+    "examples": [
+      "Our hotel room had a wonderful view of the harbour.",
+      "In my view, the school day should start an hour later."
+    ]
+  },
+  {
+    "id": "vigilant",
+    "word": "vigilant",
+    "pronunciation": "/ˈvɪdʒɪlənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Watching carefully for possible danger or difficulties."],
+    "examples": [
+      "Passengers are asked to remain vigilant and report any unattended bags.",
+      "Parents need to be vigilant about what their children see online."
+    ]
+  },
+  {
+    "id": "village",
+    "word": "village",
+    "pronunciation": "/ˈvɪlɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small group of houses and other buildings in the countryside, smaller than a town."
+    ],
+    "examples": [
+      "She grew up in a tiny village with one shop and a church.",
+      "The whole village came out to watch the summer parade."
+    ]
+  },
+  {
+    "id": "vindicate",
+    "word": "vindicate",
+    "pronunciation": "/ˈvɪndɪkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To show that someone is not guilty of a wrong they were accused of.",
+      "To prove that a decision or belief was right after doubts about it."
+    ],
+    "examples": [
+      "New evidence would finally vindicate the man who had spent ten years in prison.",
+      "The strong sales figures vindicated her decision to launch the product early."
+    ]
+  },
+  {
+    "id": "vinegar",
+    "word": "vinegar",
+    "pronunciation": "/ˈvɪnɪgə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A sour liquid made from wine, cider or malt, used to flavour or preserve food."
+    ],
+    "examples": [
+      "He sprinkled salt and vinegar on his chips.",
+      "Mix olive oil with a little vinegar to make a simple salad dressing."
+    ]
+  },
+  {
+    "id": "violin",
+    "word": "violin",
+    "pronunciation": "/ˌvaɪəˈlɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A wooden musical instrument with four strings, held under the chin and played with a bow."
+    ],
+    "examples": [
+      "My daughter has been learning the violin since she was six.",
+      "A single violin played softly as the guests took their seats."
+    ]
+  },
+  {
+    "id": "virtuoso",
+    "word": "virtuoso",
+    "pronunciation": "/ˌvɜːtʃuˈəʊsəʊ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person who is extremely skilled at something, especially playing music."
+    ],
+    "examples": [
+      "The young pianist is already being described as a virtuoso.",
+      "He was a virtuoso of the kitchen who could turn simple ingredients into a feast."
+    ]
+  },
+  {
+    "id": "visa",
+    "word": "visa",
+    "pronunciation": "/ˈviːzə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An official mark or document that allows you to enter, stay in or leave a country."
+    ],
+    "examples": [
+      "You will need a visa if you plan to work there for more than three months.",
+      "His student visa expires at the end of the summer."
+    ]
+  },
+  {
+    "id": "visible",
+    "word": "visible",
+    "pronunciation": "/ˈvɪzəbl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Able to be seen.", "Easy to notice or obvious to people."],
+    "examples": [
+      "On a clear day the coast of France is visible from these cliffs.",
+      "There has been a visible improvement in her confidence since she joined the club."
+    ]
+  },
+  {
+    "id": "visitor",
+    "word": "visitor",
+    "pronunciation": "/ˈvɪzɪtə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A person who goes to see a person or place for a short time."
+    ],
+    "examples": [
+      "The museum welcomes more than a million visitors every year.",
+      "Every visitor to the hospital must sign in at the front desk."
+    ]
+  },
+  {
+    "id": "vitamin",
+    "word": "vitamin",
+    "pronunciation": "/ˈvɪtəmɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A natural substance found in food that the body needs in small amounts to stay healthy."
+    ],
+    "examples": [
+      "Oranges and peppers are both good sources of vitamin C.",
+      "The doctor suggested taking a vitamin supplement during the winter."
+    ]
+  },
+  {
+    "id": "vituperative",
+    "word": "vituperative",
+    "pronunciation": "/vɪˈtjuːpərətɪv/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Full of harsh, bitter and abusive criticism."],
+    "examples": [
+      "The critic wrote a vituperative review that left the young author devastated.",
+      "The debate quickly descended into a vituperative exchange of insults."
+    ]
+  },
+  {
+    "id": "vivid",
+    "word": "vivid",
+    "pronunciation": "/ˈvɪvɪd/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Producing very clear and detailed pictures in the mind.",
+      "Very bright and strong in colour."
+    ],
+    "examples": [
+      "I still have vivid memories of my first day at school.",
+      "The walls were painted a vivid shade of orange."
+    ]
+  },
+  {
+    "id": "volatile",
+    "word": "volatile",
+    "pronunciation": "/ˈvɒlətaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Likely to change suddenly and unexpectedly, often for the worse.",
+      "Easily becoming angry or upset without warning."
+    ],
+    "examples": [
+      "Oil prices have been extremely volatile over the past few months.",
+      "The situation in the region remains volatile after the disputed election."
+    ]
+  },
+  {
+    "id": "volunteer",
+    "word": "volunteer",
+    "pronunciation": "/ˌvɒlənˈtɪə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A person who does work without being paid, often to help others.",
+      "A person who offers to do something without being asked or forced."
+    ],
+    "examples": [
+      "Every Saturday she works as a volunteer at the animal shelter.",
+      "The teacher asked for a volunteer to hand out the books."
+    ]
+  },
+  {
+    "id": "voracious",
+    "word": "voracious",
+    "pronunciation": "/vəˈreɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Wanting or eating very large amounts of food.",
+      "Very eager to do a lot of an activity, especially reading."
+    ],
+    "examples": [
+      "As a child he was a voracious reader who finished several books a week.",
+      "Locusts are voracious insects that can strip a field bare in hours."
+    ]
+  },
+  {
+    "id": "vote",
+    "word": "vote",
+    "pronunciation": "/vəʊt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To show your choice officially in an election or decision, for example by marking a paper."
+    ],
+    "examples": [
+      "Young people can vote in national elections once they turn eighteen.",
+      "Most members voted to hold next year's meeting by the sea."
+    ]
+  },
+  {
+    "id": "vulnerable",
+    "word": "vulnerable",
+    "pronunciation": "/ˈvʌlnərəbl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Easily hurt or harmed, either physically or emotionally.",
+      "Open to attack, damage or criticism."
+    ],
+    "examples": [
+      "Older people are especially vulnerable during very hot weather.",
+      "Without updates, your computer is vulnerable to viruses."
+    ]
+  }
+]

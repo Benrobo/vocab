@@ -1,0 +1,2019 @@
+<!doctype html>
+<html lang="en-GB" data-board-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Vocab · App design</title>
+<style>
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, system-ui, sans-serif;
+  --spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1);
+  --spring-soft: linear(0, 0.006, 0.025 2.8%, 0.101 6.1%, 0.539 18.9%, 0.721 25.3%, 0.849 31.5%, 0.937 38.1%, 0.968 41.8%, 0.991 45.7%, 1.006 50.1%, 1.015 55%, 1.017 63.9%, 1.001 85.9%, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --b-bg: #F4F3F1;
+  --b-panel: #EAE8E4;
+  --b-raised: #FFFFFF;
+  --b-ink: #15120F;
+  --b-ink-2: #686259;
+  --b-line: rgba(21, 18, 15, 0.08);
+  color-scheme: light;
+}
+
+:root[data-board-theme="dark"] {
+  --b-bg: #0B0A09;
+  --b-panel: #161513;
+  --b-raised: #24221F;
+  --b-ink: #F3F1EE;
+  --b-ink-2: #9D978F;
+  --b-line: rgba(255, 255, 255, 0.08);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--b-bg); color: var(--b-ink); font-family: var(--font); -webkit-font-smoothing: antialiased; transition: background-color 300ms; }
+html.is-live-open, html.is-live-open body { overflow: hidden; }
+::selection { background: rgba(255, 90, 44, 0.25); }
+.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.b-wrap { max-width: 1360px; margin: 0 auto; padding: 44px max(20px, env(safe-area-inset-right)) 120px max(20px, env(safe-area-inset-left)); }
+.b-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 32px; padding-bottom: 28px; }
+.b-id { display: flex; align-items: center; gap: 18px; min-width: 0; }
+.b-id h1 { margin: 0; font-size: 34px; line-height: 40px; font-weight: 700; letter-spacing: -0.026em; }
+.b-id p { margin: 4px 0 0; max-width: 56ch; font-size: 16px; line-height: 22px; color: var(--b-ink-2); }
+.b-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.b-seg { display: inline-flex; padding: 3px; border-radius: 20px; background: var(--b-panel); }
+.b-seg button { height: 34px; padding: 0 14px; border: 0; border-radius: 17px; background: transparent; color: var(--b-ink-2); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.b-seg button[aria-pressed="true"] { background: var(--b-raised); color: var(--b-ink); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); }
+.b-swatches { display: inline-flex; align-items: center; gap: 9px; height: 40px; padding: 0 13px; border-radius: 20px; background: var(--b-panel); }
+.b-swatch { width: 22px; height: 22px; padding: 0; border: 0; border-radius: 50%; background: var(--c); cursor: pointer; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12); transition: transform 360ms var(--spring); }
+.b-swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--b-panel), 0 0 0 4px var(--c); }
+.b-swatch:active { transform: scale(0.88); }
+.b-cta { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border: 0; border-radius: 20px; background: var(--b-ink); color: var(--b-bg); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: transform 420ms var(--spring); }
+.b-cta:active { transform: scale(0.95); }
+.b-cta svg { width: 16px; height: 16px; }
+.b-nav { position: sticky; top: 0; z-index: 30; display: flex; gap: 4px; margin: 0 calc(-1 * max(20px, env(safe-area-inset-left))); padding: 10px max(20px, env(safe-area-inset-left)); overflow-x: auto; scrollbar-width: none; background: color-mix(in oklab, var(--b-bg) 86%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); border-bottom: 1px solid var(--b-line); }
+.b-nav::-webkit-scrollbar { display: none; }
+.b-nav a { flex: none; display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 17px; color: var(--b-ink-2); font-size: 14px; font-weight: 600; text-decoration: none; }
+.b-nav a:hover { background: var(--b-panel); color: var(--b-ink); }
+.b-nav a:focus-visible, .b-wrap button:focus-visible { outline: 2.5px solid #FF5A2C; outline-offset: 2px; }
+.b-sec { padding-top: 72px; scroll-margin-top: 56px; }
+.b-sec-head { display: grid; gap: 8px; max-width: 760px; }
+.b-sec-head h2 { margin: 0; font-size: 32px; line-height: 38px; font-weight: 700; letter-spacing: -0.026em; }
+.b-sec-head p { margin: 0; font-size: 16px; line-height: 24px; color: var(--b-ink-2); }
+.b-panel { margin-top: 24px; padding: 26px 28px 30px; border-radius: 30px; background: var(--b-panel); }
+.b-panel-title { margin: 0 0 22px; font-size: 15px; line-height: 20px; font-weight: 600; }
+.b-shots { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 30px 28px; align-items: start; }
+.b-fig { display: grid; gap: 16px; min-width: 0; margin: 0; }
+.b-device { position: relative; width: 100%; aspect-ratio: var(--w) / var(--h); }
+.b-scale { position: absolute; top: 0; left: 0; width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); transform: scale(var(--s, 0.5)); transform-origin: 0 0; }
+.b-cap { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.b-cap h4 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0; font-size: 15px; line-height: 20px; font-weight: 600; }
+.b-cap p { max-width: 46ch; margin: 4px 0 0; font-size: 13.5px; line-height: 19px; color: var(--b-ink-2); }
+.b-tag { display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 10px; background: var(--b-raised); color: var(--b-ink-2); font-size: 11.5px; font-weight: 600; }
+.b-tag.is-ship { background: #1C9A55; color: #FFFFFF; }
+.b-open { flex: none; height: 30px; padding: 0 13px; border: 0; border-radius: 15px; background: var(--b-raised); color: var(--b-ink); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: transform 420ms var(--spring); }
+.b-open:active { transform: scale(0.94); }
+
+@media (max-width: 980px) {
+  .b-panel { padding: 22px 0 26px; }
+  .b-panel-title { padding: 0 22px; }
+  .b-shots { display: flex; gap: 18px; padding: 0 22px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 22px; scrollbar-width: none; }
+  .b-shots::-webkit-scrollbar { display: none; }
+  .b-fig { flex: 0 0 min(76vw, 330px); scroll-snap-align: start; }
+  .b-fig.is-wide { flex-basis: min(88vw, 640px); }
+}
+
+@media (max-width: 560px) {
+  .b-wrap { padding-top: 28px; }
+  .b-id h1 { font-size: 28px; line-height: 34px; }
+  .b-sec-head h2 { font-size: 26px; line-height: 32px; }
+}
+
+.device { position: relative; width: 418px; height: 877px; padding: 2.5px; border-radius: 67px; background: linear-gradient(150deg, #5C5C61 0%, #1D1D20 14%, #2D2D31 48%, #161618 86%, #48484D 100%); box-shadow: 0 46px 64px -40px rgba(32, 24, 16, 0.5), 0 18px 28px -20px rgba(32, 24, 16, 0.3); }
+.device-bezel { width: 100%; height: 100%; padding: 10px; border-radius: 64.5px; background: #050505; }
+.device-key { position: absolute; width: 3px; border-radius: 2px; background: #2B2B2E; }
+.device-key.k1 { left: -2px; top: 150px; height: 30px; }
+.device-key.k2 { left: -2px; top: 214px; height: 58px; }
+.device-key.k3 { left: -2px; top: 284px; height: 58px; }
+.device-key.k4 { right: -2px; top: 236px; height: 92px; }
+.window { width: 1280px; height: 838px; overflow: hidden; border-radius: 14px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 40px 60px -36px rgba(30, 24, 18, 0.45); }
+.window-bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 38px; padding: 0 16px; background: #ECEAE7; color: #57524C; font-size: 13px; font-weight: 600; }
+:root[data-board-theme="dark"] .window-bar { background: #1E1D1B; color: #A7A29B; }
+.window-dots { display: flex; gap: 8px; }
+.window-dots i { width: 12px; height: 12px; border-radius: 50%; background: #FF5F57; }
+.window-dots i:nth-child(2) { background: #FEBC2E; }
+.window-dots i:nth-child(3) { background: #28C840; }
+
+.app {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bg: #F2F0ED;
+  --surface: #FFFFFF;
+  --surface-2: #F8F6F3;
+  --knock: #FFFFFF;
+  --fill: rgba(30, 22, 14, 0.055);
+  --fill-2: rgba(30, 22, 14, 0.1);
+  --fill-3: rgba(30, 22, 14, 0.18);
+  --ink: #16120E;
+  --ink-2: #6C645A;
+  --ink-3: #A39A8F;
+  --line: rgba(30, 22, 14, 0.08);
+  --cta: #1B1612;
+  --on-cta: #FFFFFF;
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-edge: rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 12px 30px -14px rgba(48, 32, 16, 0.26), 0 2px 6px -2px rgba(48, 32, 16, 0.08);
+  --card-shadow: 0 1px 2px rgba(48, 32, 16, 0.04), 0 14px 34px -20px rgba(48, 32, 16, 0.18);
+  --bubble: #F3F0EC;
+  --scrim: rgba(20, 14, 8, 0.34);
+  --accent: #FF5A2C;
+  --accent-ink: #C2390F;
+  --on-accent: #FFFFFF;
+  --accent-soft: color-mix(in oklab, var(--accent) 12%, transparent);
+  --tint: color-mix(in oklab, var(--accent) 13%, var(--bg));
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  container: app / inline-size;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 300ms;
+}
+.app[data-accent="cobalt"] { --accent: #3D5BFF; --accent-ink: #2E46DB; }
+.app[data-accent="grass"] { --accent: #19B05A; --accent-ink: #11803F; }
+.app[data-accent="orchid"] { --accent: #B25AF0; --accent-ink: #8834C4; }
+.app[data-theme="dark"] {
+  --bg: #0D0C0B;
+  --surface: #1B1917;
+  --surface-2: #252320;
+  --knock: #2A2724;
+  --fill: rgba(255, 248, 238, 0.075);
+  --fill-2: rgba(255, 248, 238, 0.12);
+  --fill-3: rgba(255, 248, 238, 0.2);
+  --ink: #F5F2ED;
+  --ink-2: #A69E94;
+  --ink-3: #6D665E;
+  --line: rgba(255, 248, 238, 0.09);
+  --cta: #F5F2ED;
+  --on-cta: #16120E;
+  --glass: rgba(42, 39, 36, 0.64);
+  --glass-edge: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 12px 30px -12px rgba(0, 0, 0, 0.6);
+  --card-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.05);
+  --bubble: #272421;
+  --scrim: rgba(0, 0, 0, 0.55);
+  --accent-ink: #FF8B63;
+  --tint: color-mix(in oklab, var(--accent) 17%, var(--bg));
+  color-scheme: dark;
+}
+.app[data-theme="dark"][data-accent="cobalt"] { --accent-ink: #9AABFF; }
+.app[data-theme="dark"][data-accent="grass"] { --accent-ink: #55D98B; }
+.app[data-theme="dark"][data-accent="orchid"] { --accent-ink: #D3A0FF; }
+.app.is-framed { width: 393px; height: 852px; border-radius: 54.5px; --safe-top: 54px; --safe-bottom: 34px; }
+.app.is-desktop { width: 1280px; height: 800px; --safe-top: 0px; --safe-bottom: 0px; }
+.app.is-live { position: absolute; inset: 0; width: auto; height: auto; border-radius: 0; }
+.app :focus-visible { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+.app ::selection { background: var(--accent-soft); }
+:where(.app button) { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: inherit; cursor: pointer; }
+:where(.app h1, .app h2, .app h3, .app h4, .app p, .app ol, .app ul) { margin: 0; padding: 0; }
+:where(.app ol, .app ul) { list-style: none; }
+:where(.app .i) { display: block; flex: none; width: 22px; height: 22px; }
+.press { transition: transform 460ms var(--spring); }
+.press:active { transform: scale(0.96); transition: transform 110ms var(--ease-out); }
+
+.viewport { position: absolute; inset: 0; padding-bottom: calc(var(--safe-bottom) + 92px); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.viewport::-webkit-scrollbar { display: none; }
+.edge-top { position: absolute; top: 0; left: 0; right: 0; z-index: 15; height: calc(var(--safe-top) + 6px); pointer-events: none; background: linear-gradient(var(--bg) 62%, color-mix(in oklab, var(--bg) 0%, transparent)); }
+.app.is-story .edge-top, .app.is-desktop .edge-top { display: none; }
+
+.sb { position: absolute; top: 0; left: 0; right: 0; z-index: 30; display: flex; justify-content: space-between; height: 54px; color: var(--ink); pointer-events: none; }
+.sb-time, .sb-icons { display: flex; align-items: center; justify-content: center; width: 136px; padding-top: 3px; }
+.sb-time { padding-left: 8px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em; }
+.sb-icons { gap: 6px; padding-right: 10px; }
+.sb-icons svg { display: block; fill: currentColor; }
+.island { position: absolute; top: 11px; left: 50%; z-index: 70; display: flex; align-items: center; width: 125px; height: 37px; overflow: hidden; border-radius: 19px; background: #000000; color: #FFFFFF; transform: translateX(-50%); pointer-events: none; transition: width 520ms var(--spring-soft), height 520ms var(--spring-soft), border-radius 520ms var(--spring-soft); }
+.island.is-open { width: 272px; height: 46px; border-radius: 23px; }
+.island-content { display: flex; align-items: center; gap: 10px; width: 100%; padding: 0 18px; opacity: 0; font-size: 14px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; transition: opacity 160ms; }
+.island.is-open .island-content { opacity: 1; transition: opacity 240ms 140ms; }
+.island .i { width: 20px; height: 20px; color: var(--accent); }
+.home-ind { position: absolute; left: 50%; bottom: 8px; z-index: 70; width: 134px; height: 5px; border-radius: 3px; background: var(--ink); transform: translateX(-50%); pointer-events: none; }
+.toast-top { position: absolute; top: calc(var(--safe-top) + 12px); left: 50%; z-index: 70; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 22px; background: #111111; color: #FFFFFF; font-size: 14px; font-weight: 600; white-space: nowrap; opacity: 0; transform: translate(-50%, -140%); pointer-events: none; transition: transform 500ms var(--spring-soft), opacity 200ms; }
+.toast-top.is-on { opacity: 1; transform: translate(-50%, 0); }
+.toast-top .i { width: 19px; height: 19px; color: var(--accent); }
+
+.hdr { padding: calc(var(--safe-top) + 10px) 20px 18px; }
+.hdr-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 42px; }
+.hdr-title { font-size: 34px; line-height: 41px; font-weight: 700; letter-spacing: -0.026em; }
+.hdr-sub { margin-top: 2px; font-size: 15px; line-height: 20px; font-weight: 500; color: var(--ink-2); }
+.hdr-note { font-size: 15px; font-weight: 500; color: var(--ink-2); white-space: nowrap; }
+.glass { background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(1.8); backdrop-filter: blur(22px) saturate(1.8); box-shadow: var(--glass-shadow), inset 0 0 0 0.5px var(--glass-edge); }
+.pill-btn { display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 11px 0 14px; border-radius: 18px; font-size: 15px; font-weight: 600; white-space: nowrap; }
+.pill-btn .i { width: 16px; height: 16px; color: var(--ink-2); }
+
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 56px; border-radius: 28px; font-size: 17px; font-weight: 600; letter-spacing: -0.015em; white-space: nowrap; }
+.btn .i { width: 19px; height: 19px; }
+.btn-primary { background: var(--cta); color: var(--on-cta); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 -2.5px 0 rgba(0, 0, 0, 0.32), 0 10px 20px -12px rgba(24, 16, 8, 0.6); }
+.app[data-theme="dark"] .btn-primary { box-shadow: inset 0 1px 0 #FFFFFF, inset 0 -2.5px 0 rgba(0, 0, 0, 0.16); }
+.btn-secondary { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line), inset 0 -2.5px 0 var(--fill), 0 1px 2px rgba(24, 16, 8, 0.04); }
+.app[data-theme="dark"] .btn-secondary { background: var(--surface-2); box-shadow: inset 0 -2.5px 0 rgba(0, 0, 0, 0.3); }
+.btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.icon-btn { display: grid; flex: none; place-items: center; width: 40px; height: 40px; border-radius: 20px; background: var(--fill); color: var(--ink); }
+.icon-btn .i { width: 20px; height: 20px; }
+.icon-btn:disabled { opacity: 0.3; cursor: default; }
+.icon-btn.is-sm { width: 32px; height: 32px; }
+.icon-btn.is-sm .i { width: 17px; height: 17px; }
+.save-btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-ink); }
+.save-btn.is-pop .i { animation: pop 520ms var(--spring); }
+@keyframes pop { 0% { transform: scale(1); } 35% { transform: scale(0.62) rotate(-8deg); } 100% { transform: scale(1); } }
+
+.card { border-radius: 26px; background: var(--surface); box-shadow: var(--card-shadow); }
+.wcard { padding: 18px 20px 22px; }
+.wcard-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wword { margin-top: 20px; font-size: min(46px, calc((100cqi - 84px) * 1.72 / var(--chars, 8))); line-height: 1.04; font-weight: 700; letter-spacing: -0.034em; overflow-wrap: anywhere; }
+.say { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 8px; }
+.ipa { font-size: 17px; line-height: 22px; color: var(--ink-2); letter-spacing: 0; }
+.pos { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 12px; background: var(--fill); color: var(--ink-2); font-size: 13px; font-weight: 600; letter-spacing: -0.004em; }
+.lvl { display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 11px 0 9px; border-radius: 14px; background: var(--fill); font-size: 13px; font-weight: 600; letter-spacing: -0.004em; white-space: nowrap; }
+.bars { display: inline-flex; flex: none; align-items: flex-end; gap: 1.5px; height: 12px; }
+.bars i { width: 3px; border-radius: 1px; background: var(--fill-3); }
+.bars i:nth-child(1) { height: 4.5px; }
+.bars i:nth-child(2) { height: 7px; }
+.bars i:nth-child(3) { height: 9.5px; }
+.bars i:nth-child(4) { height: 12px; }
+.bars i.on { background: var(--accent); }
+.wave { display: flex; align-items: center; gap: 12px; width: 100%; height: 52px; margin-top: 18px; padding: 0 18px 0 8px; border-radius: 26px; background: var(--accent-soft); color: var(--accent-ink); }
+.wave-play { display: grid; flex: none; place-items: center; width: 36px; height: 36px; border-radius: 18px; background: var(--accent); color: var(--on-accent); box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.14); }
+.wave-play .i { width: 19px; height: 19px; }
+.wave-bars { display: flex; flex: 1; align-items: center; gap: 2.5px; min-width: 0; height: 26px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 14px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 14px), transparent); }
+.wave-bars i { flex: none; }
+.wave-bars i { width: 3px; height: var(--h); border-radius: 2px; background: currentColor; opacity: 0.32; }
+.wave.is-playing .wave-bars i { animation: wave-lit 1.1s var(--ease-out) both; animation-delay: calc(var(--n) * 20ms); }
+@keyframes wave-lit { 0% { opacity: 0.32; transform: scaleY(1); } 35% { opacity: 1; transform: scaleY(1.45); } 100% { opacity: 1; transform: scaleY(1); } }
+.wave-label { flex: none; font-size: 15px; font-weight: 600; }
+.wave.is-compact { width: auto; height: 40px; margin: 0; padding: 0 14px 0 5px; gap: 9px; border-radius: 20px; }
+.wave.is-compact .wave-play { width: 30px; height: 30px; }
+.wave.is-compact .wave-play .i { width: 16px; height: 16px; }
+.wave.is-compact .wave-bars { flex: none; justify-content: space-between; gap: 0; width: 62px; height: 18px; -webkit-mask-image: none; mask-image: none; }
+.wsec { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.sec-label { margin-bottom: 12px; color: var(--ink-2); font-size: 13px; line-height: 18px; font-weight: 600; letter-spacing: -0.004em; }
+.meanings { display: grid; gap: 12px; }
+.meanings li { display: flex; align-items: flex-start; gap: 12px; }
+.mnum { display: grid; flex: none; place-items: center; width: 22px; height: 22px; margin-top: 1px; border-radius: 11px; background: var(--fill); color: var(--ink-2); font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.meanings p { font-size: 17px; line-height: 24px; letter-spacing: -0.016em; text-wrap: pretty; }
+.bubbles { display: grid; gap: 4px; justify-items: start; }
+.bubble { max-width: 96%; padding: 10px 14px 11px; border-radius: 20px; background: var(--bubble); font-size: 16px; line-height: 22px; letter-spacing: -0.014em; text-wrap: pretty; }
+.bubble:first-child:not(:last-child) { border-bottom-left-radius: 7px; }
+.bubble:last-child:not(:first-child) { border-top-left-radius: 7px; }
+.hw { font-weight: 650; color: var(--accent-ink); }
+.next-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 18px 20px 0; color: var(--ink-2); font-size: 13px; line-height: 18px; font-weight: 500; }
+.next-note .mascot { flex: none; width: 30px; }
+
+.seg { position: relative; display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; height: 40px; padding: 3px; border-radius: 20px; background: var(--fill); }
+.seg-thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / var(--n)); border-radius: 17px; background: var(--surface); box-shadow: 0 3px 10px -3px rgba(48, 32, 16, 0.18), 0 0 0 0.5px rgba(48, 32, 16, 0.06); transform: translateX(calc(var(--pos) * 100%)); transition: transform 460ms var(--spring-soft); }
+.app[data-theme="dark"] .seg-thumb { background: #3A3733; box-shadow: none; }
+.seg.is-tracking .seg-thumb { transition: none; }
+.seg > button { position: relative; z-index: 1; min-width: 0; padding: 0 8px; overflow: hidden; color: var(--ink-2); font-size: 15px; font-weight: 600; text-align: center; text-overflow: ellipsis; white-space: nowrap; transition: color 240ms; }
+.seg > button.is-on { color: var(--ink); }
+.wordtabs { margin: 0 20px 14px; }
+.chiprow { display: flex; gap: 8px; padding: 0 20px 14px; overflow-x: auto; scrollbar-width: none; }
+.chiprow::-webkit-scrollbar { display: none; }
+.chip { display: inline-flex; flex: none; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 17px; background: var(--surface); color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); font-size: 14px; font-weight: 600; white-space: nowrap; transition: background-color 200ms, color 200ms; }
+.chip b { color: var(--ink-3); font-weight: 700; font-variant-numeric: tabular-nums; }
+.chip.is-on, .chip[aria-pressed="true"] { background: var(--cta); color: var(--on-cta); box-shadow: none; }
+.chip.is-on b { color: inherit; opacity: 0.6; }
+.carousel { display: flex; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.carousel::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; padding: 0 20px; scroll-snap-align: center; scroll-snap-stop: always; }
+
+.tabbar { position: absolute; left: 18px; right: 18px; bottom: max(12px, calc(var(--safe-bottom) - 12px)); z-index: 25; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); height: 64px; padding: 4px; border-radius: 32px; }
+.tab { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 28px; color: var(--ink-2); font-size: 10.5px; line-height: 13px; font-weight: 600; letter-spacing: 0; transition: color 240ms; }
+.tab .i { width: 26px; height: 26px; transition: transform 420ms var(--spring); }
+.tab:active .i { transform: scale(0.84); transition-duration: 120ms; }
+.tab.is-on { color: var(--accent-ink); }
+.tab-pill { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 4); border-radius: 28px; background: var(--fill); transform: translateX(calc(var(--tab) * 100%)); transition: transform 560ms var(--spring); }
+.tabbar.nav-classic { left: 0; right: 0; bottom: 0; height: calc(var(--safe-bottom) + 52px); padding: 4px 8px calc(var(--safe-bottom) - 2px); border-radius: 0; background: color-mix(in oklab, var(--bg) 84%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.8); backdrop-filter: blur(20px) saturate(1.8); box-shadow: 0 -0.5px 0 var(--fill-3); }
+.nav-classic .tab { gap: 3px; border-radius: 0; }
+.tabbar.nav-compact { left: 50%; right: auto; width: 232px; height: 58px; transform: translateX(-50%); }
+.nav-compact .tab .i { width: 25px; height: 25px; }
+.nav-compact .tab.is-on { color: var(--ink); }
+</style>
+<style data-part="b">
+.mascot { display: block; width: 100%; height: auto; overflow: visible; color: var(--ink-2); }
+.m-zz text { transform-box: fill-box; animation: zz 2.6s ease-in-out infinite; }
+.m-zz text:nth-child(2) { animation-delay: 0.7s; }
+@keyframes zz { 0%, 100% { opacity: 0.35; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-3px); } }
+.appicon { display: grid; flex: none; place-items: center; width: var(--size); height: var(--size); border-radius: calc(var(--size) * 0.2237); background: var(--accent); box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.08), inset 0 -2px 0 rgba(0, 0, 0, 0.12); }
+.appicon .mascot { width: 80%; margin-top: 8%; --accent: #FFFFFF; }
+.avatar { display: grid; flex: none; place-items: center; width: var(--size); height: var(--size); overflow: hidden; border-radius: 50%; background: var(--accent-soft); }
+.avatar .mascot { width: 100%; }
+.sb { transition: opacity 200ms; }
+.app.has-island .sb { opacity: 0; }
+
+.layer { position: absolute; inset: 0; z-index: 40; }
+.scrim { position: absolute; inset: 0; width: 100%; height: 100%; background: var(--scrim); cursor: default; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; border-radius: 38px 38px 0 0; background: var(--surface); box-shadow: 0 -10px 40px -20px rgba(0, 0, 0, 0.25); transition: transform 360ms var(--ease-sheet); }
+.app[data-theme="dark"] .sheet, .app[data-theme="dark"] .sheet-foot { background: #1E1C1A; }
+.sheet.is-large { top: calc(var(--safe-top) + 10px); }
+.sheet.is-compact { left: 8px; right: 8px; bottom: 8px; padding: 0 22px 22px; border-radius: 42px; }
+.layer.is-entering .scrim { animation: fade-in 320ms ease both; }
+.layer.is-entering .sheet { animation: sheet-up 560ms var(--ease-sheet) both; }
+.layer.is-leaving .scrim { animation: fade-out 260ms ease both; }
+.layer.is-leaving .sheet { animation: sheet-down 300ms var(--ease-out) both; }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
+@keyframes sheet-up { from { transform: translateY(105%); } }
+@keyframes sheet-down { to { transform: translateY(110%); } }
+.sheet-handle { display: flex; flex: none; justify-content: center; padding: 8px 0 6px; cursor: grab; touch-action: none; }
+.grabber { width: 36px; height: 5px; border-radius: 3px; background: var(--fill-3); }
+.sheet-bar { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 12px; padding: 2px 16px 4px 20px; }
+.sheet-x { position: absolute; top: 16px; right: 16px; }
+.pager { display: flex; align-items: center; gap: 10px; color: var(--ink-2); font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sheet-title { color: var(--ink-2); font-size: 15px; font-weight: 600; }
+.sheet-body { flex: 1; min-height: 0; padding: 6px 20px 22px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.sheet-body::-webkit-scrollbar { display: none; }
+.sheet-word { margin-top: 18px; font-size: min(48px, calc((100cqi - 60px) * 1.72 / var(--chars, 8))); line-height: 1.04; font-weight: 700; letter-spacing: -0.034em; }
+.sheet-foot { flex: none; padding: 12px 20px calc(var(--safe-bottom) + 6px); border-top: 1px solid var(--line); background: var(--surface); }
+
+.cs-head { padding: 24px 40px 0; text-align: center; }
+.cs-head h2 { font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.022em; }
+.cs-head p { margin-top: 6px; color: var(--ink-2); font-size: 15px; line-height: 20px; }
+.wheel { position: relative; height: 220px; margin: 12px 0 8px; }
+.wheel-band { position: absolute; top: 50%; left: 0; right: 0; height: 44px; border-radius: 14px; background: var(--fill); transform: translateY(-50%); }
+.wheel-scroll { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scroll-snap-type: y mandatory; scrollbar-width: none; perspective: 520px; -webkit-mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent); }
+.wheel-scroll::-webkit-scrollbar { display: none; }
+.wheel-pad { height: 88px; }
+.wheel-item { display: flex; align-items: center; justify-content: flex-end; height: 44px; padding-right: calc(50% + 2px); font-size: 23px; font-weight: 500; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; scroll-snap-align: center; cursor: pointer; }
+.wheel-unit { position: absolute; top: 50%; left: calc(50% + 10px); font-size: 20px; font-weight: 600; letter-spacing: -0.02em; transform: translateY(-50%); pointer-events: none; }
+.note { display: flex; align-items: flex-start; gap: 10px; margin: 8px 0 16px; padding: 12px 14px; border-radius: 18px; background: color-mix(in oklab, var(--accent) 9%, var(--surface)); color: var(--ink-2); font-size: 14px; line-height: 19px; }
+.note .i { width: 18px; height: 18px; margin-top: 0.5px; color: var(--accent-ink); }
+.stepper-big { display: flex; align-items: center; justify-content: space-between; padding: 26px 6px 4px; }
+.round-btn { display: grid; flex: none; place-items: center; width: 60px; height: 60px; border-radius: 30px; background: var(--fill); color: var(--ink); }
+.round-btn .i { width: 22px; height: 22px; }
+.round-btn:disabled { opacity: 0.3; cursor: default; }
+.big-num { text-align: center; }
+.big-num b { display: block; font-size: 84px; line-height: 88px; font-weight: 700; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; }
+.big-num span { color: var(--ink-2); font-size: 15px; font-weight: 500; }
+.big-num b.is-up { animation: tick-up 380ms var(--spring); }
+.big-num b.is-down { animation: tick-down 380ms var(--spring); }
+@keyframes tick-up { from { opacity: 0; transform: translateY(24%) scale(0.9); } }
+@keyframes tick-down { from { opacity: 0; transform: translateY(-24%) scale(0.9); } }
+.presets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 18px 0 14px; }
+.presets button { height: 44px; border-radius: 22px; background: var(--fill); font-size: 16px; font-weight: 600; text-align: center; font-variant-numeric: tabular-nums; transition: background-color 200ms, color 200ms; }
+.presets button[aria-pressed="true"] { background: var(--cta); color: var(--on-cta); }
+.slider-box { padding: 24px 2px 2px; }
+.slider-value { text-align: center; }
+.slider-value b { display: block; font-size: 64px; line-height: 70px; font-weight: 700; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.slider-value span { color: var(--ink-2); font-size: 15px; font-weight: 500; }
+.range { position: relative; margin-top: 20px; }
+.range input { display: block; width: 100%; height: 30px; margin: 0; background: transparent; cursor: pointer; -webkit-appearance: none; appearance: none; }
+.range input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, var(--accent) 0 var(--p), var(--fill-2) var(--p) 100%); }
+.range input::-webkit-slider-thumb { width: 30px; height: 30px; margin-top: -12px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0.5px 4px rgba(0, 0, 0, 0.14), 0 6px 14px rgba(0, 0, 0, 0.14), 0 0 0 0.5px rgba(0, 0, 0, 0.05); -webkit-appearance: none; }
+.range input::-moz-range-track { height: 6px; border-radius: 3px; background: var(--fill-2); }
+.range input::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--accent); }
+.range input::-moz-range-thumb { width: 30px; height: 30px; border: 0; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0.5px 4px rgba(0, 0, 0, 0.14), 0 6px 14px rgba(0, 0, 0, 0.14); }
+.ticks { position: relative; height: 18px; margin-top: 6px; }
+.ticks span { position: absolute; top: 0; left: calc(15px + (100% - 30px) * var(--k) / 9); color: var(--ink-2); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; transform: translateX(-50%); }
+.ticks span.is-on { color: var(--ink); font-weight: 800; }
+
+.app.is-story .viewport { padding: 0; overflow: hidden; }
+.story { position: absolute; inset: 0; display: flex; flex-direction: column; padding: calc(var(--safe-top) + 6px) 0 calc(max(12px, var(--safe-bottom) - 12px) + 76px); background: var(--tint); }
+.segs { position: relative; z-index: 3; display: flex; gap: 4px; padding: 2px 16px 0; }
+.segs i { flex: 1; height: 3px; border-radius: 2px; background: color-mix(in oklab, var(--ink) 14%, transparent); }
+.segs i.is-done, .segs i.is-now { background: var(--ink); }
+.story-hdr { position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px 0; }
+.who { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.who b { display: block; font-size: 15px; line-height: 19px; font-weight: 600; }
+.who span { display: block; color: var(--ink-2); font-size: 13px; line-height: 17px; }
+.story-main { position: relative; z-index: 2; display: flex; flex: 1; flex-direction: column; justify-content: flex-end; padding: 8px 24px 22px; pointer-events: none; }
+.story-main button { pointer-events: auto; }
+.story-word { margin-top: 14px; font-size: min(60px, calc((100cqi - 48px) * 1.72 / var(--chars, 8))); line-height: 1.02; font-weight: 700; letter-spacing: -0.038em; }
+.story-say { margin-top: 10px; color: var(--ink-2); font-size: 18px; line-height: 23px; }
+.story-actions { display: flex; gap: 10px; margin-top: 22px; }
+.story-actions .wave { flex: 1; margin: 0; background: var(--surface); }
+.story-actions .icon-btn { width: 52px; height: 52px; border-radius: 26px; background: var(--surface); }
+.story-hint { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--ink-2); font-size: 13px; font-weight: 600; }
+.story-hint .i { width: 15px; height: 15px; }
+.story-card { position: relative; z-index: 2; max-height: 52%; margin: 0 10px; padding: 20px 20px 34px; overflow-y: auto; border-radius: 32px; scrollbar-width: none; -webkit-mask-image: linear-gradient(#000 calc(100% - 30px), transparent); mask-image: linear-gradient(#000 calc(100% - 30px), transparent); }
+.story-card::-webkit-scrollbar { display: none; }
+.story-card .wsec:first-child { margin-top: 0; padding-top: 0; border: 0; }
+.taps { position: absolute; inset: 0; z-index: 1; display: flex; }
+.taps button { flex: 1; }
+.taps .prev { flex: 0 0 32%; }
+.from-next { animation: in-next 460ms var(--ease-out) both; }
+.from-prev { animation: in-prev 460ms var(--ease-out) both; }
+@keyframes in-next { from { opacity: 0; transform: translateX(28px); } }
+@keyframes in-prev { from { opacity: 0; transform: translateX(-28px); } }
+.story-end { position: relative; z-index: 2; display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; padding: 0 32px; text-align: center; }
+.story-end .mascot { width: 150px; }
+.story-end h2 { margin-top: 14px; font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.026em; }
+.story-end p { max-width: 28ch; margin-top: 8px; color: var(--ink-2); font-size: 17px; line-height: 24px; }
+.recap { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 22px; }
+.recap .chip { background: var(--surface); color: var(--ink); box-shadow: none; }
+.story-end .btn { width: auto; height: 52px; margin-top: 24px; padding: 0 26px; }
+
+.app.is-chat .viewport { padding-bottom: calc(max(12px, var(--safe-bottom) - 12px) + 140px); }
+.chat-hdr { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: calc(var(--safe-top) + 4px) 16px 10px; background: color-mix(in oklab, var(--bg) 80%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); }
+.chat { display: flex; flex-direction: column; gap: 4px; padding: 4px 14px 0; }
+.chat-day { align-self: center; margin: 6px 0 10px; color: var(--ink-2); font-size: 12px; font-weight: 600; }
+.msg { display: flex; align-items: flex-end; gap: 8px; max-width: 100%; animation: msg-in 440ms var(--spring-soft) both; }
+.msg.is-static { animation: none; }
+.msg.in { align-self: flex-start; transform-origin: 0 100%; }
+.msg.me { align-self: flex-end; transform-origin: 100% 100%; }
+.msg.in + .msg.me, .msg.me + .msg.in { margin-top: 10px; }
+.msg .av { visibility: hidden; }
+.msg.is-last .av { visibility: visible; }
+.mtext { max-width: 268px; padding: 10px 14px 11px; border-radius: 20px; font-size: 16px; line-height: 22px; letter-spacing: -0.014em; text-wrap: pretty; }
+.msg.in .mtext { background: var(--surface); }
+.msg.in.is-last .mtext { border-bottom-left-radius: 7px; }
+.msg.me .mtext { background: var(--accent); color: var(--on-accent); border-bottom-right-radius: 7px; }
+.cm { width: 282px; padding: 16px 16px 14px; border-radius: 24px; background: var(--surface); box-shadow: var(--card-shadow); }
+.msg.is-last .cm { border-bottom-left-radius: 8px; }
+.cm-top { display: flex; align-items: center; justify-content: space-between; }
+.cm-word { margin-top: 12px; font-size: 30px; line-height: 34px; font-weight: 700; letter-spacing: -0.03em; }
+.cm .say { margin-top: 6px; }
+.cm-mean { margin-top: 10px; font-size: 16px; line-height: 22px; letter-spacing: -0.014em; }
+.cm-more { margin-top: 4px; color: var(--ink-2); font-size: 14px; }
+.cm-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 14px; }
+.cm-open { display: inline-flex; align-items: center; gap: 2px; height: 40px; padding: 0 8px 0 14px; border-radius: 20px; background: var(--fill); font-size: 15px; font-weight: 600; }
+.cm-open .i { width: 16px; height: 16px; }
+.typing { display: inline-flex; gap: 4px; padding: 15px 16px; }
+.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--ink-3); animation: typing 1s ease-in-out infinite; }
+.typing i:nth-child(2) { animation-delay: 0.15s; }
+.typing i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes typing { 0%, 60%, 100% { opacity: 0.35; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-3px); } }
+@keyframes msg-in { from { opacity: 0; transform: translateY(10px) scale(0.96); } }
+.sticker { width: 104px; padding-top: 4px; }
+.replies { position: absolute; left: 0; right: 0; bottom: calc(max(12px, var(--safe-bottom) - 12px) + 76px); z-index: 20; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding: 0 14px; }
+.reply { height: 42px; padding: 0 18px; border-radius: 21px; background: var(--surface); box-shadow: var(--glass-shadow), inset 0 0 0 0.5px var(--line); font-size: 15px; font-weight: 600; }
+.reply.is-primary { background: var(--cta); color: var(--on-cta); box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.3), 0 8px 18px -10px rgba(0, 0, 0, 0.5); }
+
+.search { display: flex; align-items: center; gap: 8px; height: 40px; margin: 0 20px 12px; padding: 0 12px; border-radius: 20px; background: var(--fill); color: var(--ink-2); }
+.search .i { width: 18px; height: 18px; }
+.search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: 17px; letter-spacing: -0.014em; }
+.search input::placeholder { color: var(--ink-2); }
+.search input::-webkit-search-cancel-button { -webkit-appearance: none; }
+.grp { margin: 0 20px 22px; }
+.grp-label { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 0 4px 8px 16px; color: var(--ink-2); font-size: 13px; line-height: 18px; font-weight: 600; }
+.grp-label b { color: var(--ink); font-size: 15px; font-weight: 700; letter-spacing: -0.014em; }
+.grp-label span { font-weight: 500; }
+.group { overflow: hidden; border-radius: 22px; background: var(--surface); box-shadow: var(--card-shadow); }
+.row { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 10px 14px 10px 16px; text-align: left; transition: background-color 160ms; }
+.row + .row::before { content: ""; position: absolute; top: 0; left: 16px; right: 0; height: 1px; background: var(--line); }
+button.row:active { background: var(--fill); }
+.row.is-static { min-height: 56px; cursor: default; }
+.row-main { display: block; flex: 1; min-width: 0; }
+.row-title { display: block; font-size: 17px; line-height: 22px; font-weight: 600; letter-spacing: -0.016em; }
+.row-sub { display: block; margin-top: 1px; overflow: hidden; color: var(--ink-2); font-size: 14px; line-height: 19px; text-overflow: ellipsis; white-space: nowrap; }
+.row-value { color: var(--ink-2); font-size: 17px; font-variant-numeric: tabular-nums; }
+.row .chev { width: 16px; height: 16px; color: var(--ink-3); }
+.row .seg { flex: 1; }
+.grp-foot { margin: 8px 16px 0; color: var(--ink-2); font-size: 13px; line-height: 18px; }
+.none { padding: 40px 32px; color: var(--ink-2); font-size: 15px; text-align: center; }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0 20px; }
+.tile { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 156px; padding: 14px 14px 16px; border-radius: 24px; background: var(--surface); box-shadow: var(--card-shadow); text-align: left; }
+.tile-top { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+.tile-top .i { width: 18px; height: 18px; color: var(--accent); }
+.tile-word { margin-top: auto; font-size: min(23px, calc(((100cqi - 52px) / 2 - 28px) * 1.72 / var(--chars, 8))); line-height: 28px; font-weight: 700; letter-spacing: -0.026em; }
+.tile-mean { display: -webkit-box; overflow: hidden; color: var(--ink-2); font-size: 13.5px; line-height: 18px; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+.empty { display: flex; flex-direction: column; align-items: center; padding: 56px 36px 0; text-align: center; }
+.empty .mascot { width: 172px; margin-bottom: 18px; }
+.empty h2 { font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.022em; }
+.empty p { max-width: 30ch; margin-top: 8px; color: var(--ink-2); font-size: 16px; line-height: 22px; }
+.soon { display: inline-flex; align-items: center; gap: 6px; height: 30px; margin-top: 18px; padding: 0 12px; border-radius: 15px; background: var(--accent-soft); color: var(--accent-ink); font-size: 13px; font-weight: 600; }
+.soon .i { width: 15px; height: 15px; }
+
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin-bottom: 22px; padding: 0 16px; }
+.wday { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 9px 0 8px; border-radius: 16px; background: var(--surface); box-shadow: var(--card-shadow); text-align: center; transition: background-color 200ms, color 200ms; }
+.wday small { color: var(--ink-2); font-size: 11px; line-height: 13px; font-weight: 600; }
+.wday b { font-size: 19px; line-height: 23px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.dots { display: flex; justify-content: center; gap: 2px; height: 4px; }
+.dots i { width: 4px; height: 4px; border-radius: 2px; background: var(--accent); }
+.wday.is-on { background: var(--cta); color: var(--on-cta); box-shadow: none; }
+.wday.is-on small { color: inherit; opacity: 0.72; }
+.wday.is-today:not(.is-on) { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.day-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 24px 10px; }
+.day-head h2 { font-size: 22px; line-height: 28px; font-weight: 700; letter-spacing: -0.022em; }
+.day-head span { color: var(--ink-2); font-size: 15px; font-weight: 500; }
+.stack { display: grid; gap: 10px; padding: 0 20px; }
+.mini { display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 16px 18px 18px; text-align: left; }
+.mini-top { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+.mini-word { margin-top: 12px; font-size: 26px; line-height: 30px; font-weight: 700; letter-spacing: -0.028em; }
+.mini .say { margin-top: 4px; }
+.mini-mean { margin-top: 10px; font-size: 16px; line-height: 22px; letter-spacing: -0.014em; }
+.cal { margin: 0 20px 22px; padding: 16px 12px 10px; border-radius: 26px; background: var(--surface); box-shadow: var(--card-shadow); }
+.cal-head { display: flex; align-items: center; justify-content: space-between; padding: 0 8px 12px; }
+.cal-head b { font-size: 17px; font-weight: 700; letter-spacing: -0.016em; }
+.cal-head span { color: var(--ink-2); font-size: 13px; font-weight: 500; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); row-gap: 2px; text-align: center; }
+.cal-dow { padding-bottom: 6px; color: var(--ink-2); font-size: 12px; font-weight: 600; }
+.cal-day { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 46px; font-size: 16px; font-weight: 500; text-align: center; font-variant-numeric: tabular-nums; }
+.cal-day .num { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 17px; transition: background-color 200ms, color 200ms; }
+.cal-day:disabled { color: var(--ink-3); cursor: default; }
+.cal-day.is-today .num { color: var(--accent-ink); font-weight: 700; }
+.cal-day.is-on .num { background: var(--cta); color: var(--on-cta); font-weight: 700; }
+
+.stepper { display: inline-flex; flex: none; align-items: center; height: 34px; overflow: hidden; border-radius: 17px; background: var(--fill); }
+.stepper button { display: grid; place-items: center; width: 46px; height: 34px; }
+.stepper button:disabled { opacity: 0.3; cursor: default; }
+.stepper .i { width: 17px; height: 17px; }
+.stepper-div { width: 1px; height: 18px; background: var(--fill-2); }
+.made { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 6px 0 12px; color: var(--ink-2); font-size: 13px; }
+.made .mascot { width: 48px; }
+.pcard { margin: 0 20px 14px; padding: 18px 18px 20px; }
+.pcard h2 { font-size: 17px; line-height: 22px; font-weight: 700; letter-spacing: -0.016em; }
+.pcard > p { margin-top: 2px; color: var(--ink-2); font-size: 14px; line-height: 19px; }
+.pcount { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; }
+.pcount .big-num b { font-size: 64px; line-height: 68px; }
+.themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.theme { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.theme-art { position: relative; display: flex; flex-direction: column; gap: 6px; width: 100%; aspect-ratio: 3 / 4; padding: 12px 9px 9px; overflow: hidden; border-radius: 16px; background: #F2F0ED; box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow 200ms; }
+.theme-art.is-dark { background: #0D0C0B; }
+.theme-art.is-system { background: linear-gradient(90deg, #F2F0ED 50%, #0D0C0B 50%); }
+.theme-art i { display: block; border-radius: 4px; }
+.theme-art .ta-title { width: 52%; height: 7px; background: #16120E; }
+.theme-art.is-dark .ta-title { background: #F5F2ED; }
+.theme-art.is-system .ta-title { background: #8C847A; }
+.theme-art .ta-card { flex: 1; border-radius: 9px; background: #FFFFFF; }
+.theme-art.is-dark .ta-card { background: #1B1917; }
+.theme-art.is-system .ta-card { background: linear-gradient(90deg, #FFFFFF 50%, #1B1917 50%); }
+.theme-art .ta-tab { height: 12px; margin: 0 14%; border-radius: 6px; background: rgba(255, 255, 255, 0.85); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
+.theme-art.is-dark .ta-tab { background: rgba(62, 58, 54, 0.95); }
+.theme-art .ta-accent { position: absolute; top: 36px; left: 17px; width: 32%; height: 5px; background: var(--accent); }
+.row.is-static .row-title { font-weight: 400; }
+.mini-top .i { width: 18px; height: 18px; color: var(--ink-3); }
+.theme[aria-checked="true"] .theme-art { box-shadow: 0 0 0 2.5px var(--accent), inset 0 0 0 1px var(--line); }
+.theme-name { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.theme[aria-checked="true"] .theme-name { color: var(--ink); }
+.radio { display: grid; flex: none; place-items: center; width: 18px; height: 18px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--fill-3); }
+.radio .i { width: 12px; height: 12px; stroke-width: 3; }
+.theme[aria-checked="true"] .radio { background: var(--accent); color: #FFFFFF; box-shadow: none; }
+.kv { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; font-size: 16px; }
+.kv + .kv { border-top: 1px solid var(--line); }
+.kv span:last-child { color: var(--ink-2); }
+
+.app.is-welcome .viewport { padding-bottom: 0; }
+.welcome { display: flex; flex-direction: column; min-height: 100%; padding: calc(var(--safe-top) + 12px) 24px calc(var(--safe-bottom) + 10px); }
+.welcome-art { position: relative; display: grid; flex: 1; place-items: center; min-height: 300px; }
+.welcome-glow { position: absolute; width: 272px; aspect-ratio: 1; border-radius: 50%; background: var(--tint); }
+.welcome-art .mascot { position: relative; width: 206px; }
+.welcome-bubble { position: absolute; top: 17%; right: 7%; padding: 9px 14px; border-radius: 18px 18px 18px 6px; background: var(--surface); box-shadow: var(--glass-shadow); font-size: 16px; font-weight: 600; animation: bob 3s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-5px); } }
+.welcome-title { font-size: 36px; line-height: 41px; font-weight: 700; letter-spacing: -0.03em; text-wrap: balance; }
+.welcome-title span { color: var(--ink-2); }
+.welcome-title.is-sm { font-size: 30px; line-height: 36px; }
+.welcome-text { margin-top: 12px; color: var(--ink-2); font-size: 17px; line-height: 24px; }
+.welcome-foot { margin-top: auto; padding-top: 24px; }
+.welcome-small { margin-top: 14px; color: var(--ink-2); font-size: 13px; text-align: center; }
+.wp-top { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+.progress { display: flex; flex: 1; gap: 6px; }
+.progress i { flex: 1; height: 4px; border-radius: 2px; background: var(--fill-2); }
+.progress i.on { background: var(--ink); }
+.pace-list { display: grid; gap: 10px; margin-top: 24px; }
+.pace { display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 16px 14px 14px; border-radius: 24px; background: var(--surface); box-shadow: var(--card-shadow), inset 0 0 0 2px transparent; text-align: left; transition: box-shadow 220ms; }
+.pace[aria-checked="true"] { box-shadow: var(--card-shadow), inset 0 0 0 2px var(--ink); }
+.pace-num { display: grid; flex: none; place-items: center; width: 50px; height: 50px; border-radius: 16px; background: var(--fill); font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; transition: background-color 220ms, color 220ms; }
+.pace[aria-checked="true"] .pace-num { background: var(--accent); color: var(--on-accent); }
+.pace-text { flex: 1; min-width: 0; }
+.pace-text b { display: block; font-size: 17px; line-height: 22px; font-weight: 600; }
+.pace-text span { display: block; color: var(--ink-2); font-size: 14px; line-height: 19px; }
+.pace .radio { width: 24px; height: 24px; }
+.pace .radio .i { width: 14px; height: 14px; }
+.pace[aria-checked="true"] .radio { background: var(--ink); color: var(--bg); box-shadow: none; }
+
+.desk { position: absolute; inset: 0; display: grid; grid-template-columns: 264px minmax(0, 1fr); }
+.side { display: flex; flex-direction: column; gap: 2px; padding: 22px 16px 18px; border-right: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; letter-spacing: -0.022em; }
+.side .brand { padding: 4px 10px 26px; }
+.side-item { display: flex; align-items: center; gap: 12px; width: 100%; height: 42px; padding: 0 12px; border-radius: 14px; color: var(--ink-2); font-size: 15px; font-weight: 600; transition: background-color 160ms, color 160ms; }
+.side-item .i { width: 22px; height: 22px; }
+.side-item:hover { background: var(--fill); color: var(--ink); }
+.side-item.is-on { background: var(--surface); color: var(--ink); box-shadow: var(--card-shadow); }
+.side-item.is-on .i { color: var(--accent-ink); }
+.side-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding: 14px 12px 14px 14px; border-radius: 18px; background: var(--surface); box-shadow: var(--card-shadow); }
+.side-foot div b { display: block; font-size: 14px; font-weight: 600; }
+.side-foot div span { display: block; color: var(--ink-2); font-size: 12px; }
+.desk-main { position: relative; overflow-y: auto; scrollbar-width: thin; }
+.desk-inner { max-width: 1000px; margin: 0 auto; padding: 36px 48px 64px; }
+.desk-hdr { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.desk-hdr h1 { font-size: 40px; line-height: 46px; font-weight: 700; letter-spacing: -0.03em; }
+.desk-hdr p { margin-top: 2px; color: var(--ink-2); font-size: 16px; font-weight: 500; }
+.dcard { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); }
+.dcard-l { display: flex; flex-direction: column; padding: 28px 32px 30px; }
+.dcard-r { padding: 30px 32px; border-left: 1px solid var(--line); }
+.dcard-r .sec-label { margin-top: 0; }
+.dcard-r .meanings { margin-bottom: 28px; }
+.dword { margin-top: auto; padding-top: 56px; font-size: min(68px, calc(380px * 1.72 / var(--chars, 8))); line-height: 1.02; font-weight: 700; letter-spacing: -0.038em; }
+.dcard .wave { margin-top: 22px; }
+.dcard-actions { display: flex; gap: 10px; margin-top: 12px; }
+.dcard-actions .btn { height: 48px; font-size: 16px; }
+.dmulti { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; align-items: start; }
+.dlist { display: grid; gap: 8px; min-width: 0; }
+.drow { min-width: 0; }
+.drow { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 16px; border-radius: 20px; background: var(--surface); box-shadow: var(--card-shadow); text-align: left; transition: box-shadow 200ms; }
+.drow.is-on { box-shadow: var(--card-shadow), inset 0 0 0 2px var(--ink); }
+.drow-num { display: grid; flex: none; place-items: center; width: 28px; height: 28px; border-radius: 14px; background: var(--fill); font-size: 13px; font-weight: 700; }
+.drow.is-on .drow-num { background: var(--accent); color: var(--on-accent); }
+.dmulti .dcard { grid-template-columns: minmax(0, 1fr); }
+.dmulti .dcard-r { border-top: 1px solid var(--line); border-left: 0; }
+.dmulti .dword { padding-top: 26px; }
+.deskb { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.topnav { display: grid; flex: none; grid-template-columns: 1fr auto 1fr; align-items: center; height: 68px; padding: 0 28px; border-bottom: 1px solid var(--line); }
+.topnav .seg { width: 460px; }
+.topnav-end { display: flex; justify-content: flex-end; }
+.deskb-main { flex: 1; overflow-y: auto; scrollbar-width: thin; }
+.col { max-width: 780px; margin: 0 auto; padding: 36px 24px 72px; }
+.col .dcard + .dcard { margin-top: 16px; }
+
+@container app (min-width: 900px) {
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grp, .search, .week, .cal, .pcard { max-width: 720px; }
+  .stack { max-width: 760px; }
+  .sheet.is-large, .sheet.is-compact { top: 50%; left: 50%; right: auto; bottom: auto; width: 520px; max-height: 86%; border-radius: 30px; transform: translate(-50%, -50%); }
+  .sheet.is-compact { width: 420px; padding-bottom: 24px; }
+  .layer.is-entering .sheet { animation: dialog-in 360ms var(--ease-out) both; }
+  .layer.is-leaving .sheet { animation: dialog-out 200ms ease both; }
+  .sheet-handle { height: 10px; padding: 0; visibility: hidden; }
+  .sheet-foot { padding-bottom: 18px; border-radius: 0 0 30px 30px; }
+}
+@keyframes dialog-in { from { opacity: 0; transform: translate(-50%, -46%) scale(0.97); } }
+@keyframes dialog-out { to { opacity: 0; transform: translate(-50%, -48%) scale(0.98); } }
+
+.live[hidden] { display: none; }
+.live { position: fixed; inset: 0; z-index: 100; background: var(--b-bg); }
+.live-stage { position: absolute; inset: 0; }
+.live-phone { position: absolute; top: calc(50% - 30px); left: 50%; width: 418px; height: 877px; transform: translate(-50%, -50%) scale(var(--ls, 1)); }
+.live-tools { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 110; display: flex; align-items: center; gap: 4px; max-width: calc(100vw - 24px); padding: 5px; overflow-x: auto; border-radius: 26px; background: rgba(22, 20, 18, 0.9); color: #FFFFFF; transform: translateX(-50%); scrollbar-width: none; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); box-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.5); }
+.live-tools::-webkit-scrollbar { display: none; }
+.live-tools button { flex: none; height: 36px; padding: 0 13px; border: 0; border-radius: 18px; background: transparent; color: rgba(255, 255, 255, 0.72); font: inherit; font-size: 13.5px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.live-tools button[aria-pressed="true"] { background: rgba(255, 255, 255, 0.16); color: #FFFFFF; }
+.live-tools .lt-close { background: #FFFFFF; color: #111111; }
+.live-tools .lt-sep { flex: none; width: 1px; height: 20px; margin: 0 4px; background: rgba(255, 255, 255, 0.18); }
+.live.is-narrow .live-tools { top: 50%; right: 8px; bottom: auto; left: auto; padding: 4px; transform: translateY(-50%); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false"><defs><clipPath id="m-clip"><path d="M60 18C84.3 18 104 35.9 104 58S84.3 98 60 98c-5.5 0-10.8-.9-15.7-2.6-4.8 5.2-11.3 9.1-18.3 10.6 3.2-4.5 5.4-10 6.2-15.7C22.1 83 16 71.2 16 58 16 35.9 35.7 18 60 18Z"/></clipPath></defs></svg>
+<div class="b-wrap">
+  <header class="b-head">
+    <div class="b-id">
+      <span class="appicon" id="b-appicon" style="--size: 72px"></span>
+      <div>
+        <h1>Vocab</h1>
+        <p>A daily English words app, designed for iPhone first and the desktop web second. Every screen is shown on a one-word day and on a three-word day.</p>
+      </div>
+    </div>
+    <div class="b-controls">
+      <div class="b-seg" role="group" aria-label="Appearance">
+        <button type="button" data-board="theme" data-value="light">Light</button>
+        <button type="button" data-board="theme" data-value="dark">Dark</button>
+      </div>
+      <div class="b-swatches" role="group" aria-label="Accent colour">
+        <button type="button" class="b-swatch" data-board="accent" data-value="tangerine" style="--c: #FF5A2C" aria-label="Tangerine"></button>
+        <button type="button" class="b-swatch" data-board="accent" data-value="cobalt" style="--c: #3D5BFF" aria-label="Cobalt"></button>
+        <button type="button" class="b-swatch" data-board="accent" data-value="grass" style="--c: #19B05A" aria-label="Grass"></button>
+        <button type="button" class="b-swatch" data-board="accent" data-value="orchid" style="--c: #B25AF0" aria-label="Orchid"></button>
+      </div>
+      <button type="button" class="b-cta" data-board="try">Try the app</button>
+    </div>
+  </header>
+  <nav class="b-nav" id="b-nav" aria-label="Sections"></nav>
+  <main id="b-main"></main>
+</div>
+<div class="live" id="live" hidden>
+  <div class="live-stage" id="live-stage"></div>
+  <div class="live-tools" id="live-tools"></div>
+</div>
+<script data-part="a">
+const WORDS = {
+  meander: { word: "meander", ipa: "/miˈændə/", pos: "verb", level: "advanced", meanings: ["To follow a winding course, as a river or path does.", "To wander slowly without any clear purpose."], examples: ["The stream meanders through the valley before reaching the sea.", "We spent the afternoon meandering around the old town."] },
+  sensible: { word: "sensible", ipa: "/ˈsensəbl/", pos: "adjective", level: "beginner", meanings: ["Showing good judgement and making practical decisions.", "Practical and suitable rather than fashionable or attractive."], examples: ["It would be sensible to book the tickets before prices rise.", "Wear sensible shoes, because we will be walking all day."] },
+  semblance: { word: "semblance", ipa: "/ˈsembləns/", pos: "noun", level: "professional", meanings: ["An outward appearance of something, often when the reality is different.", "A small amount of something that makes a situation seem normal."], examples: ["After the storm, the town slowly returned to some semblance of normal life.", "The chairman tried to keep a semblance of order in the noisy meeting."] },
+  secluded: { word: "secluded", ipa: "/sɪˈkluːdɪd/", pos: "adjective", level: "advanced", meanings: ["Quiet, private and far away from other people or buildings."], examples: ["They found a secluded beach that could only be reached by boat.", "The cottage sits in a secluded valley with no neighbours for miles."] },
+  lavish: { word: "lavish", ipa: "/ˈlævɪʃ/", pos: "adjective", level: "intermediate", meanings: ["Very rich, expensive or generous in quantity."], examples: ["They held a lavish wedding with three hundred guests.", "The critics were lavish in their praise of her first novel."] },
+  emerge: { word: "emerge", ipa: "/ɪˈmɜːdʒ/", pos: "verb", level: "intermediate", meanings: ["To come out from somewhere hidden or dark into view.", "To become known or noticed after a period of time."], examples: ["We watched the sun emerge slowly from behind the clouds.", "New details continue to emerge about the cause of the fire."] },
+  seldom: { word: "seldom", ipa: "/ˈseldəm/", pos: "adverb", level: "intermediate", meanings: ["Not often; only on rare occasions."], examples: ["We seldom see snow in this part of the country.", "He seldom talks about his time in the army."] },
+  embrace: { word: "embrace", ipa: "/ɪmˈbreɪs/", pos: "verb", level: "intermediate", meanings: ["To hold someone closely in your arms to show love or friendship.", "To accept a new idea, change or opportunity willingly."], examples: ["The sisters ran to embrace each other at the airport.", "Older staff were quick to embrace the new booking system."] },
+  latent: { word: "latent", ipa: "/ˈleɪtnt/", pos: "adjective", level: "advanced", meanings: ["Present but hidden and not yet developed or active."], examples: ["The course helped her discover a latent talent for drawing.", "The virus can remain latent in the body for many years."] },
+  laundry: { word: "laundry", ipa: "/ˈlɔːndri/", pos: "noun", level: "beginner", meanings: ["Clothes and sheets that need washing or have just been washed.", "A place or business where clothes are washed."], examples: ["I do the laundry every Sunday morning.", "The hotel laundry returned my shirts perfectly ironed."] },
+  embellish: { word: "embellish", ipa: "/ɪmˈbelɪʃ/", pos: "verb", level: "advanced", meanings: ["To make something more attractive by adding decoration.", "To add details to a story that make it more interesting but less true."], examples: ["She used gold thread to embellish the edges of the cushion.", "My grandfather tends to embellish his fishing stories a little more each year."] },
+  emulate: { word: "emulate", ipa: "/ˈemjuleɪt/", pos: "verb", level: "advanced", meanings: ["To try to match or copy someone you admire."], examples: ["Young players often emulate the style of their favourite footballers.", "Other towns hope to emulate the success of the riverside market."] },
+  meadow: { word: "meadow", ipa: "/ˈmedəʊ/", pos: "noun", level: "intermediate", meanings: ["A field of grass and wild flowers, often used for hay."], examples: ["We had a picnic in a meadow full of buttercups.", "Cows were grazing peacefully in the meadow beside the river."] },
+  lassitude: { word: "lassitude", ipa: "/ˈlæsɪtjuːd/", pos: "noun", level: "professional", meanings: ["A state of physical or mental tiredness and lack of energy."], examples: ["The long heatwave left everyone in the office in a state of lassitude.", "Patients often report lassitude for weeks after the fever has passed."] },
+  encourage: { word: "encourage", ipa: "/ɪnˈkʌrɪdʒ/", pos: "verb", level: "beginner", meanings: ["To give someone confidence or support to do something.", "To make something more likely to happen."], examples: ["My parents always encourage me to try new sports.", "Lower prices should encourage more people to take the train."] },
+  laudable: { word: "laudable", ipa: "/ˈlɔːdəbl/", pos: "adjective", level: "advanced", meanings: ["Deserving praise, even if not always successful."], examples: ["Cutting waste is a laudable aim, but the plan is poorly funded.", "The students made a laudable effort to raise money for the shelter."] },
+  meagre: { word: "meagre", ipa: "/ˈmiːgə/", pos: "adjective", level: "advanced", meanings: ["Too small in amount or quality to be enough."], examples: ["The workers complained that their meagre wages barely covered the rent.", "After the long walk, a meagre sandwich did little to satisfy our hunger."] },
+  sedentary: { word: "sedentary", ipa: "/ˈsedntri/", pos: "adjective", level: "advanced", meanings: ["Involving a lot of sitting and very little physical exercise."], examples: ["Office workers with sedentary jobs should take regular walking breaks.", "A sedentary lifestyle increases the risk of heart disease."] },
+  quaint: { word: "quaint", ipa: "/kweɪnt/", pos: "adjective", level: "intermediate", meanings: ["Attractive in an unusual or charmingly old-fashioned way.", "Odd in a way that seems slightly amusing or out of date."], examples: ["We stayed in a quaint cottage with a thatched roof and tiny windows.", "Writing letters by hand now seems a little quaint to many teenagers."] },
+  launch: { word: "launch", ipa: "/lɔːntʃ/", pos: "verb", level: "intermediate", meanings: ["To start a new activity, product or campaign.", "To send a rocket, ship or missile into the air or water."], examples: ["The company will launch its new phone in the spring.", "They plan to launch the satellite from a base in the desert."] },
+  seize: { word: "seize", ipa: "/siːz/", pos: "verb", level: "intermediate", meanings: ["To take hold of something suddenly and firmly.", "To take control of something by force or with legal power.", "To use an opportunity quickly and eagerly."], examples: ["Customs officers seized a large quantity of illegal drugs at the port.", "You should seize the chance to study abroad while you can."] },
+  quench: { word: "quench", ipa: "/kwentʃ/", pos: "verb", level: "intermediate", meanings: ["To drink enough to stop being thirsty.", "To put out a fire or flame."], examples: ["After the long run, nothing could quench my thirst like cold water.", "Firefighters worked through the night to quench the flames."] },
+  sentimental: { word: "sentimental", ipa: "/ˌsentɪˈmentl/", pos: "adjective", level: "intermediate", meanings: ["Connected with feelings and memories rather than practical value.", "Showing tender emotions in a way that seems too strong or silly."], examples: ["The ring is not worth much, but it has great sentimental value.", "I always get sentimental when I look at old school photos."] },
+};
+
+const TODAY = ["meander", "sensible", "semblance", "secluded", "lavish", "emerge", "seldom", "embrace", "latent", "laundry"];
+const HISTORY = [
+  { day: 28, one: ["secluded"], three: ["secluded", "laundry", "embellish"] },
+  { day: 27, one: ["emulate"], three: ["emulate", "meadow", "lassitude"] },
+  { day: 26, one: ["lavish"], three: ["lavish", "encourage", "latent"] },
+  { day: 25, one: ["seldom"], three: ["seldom", "emerge", "laudable"] },
+  { day: 24, one: ["embrace"], three: ["embrace", "meagre", "sedentary"] },
+  { day: 23, one: ["quaint"], three: ["quaint", "launch", "seize"] },
+];
+const FAV_FEW = ["meander", "secluded", "lavish", "embrace"];
+const FAV_MANY = ["meander", "semblance", "secluded", "embellish", "lassitude", "latent", "laudable", "emerge", "meadow", "sensible", "quaint", "seize"];
+const LEVELS = ["beginner", "intermediate", "advanced", "professional"];
+const LEVEL_LABEL = { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced", professional: "Professional" };
+const NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const TODAY_DAY = 29;
+const FIRST_DAY = 9;
+const LIBRARY_SIZE = "2,016";
+const TABS = [
+  { id: "today", label: "Today", icon: "today" },
+  { id: "favourites", label: "Favourites", icon: "bookmark" },
+  { id: "history", label: "History", icon: "history" },
+  { id: "preferences", label: "Preferences", icon: "prefs" },
+];
+const ACCENTS = { tangerine: "#FF5A2C", cobalt: "#3D5BFF", grass: "#19B05A", orchid: "#B25AF0" };
+
+const BUBBLE_PATH = "M12 4.25c4.56 0 8.25 3.24 8.25 7.25s-3.69 7.25-8.25 7.25c-.98 0-1.92-.15-2.8-.43l-3.65 1.93.97-3.5C5 15.42 3.75 13.56 3.75 11.5c0-4.01 3.69-7.25 8.25-7.25Z";
+const BOOKMARK_PATH = "M6.75 5.5c0-.97.78-1.75 1.75-1.75h7c.97 0 1.75.78 1.75 1.75v13.68a.5.5 0 0 1-.8.4L12 16.25l-4.45 3.33a.5.5 0 0 1-.8-.4V5.5Z";
+const ICONS = {
+  today: `<path d="${BUBBLE_PATH}"/><circle cx="9.4" cy="11.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="14.6" cy="11.4" r="1.1" fill="currentColor" stroke="none"/>`,
+  todayOn: `<path d="${BUBBLE_PATH}" fill="currentColor"/><circle cx="9.4" cy="11.4" r="1.25" style="fill: var(--knock)" stroke="none"/><circle cx="14.6" cy="11.4" r="1.25" style="fill: var(--knock)" stroke="none"/>`,
+  bookmark: `<path d="${BOOKMARK_PATH}"/>`,
+  bookmarkOn: `<path d="${BOOKMARK_PATH}" fill="currentColor"/>`,
+  history: `<path d="M4.25 12a7.75 7.75 0 1 0 2.27-5.48L4.25 8.75"/><path d="M4.25 4.75v4h4"/><path d="M12 8.25v4l2.75 1.75"/>`,
+  historyOn: `<circle cx="12" cy="12" r="8.25" fill="currentColor"/><path d="M12 7.75v4.5l3 1.9" style="stroke: var(--knock)" stroke-width="2"/>`,
+  prefs: `<path d="M4 7.5h8.25M16.75 7.5H20M4 16.5h3.25M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.5" cy="16.5" r="2.25"/>`,
+  prefsOn: `<path d="M4 7.5h8.25M16.75 7.5H20M4 16.5h3.25M11.75 16.5H20" stroke-width="2"/><circle cx="14.5" cy="7.5" r="2.5" fill="currentColor"/><circle cx="9.5" cy="16.5" r="2.5" fill="currentColor"/>`,
+  speaker: `<path d="M4.75 9.6v4.8c0 .41.34.75.75.75h2.5l4.06 3.4c.33.27.82.04.82-.39V5.84c0-.43-.49-.66-.82-.39L8 8.85H5.5a.75.75 0 0 0-.75.75Z" fill="currentColor"/><path d="M16 9.1a4.25 4.25 0 0 1 0 5.8M18.6 6.6a7.9 7.9 0 0 1 0 10.8"/>`,
+  share: `<path d="M12 14.25V3.75M8.25 7.25 12 3.5l3.75 3.75"/><path d="M8.75 10.5H7.5a1.75 1.75 0 0 0-1.75 1.75v6.5c0 .97.78 1.75 1.75 1.75h9c.97 0 1.75-.78 1.75-1.75v-6.5c0-.97-.78-1.75-1.75-1.75h-1.25"/>`,
+  close: `<path d="m7 7 10 10M17 7 7 17"/>`,
+  chevDown: `<path d="m7.5 10 4.5 4.5 4.5-4.5"/>`,
+  chevRight: `<path d="m10 6.5 5.5 5.5-5.5 5.5"/>`,
+  chevLeft: `<path d="M14 6.5 8.5 12l5.5 5.5"/>`,
+  plus: `<path d="M12 5.5v13M5.5 12h13"/>`,
+  minus: `<path d="M5.5 12h13"/>`,
+  search: `<circle cx="10.75" cy="10.75" r="6"/><path d="m15.25 15.25 4.25 4.25"/>`,
+  check: `<path d="m5.75 12.5 4 4 8.5-9"/>`,
+  info: `<circle cx="12" cy="12" r="8.25"/><path d="M12 11v5"/><circle cx="12" cy="7.9" r=".95" fill="currentColor" stroke="none"/>`,
+  arrowRight: `<path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/>`,
+  arrowLeft: `<path d="M19 12H5M10.5 6.5 5 12l5.5 5.5"/>`,
+  sparkle: `<path d="M12 4.5c.45 3.65 3.85 7.05 7.5 7.5-3.65.45-7.05 3.85-7.5 7.5-.45-3.65-3.85-7.05-7.5-7.5 3.65-.45 7.05-3.85 7.5-7.5Z"/>`,
+  phone: `<rect x="7" y="3.25" width="10" height="17.5" rx="2.5"/><path d="M10.75 17.75h2.5"/>`,
+  desktop: `<rect x="3.5" y="4.5" width="17" height="11.5" rx="2"/><path d="M9 20h6M12 16v4"/>`,
+  play: `<path d="M8 5.8v12.4c0 .6.66.97 1.17.65l9.7-6.2a.77.77 0 0 0 0-1.3l-9.7-6.2A.77.77 0 0 0 8 5.8Z" fill="currentColor" stroke="none"/>`,
+};
+const STATUS_ICONS = `<svg width="18" height="12" viewBox="0 0 18 12"><rect y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 2.3c2.2 0 4.2.85 5.7 2.25l1.15-1.2A9.9 9.9 0 0 0 8 .6 9.9 9.9 0 0 0 1.15 3.35L2.3 4.55A8.2 8.2 0 0 1 8 2.3Zm0 3.4c1.3 0 2.5.5 3.4 1.3l1.15-1.2A6.6 6.6 0 0 0 8 4a6.6 6.6 0 0 0-4.55 1.8L4.6 7A4.9 4.9 0 0 1 8 5.7Zm0 3.4c.45 0 .9.17 1.2.47L8 10.8 6.8 9.57c.3-.3.75-.47 1.2-.47Z"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.8" fill="none" stroke="currentColor" opacity=".35"/><rect x="2" y="2" width="20" height="9" rx="2.4"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity=".4"/></svg>`;
+const M_INK = "#1D1712";
+const M_BODY = "M60 18C84.3 18 104 35.9 104 58S84.3 98 60 98c-5.5 0-10.8-.9-15.7-2.6-4.8 5.2-11.3 9.1-18.3 10.6 3.2-4.5 5.4-10 6.2-15.7C22.1 83 16 71.2 16 58 16 35.9 35.7 18 60 18Z";
+const WAVE = [5, 8, 12, 17, 13, 9, 6, 10, 15, 21, 24, 19, 13, 9, 7, 11, 16, 20, 15, 10, 7, 5, 8, 12, 9, 6];
+
+const plural = (count, one, many) => (count === 1 ? one : many);
+const capitalise = (text) => text.charAt(0).toUpperCase() + text.slice(1);
+const numberWord = (count) => NUMBER_WORDS[count] || String(count);
+const wordsLabel = (count) => `${count} ${plural(count, "word", "words")}`;
+const todaysWords = (count) => TODAY.slice(0, count);
+const dayName = (day) => WEEKDAYS[(day - 1) % 7];
+
+function dayTitle(day) {
+  if (day === TODAY_DAY) {
+    return "Today";
+  }
+  if (day === TODAY_DAY - 1) {
+    return "Yesterday";
+  }
+  return `${dayName(day)} ${day} November`;
+}
+
+function wordsForDay(day, count) {
+  if (day === TODAY_DAY) {
+    return todaysWords(count);
+  }
+  const known = HISTORY.find((entry) => entry.day === day);
+  if (known) {
+    return count === 1 ? known.one : known.three;
+  }
+  const pool = Object.keys(WORDS);
+  return Array.from({ length: count === 1 ? 1 : 3 }, (_, k) => pool[(day * 7 + k * 5) % pool.length]);
+}
+
+function icon(name, cls = "") {
+  return `<svg class="i ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+}
+
+function mascotSVG({ mood = "happy", pose = "", prop = "", crop = false } = {}) {
+  const line = `stroke="${M_INK}" stroke-linecap="round" stroke-linejoin="round"`;
+  const eyes = mood === "sleepy"
+    ? `<path d="M43.5 58c2.8 3 7.2 3 10 0M66.5 58c2.8 3 7.2 3 10 0" fill="none" ${line} stroke-width="3"/>`
+    : `<ellipse cx="48.5" cy="57" rx="4.4" ry="5.9" fill="${M_INK}"/><ellipse cx="71.5" cy="57" rx="4.4" ry="5.9" fill="${M_INK}"/><circle cx="50.1" cy="54.5" r="1.6" fill="#FFFFFF"/><circle cx="73.1" cy="54.5" r="1.6" fill="#FFFFFF"/>`;
+  const mouth = mood === "sleepy"
+    ? `<ellipse cx="60" cy="70" rx="2.5" ry="2.2" fill="${M_INK}"/>`
+    : `<path d="M54.5 68c2.9 3.6 8.1 3.6 11 0" fill="none" ${line} stroke-width="2.9"/>`;
+  const blush = `<ellipse cx="38.5" cy="67.5" rx="5.4" ry="3.3" fill="#FF8C78" opacity=".45"/><ellipse cx="81.5" cy="67.5" rx="5.4" ry="3.3" fill="#FF8C78" opacity=".45"/>`;
+  const mark = `<path d="M66 12.5 76.5 4" fill="none" style="stroke: var(--accent)" stroke-width="5.5" stroke-linecap="round"/>`;
+  const hand = (x, y) => `<circle cx="${x}" cy="${y}" r="4.4" fill="#FFFDFA" ${line} stroke-width="2.8"/>`;
+  const props = {
+    bookmark: `<path d="M48 73.5h24a2.5 2.5 0 0 1 2.5 2.5v28.2c0 .9-1 1.4-1.7.9L60 96l-12.8 9.1c-.7.5-1.7 0-1.7-.9V76a2.5 2.5 0 0 1 2.5-2.5Z" style="fill: var(--accent)" ${line} stroke-width="2.8"/>`,
+    calendar: `<rect x="43" y="73" width="34" height="31" rx="6" fill="#FFFDFA" ${line} stroke-width="2.8"/><path d="M43 79a6 6 0 0 1 6-6h22a6 6 0 0 1 6 6v4H43Z" style="fill: var(--accent)" ${line} stroke-width="2.8"/><path d="M51 69.5v6.5M69 69.5v6.5" fill="none" ${line} stroke-width="2.8"/><text x="60" y="99" text-anchor="middle" font-size="13" font-weight="800" fill="${M_INK}" style="font-family: var(--font)">29</text>`,
+  };
+  const poses = {
+    wave: `<path d="M101.5 64c6.5-3.2 10-9.4 10-17" fill="none" ${line} stroke-width="3.2"/>${hand(111.5, 44.5)}<path d="M19 67c-4.8 2.2-7 6.4-6.8 10.6" fill="none" ${line} stroke-width="3.2"/>${hand(12.4, 80.5)}`,
+    hold: `<path d="M21.5 70c3.5 6.5 10 10.5 18 11.5" fill="none" ${line} stroke-width="3.2"/>${hand(42, 82)}<path d="M98.5 70c-3.5 6.5-10 10.5-18 11.5" fill="none" ${line} stroke-width="3.2"/>${hand(78, 82)}`,
+  };
+  const zz = mood === "sleepy" ? `<g class="m-zz" fill="currentColor" font-weight="800" style="font-family: var(--font)"><text x="94" y="34" font-size="15">z</text><text x="105" y="22" font-size="11">z</text></g>` : "";
+  return `<svg class="mascot" viewBox="${crop ? "11 3 98 98" : "0 0 120 120"}" aria-hidden="true"><path d="${M_BODY}" fill="#FFFDFA"/><ellipse cx="66" cy="102" rx="48" ry="22" fill="#EEE6DA" clip-path="url(#m-clip)"/><path d="${M_BODY}" fill="none" ${line} stroke-width="3.2"/>${mark}${blush}${eyes}${mouth}${props[prop] || ""}${poses[pose] || ""}${zz}</svg>`;
+}
+
+const appIcon = (size) => `<span class="appicon" style="--size: ${size}px">${mascotSVG()}</span>`;
+const avatar = (size) => `<span class="avatar" style="--size: ${size}px">${mascotSVG({ crop: true })}</span>`;
+
+function bars(level, labelled = false) {
+  const step = LEVELS.indexOf(level) + 1;
+  const label = labelled ? `role="img" aria-label="${LEVEL_LABEL[level]} level"` : `aria-hidden="true"`;
+  return `<span class="bars" ${label}>${[1, 2, 3, 4].map((n) => `<i class="${n <= step ? "on" : ""}"></i>`).join("")}</span>`;
+}
+
+const levelChip = (level) => `<span class="lvl">${bars(level)}${LEVEL_LABEL[level]}</span>`;
+
+function waveHeights(word, count, max) {
+  const seed = [...word].reduce((sum, letter) => sum + letter.charCodeAt(0), 0);
+  return Array.from({ length: count }, (_, k) => {
+    const base = WAVE[(k * 2 + seed) % WAVE.length];
+    const jitter = ((seed * (k + 3)) % 5) - 2;
+    return Math.max(4, Math.min(max, Math.round(((base + jitter) * max) / 24)));
+  });
+}
+
+function waveButton(entry, { compact = false } = {}) {
+  const heights = waveHeights(entry.word, compact ? 12 : 56, compact ? 18 : 26);
+  const barsHtml = heights.map((height, k) => `<i style="--h: ${height}px; --n: ${k}"></i>`).join("");
+  return `<button type="button" class="wave ${compact ? "is-compact" : ""} press" data-action="listen" data-word="${entry.word}" aria-label="Hear ${entry.word}"><span class="wave-play">${icon("speaker")}</span><span class="wave-bars" aria-hidden="true">${barsHtml}</span>${compact ? "" : `<span class="wave-label">Listen</span>`}</button>`;
+}
+
+const highlight = (sentence, word) => sentence.replace(new RegExp(`\\b(${word}\\w*)`, "gi"), '<b class="hw">$1</b>');
+
+function saveButton(entry, state, small = false) {
+  const saved = state.saved.includes(entry.word);
+  return `<button type="button" class="icon-btn save-btn ${small ? "is-sm" : ""} press" data-action="save" data-word="${entry.word}" aria-pressed="${saved}" aria-label="${saved ? "Remove" : "Save"} ${entry.word}">${icon(saved ? "bookmarkOn" : "bookmark")}</button>`;
+}
+
+const countPill = (state) => `<button type="button" class="pill-btn glass press" data-action="open-count" aria-label="Words per day, ${state.count}">${wordsLabel(state.count)} a day${icon("chevDown")}</button>`;
+
+const hdr = (title, side = "", sub = "") => `<header class="hdr"><div class="hdr-row"><h1 class="hdr-title">${title}</h1>${side}</div>${sub ? `<p class="hdr-sub">${sub}</p>` : ""}</header>`;
+
+function meaningsList(entry) {
+  const many = entry.meanings.length > 1;
+  return `<ol class="meanings">${entry.meanings.map((text, k) => `<li>${many ? `<span class="mnum">${k + 1}</span>` : ""}<p>${text}</p></li>`).join("")}</ol>`;
+}
+
+const examplesList = (entry) => `<div class="bubbles">${entry.examples.map((text) => `<p class="bubble">${highlight(text, entry.word)}</p>`).join("")}</div>`;
+
+const wordSections = (entry) => `<section class="wsec"><h3 class="sec-label">${plural(entry.meanings.length, "Meaning", "Meanings")}</h3>${meaningsList(entry)}</section><section class="wsec"><h3 class="sec-label">In a sentence</h3>${examplesList(entry)}</section>`;
+
+const wordHead = (entry, state, cls = "wword") => `<div class="wcard-top">${levelChip(entry.level)}${saveButton(entry, state)}</div><h2 class="${cls}" style="--chars: ${entry.word.length}">${entry.word}</h2><p class="say"><span class="ipa">${entry.ipa}</span><span class="pos">${entry.pos}</span></p>`;
+
+const wordCard = (entry, state) => `<article class="card wcard">${wordHead(entry, state)}${waveButton(entry)}${wordSections(entry)}</article>`;
+
+const wordRow = (entry, list, index) => `<button type="button" class="row" data-action="open-word" data-list="${list.join(",")}" data-index="${index}"><span class="row-main"><span class="row-title">${entry.word}</span><span class="row-sub">${entry.meanings[0]}</span></span>${bars(entry.level, true)}${icon("chevRight", "chev")}</button>`;
+</script>
+<script data-part="b">
+const statusBar = () => `<div class="sb" aria-hidden="true"><span class="sb-time">9:41</span><span class="sb-icons">${STATUS_ICONS}</span></div>`;
+
+function islandHTML(state) {
+  const open = state.island;
+  return `<div class="island ${open ? "is-open" : ""}" data-island><div class="island-content">${open ? `${icon(open.icon)}<span>${open.text}</span>` : ""}</div></div>`;
+}
+
+function tabBar(state) {
+  const index = TABS.findIndex((tab) => tab.id === state.tab);
+  const style = state.v.nav;
+  const items = TABS.map((tab, k) => {
+    const on = k === index;
+    const label = style === "compact" ? "" : `<span>${tab.label}</span>`;
+    return `<button type="button" class="tab ${on ? "is-on" : ""}" data-action="tab" data-tab="${tab.id}" aria-label="${tab.label}" ${on ? 'aria-current="page"' : ""}>${icon(on ? `${tab.icon}On` : tab.icon)}${label}</button>`;
+  }).join("");
+  const pill = style === "classic" ? "" : `<span class="tab-pill"></span>`;
+  return `<nav class="tabbar nav-${style} ${style === "classic" ? "" : "glass"}" style="--tab: ${index}" aria-label="Main" data-tabbar>${pill}${items}</nav>`;
+}
+
+function nextNote(count) {
+  const text = count === 1 ? "Your next word arrives tomorrow." : `${capitalise(numberWord(count))} new words arrive tomorrow.`;
+  return `<p class="next-note">${mascotSVG({ mood: "sleepy" })}<span>${text}</span></p>`;
+}
+
+function todayCards(state) {
+  const ids = todaysWords(state.count);
+  const head = hdr("Today", countPill(state), "Sunday, 29 November");
+  if (ids.length === 1) {
+    return `${head}<div class="slide">${wordCard(WORDS[ids[0]], state)}</div>${nextNote(1)}`;
+  }
+  const index = Math.min(state.index, ids.length - 1);
+  const switcher = ids.length <= 3
+    ? `<div class="seg wordtabs" data-wordtabs style="--n: ${ids.length}; --pos: ${index}" role="tablist" aria-label="Today’s words"><span class="seg-thumb"></span>${ids.map((id, k) => `<button type="button" role="tab" class="${k === index ? "is-on" : ""}" aria-selected="${k === index}" data-action="goto" data-index="${k}">${id}</button>`).join("")}</div>`
+    : `<div class="chiprow" data-wordchips role="tablist" aria-label="Today’s words">${ids.map((id, k) => `<button type="button" role="tab" class="chip ${k === index ? "is-on" : ""}" aria-selected="${k === index}" data-action="goto" data-index="${k}"><b>${k + 1}</b>${id}</button>`).join("")}</div>`;
+  const slides = ids.map((id) => `<div class="slide">${wordCard(WORDS[id], state)}</div>`).join("");
+  return `${head}${switcher}<div class="carousel" data-carousel>${slides}</div>${nextNote(ids.length)}`;
+}
+
+const whoBlock = (title) => `<div class="who">${avatar(36)}<div><b>${title}</b><span>Sunday, 29 November</span></div></div>`;
+
+function todayStories(state) {
+  const ids = todaysWords(state.count);
+  const total = ids.length;
+  const index = Math.min(state.index, total - 1);
+  const segs = total > 1 ? `<div class="segs" aria-hidden="true">${ids.map((_, k) => `<i class="${state.storyEnd || k < index ? "is-done" : k === index ? "is-now" : ""}"></i>`).join("")}</div>` : "";
+  const anim = state.storyAnim ? `from-${state.storyAnim}` : "";
+  if (state.storyEnd) {
+    const recap = ids.map((id, k) => `<button type="button" class="chip press" data-action="open-word" data-list="${ids.join(",")}" data-index="${k}">${id}</button>`).join("");
+    return `<div class="story">${segs}<header class="story-hdr">${whoBlock("All done")}${countPill(state)}</header><div class="story-end ${anim}">${mascotSVG({ mood: "sleepy" })}<h2>${total === 1 ? "That’s today’s word." : `That’s all ${numberWord(total)} for today.`}</h2><p>Back tomorrow with ${total === 1 ? "a fresh one" : "a fresh set"}. Tap a word to read it again.</p><div class="recap">${recap}</div><button type="button" class="btn btn-primary press" data-action="story-restart">Go through again</button></div></div>`;
+  }
+  const entry = WORDS[ids[index]];
+  const last = index === total - 1;
+  const hint = index === 0 ? `<p class="story-hint">${total > 1 ? "Tap the right side for the next word" : "Tap the right side when you’re done"}${icon("arrowRight")}</p>` : "";
+  return `<div class="story">${segs}
+    <header class="story-hdr">${whoBlock(total > 1 ? `Word ${index + 1} of ${total}` : "Today’s word")}${countPill(state)}</header>
+    <div class="taps"><button type="button" class="prev" data-action="story-prev" aria-label="Previous word"></button><button type="button" class="next" data-action="story-next" aria-label="${last ? "Finish" : "Next word"}"></button></div>
+    <div class="story-main ${anim}">
+      <div>${levelChip(entry.level)}</div>
+      <h2 class="story-word" style="--chars: ${entry.word.length}">${entry.word}</h2>
+      <p class="story-say">${entry.ipa} · ${entry.pos}</p>
+      <div class="story-actions">${waveButton(entry)}${saveButton(entry, state)}<button type="button" class="icon-btn press" data-action="share" data-word="${entry.word}" aria-label="Share ${entry.word}">${icon("share")}</button></div>
+      ${hint}
+    </div>
+    <section class="card story-card ${anim}" aria-label="Meanings and examples">${wordSections(entry)}</section>
+  </div>`;
+}
+
+function chatStart(ids, preset) {
+  const greeting = ids.length === 1 ? "Morning! Here’s today’s word." : `Morning! You’ve got ${numberWord(ids.length)} words today. Here’s the first.`;
+  const chat = { key: ids.join(","), log: [{ type: "text", from: "vee", text: greeting }, { type: "word", id: ids[0] }], delivered: 1, examples: [], done: false, typing: false, seen: 0 };
+  if (preset === "one") {
+    chat.log.push({ type: "text", from: "me", text: "Use it in a sentence" }, { type: "examples", id: ids[0] });
+    chat.examples.push(ids[0]);
+  }
+  if (preset === "three" && ids.length > 1) {
+    chat.log.push({ type: "text", from: "me", text: "Next word" }, { type: "text", from: "vee", text: "Here’s number two." }, { type: "word", id: ids[1] });
+    chat.delivered = 2;
+  }
+  chat.seen = chatItems(chat).length;
+  return chat;
+}
+
+function ensureChat(state) {
+  const key = todaysWords(state.count).join(",");
+  if (!state.chat || state.chat.key !== key) {
+    state.chat = chatStart(todaysWords(state.count), state.chatPreset);
+  }
+  return state.chat;
+}
+
+function chatItems(chat) {
+  const items = [];
+  chat.log.forEach((message) => {
+    if (message.type === "examples") {
+      WORDS[message.id].examples.forEach((text) => items.push({ type: "text", from: "vee", html: highlight(text, message.id) }));
+    } else if (message.type === "text") {
+      items.push({ type: "text", from: message.from, html: message.text });
+    } else {
+      items.push(message);
+    }
+  });
+  return items;
+}
+
+const fromOf = (item) => (item.type === "text" ? item.from : "vee");
+
+function chatCard(entry, state, ids) {
+  const more = entry.meanings.length - 1;
+  return `<div class="cm"><div class="cm-top">${levelChip(entry.level)}${saveButton(entry, state, true)}</div><h3 class="cm-word">${entry.word}</h3><p class="say"><span class="ipa">${entry.ipa}</span><span class="pos">${entry.pos}</span></p><p class="cm-mean">${entry.meanings[0]}</p>${more > 0 ? `<p class="cm-more">+ ${more} more ${plural(more, "meaning", "meanings")}</p>` : ""}<div class="cm-actions">${waveButton(entry, { compact: true })}<button type="button" class="cm-open press" data-action="open-word" data-list="${ids.join(",")}" data-index="${ids.indexOf(entry.word)}">Details${icon("chevRight")}</button></div></div>`;
+}
+
+function chatThread(state) {
+  const chat = ensureChat(state);
+  const ids = todaysWords(state.count);
+  const items = chatItems(chat);
+  if (chat.typing) {
+    items.push({ type: "typing" });
+  }
+  return items.map((item, k) => {
+    const next = items[k + 1];
+    const from = fromOf(item);
+    const last = !next || fromOf(next) !== from;
+    const cls = ["msg", from === "me" ? "me" : "in", last ? "is-last" : "", k < chat.seen ? "is-static" : ""].filter(Boolean).join(" ");
+    const face = from === "me" ? "" : `<span class="av">${avatar(30)}</span>`;
+    const bodies = {
+      text: () => `<p class="mtext">${item.html}</p>`,
+      typing: () => `<div class="mtext typing" role="status" aria-label="Vee is typing"><i></i><i></i><i></i></div>`,
+      sticker: () => `<div class="sticker">${mascotSVG({ mood: "sleepy" })}</div>`,
+      word: () => chatCard(WORDS[item.id], state, ids),
+    };
+    return `<div class="${cls}">${face}${bodies[item.type]()}</div>`;
+  }).join("");
+}
+
+function todayChat(state) {
+  const ids = todaysWords(state.count);
+  const status = ids.length === 1 ? "Your word for today" : `${capitalise(numberWord(ids.length))} words for today`;
+  return `<header class="chat-hdr"><div class="who">${avatar(40)}<div><b>Vee</b><span>${status}</span></div></div>${countPill(state)}</header><div class="chat"><p class="chat-day">Today 9:41</p>${chatThread(state)}</div>`;
+}
+
+function chatReplies(state) {
+  const chat = ensureChat(state);
+  if (chat.done || chat.typing) {
+    return "";
+  }
+  const ids = todaysWords(state.count);
+  const current = ids[chat.delivered - 1];
+  const options = [];
+  if (!chat.examples.includes(current)) {
+    options.push(["examples", "Use it in a sentence", false]);
+  }
+  options.push(chat.delivered < ids.length ? ["next", "Next word", true] : ["done", "Got it", true]);
+  return `<div class="replies">${options.map(([kind, label, primary]) => `<button type="button" class="reply ${primary ? "is-primary" : ""} press" data-action="chat" data-kind="${kind}">${label}</button>`).join("")}</div>`;
+}
+
+const favShip = () => `${hdr("Favourites")}<div class="empty">${mascotSVG({ pose: "hold", prop: "bookmark" })}<h2>Saving words is coming soon</h2><p>Soon you’ll be able to keep the words you like here and come back to them any time.</p><span class="soon">${icon("sparkle")}Coming soon</span></div>`;
+
+function favList(state) {
+  const all = state.count === 1 ? FAV_FEW : FAV_MANY;
+  const query = state.favQuery.trim().toLowerCase();
+  const shown = all.filter((id) => (state.favFilter === "all" || WORDS[id].level === state.favFilter) && (!query || id.includes(query))).sort();
+  const letters = [...new Set(shown.map((id) => id[0]))];
+  const groups = letters.map((letter) => {
+    const ids = shown.filter((id) => id[0] === letter);
+    return `<section class="grp"><h3 class="grp-label"><b>${letter.toUpperCase()}</b></h3><div class="group">${ids.map((id, k) => wordRow(WORDS[id], ids, k)).join("")}</div></section>`;
+  }).join("");
+  const chips = ["all", ...LEVELS].map((level) => `<button type="button" class="chip press" aria-pressed="${state.favFilter === level}" data-action="fav-filter" data-value="${level}">${level === "all" ? "All" : LEVEL_LABEL[level]}</button>`).join("");
+  const none = `<p class="none">No favourites match ${query ? `“${state.favQuery.trim()}”` : "this level"}.</p>`;
+  return `${hdr("Favourites", `<span class="hdr-note">${wordsLabel(all.length)}</span>`)}<label class="search">${icon("search")}<input type="search" placeholder="Search favourites" value="${state.favQuery}" data-input="fav-query" aria-label="Search favourites" autocomplete="off"></label><div class="chiprow" role="group" aria-label="Filter by level">${chips}</div>${shown.length ? groups : none}`;
+}
+
+function favGrid(state) {
+  const all = state.count === 1 ? FAV_FEW : FAV_MANY;
+  const tiles = all.map((id, k) => `<button type="button" class="tile press" data-action="open-word" data-list="${all.join(",")}" data-index="${k}"><span class="tile-top">${bars(WORDS[id].level, true)}${icon("bookmarkOn")}</span><span class="tile-word" style="--chars: ${id.length}">${id}</span><span class="tile-mean">${WORDS[id].meanings[0]}</span></button>`).join("");
+  return `${hdr("Favourites", `<span class="hdr-note">${wordsLabel(all.length)}</span>`, "Newest first")}<div class="tiles">${tiles}</div>`;
+}
+
+const histShip = () => `${hdr("History")}<div class="empty">${mascotSVG({ pose: "hold", prop: "calendar" })}<h2>History is coming soon</h2><p>Every day’s words will be kept here, so you can look back at them whenever you like.</p><span class="soon">${icon("sparkle")}Coming soon</span></div>`;
+
+function histTimeline(state) {
+  const days = [TODAY_DAY, ...HISTORY.map((entry) => entry.day)];
+  const sections = days.map((day) => {
+    const ids = wordsForDay(day, state.count);
+    const title = day >= TODAY_DAY - 1 ? dayTitle(day) : dayName(day);
+    return `<section class="grp"><h3 class="grp-label"><b>${title}</b><span>${day} November</span></h3><div class="group">${ids.map((id, k) => wordRow(WORDS[id], ids, k)).join("")}</div></section>`;
+  }).join("");
+  return `${hdr("History", "", "Newest first")}${sections}`;
+}
+
+function miniCard(entry, list, index) {
+  return `<button type="button" class="card mini press" data-action="open-word" data-list="${list.join(",")}" data-index="${index}"><span class="mini-top">${levelChip(entry.level)}${icon("chevRight", "chev")}</span><span class="mini-word">${entry.word}</span><span class="say"><span class="ipa">${entry.ipa}</span><span class="pos">${entry.pos}</span></span><span class="mini-mean">${entry.meanings[0]}</span></button>`;
+}
+
+function histWeek(state) {
+  const selected = state.histDay;
+  const tiles = [23, 24, 25, 26, 27, 28, 29].map((day) => {
+    const count = wordsForDay(day, state.count).length;
+    return `<button type="button" class="wday press ${day === selected ? "is-on" : ""} ${day === TODAY_DAY ? "is-today" : ""}" data-action="hist-day" data-day="${day}" aria-pressed="${day === selected}" aria-label="${dayTitle(day)}"><small>${dayName(day).slice(0, 3)}</small><b>${day}</b><span class="dots">${"<i></i>".repeat(Math.min(count, 3))}</span></button>`;
+  }).join("");
+  const ids = wordsForDay(selected, state.count);
+  const body = ids.length === 1 ? `<div class="slide">${wordCard(WORDS[ids[0]], state)}</div>` : `<div class="stack">${ids.map((id, k) => miniCard(WORDS[id], ids, k)).join("")}</div>`;
+  return `${hdr("History", "", "23 to 29 November")}<div class="week" role="group" aria-label="This week">${tiles}</div><div class="day-head"><h2>${dayTitle(selected)}</h2><span>${wordsLabel(ids.length)}</span></div>${body}`;
+}
+
+function histMonth(state) {
+  const selected = state.histDay;
+  const cells = Array.from({ length: 30 }, (_, k) => {
+    const day = k + 1;
+    const has = day >= FIRST_DAY && day <= TODAY_DAY;
+    const count = has ? wordsForDay(day, state.count).length : 0;
+    return `<button type="button" class="cal-day ${day === selected ? "is-on" : ""} ${day === TODAY_DAY ? "is-today" : ""}" data-action="hist-day" data-day="${day}" ${has ? "" : "disabled"} aria-label="${day} November${has ? `, ${wordsLabel(count)}` : ""}"><span class="num">${day}</span><span class="dots">${"<i></i>".repeat(Math.min(count, 3))}</span></button>`;
+  }).join("");
+  const weekdays = ["M", "T", "W", "T", "F", "S", "S"].map((letter) => `<span class="cal-dow">${letter}</span>`).join("");
+  const ids = wordsForDay(selected, state.count);
+  return `${hdr("History")}<div class="cal"><div class="cal-head"><b>November 2026</b><span>One dot per word</span></div><div class="cal-grid">${weekdays}${"<span></span>".repeat(6)}${cells}</div></div><section class="grp"><h3 class="grp-label"><b>${dayTitle(selected)}</b><span>${wordsLabel(ids.length)}</span></h3><div class="group">${ids.map((id, k) => wordRow(WORDS[id], ids, k)).join("")}</div></section>`;
+}
+
+function stepper(state) {
+  return `<span class="stepper" role="group" aria-label="Words per day"><button type="button" data-action="step" data-delta="-1" aria-label="Fewer words" ${state.count <= 1 ? "disabled" : ""}>${icon("minus")}</button><span class="stepper-div"></span><button type="button" data-action="step" data-delta="1" aria-label="More words" ${state.count >= 10 ? "disabled" : ""}>${icon("plus")}</button></span>`;
+}
+
+function themeSeg(state) {
+  const options = [["system", "System"], ["light", "Light"], ["dark", "Dark"]];
+  const index = options.findIndex(([value]) => value === state.themeChoice);
+  return `<div class="seg" style="--n: 3; --pos: ${index}" role="radiogroup" aria-label="Appearance"><span class="seg-thumb"></span>${options.map(([value, label]) => `<button type="button" role="radio" aria-checked="${value === state.themeChoice}" class="${value === state.themeChoice ? "is-on" : ""}" data-action="theme-choice" data-value="${value}">${label}</button>`).join("")}</div>`;
+}
+
+const ABOUT = [["Words in the library", LIBRARY_SIZE], ["Spelling", "British English"], ["Version", "0.1"], ["Licence", "MIT"]];
+
+function prefsList(state) {
+  const about = ABOUT.map(([label, value]) => `<div class="row is-static"><span class="row-main"><span class="row-title">${label}</span></span><span class="row-value">${value}</span></div>`).join("");
+  return `${hdr("Preferences")}<section class="grp"><h3 class="grp-label">Daily words</h3><div class="group"><div class="row is-static"><span class="row-main"><span class="row-title">Words per day</span></span><span class="row-value">${state.count}</span>${stepper(state)}</div></div><p class="grp-foot">Changing this draws a fresh set of words for today.</p></section><section class="grp"><h3 class="grp-label">Appearance</h3><div class="group"><div class="row is-static">${themeSeg(state)}</div></div></section><section class="grp"><h3 class="grp-label">About</h3><div class="group">${about}</div></section><div class="made">${mascotSVG()}<p>Vocab is free and open source.</p></div>`;
+}
+
+function prefsCards(state) {
+  const themes = [["system", "System", "is-system"], ["light", "Light", ""], ["dark", "Dark", "is-dark"]].map(([value, label, cls]) => `<button type="button" class="theme press" role="radio" aria-checked="${value === state.themeChoice}" data-action="theme-choice" data-value="${value}"><span class="theme-art ${cls}"><i class="ta-title"></i><i class="ta-accent"></i><i class="ta-card"></i><i class="ta-tab"></i></span><span class="theme-name"><span class="radio">${value === state.themeChoice ? icon("check") : ""}</span>${label}</span></button>`).join("");
+  const about = ABOUT.map(([label, value]) => `<div class="kv"><span>${label}</span><span>${value}</span></div>`).join("");
+  return `${hdr("Preferences")}<section class="card pcard"><h2>Words per day</h2><p>Changing this draws a fresh set of words for today.</p><div class="pcount"><button type="button" class="round-btn press" data-action="step" data-delta="-1" aria-label="Fewer words" ${state.count <= 1 ? "disabled" : ""}>${icon("minus")}</button><div class="big-num"><b class="${state.countMotion || ""}">${state.count}</b><span>${plural(state.count, "word", "words")} a day</span></div><button type="button" class="round-btn press" data-action="step" data-delta="1" aria-label="More words" ${state.count >= 10 ? "disabled" : ""}>${icon("plus")}</button></div></section><section class="card pcard"><h2>Appearance</h2><div class="themes" role="radiogroup" aria-label="Appearance">${themes}</div></section><section class="card pcard"><h2>About</h2>${about}</section>`;
+}
+
+const welcomeIntro = () => `<div class="welcome"><div class="welcome-art"><span class="welcome-glow"></span>${mascotSVG({ pose: "wave" })}<span class="welcome-bubble">Hello!</span></div><h1 class="welcome-title">One new word.<span> Every single day.</span></h1><p class="welcome-text">Hear how it sounds, learn what it means and see how people use it.</p><div class="welcome-foot"><button type="button" class="btn btn-primary press" data-action="welcome-next">Get started</button><p class="welcome-small">Free and open source. No account needed.</p></div></div>`;
+
+const PACES = [[1, "One word", "Calm and quick"], [3, "Three words", "A steady habit"], [5, "Five words", "For the curious"]];
+
+function welcomePace(state) {
+  const paces = PACES.map(([count, title, note]) => `<button type="button" class="pace press" role="radio" aria-checked="${state.count === count}" data-action="pace" data-value="${count}"><span class="pace-num">${count}</span><span class="pace-text"><b>${title}</b><span>${note}</span></span><span class="radio">${state.count === count ? icon("check") : ""}</span></button>`).join("");
+  return `<div class="welcome"><div class="wp-top"><button type="button" class="icon-btn press" data-action="welcome-back" aria-label="Back">${icon("arrowLeft")}</button><div class="progress" aria-hidden="true"><i class="on"></i><i class="on"></i></div></div><h1 class="welcome-title is-sm">How many words a day?</h1><p class="welcome-text">Start small. You can change this any time in Preferences.</p><div class="pace-list" role="radiogroup" aria-label="Words a day">${paces}</div><div class="welcome-foot"><button type="button" class="btn btn-primary press" data-action="start">Start with ${wordsLabel(state.count)}${icon("arrowRight")}</button></div></div>`;
+}
+
+const PAGES = {
+  today: (state) => ({ A: todayCards, B: todayStories, C: todayChat })[state.v.today](state),
+  favourites: (state) => ({ ship: favShip, A: favList, B: favGrid })[state.v.fav](state),
+  history: (state) => ({ ship: histShip, A: histTimeline, B: histWeek, C: histMonth })[state.v.history](state),
+  preferences: (state) => ({ A: prefsList, B: prefsCards })[state.v.prefs](state),
+  welcome: (state) => (state.v.welcome === "pace" ? welcomePace(state) : welcomeIntro(state)),
+};
+
+const ctaLabel = (draft, current) => (draft === current ? "Done" : `Switch to ${draft} a day`);
+
+function countSheet(state) {
+  const draft = state.sheet.draft;
+  const head = `<div class="cs-head"><h2>Words per day</h2><p>How many new words would you like each day?</p></div>`;
+  const note = `<p class="note">${icon("info")}<span>Changing this draws a fresh set of words for today.</span></p>`;
+  const cta = `<button type="button" class="btn btn-primary press" data-action="apply-count" data-cta>${ctaLabel(draft, state.count)}</button>`;
+  if (state.v.count === "B") {
+    const presets = [1, 3, 5, 10].map((n) => `<button type="button" class="press" data-action="preset" data-value="${n}" aria-pressed="${draft === n}">${n}</button>`).join("");
+    return `${head}<div class="stepper-big"><button type="button" class="round-btn press" data-action="draft" data-delta="-1" aria-label="Fewer words" ${draft <= 1 ? "disabled" : ""}>${icon("minus")}</button><div class="big-num"><b class="${state.countMotion || ""}">${draft}</b><span>${plural(draft, "word", "words")} a day</span></div><button type="button" class="round-btn press" data-action="draft" data-delta="1" aria-label="More words" ${draft >= 10 ? "disabled" : ""}>${icon("plus")}</button></div><div class="presets" role="group" aria-label="Quick picks">${presets}</div>${note}${cta}`;
+  }
+  if (state.v.count === "C") {
+    const ticks = Array.from({ length: 10 }, (_, k) => `<span style="--k: ${k}" class="${k + 1 === draft ? "is-on" : ""}">${k + 1}</span>`).join("");
+    return `${head}<div class="slider-box"><div class="slider-value"><b data-draft-num>${draft}</b><span data-draft-unit>${plural(draft, "word", "words")} a day</span></div><div class="range"><input type="range" min="1" max="10" step="1" value="${draft}" style="--p: ${((draft - 1) / 9) * 100}%" data-input="draft-range" aria-label="Words per day"></div><div class="ticks" aria-hidden="true">${ticks}</div></div>${note}${cta}`;
+  }
+  const items = Array.from({ length: 10 }, (_, k) => `<div class="wheel-item" data-value="${k + 1}">${k + 1}</div>`).join("");
+  return `${head}<div class="wheel"><div class="wheel-band"></div><div class="wheel-scroll" data-wheel tabindex="0" role="slider" aria-label="Words per day" aria-valuemin="1" aria-valuemax="10" aria-valuenow="${draft}"><div class="wheel-pad"></div>${items}<div class="wheel-pad"></div></div><span class="wheel-unit" data-draft-unit>${plural(draft, "word", "words")}</span></div>${note}${cta}`;
+}
+
+function wordSheet(state) {
+  const { list, index } = state.sheet;
+  const entry = WORDS[list[index]];
+  const saved = state.saved.includes(entry.word);
+  const pager = list.length > 1
+    ? `<div class="pager"><button type="button" class="icon-btn is-sm press" data-action="sheet-page" data-delta="-1" aria-label="Previous word" ${index === 0 ? "disabled" : ""}>${icon("chevLeft")}</button><span>${index + 1} of ${list.length}</span><button type="button" class="icon-btn is-sm press" data-action="sheet-page" data-delta="1" aria-label="Next word" ${index === list.length - 1 ? "disabled" : ""}>${icon("chevRight")}</button></div>`
+    : `<span class="sheet-title">Word details</span>`;
+  return `<section class="sheet is-large" role="dialog" aria-modal="true" aria-label="${entry.word}"><div class="sheet-handle" data-drag><span class="grabber"></span></div><div class="sheet-bar">${pager}<button type="button" class="icon-btn is-sm press" data-action="close-sheet" aria-label="Close">${icon("close")}</button></div><div class="sheet-body">${levelChip(entry.level)}<h2 class="sheet-word" style="--chars: ${entry.word.length}">${entry.word}</h2><p class="say"><span class="ipa">${entry.ipa}</span><span class="pos">${entry.pos}</span></p>${waveButton(entry)}${wordSections(entry)}</div><div class="sheet-foot"><div class="btn-row"><button type="button" class="btn btn-secondary press" data-action="save" data-word="${entry.word}" aria-pressed="${saved}">${icon(saved ? "bookmarkOn" : "bookmark")}${saved ? "Saved" : "Save"}</button><button type="button" class="btn btn-primary press" data-action="share" data-word="${entry.word}">${icon("share")}Share</button></div></div></section>`;
+}
+
+function sheetLayer(state) {
+  const cls = `layer ${state.sheetEnter ? "is-entering" : ""}`;
+  const scrim = `<button type="button" class="scrim" data-action="close-sheet" aria-label="Close" tabindex="-1"></button>`;
+  if (state.sheet.type === "word") {
+    return `<div class="${cls}">${scrim}${wordSheet(state)}</div>`;
+  }
+  return `<div class="${cls}">${scrim}<section class="sheet is-compact" role="dialog" aria-modal="true" aria-label="Words per day"><div class="sheet-handle" data-drag><span class="grabber"></span></div><button type="button" class="icon-btn is-sm sheet-x press" data-action="close-sheet" aria-label="Close">${icon("close")}</button>${countSheet(state)}</section></div>`;
+}
+
+function deskCard(entry, state) {
+  return `<article class="card dcard"><div class="dcard-l">${wordHead(entry, state, "dword")}${waveButton(entry)}<div class="dcard-actions"><button type="button" class="btn btn-secondary press" data-action="share" data-word="${entry.word}">${icon("share")}Share</button></div></div><div class="dcard-r"><h3 class="sec-label">${plural(entry.meanings.length, "Meaning", "Meanings")}</h3>${meaningsList(entry)}<h3 class="sec-label">In a sentence</h3>${examplesList(entry)}</div></article>`;
+}
+
+function deskToday(state) {
+  const ids = todaysWords(state.count);
+  const head = `<header class="desk-hdr"><div><h1>Today</h1><p>Sunday, 29 November</p></div>${state.v.desk === "B" ? "" : countPill(state)}</header>`;
+  if (ids.length === 1) {
+    return `${head}${deskCard(WORDS[ids[0]], state)}${nextNote(1)}`;
+  }
+  if (state.v.desk === "B") {
+    return `${head}${ids.map((id) => deskCard(WORDS[id], state)).join("")}${nextNote(ids.length)}`;
+  }
+  const index = Math.min(state.index, ids.length - 1);
+  const rows = ids.map((id, k) => `<button type="button" role="tab" aria-selected="${k === index}" class="drow press ${k === index ? "is-on" : ""}" data-action="desk-select" data-index="${k}"><span class="drow-num">${k + 1}</span><span class="row-main"><span class="row-title">${id}</span><span class="row-sub">${WORDS[id].meanings[0]}</span></span>${bars(WORDS[id].level, true)}</button>`).join("");
+  return `${head}<div class="dmulti"><div class="dlist" role="tablist" aria-label="Today’s words">${rows}</div>${deskCard(WORDS[ids[index]], state)}</div>`;
+}
+
+function desktopHTML(state) {
+  const page = state.tab === "today" ? deskToday(state) : PAGES[state.tab](state);
+  if (state.v.desk === "B") {
+    const index = TABS.findIndex((tab) => tab.id === state.tab);
+    const nav = `<nav class="seg" style="--n: 4; --pos: ${index}" aria-label="Main"><span class="seg-thumb"></span>${TABS.map((tab, k) => `<button type="button" class="${k === index ? "is-on" : ""}" data-action="tab" data-tab="${tab.id}" ${k === index ? 'aria-current="page"' : ""}>${tab.label}</button>`).join("")}</nav>`;
+    return `<div class="deskb"><header class="topnav"><div class="brand">${appIcon(30)}<span>Vocab</span></div>${nav}<div class="topnav-end">${state.tab === "today" ? countPill(state) : ""}</div></header><main class="deskb-main" data-viewport><div class="col">${page}</div></main></div>`;
+  }
+  const nav = TABS.map((tab) => {
+    const on = tab.id === state.tab;
+    return `<button type="button" class="side-item ${on ? "is-on" : ""}" data-action="tab" data-tab="${tab.id}" ${on ? 'aria-current="page"' : ""}>${icon(on ? `${tab.icon}On` : tab.icon)}<span>${tab.label}</span></button>`;
+  }).join("");
+  return `<div class="desk"><aside class="side"><div class="brand">${appIcon(34)}<span>Vocab</span></div><nav aria-label="Main">${nav}</nav><div class="side-foot"><div><b>Words per day</b><span>${wordsLabel(state.count)}</span></div>${stepper(state)}</div></aside><main class="desk-main" data-viewport><div class="desk-inner">${page}</div></main></div>`;
+}
+
+function phoneHTML(state, chat) {
+  const tabs = state.tab !== "welcome" ? tabBar(state) : "";
+  const chrome = state.framed ? `${islandHTML(state)}<span class="home-ind"></span>` : `<div class="toast-top" data-toast></div>`;
+  return `<div class="viewport" data-viewport>${PAGES[state.tab](state)}</div><div class="edge-top"></div>${chat ? chatReplies(state) : ""}${tabs}${state.framed ? statusBar() : ""}${state.sheet ? sheetLayer(state) : ""}${chrome}`;
+}
+
+function screenHTML(state) {
+  const onToday = !state.desktop && state.tab === "today";
+  const chat = onToday && state.v.today === "C";
+  const classes = ["app", state.framed && "is-framed", state.desktop && "is-desktop", state.live && "is-live", onToday && state.v.today === "B" && "is-story", chat && "is-chat", state.tab === "welcome" && "is-welcome", state.island && "has-island"].filter(Boolean).join(" ");
+  const inner = state.desktop ? `${desktopHTML(state)}${state.sheet ? sheetLayer(state) : ""}<div class="toast-top" data-toast></div>` : phoneHTML(state, chat);
+  return `<div class="${classes}" data-screen="${state.id}" data-theme="${state.theme}" data-accent="${state.accent}">${inner}</div>`;
+}
+
+const deviceHTML = (state) => `<div class="device"><span class="device-key k1"></span><span class="device-key k2"></span><span class="device-key k3"></span><span class="device-key k4"></span><div class="device-bezel">${screenHTML(state)}</div></div>`;
+const windowHTML = (state) => `<div class="window"><div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>Vocab</span><span></span></div>${screenHTML(state)}</div>`;
+</script>
+<script data-part="c">
+const instances = new Map();
+const SHOTS = [];
+const board = { theme: "light", accent: "tangerine" };
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const DEFAULT_V = { today: "A", count: "A", fav: "ship", history: "ship", prefs: "A", nav: "glass", desk: "A", welcome: "intro" };
+let nextId = 0;
+
+function createInstance(state) {
+  nextId += 1;
+  const id = `s${nextId}`;
+  instances.set(id, {
+    id, tab: "today", count: 1, index: 0, theme: board.theme, accent: board.accent, fixedTheme: false,
+    framed: true, desktop: false, live: false, saved: [], sheet: null, sheetEnter: false,
+    storyEnd: false, storyAnim: "", chat: null, chatPreset: "", favFilter: "all", favQuery: "",
+    histDay: 28, themeChoice: "system", island: null, prevTab: null, countMotion: "", scrollEnd: false, scrollSmooth: false,
+    ...state,
+    id,
+    v: { ...DEFAULT_V, ...(state.v || {}) },
+  });
+  return id;
+}
+
+const inst = (id) => instances.get(id);
+const rootOf = (id) => document.querySelector(`[data-screen="${id}"]`);
+const clampCount = (value) => Math.min(10, Math.max(1, value));
+
+function remember(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    return false;
+  }
+  return true;
+}
+
+function recall(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function update(id, patch = {}, { keepScroll = true } = {}) {
+  const state = inst(id);
+  if (!state) {
+    return;
+  }
+  Object.assign(state, patch);
+  const root = rootOf(id);
+  if (!root) {
+    return;
+  }
+  const viewport = root.querySelector("[data-viewport]");
+  const top = keepScroll && viewport ? viewport.scrollTop : 0;
+  root.outerHTML = screenHTML(state);
+  const nextViewport = rootOf(id).querySelector("[data-viewport]");
+  if (nextViewport) {
+    nextViewport.scrollTop = top;
+  }
+  afterRender(id);
+}
+
+function afterRender(id) {
+  const state = inst(id);
+  const root = rootOf(id);
+  if (!root) {
+    return;
+  }
+  bindCarousel(root, state);
+  bindWheel(root, state);
+  bindSheetDrag(root, state);
+  animateTabPill(root, state);
+  if (state.scrollEnd) {
+    const viewport = root.querySelector("[data-viewport]");
+    viewport.scrollTo({ top: viewport.scrollHeight, behavior: state.scrollSmooth && !reducedMotion.matches ? "smooth" : "auto" });
+  }
+  if (state.chat) {
+    state.chat.seen = chatItems(state.chat).length;
+  }
+  Object.assign(state, { sheetEnter: false, storyAnim: "", countMotion: "", prevTab: null, scrollEnd: false, scrollSmooth: false });
+}
+
+function bindCarousel(root, state) {
+  const track = root.querySelector("[data-carousel]");
+  if (!track) {
+    return;
+  }
+  const tabs = root.querySelector("[data-wordtabs]");
+  const chips = root.querySelector("[data-wordchips]");
+  const width = () => track.clientWidth || 1;
+  track.scrollLeft = state.index * width();
+  let frame = 0;
+  let idle = 0;
+  track.addEventListener("scroll", () => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => {
+      const position = track.scrollLeft / width();
+      if (tabs) {
+        tabs.classList.add("is-tracking");
+        tabs.style.setProperty("--pos", position.toFixed(4));
+      }
+      const index = Math.round(position);
+      if (index !== state.index) {
+        state.index = index;
+        root.querySelectorAll("[data-action='goto']").forEach((button, k) => {
+          button.classList.toggle("is-on", k === index);
+          button.setAttribute("aria-selected", String(k === index));
+        });
+        const chip = chips?.children[index];
+        if (chip) {
+          chips.scrollTo({ left: chip.offsetLeft - 20, behavior: "smooth" });
+        }
+      }
+      clearTimeout(idle);
+      idle = setTimeout(() => tabs?.classList.remove("is-tracking"), 140);
+    });
+  }, { passive: true });
+}
+
+function bindWheel(root, state) {
+  const wheel = root.querySelector("[data-wheel]");
+  if (!wheel || !state.sheet) {
+    return;
+  }
+  const items = [...wheel.querySelectorAll(".wheel-item")];
+  const itemHeight = 44;
+  const paint = () => {
+    const center = wheel.scrollTop + wheel.clientHeight / 2;
+    items.forEach((item, k) => {
+      const offset = (88 + k * itemHeight + itemHeight / 2 - center) / itemHeight;
+      const clamped = Math.max(-3, Math.min(3, offset));
+      item.style.transform = `rotateX(${(-clamped * 22).toFixed(2)}deg)`;
+      item.style.opacity = String(Math.max(0.2, 1 - Math.abs(clamped) * 0.28));
+      item.style.fontWeight = Math.abs(offset) < 0.5 ? "600" : "500";
+    });
+    const value = clampCount(Math.round(wheel.scrollTop / itemHeight) + 1);
+    if (state.sheet && value !== state.sheet.draft) {
+      state.sheet.draft = value;
+      syncDraft(root, state);
+    }
+  };
+  wheel.scrollTop = (state.sheet.draft - 1) * itemHeight;
+  paint();
+  wheel.addEventListener("scroll", () => requestAnimationFrame(paint), { passive: true });
+  items.forEach((item, k) => item.addEventListener("click", () => wheel.scrollTo({ top: k * itemHeight, behavior: "smooth" })));
+  wheel.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowUp" && event.key !== "ArrowDown") {
+      return;
+    }
+    event.preventDefault();
+    const next = clampCount(state.sheet.draft + (event.key === "ArrowDown" ? 1 : -1));
+    wheel.scrollTo({ top: (next - 1) * itemHeight, behavior: "smooth" });
+  });
+}
+
+function syncDraft(root, state) {
+  const draft = state.sheet.draft;
+  root.querySelectorAll("[data-draft-unit]").forEach((unit) => {
+    unit.textContent = unit.closest(".slider-box") ? `${plural(draft, "word", "words")} a day` : plural(draft, "word", "words");
+  });
+  const number = root.querySelector("[data-draft-num]");
+  if (number) {
+    number.textContent = String(draft);
+  }
+  const cta = root.querySelector("[data-cta]");
+  if (cta) {
+    cta.textContent = ctaLabel(draft, state.count);
+  }
+  root.querySelector("[data-wheel]")?.setAttribute("aria-valuenow", String(draft));
+  root.querySelectorAll(".ticks span").forEach((tick, k) => tick.classList.toggle("is-on", k + 1 === draft));
+}
+
+function bindSheetDrag(root, state) {
+  const handle = root.querySelector("[data-drag]");
+  const sheet = handle?.closest(".sheet");
+  if (!handle || !sheet || state.desktop) {
+    return;
+  }
+  let startY = 0;
+  let delta = 0;
+  let startTime = 0;
+  let active = false;
+  const scale = () => root.getBoundingClientRect().height / root.offsetHeight || 1;
+  handle.addEventListener("pointerdown", (event) => {
+    active = true;
+    startY = event.clientY;
+    startTime = performance.now();
+    delta = 0;
+    sheet.style.transition = "none";
+    handle.setPointerCapture(event.pointerId);
+  });
+  handle.addEventListener("pointermove", (event) => {
+    if (!active) {
+      return;
+    }
+    delta = Math.max(0, (event.clientY - startY) / scale());
+    sheet.style.transform = `translateY(${delta}px)`;
+  });
+  const finish = () => {
+    if (!active) {
+      return;
+    }
+    active = false;
+    sheet.style.transition = "";
+    const speed = delta / Math.max(1, performance.now() - startTime);
+    if (delta > 120 || speed > 0.65) {
+      closeSheet(state.id);
+    } else {
+      sheet.style.transform = "";
+    }
+  };
+  handle.addEventListener("pointerup", finish);
+  handle.addEventListener("pointercancel", finish);
+}
+
+function animateTabPill(root, state) {
+  const bar = root.querySelector("[data-tabbar]");
+  const pill = bar?.querySelector(".tab-pill");
+  if (!pill || state.prevTab === null || reducedMotion.matches) {
+    return;
+  }
+  const target = bar.style.getPropertyValue("--tab");
+  pill.style.transition = "none";
+  bar.style.setProperty("--tab", String(state.prevTab));
+  pill.getBoundingClientRect();
+  pill.style.transition = "";
+  requestAnimationFrame(() => bar.style.setProperty("--tab", target));
+}
+
+function closeSheet(id, patch = {}, after) {
+  const finish = () => {
+    update(id, { sheet: null, ...patch }, { keepScroll: !("count" in patch) });
+    if (after) {
+      after();
+    }
+  };
+  const layer = rootOf(id)?.querySelector(".layer");
+  if (!layer || reducedMotion.matches) {
+    finish();
+    return;
+  }
+  layer.classList.add("is-leaving");
+  setTimeout(finish, 270);
+}
+
+function toast(id, text, iconName) {
+  const root = rootOf(id);
+  const island = root?.querySelector("[data-island]");
+  const target = island || root?.querySelector("[data-toast]");
+  if (!target) {
+    return;
+  }
+  const openClass = island ? "is-open" : "is-on";
+  (island ? island.querySelector(".island-content") : target).innerHTML = `${icon(iconName)}<span>${text}</span>`;
+  target.classList.remove(openClass);
+  target.getBoundingClientRect();
+  target.classList.add(openClass);
+  root.classList.toggle("has-island", Boolean(island));
+  clearTimeout(Number(target.dataset.timer));
+  target.dataset.timer = String(setTimeout(() => {
+    target.classList.remove(openClass);
+    root.classList.remove("has-island");
+  }, 2100));
+}
+
+function speak(word, button) {
+  button.classList.remove("is-playing");
+  button.getBoundingClientRect();
+  button.classList.add("is-playing");
+  setTimeout(() => button.classList.remove("is-playing"), 1900);
+  if (!("speechSynthesis" in window)) {
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(word);
+  utterance.lang = "en-GB";
+  utterance.rate = 0.88;
+  const voice = window.speechSynthesis.getVoices().find((option) => option.lang === "en-GB");
+  if (voice) {
+    utterance.voice = voice;
+  }
+  window.speechSynthesis.speak(utterance);
+}
+
+async function share(id, word) {
+  const entry = WORDS[word];
+  const text = `${entry.word} ${entry.ipa}: ${entry.meanings[0]}`;
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: entry.word, text });
+      return;
+    }
+    await navigator.clipboard.writeText(text);
+    toast(id, "Copied to clipboard", "check");
+  } catch (error) {
+    if (error.name !== "AbortError") {
+      toast(id, "Sharing isn’t available here", "info");
+    }
+  }
+}
+
+function toggleSave(id, word) {
+  const state = inst(id);
+  const saved = !state.saved.includes(word);
+  update(id, { saved: saved ? [...state.saved, word] : state.saved.filter((item) => item !== word) });
+  rootOf(id)?.querySelectorAll(`.save-btn[data-word="${word}"]`).forEach((button) => button.classList.add("is-pop"));
+  toast(id, saved ? "Saved to Favourites" : "Removed from Favourites", saved ? "bookmarkOn" : "bookmark");
+}
+
+const readyText = (count) => (count === 1 ? "Today’s word is ready" : `Today’s ${count} words are ready`);
+
+function chatReply(id, kind) {
+  const state = inst(id);
+  const chat = ensureChat(state);
+  const ids = todaysWords(state.count);
+  const labels = { examples: "Use it in a sentence", next: "Next word", done: "Got it" };
+  chat.log.push({ type: "text", from: "me", text: labels[kind] });
+  chat.typing = true;
+  update(id, { scrollEnd: true, scrollSmooth: true });
+  setTimeout(() => {
+    const current = ids[chat.delivered - 1];
+    chat.typing = false;
+    if (kind === "examples") {
+      chat.log.push({ type: "examples", id: current });
+      chat.examples.push(current);
+    }
+    if (kind === "next") {
+      const last = chat.delivered === ids.length - 1;
+      chat.log.push({ type: "text", from: "vee", text: last ? "And here’s the last one." : "Here’s the next one." }, { type: "word", id: ids[chat.delivered] });
+      chat.delivered += 1;
+    }
+    if (kind === "done") {
+      const closing = ids.length === 1 ? "Lovely. That’s today done. Your next word arrives tomorrow." : `Lovely. That’s all ${numberWord(ids.length)}. New words arrive tomorrow.`;
+      chat.log.push({ type: "text", from: "vee", text: closing }, { type: "sticker" });
+      chat.done = true;
+    }
+    update(id, { scrollEnd: true, scrollSmooth: true });
+  }, reducedMotion.matches ? 0 : 800);
+}
+
+const ACTIONS = {
+  tab: (id, control) => {
+    const state = inst(id);
+    update(id, { tab: control.dataset.tab, prevTab: TABS.findIndex((tab) => tab.id === state.tab), sheet: null, storyEnd: false }, { keepScroll: false });
+  },
+  "open-count": (id) => update(id, { sheet: { type: "count", draft: inst(id).count }, sheetEnter: true }),
+  "close-sheet": (id) => closeSheet(id),
+  draft: (id, control) => {
+    const state = inst(id);
+    const next = clampCount(state.sheet.draft + Number(control.dataset.delta));
+    if (next !== state.sheet.draft) {
+      update(id, { sheet: { ...state.sheet, draft: next }, countMotion: next > state.sheet.draft ? "is-up" : "is-down" });
+    }
+  },
+  preset: (id, control) => {
+    const state = inst(id);
+    const next = Number(control.dataset.value);
+    if (next !== state.sheet.draft) {
+      update(id, { sheet: { ...state.sheet, draft: next }, countMotion: next > state.sheet.draft ? "is-up" : "is-down" });
+    }
+  },
+  "apply-count": (id) => {
+    const state = inst(id);
+    const next = state.sheet.draft;
+    if (next === state.count) {
+      closeSheet(id);
+      return;
+    }
+    closeSheet(id, { count: next, index: 0, storyEnd: false, chat: null, chatPreset: "" }, () => toast(id, readyText(next), "sparkle"));
+  },
+  goto: (id, control) => {
+    const track = rootOf(id)?.querySelector("[data-carousel]");
+    track?.scrollTo({ left: Number(control.dataset.index) * track.clientWidth, behavior: reducedMotion.matches ? "auto" : "smooth" });
+  },
+  listen: (id, control) => speak(control.dataset.word, control),
+  save: (id, control) => toggleSave(id, control.dataset.word),
+  share: (id, control) => share(id, control.dataset.word),
+  "story-next": (id) => {
+    const state = inst(id);
+    const total = todaysWords(state.count).length;
+    update(id, state.index >= total - 1 ? { storyEnd: true, storyAnim: "next" } : { index: state.index + 1, storyAnim: "next" });
+  },
+  "story-prev": (id) => {
+    const state = inst(id);
+    if (state.index > 0) {
+      update(id, { index: state.index - 1, storyAnim: "prev" });
+    }
+  },
+  "story-restart": (id) => update(id, { storyEnd: false, index: 0, storyAnim: "prev" }),
+  chat: (id, control) => chatReply(id, control.dataset.kind),
+  "open-word": (id, control) => update(id, { sheet: { type: "word", list: control.dataset.list.split(","), index: Number(control.dataset.index) }, sheetEnter: true }),
+  "sheet-page": (id, control) => {
+    const state = inst(id);
+    const index = Math.min(state.sheet.list.length - 1, Math.max(0, state.sheet.index + Number(control.dataset.delta)));
+    update(id, { sheet: { ...state.sheet, index } });
+  },
+  "fav-filter": (id, control) => update(id, { favFilter: control.dataset.value }),
+  "hist-day": (id, control) => update(id, { histDay: Number(control.dataset.day) }),
+  step: (id, control) => {
+    const state = inst(id);
+    const next = clampCount(state.count + Number(control.dataset.delta));
+    if (next === state.count) {
+      return;
+    }
+    update(id, { count: next, index: 0, storyEnd: false, chat: null, chatPreset: "", countMotion: next > state.count ? "is-up" : "is-down" });
+    toast(id, readyText(next), "sparkle");
+  },
+  "theme-choice": (id, control) => {
+    const choice = control.dataset.value;
+    update(id, { themeChoice: choice, theme: choice === "system" ? board.theme : choice, fixedTheme: false });
+  },
+  pace: (id, control) => update(id, { count: Number(control.dataset.value) }),
+  "welcome-next": (id) => update(id, { v: { ...inst(id).v, welcome: "pace" } }, { keepScroll: false }),
+  "welcome-back": (id) => update(id, { v: { ...inst(id).v, welcome: "intro" } }, { keepScroll: false }),
+  start: (id) => {
+    update(id, { tab: "today", index: 0, chat: null, storyEnd: false }, { keepScroll: false });
+    toast(id, readyText(inst(id).count), "sparkle");
+  },
+  "desk-select": (id, control) => update(id, { index: Number(control.dataset.index) }),
+};
+
+const SECTIONS = [
+  {
+    id: "today",
+    title: "Today",
+    text: "Three ways to meet the day’s words. A puts everything on one card you scroll. B gives each word the whole screen, like stories. C has Vee, the app’s mascot, deliver the words as messages.",
+    panels: [
+      { title: "One word a day", shots: [
+        { cap: "A · Card", note: "Level, sound, meanings and two example sentences on a single card.", state: { count: 1, v: { today: "A" } } },
+        { cap: "B · Stories", note: "The word fills the screen. Meanings and examples sit in the card below it.", state: { count: 1, v: { today: "B" } } },
+        { cap: "C · Chat", note: "Vee sends the word, then example sentences when you ask for them.", state: { count: 1, v: { today: "C" }, chatPreset: "one", scrollEnd: true } },
+      ] },
+      { title: "Three words a day", shots: [
+        { cap: "A · Card", note: "Swipe between the three, or tap a word in the switcher.", state: { count: 3, v: { today: "A" } } },
+        { cap: "B · Stories", note: "Tap the right side for the next word. The bars at the top show where you are.", state: { count: 3, index: 1, v: { today: "B" } } },
+        { cap: "C · Chat", note: "Words arrive one at a time. Reply to get the next one.", state: { count: 3, v: { today: "C" }, chatPreset: "three", scrollEnd: true } },
+      ] },
+      { title: "In use", shots: [
+        { cap: "A · Saved, in dark mode", note: "Saving a word drops a confirmation out of the Dynamic Island.", state: { count: 3, theme: "dark", themeChoice: "dark", fixedTheme: true, saved: ["meander"], island: { text: "Saved to Favourites", icon: "bookmarkOn" }, v: { today: "A" } } },
+        { cap: "B · All done", note: "After the last word: a recap and a sleepy Vee.", state: { count: 3, storyEnd: true, v: { today: "B" } } },
+        { cap: "C · Word details", note: "Any word opens its full details in a sheet you can swipe down.", state: { count: 3, v: { today: "C" }, chatPreset: "three", scrollEnd: true, sheet: { type: "word", list: ["meander", "sensible", "semblance"], index: 1 } } },
+      ] },
+    ],
+  },
+  {
+    id: "count",
+    title: "Words per day",
+    text: "The pill beside the title opens this. Every version says plainly that changing the number draws a fresh set of words for today.",
+    panels: [
+      { title: "From a one-word day", shots: [
+        { cap: "A · Wheel", note: "The native picker. Scroll to a number, then confirm.", state: { count: 1, v: { count: "A" }, sheet: { type: "count", draft: 3 } } },
+        { cap: "B · Stepper", note: "A big number, with quick picks for 1, 3, 5 and 10.", state: { count: 1, v: { count: "B" }, sheet: { type: "count", draft: 3 } } },
+        { cap: "C · Slider", note: "Drag across 1 to 10. Quickest for big jumps.", state: { count: 1, v: { count: "C" }, sheet: { type: "count", draft: 3 } } },
+      ] },
+      { title: "From a three-word day", shots: [
+        { cap: "A · Wheel", state: { count: 3, v: { count: "A" }, sheet: { type: "count", draft: 1 } } },
+        { cap: "B · Stepper", state: { count: 3, v: { count: "B" }, sheet: { type: "count", draft: 1 } } },
+        { cap: "C · Slider", state: { count: 3, v: { count: "C" }, sheet: { type: "count", draft: 1 } } },
+      ] },
+    ],
+  },
+  {
+    id: "favourites",
+    title: "Favourites",
+    text: "Saving words isn’t built yet, so the app ships with an honest empty state. The two concepts show where it can go next.",
+    panels: [
+      { title: "One word a day", shots: [
+        { cap: "Empty state", tag: "Ships now", note: "Vee holds a bookmark. No fake buttons, just a plain ‘coming soon’.", state: { tab: "favourites", count: 1, v: { fav: "ship" } } },
+        { cap: "A · List", tag: "Concept", note: "Search, level filters and an alphabetical list.", state: { tab: "favourites", count: 1, v: { fav: "A" } } },
+        { cap: "B · Grid", tag: "Concept", note: "Tiles with each word’s level and first meaning.", state: { tab: "favourites", count: 1, v: { fav: "B" } } },
+      ] },
+      { title: "Three words a day", shots: [
+        { cap: "Empty state, dark", tag: "Ships now", state: { tab: "favourites", count: 3, theme: "dark", themeChoice: "dark", fixedTheme: true, v: { fav: "ship" } } },
+        { cap: "A · List", tag: "Concept", note: "More words, so the letter groups do more work.", state: { tab: "favourites", count: 3, v: { fav: "A" } } },
+        { cap: "B · Grid", tag: "Concept", state: { tab: "favourites", count: 3, v: { fav: "B" } } },
+      ] },
+    ],
+  },
+  {
+    id: "history",
+    title: "History",
+    text: "Not built yet either. Three ways to look back: a timeline, a week strip and a month calendar.",
+    panels: [
+      { title: "One word a day", shots: [
+        { cap: "A · Timeline", tag: "Concept", note: "Newest first, one row per day.", state: { tab: "history", count: 1, v: { history: "A" } } },
+        { cap: "B · Week", tag: "Concept", note: "Pick a day from the strip to read its word again.", state: { tab: "history", count: 1, v: { history: "B" } } },
+        { cap: "C · Month", tag: "Concept", note: "Each dot is one word.", state: { tab: "history", count: 1, histDay: 27, v: { history: "C" } } },
+      ] },
+      { title: "Three words a day", shots: [
+        { cap: "A · Timeline", tag: "Concept", note: "A three-word day becomes a group of three.", state: { tab: "history", count: 3, v: { history: "A" } } },
+        { cap: "B · Week", tag: "Concept", note: "Three compact cards for the chosen day.", state: { tab: "history", count: 3, v: { history: "B" } } },
+        { cap: "C · Month", tag: "Concept", note: "Three dots a day.", state: { tab: "history", count: 3, histDay: 27, v: { history: "C" } } },
+      ] },
+      { title: "What ships, and the details sheet", shots: [
+        { cap: "Empty state", tag: "Ships now", note: "Vee with a calendar and a plain ‘coming soon’.", state: { tab: "history", count: 1, v: { history: "ship" } } },
+        { cap: "Empty state, dark", tag: "Ships now", state: { tab: "history", count: 3, theme: "dark", themeChoice: "dark", fixedTheme: true, v: { history: "ship" } } },
+        { cap: "B · A past word", tag: "Concept", note: "Past words open in the same sheet as today’s.", state: { tab: "history", count: 3, v: { history: "B" }, sheet: { type: "word", list: ["secluded", "laundry", "embellish"], index: 2 } } },
+      ] },
+    ],
+  },
+  {
+    id: "preferences",
+    title: "Preferences",
+    text: "Words per day, appearance and a few facts about the library. A is the familiar iOS settings list; B uses bigger controls and theme previews.",
+    panels: [
+      { title: "One word and three words a day", cols: 4, shots: [
+        { cap: "A · List", note: "One word a day.", state: { tab: "preferences", count: 1, v: { prefs: "A" } } },
+        { cap: "A · List, dark", note: "Three words a day.", state: { tab: "preferences", count: 3, theme: "dark", themeChoice: "dark", fixedTheme: true, v: { prefs: "A" } } },
+        { cap: "B · Cards", note: "One word a day.", state: { tab: "preferences", count: 1, v: { prefs: "B" } } },
+        { cap: "B · Cards", note: "Three words a day.", state: { tab: "preferences", count: 3, v: { prefs: "B" } } },
+      ] },
+    ],
+  },
+  {
+    id: "welcome",
+    title: "First open",
+    text: "A short welcome that asks one question. The button always says exactly what you’re signing up for.",
+    panels: [
+      { title: "Welcome", shots: [
+        { cap: "Hello", tag: "Concept", note: "One screen, one button.", state: { tab: "welcome", count: 1, v: { welcome: "intro" } } },
+        { cap: "Pick a pace", tag: "Concept", note: "One word a day selected.", state: { tab: "welcome", count: 1, v: { welcome: "pace" } } },
+        { cap: "Pick a pace", tag: "Concept", note: "Three words a day selected.", state: { tab: "welcome", count: 3, v: { welcome: "pace" } } },
+      ] },
+    ],
+  },
+  {
+    id: "navigation",
+    title: "Tab bar",
+    text: "Three treatments for the four tabs. The floating glass bar follows iOS 26, the classic bar is the most familiar, and the compact bar is the quietest.",
+    panels: [
+      { title: "On a three-word day", shots: [
+        { cap: "Floating glass", note: "The default in every other screen here.", state: { count: 3, v: { nav: "glass" } } },
+        { cap: "Classic", note: "Full width, with labels.", state: { count: 3, v: { nav: "classic" } } },
+        { cap: "Compact", note: "Icons only, in a small capsule.", state: { count: 3, v: { nav: "compact" } } },
+      ] },
+    ],
+  },
+  {
+    id: "desktop",
+    title: "Desktop",
+    text: "The same app at a desk. A adds a sidebar and keeps the list beside the details. B keeps a single reading column under a top bar.",
+    panels: [
+      { title: "A · Sidebar", cols: 2, desktop: true, shots: [
+        { cap: "One word a day", state: { count: 1, v: { desk: "A" } } },
+        { cap: "Three words a day", state: { count: 3, index: 1, v: { desk: "A" } } },
+      ] },
+      { title: "B · Top bar", cols: 2, desktop: true, shots: [
+        { cap: "One word a day", state: { count: 1, v: { desk: "B" } } },
+        { cap: "Three words a day", state: { count: 3, v: { desk: "B" } } },
+      ] },
+    ],
+  },
+];
+
+const fitObserver = new ResizeObserver((entries) => {
+  entries.forEach((entry) => {
+    const box = entry.target;
+    box.style.setProperty("--s", String(box.clientWidth / Number(box.style.getPropertyValue("--w"))));
+  });
+});
+
+function shotHTML(shot, panel) {
+  const desktop = Boolean(panel.desktop);
+  shot.id = createInstance({ tab: "today", ...shot.state, framed: !desktop, desktop });
+  SHOTS.push(shot);
+  const [width, height] = desktop ? [1280, 838] : [418, 877];
+  const tag = shot.tag ? `<span class="b-tag ${shot.tag === "Ships now" ? "is-ship" : ""}">${shot.tag}</span>` : "";
+  const frame = desktop ? windowHTML(inst(shot.id)) : deviceHTML(inst(shot.id));
+  return `<figure class="b-fig ${desktop ? "is-wide" : ""}"><div class="b-device" data-fit style="--w: ${width}; --h: ${height}"><div class="b-scale">${frame}</div></div><figcaption class="b-cap"><div><h4>${shot.cap}${tag}</h4>${shot.note ? `<p>${shot.note}</p>` : ""}</div><button type="button" class="b-open" data-board="open" data-shot="${shot.id}">Open</button></figcaption></figure>`;
+}
+
+const panelHTML = (panel) => `<div class="b-panel"><h3 class="b-panel-title">${panel.title}</h3><div class="b-shots" style="--cols: ${panel.cols || 3}">${panel.shots.map((shot) => shotHTML(shot, panel)).join("")}</div></div>`;
+
+function renderBoard() {
+  document.getElementById("b-nav").innerHTML = SECTIONS.map((section) => `<a href="#sec-${section.id}">${section.title}</a>`).join("");
+  document.getElementById("b-main").innerHTML = SECTIONS.map((section) => `<section class="b-sec" id="sec-${section.id}"><header class="b-sec-head"><h2>${section.title}</h2><p>${section.text}</p></header>${section.panels.map(panelHTML).join("")}</section>`).join("");
+  document.querySelectorAll("[data-fit]").forEach((box) => fitObserver.observe(box));
+  SHOTS.forEach((shot) => afterRender(shot.id));
+}
+
+function syncBoardControls() {
+  document.querySelectorAll("[data-board='theme']").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.value === board.theme)));
+  document.querySelectorAll("[data-board='accent']").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.value === board.accent)));
+  const brand = document.getElementById("b-appicon");
+  brand.style.setProperty("--accent", ACCENTS[board.accent]);
+  brand.innerHTML = mascotSVG();
+}
+
+function setBoardTheme(theme) {
+  board.theme = theme;
+  document.documentElement.dataset.boardTheme = theme;
+  remember("vocab-design-theme", theme);
+  syncBoardControls();
+  instances.forEach((state) => {
+    if (!state.fixedTheme && state.themeChoice === "system") {
+      update(state.id, { theme });
+    }
+  });
+}
+
+function setBoardAccent(accent) {
+  board.accent = accent;
+  remember("vocab-design-accent", accent);
+  syncBoardControls();
+  instances.forEach((state) => update(state.id, { accent }));
+}
+
+const live = { el: document.getElementById("live"), stage: document.getElementById("live-stage"), tools: document.getElementById("live-tools"), id: null, mode: "phone", seed: null };
+
+function openLive(shotId) {
+  const source = shotId ? inst(shotId) : null;
+  live.seed = source ? structuredClone({ ...source, island: null }) : { tab: "welcome", count: 1, v: { welcome: "intro" } };
+  live.mode = source?.desktop ? "desktop" : "phone";
+  live.id = null;
+  live.el.hidden = false;
+  document.documentElement.classList.add("is-live-open");
+  renderLive();
+}
+
+function renderLive() {
+  const narrow = window.innerWidth < 720;
+  const previous = live.id ? structuredClone(inst(live.id)) : live.seed;
+  if (live.id) {
+    instances.delete(live.id);
+  }
+  const desktop = !narrow && live.mode === "desktop";
+  const framed = !narrow && !desktop;
+  const theme = previous.fixedTheme || (previous.themeChoice && previous.themeChoice !== "system") ? previous.theme : board.theme;
+  live.id = createInstance({ ...previous, framed, desktop, live: !framed, accent: board.accent, theme, sheetEnter: false });
+  const state = inst(live.id);
+  live.el.classList.toggle("is-narrow", narrow);
+  live.stage.innerHTML = framed ? `<div class="live-phone">${deviceHTML(state)}</div>` : screenHTML(state);
+  afterRender(live.id);
+  fitLive();
+  renderLiveTools(narrow);
+}
+
+function fitLive() {
+  const phone = live.stage.querySelector(".live-phone");
+  if (phone) {
+    phone.style.setProperty("--ls", Math.min(1, (window.innerHeight - 120) / 877, (window.innerWidth - 40) / 418).toFixed(3));
+  }
+}
+
+function renderLiveTools(narrow) {
+  const state = inst(live.id);
+  if (narrow) {
+    live.tools.innerHTML = `<button type="button" class="lt-close" data-board="live-close">Done</button>`;
+    return;
+  }
+  const pressed = (on) => `aria-pressed="${on}"`;
+  const modes = [["phone", "Phone"], ["desktop", "Desktop"]].map(([value, label]) => `<button type="button" data-board="live-mode" data-value="${value}" ${pressed(live.mode === value)}>${label}</button>`).join("");
+  const todays = ["A", "B", "C"].map((value) => `<button type="button" data-board="live-today" data-value="${value}" ${pressed(state.v.today === value)}>Today ${value}</button>`).join("");
+  const concepts = `<button type="button" data-board="live-concepts" ${pressed(state.v.fav !== "ship")}>Show concepts</button>`;
+  const themes = [["light", "Light"], ["dark", "Dark"]].map(([value, label]) => `<button type="button" data-board="theme" data-value="${value}" ${pressed(board.theme === value)}>${label}</button>`).join("");
+  live.tools.innerHTML = `<button type="button" class="lt-close" data-board="live-close">Close</button><span class="lt-sep"></span>${modes}<span class="lt-sep"></span>${todays}<span class="lt-sep"></span>${concepts}<span class="lt-sep"></span>${themes}`;
+}
+
+function closeLive() {
+  live.el.hidden = true;
+  document.documentElement.classList.remove("is-live-open");
+  if (live.id) {
+    instances.delete(live.id);
+  }
+  live.id = null;
+  live.stage.innerHTML = "";
+}
+
+function boardAction(control) {
+  const kind = control.dataset.board;
+  const value = control.dataset.value;
+  if (kind === "theme") {
+    setBoardTheme(value);
+  }
+  if (kind === "accent") {
+    setBoardAccent(value);
+  }
+  if (kind === "try") {
+    openLive(null);
+  }
+  if (kind === "open") {
+    openLive(control.dataset.shot);
+  }
+  if (kind === "live-close") {
+    closeLive();
+    return;
+  }
+  if (kind === "live-mode") {
+    live.mode = value;
+    renderLive();
+  }
+  if (kind === "live-today") {
+    const state = inst(live.id);
+    update(live.id, { tab: "today", v: { ...state.v, today: value }, storyEnd: false, index: 0 }, { keepScroll: false });
+  }
+  if (kind === "live-concepts") {
+    const state = inst(live.id);
+    const on = state.v.fav === "ship";
+    update(live.id, { v: { ...state.v, fav: on ? "A" : "ship", history: on ? "B" : "ship" } });
+  }
+  if (live.id && !live.el.hidden) {
+    renderLiveTools(live.el.classList.contains("is-narrow"));
+  }
+}
+
+document.addEventListener("click", (event) => {
+  const boardControl = event.target.closest("[data-board]");
+  if (boardControl) {
+    boardAction(boardControl);
+    return;
+  }
+  const control = event.target.closest("[data-action]");
+  const screen = event.target.closest("[data-screen]");
+  if (!control || !screen || control.disabled) {
+    return;
+  }
+  const state = inst(screen.dataset.screen);
+  if (state?.island) {
+    state.island = null;
+  }
+  ACTIONS[control.dataset.action]?.(screen.dataset.screen, control, event);
+});
+
+document.addEventListener("input", (event) => {
+  const field = event.target.closest("[data-input]");
+  const screen = event.target.closest("[data-screen]");
+  if (!field || !screen) {
+    return;
+  }
+  const id = screen.dataset.screen;
+  const state = inst(id);
+  if (field.dataset.input === "fav-query") {
+    const caret = field.selectionStart;
+    update(id, { favQuery: field.value });
+    const next = rootOf(id).querySelector("[data-input='fav-query']");
+    next.focus({ preventScroll: true });
+    next.setSelectionRange(caret, caret);
+  }
+  if (field.dataset.input === "draft-range") {
+    state.sheet.draft = Number(field.value);
+    field.style.setProperty("--p", `${((state.sheet.draft - 1) / 9) * 100}%`);
+    syncDraft(screen, state);
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || live.el.hidden) {
+    return;
+  }
+  if (inst(live.id)?.sheet) {
+    closeSheet(live.id);
+  } else {
+    closeLive();
+  }
+});
+
+document.addEventListener("touchstart", () => {}, { passive: true });
+
+window.addEventListener("resize", () => {
+  if (live.el.hidden) {
+    return;
+  }
+  const narrow = window.innerWidth < 720;
+  if (narrow !== live.el.classList.contains("is-narrow")) {
+    renderLive();
+  } else {
+    fitLive();
+  }
+});
+
+board.theme = recall("vocab-design-theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+board.accent = ACCENTS[recall("vocab-design-accent")] ? recall("vocab-design-accent") : "tangerine";
+document.documentElement.dataset.boardTheme = board.theme;
+renderBoard();
+syncBoardControls();
+</script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+[
+  {
+    "id": "quagmire",
+    "word": "quagmire",
+    "pronunciation": "/ˈkwægmaɪə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "An area of soft, wet ground that is hard to walk on.",
+      "A difficult and complicated situation that is hard to escape from."
+    ],
+    "examples": [
+      "Heavy rain turned the festival car park into a quagmire.",
+      "The company found itself in a legal quagmire that lasted years."
+    ]
+  },
+  {
+    "id": "quaint",
+    "word": "quaint",
+    "pronunciation": "/kweɪnt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Attractive in an unusual or charmingly old-fashioned way.",
+      "Odd in a way that seems slightly amusing or out of date."
+    ],
+    "examples": [
+      "We stayed in a quaint cottage with a thatched roof and tiny windows.",
+      "Writing letters by hand now seems a little quaint to many teenagers."
+    ]
+  },
+  {
+    "id": "qualm",
+    "word": "qualm",
+    "pronunciation": "/kwɑːm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A feeling of doubt or unease about whether you are doing the right thing."
+    ],
+    "examples": [
+      "She had no qualms about telling her manager the plan would fail.",
+      "I felt a slight qualm as I signed the contract."
+    ]
+  },
+  {
+    "id": "quandary",
+    "word": "quandary",
+    "pronunciation": "/ˈkwɒndəri/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A state of uncertainty about what to do in a difficult situation."
+    ],
+    "examples": [
+      "Offered two good jobs at once, Leila was in a real quandary.",
+      "The rising costs leave the council in a quandary over the new library."
+    ]
+  },
+  {
+    "id": "quarantine",
+    "word": "quarantine",
+    "pronunciation": "/ˈkwɒrəntiːn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A period when people or animals are kept apart from others to stop a disease spreading."
+    ],
+    "examples": [
+      "Travellers arriving from the region had to spend ten days in quarantine.",
+      "The new puppy was kept in quarantine before it could enter the country."
+    ]
+  },
+  {
+    "id": "quarrel",
+    "word": "quarrel",
+    "pronunciation": "/ˈkwɒrəl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "An angry argument or disagreement, usually between people who know each other."
+    ],
+    "examples": [
+      "The neighbours had a loud quarrel about where to park.",
+      "After their quarrel, the two friends did not speak for a week."
+    ]
+  },
+  {
+    "id": "queasy",
+    "word": "queasy",
+    "pronunciation": "/ˈkwiːzi/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Feeling slightly sick, as if you might vomit.",
+      "Feeling uneasy or uncomfortable about something you think may be wrong."
+    ],
+    "examples": [
+      "The winding mountain road made me feel queasy.",
+      "Some staff felt queasy about the way the data was being used."
+    ]
+  },
+  {
+    "id": "quench",
+    "word": "quench",
+    "pronunciation": "/kwentʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To drink enough to stop being thirsty.",
+      "To put out a fire or flame."
+    ],
+    "examples": [
+      "After the long run, nothing could quench my thirst like cold water.",
+      "Firefighters worked through the night to quench the flames."
+    ]
+  },
+  {
+    "id": "query",
+    "word": "query",
+    "pronunciation": "/ˈkwɪəri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A question, especially one asking for information or expressing a doubt."
+    ],
+    "examples": [
+      "If you have any query about your bill, please call our helpline.",
+      "The teacher answered every query patiently before the exam."
+    ]
+  },
+  {
+    "id": "queue",
+    "word": "queue",
+    "pronunciation": "/kjuː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A line of people or vehicles waiting for their turn."],
+    "examples": [
+      "There was a long queue outside the bakery on Saturday morning.",
+      "Please join the back of the queue and wait to be served."
+    ]
+  },
+  {
+    "id": "quibble",
+    "word": "quibble",
+    "pronunciation": "/ˈkwɪbl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To argue or complain about small, unimportant details."],
+    "examples": [
+      "Let's not quibble over a few pounds when the deal is so good.",
+      "Reviewers quibbled about the ending but praised the acting."
+    ]
+  },
+  {
+    "id": "quintessential",
+    "word": "quintessential",
+    "pronunciation": "/ˌkwɪntɪˈsenʃl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Being the most perfect or typical example of a particular kind of thing."
+    ],
+    "examples": [
+      "Fish and chips by the sea is the quintessential British summer treat.",
+      "The film is a quintessential example of a low-budget thriller done well."
+    ]
+  },
+  {
+    "id": "quirky",
+    "word": "quirky",
+    "pronunciation": "/ˈkwɜːki/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Unusual in an interesting or appealing way."],
+    "examples": [
+      "The café is full of quirky furniture collected from flea markets.",
+      "Her quirky sense of humour makes her talks easy to remember."
+    ]
+  },
+  {
+    "id": "quorum",
+    "word": "quorum",
+    "pronunciation": "/ˈkwɔːrəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The smallest number of members who must be present for a meeting to make valid decisions."
+    ],
+    "examples": [
+      "The vote was postponed because the board did not have a quorum.",
+      "Six directors are needed to form a quorum under the club's rules."
+    ]
+  }
+]
