@@ -3,7 +3,7 @@ import { HugeiconsIcon } from "@hugeicons/react";
 import { RollingNumber } from "@/components/rolling-number";
 import { Button } from "@/components/ui/button";
 import { ButtonGroup } from "@/components/ui/button-group";
-import { useSound } from "@/lib/use-sound";
+import { useSound } from "@/hooks/use-sound";
 
 const STEP_BUTTON_CLASS =
   "h-8.5 w-11.5 rounded-none text-foreground hover:bg-accent hover:text-foreground";

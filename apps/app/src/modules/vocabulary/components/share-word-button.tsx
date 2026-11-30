@@ -1,28 +1,16 @@
-import {
-  InformationCircleIcon,
-  Share03Icon,
-  Tick02Icon,
-} from "@hugeicons/core-free-icons";
+import { Share03Icon } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
-import type { ComponentProps } from "react";
-import { showToast } from "@/components/toast-message";
+import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import { shareText } from "@/lib/share";
-import { useSound } from "@/lib/use-sound";
-import type { VocabularyWord } from "@/modules/vocabulary/vocabulary.types";
+import { useSound } from "@/hooks/use-sound";
+import type { VocabularyWord } from "@/modules/vocabulary/vocabulary.schema";
 
 type ShareWordButtonProps = {
   word: VocabularyWord;
-  hasLabel?: boolean;
-} & Pick<ComponentProps<typeof Button>, "variant" | "size" | "className">;
+  className?: string;
+};
 
-export function ShareWordButton({
-  word,
-  hasLabel = false,
-  variant = "ghost",
-  size = "icon-sm",
-  className,
-}: ShareWordButtonProps) {
+export function ShareWordButton({ word, className }: ShareWordButtonProps) {
   const playSound = useSound();
 
   async function shareWord() {
@@ -33,25 +21,43 @@ export function ShareWordButton({
 
     if (outcome === "copied") {
       playSound("success");
-      showToast("Copied to clipboard", Tick02Icon);
+      toast.success("Copied to clipboard");
     }
 
     if (outcome === "unavailable") {
       playSound("unavailable");
-      showToast("Sharing isn’t available here", InformationCircleIcon);
+      toast.error("Sharing isn’t available here");
     }
   }
 
   return (
     <Button
-      variant={variant}
-      size={size}
+      variant="ghost"
+      size="icon-sm"
       aria-label={`Share ${word.word}`}
       onClick={shareWord}
       className={className}
     >
       <HugeiconsIcon icon={Share03Icon} strokeWidth={1.8} aria-hidden />
-      {hasLabel ? "Share" : null}
     </Button>
   );
+}
+
+async function shareText(
+  title: string,
+  text: string
+): Promise<"shared" | "copied" | "dismissed" | "unavailable"> {
+  try {
+    if (typeof navigator.share === "function") {
+      await navigator.share({ title, text });
+      return "shared";
+    }
+
+    await navigator.clipboard.writeText(text);
+    return "copied";
+  } catch (error) {
+    return error instanceof DOMException && error.name === "AbortError"
+      ? "dismissed"
+      : "unavailable";
+  }
 }

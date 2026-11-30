@@ -10,7 +10,6 @@ const buttonVariants = cva(
       variant: {
         default: "bg-primary text-primary-foreground shadow-press",
         outline: "bg-raised text-foreground shadow-raised",
-        surface: "bg-card text-foreground shadow-card",
         glass:
           "bg-glass text-foreground shadow-glass backdrop-blur-[24px] backdrop-saturate-[1.9]",
         secondary:

@@ -664,6 +664,174 @@ button.row:active { background: var(--fill); }
   *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
 }
 </style>
+<style data-part="d">
+.app.is-swipe .viewport { padding: 0; overflow: hidden; }
+.app.is-swipe .edge-top { display: none; }
+.swipe { --dx: 0px; --dy: 0px; --rot: 0deg; --p: 0; --ap: 0; position: absolute; inset: 0; display: flex; flex-direction: column; padding: calc(var(--safe-top) + 6px) 0 calc(max(12px, var(--safe-bottom) - 12px) + 74px); overflow: hidden; background: var(--bg); -webkit-user-select: none; user-select: none; }
+.swipe::before, .swipe::after { content: ""; position: absolute; top: 14%; width: 100%; aspect-ratio: 1; border-radius: 50%; pointer-events: none; }
+.swipe::before { left: 58%; background: radial-gradient(closest-side, color-mix(in oklab, var(--accent) 58%, transparent), transparent); opacity: max(0, var(--p)); }
+.swipe::after { right: 58%; background: radial-gradient(closest-side, color-mix(in oklab, var(--ink) 34%, transparent), transparent); opacity: max(0, calc(var(--p) * -1)); }
+
+.sw-hdr { position: relative; z-index: 3; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 4px 20px 0 24px; }
+.sw-hdr h1 { font-size: min(27px, 7cqw); line-height: 32px; font-weight: 700; letter-spacing: -0.03em; white-space: nowrap; }
+.seeds { display: flex; align-items: center; height: 26px; margin: 3px 0 0 -7px; }
+.seed { position: relative; display: grid; flex: none; place-items: center; width: var(--seed, 25px); height: 26px; }
+.seed::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--fill-3); transition: background-color 240ms; }
+.seed.is-now::before { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.seed.is-grown::before { display: none; }
+.seed .bloom { width: calc(var(--seed, 25px) - 2px); height: calc(var(--seed, 25px) - 2px); }
+.seed.is-pop .bloom { animation: seed-pop 680ms var(--spring) both; }
+@keyframes seed-pop { from { transform: scale(0.1) rotate(-120deg); } }
+.seed, .sw-token { --p1: var(--accent); --p2: var(--accent); --p3: var(--accent); --p-line: transparent; --core: var(--bg); --core-ink: var(--accent); }
+
+.bloom { display: block; width: 100%; height: 100%; overflow: visible; }
+.petal { --grow: clamp(0, calc(var(--open, 1) * 1.5 - var(--k) * 0.5), 1); stroke: var(--p-line); stroke-width: 1; vector-effect: non-scaling-stroke; transform: rotate(var(--a)) scale(calc(var(--w) * (0.3 + 0.7 * var(--grow))), calc(var(--l) * (0.3 + 0.7 * var(--grow)))); }
+.bloom-core { fill: var(--core); }
+.bloom-eye { fill: var(--core-ink); }
+@keyframes bloom-turn { to { transform: rotate(360deg); } }
+
+.sw-stage { position: relative; z-index: 2; flex: 1; min-height: 0; margin-top: 2px; container: deck / size; perspective: 1500px; }
+.sc { --r: 0deg; --s: 1; --y: 0px; --open: 1; --ratio: 0.82; --card: min(100cqw - 58px, (100cqh - 86px) * var(--ratio)); position: absolute; top: 62px; right: 0; bottom: 24px; left: 0; width: var(--card); margin: 0 auto; transform: translate3d(0, var(--y), 0) rotate(var(--r)) scale(var(--s)); transform-style: preserve-3d; }
+.sc[data-i="0"] { z-index: 4; transform: translate3d(var(--dx), var(--dy), 0) rotate(var(--rot)); touch-action: pan-y; cursor: grab; will-change: transform; }
+.sc[data-i="1"] { --r: calc(5.6deg * (1 - var(--ap))); --s: calc(0.975 + 0.025 * var(--ap)); --y: calc(7px * (1 - var(--ap))); --open: calc(0.42 + 0.58 * var(--ap)); z-index: 3; }
+.sc[data-i="2"] { --r: calc(-6.6deg + 12.2deg * var(--ap)); --s: calc(0.95 + 0.025 * var(--ap)); --y: calc(14px - 7px * var(--ap)); --open: 0.42; z-index: 2; }
+.sc[data-i="3"] { --r: calc(6deg - 12.6deg * var(--ap)); --s: calc(0.92 + 0.03 * var(--ap)); --y: calc(20px - 6px * var(--ap)); --open: 0.42; z-index: 1; opacity: var(--ap); }
+.swipe.is-dragging .sc[data-i="0"] { cursor: grabbing; }
+.sc-turn { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 760ms var(--spring-soft); }
+.sc.is-flipped .sc-turn { transform: rotateY(180deg); }
+.sc-face { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: 44px; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.sc-front { background: var(--c-bg); color: var(--c-ink); box-shadow: inset 0 1.5px 0 var(--c-edge), inset 0 -4px 0 var(--c-base), 0 40px 46px -34px var(--c-shadow), 0 14px 22px -16px var(--c-shadow); }
+.sc-front::before { content: ""; position: absolute; inset: 40% 0 4px; z-index: 1; background: linear-gradient(color-mix(in oklab, var(--c-bg) 0%, transparent), var(--c-bg) 58%); pointer-events: none; }
+.sc-front::after { content: ""; position: absolute; inset: 0; z-index: 3; background: radial-gradient(90% 60% at calc(26% + var(--p) * 60%) -6%, rgba(255, 255, 255, var(--c-glare)), transparent 70%); pointer-events: none; }
+.sc-back { background: var(--surface); box-shadow: var(--card-shadow), 0 40px 46px -34px var(--c-shadow); color: var(--ink); transform: rotateY(180deg); }
+
+.sc-accent { --c-bg: var(--accent); --c-ink: #FFFFFF; --c-sub: rgba(255, 255, 255, 0.9); --c-glass: color-mix(in oklab, #FFFFFF 30%, var(--accent)); --c-edge: rgba(255, 255, 255, 0.5); --c-base: color-mix(in oklab, var(--accent) 76%, #000000); --c-shadow: color-mix(in oklab, var(--accent) 58%, rgba(60, 14, 0, 0.8)); --c-glare: 0.42; --p1: #FFFFFF; --p2: #FFFFFF; --p3: #FFFFFF; --p-line: rgba(255, 255, 255, 0.5); --core: color-mix(in oklab, var(--accent) 84%, #000000); --core-ink: #FFFFFF; }
+.sc-ink { --c-bg: #1D1714; --c-ink: #FFF9F3; --c-sub: rgba(255, 249, 243, 0.72); --c-glass: color-mix(in oklab, #FFFFFF 15%, var(--c-bg)); --c-edge: rgba(255, 255, 255, 0.22); --c-base: #000000; --c-shadow: rgba(24, 14, 8, 0.62); --c-glare: 0.14; --p1: var(--accent); --p2: var(--accent); --p3: color-mix(in oklab, var(--accent) 52%, #FFFFFF); --p-line: color-mix(in oklab, var(--accent) 78%, #FFFFFF); --core: #1D1714; --core-ink: color-mix(in oklab, var(--accent) 52%, #FFFFFF); }
+.sc-paper { --c-bg: #FFFEFC; --c-ink: #16120E; --c-sub: #6C645A; --c-glass: #F3EFEA; --c-edge: #FFFFFF; --c-base: #E9E2D8; --c-shadow: rgba(70, 48, 28, 0.36); --c-glare: 0; --p1: var(--accent); --p2: var(--accent); --p3: var(--accent); --p-line: color-mix(in oklab, var(--accent) 62%, transparent); --core: #1D1714; --core-ink: #FFFFFF; }
+.app[data-theme="dark"] .sc-ink { --c-bg: #2B2420; --core: #2B2420; --c-base: #171210; }
+.app[data-theme="dark"] .sc { --c-shadow: rgba(0, 0, 0, 0.8); }
+
+.sc-art { position: absolute; top: 37%; left: 50%; width: 112%; aspect-ratio: 1; translate: calc(-50% - var(--p) * 12px) -50%; }
+.sc[data-i="0"] .sc-art .bloom { animation: bloom-turn 120s linear infinite; }
+.swipe:has(.wave.is-playing) .sc[data-i="0"] .petal { animation: petal-say 620ms var(--ease-out) calc(var(--n) * 95ms) 2 both; }
+@keyframes petal-say { 40% { scale: 1.16; fill-opacity: 1; } }
+.sc-core { position: absolute; top: 37%; left: 50%; z-index: 2; display: grid; place-items: center; width: 70px; height: 70px; border-radius: 50%; background: var(--core); color: var(--core-ink); translate: -50% -50%; transition: scale 420ms var(--spring); }
+.sc[data-i="0"] .sc-core { scale: calc(1 + 0.42 * var(--ap)); }
+.swipe.is-armed .sc[data-i="0"] .sc-core { scale: 1.62; background: var(--core-ink); color: var(--core); }
+.core-ring { position: absolute; inset: 4px; overflow: visible; transform: rotate(-90deg); }
+.core-ring circle { fill: none; stroke: currentColor; stroke-width: 5.5; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; opacity: 0; }
+.sc[data-i="0"] .core-ring circle { stroke-dashoffset: calc(100 - 100 * var(--ap)); opacity: min(1, calc(var(--ap) * 8)); }
+.core-dots { position: absolute; inset: 0; }
+.sc[data-i="0"] .core-dots { opacity: calc(1 - var(--ap) * 3.5); }
+.core-dots i { position: absolute; top: 50%; left: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: currentColor; transform: rotate(var(--t)) translateY(-19px); }
+.core-dots::before { content: ""; position: absolute; top: 50%; left: 50%; width: 16px; height: 16px; margin: -8px; border-radius: 50%; background: currentColor; }
+.sc-core > .i { position: absolute; width: 30px; height: 30px; stroke-width: 2.6; opacity: 0; scale: 0.5; }
+.swipe[data-side="got"] .sc[data-i="0"] .core-got, .swipe[data-side="again"] .sc[data-i="0"] .core-again { opacity: calc(var(--ap) * 2.4 - 0.5); scale: calc(0.5 + 0.5 * var(--ap)); }
+
+.sc-bar { position: relative; z-index: 4; display: flex; align-items: center; justify-content: space-between; padding: 18px 18px 0 20px; }
+.sc-front .lvl, .sc-front .icon-btn, .sc-head .icon-btn { background: var(--c-glass); color: var(--c-ink); }
+.sc-front .bars i { background: color-mix(in oklab, var(--c-ink) 32%, transparent); }
+.sc-front .bars i.on { background: var(--c-ink); }
+.sc-front .save-btn[aria-pressed="true"] { background: var(--c-ink); color: var(--c-bg); }
+.sc-text { position: relative; z-index: 4; margin-top: auto; padding: 0 22px 24px 24px; }
+.sc-text h2 { font-size: min(64px, calc((var(--card) - 46px) * 1.74 / var(--chars, 8))); line-height: 1; font-weight: 700; letter-spacing: -0.045em; white-space: nowrap; }
+.sc-text p { margin-top: 9px; color: var(--c-sub); font-size: 17px; line-height: 22px; font-weight: 500; }
+.sc-hint { display: inline-flex; align-items: center; gap: 7px; height: 38px; margin: 16px 0 0 -2px; padding: 0 15px 0 12px; border-radius: 19px; background: var(--c-glass); color: var(--c-ink); font-size: 14.5px; font-weight: 600; }
+.sc-hint .i { width: 18px; height: 18px; }
+
+.sc-head { position: relative; display: flex; flex: 1 0 auto; flex-direction: column; justify-content: flex-end; padding: 20px 22px 18px 24px; overflow: hidden; background: var(--c-bg); color: var(--c-ink); }
+.sc-head .sc-art { top: 34%; left: 84%; width: 78%; }
+.sc-head h3 { position: relative; font-size: 34px; line-height: 38px; font-weight: 700; letter-spacing: -0.038em; }
+.sc-head p { position: relative; margin-top: 2px; color: var(--c-sub); font-size: 15px; line-height: 20px; font-weight: 500; }
+.sc-head .icon-btn { position: absolute; top: 18px; right: 18px; }
+.sc-body { flex: 0 1 auto; min-height: 0; padding: 20px 22px 34px 24px; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; scrollbar-width: none; -webkit-mask-image: linear-gradient(#000 calc(100% - 34px), transparent); mask-image: linear-gradient(#000 calc(100% - 34px), transparent); }
+.sc-body::-webkit-scrollbar { display: none; }
+.sc-body .wsec:first-child { margin-top: 0; padding-top: 0; border: 0; }
+@container deck (max-height: 480px) {
+  .sc { --ratio: 1.12; }
+  .sc-face { border-radius: 36px; }
+}
+@container deck (max-height: 380px) {
+  .sc-front .sc-art, .sc-core { top: 42%; left: 72%; }
+  .sc-front .sc-art { width: 92%; }
+  .sc-front .save-btn, .sc-hint { display: none; }
+  .sc-front::before { inset: 30% 0 4px; }
+  .sc-text { padding: 0 20px 18px; }
+  .sc-text h2 { font-size: min(44px, calc((var(--card) - 40px) * 1.74 / var(--chars, 8))); }
+  .sc-text p { margin-top: 6px; font-size: 15px; line-height: 20px; }
+  .sc-head { padding: 14px 18px 12px 20px; }
+  .sc-head h3 { font-size: 26px; line-height: 30px; }
+  .sc-body { padding: 14px 18px 30px 20px; }
+}
+
+.peek { position: absolute; top: -10px; left: 50%; z-index: 0; width: 124px; margin-left: -62px; }
+.peek svg { display: block; width: 100%; overflow: visible; }
+.peek-eyes { transform: translate(calc(var(--p) * 7px), calc(2px - var(--ap) * 2px)); }
+.peek-lids { transform-box: fill-box; transform-origin: center; animation: peek-blink 5.4s ease-in-out infinite; }
+@keyframes peek-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+.swipe.is-busy .peek { animation: peek-hop 560ms var(--spring) both; }
+@keyframes peek-hop { 0% { transform: translateY(0); } 40% { transform: translateY(10px); } 100% { transform: translateY(0); } }
+.peek-hands { position: absolute; top: 52px; left: 50%; z-index: 5; width: 112px; margin-left: -56px; display: flex; justify-content: space-between; pointer-events: none; transition: transform 260ms var(--ease-out), opacity 160ms; }
+.peek-hands i { width: 21px; height: 20px; border: 3px solid #1D1712; border-radius: 10px 10px 11px 11px; background: #FFFDFA; }
+.swipe.is-dragging .peek-hands, .swipe.is-busy .peek-hands, .swipe.is-turned .peek-hands { opacity: 0; transform: translateY(-12px); }
+
+.sw-acts { position: relative; z-index: 3; display: grid; grid-template-columns: 64px minmax(0, 1fr) 64px; gap: 14px; align-items: start; width: min(100%, 420px); margin: 0 auto; padding: 4px 29px 0; }
+.sw-act { display: grid; justify-items: center; gap: 5px; color: var(--ink-2); font-size: 12px; line-height: 15px; font-weight: 600; letter-spacing: 0; white-space: nowrap; }
+.sw-act span { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line), inset 0 -3px 0 var(--fill), 0 14px 22px -14px rgba(48, 32, 16, 0.32); scale: calc(1 + 0.12 * max(0, var(--p) * var(--way))); transition: background-color 180ms, color 180ms; }
+.sw-act .i { width: 28px; height: 28px; stroke-width: 2.3; }
+.sw-act.is-again { --way: -1; }
+.sw-act.is-got { --way: 1; }
+.sw-act.is-got span { background: var(--accent); color: #FFFFFF; box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.36), inset 0 -3.5px 0 rgba(0, 0, 0, 0.18), 0 16px 22px -12px color-mix(in oklab, var(--accent) 72%, transparent); }
+.swipe.is-armed[data-side="again"] .sw-act.is-again span { background: var(--ink); color: var(--bg); }
+.app[data-theme="dark"] .sw-act.is-again span { background: var(--surface-2); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -3px 0 rgba(0, 0, 0, 0.36); }
+.sw-acts .wave { height: 64px; margin: 0; padding: 0 18px 0 10px; border-radius: 32px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), inset 0 -3px 0 var(--fill), 0 14px 22px -14px rgba(48, 32, 16, 0.26); }
+.app[data-theme="dark"] .sw-acts .wave { background: var(--surface-2); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -3px 0 rgba(0, 0, 0, 0.36); }
+.sw-acts .wave-play { width: 44px; height: 44px; border-radius: 22px; background: var(--cta); color: var(--on-cta); }
+.sw-acts .wave-label { display: none; }
+@media (max-height: 620px) {
+  .app.is-live .sw-act { gap: 0; font-size: 0; line-height: 0; }
+}
+.sw-token { position: absolute; top: 0; left: 0; z-index: 9; width: 150px; height: 150px; margin: -75px 0 0 -75px; pointer-events: none; }
+
+.app.is-garden .sb { color: #FFFFFF; }
+.app.is-garden .home-ind { background: #FFFFFF; }
+.garden { position: absolute; inset: 0; overflow: hidden; background: var(--accent); color: #FFFFFF; }
+.garden.is-entering { animation: garden-flood 900ms var(--ease-out) both; }
+@keyframes garden-flood { from { clip-path: circle(0% at 100% 46%); } to { clip-path: circle(150% at 100% 46%); } }
+.garden::before { content: ""; position: absolute; top: -12%; left: 50%; width: 150%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, 0.3), transparent); transform: translateX(-50%); }
+.gd-text { position: relative; z-index: 2; padding: calc(var(--safe-top) + 16px) 24px 0; }
+.gd-text h1 { max-width: 9ch; font-size: min(46px, 11.6cqw); line-height: 1; font-weight: 700; letter-spacing: -0.045em; text-wrap: balance; }
+.gd-text p { max-width: 25ch; margin-top: 12px; color: rgba(255, 255, 255, 0.9); font-size: 17px; line-height: 23px; font-weight: 500; }
+.gd-again { position: absolute; top: calc(var(--safe-top) + 18px); right: 20px; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4); }
+.gd-again .i { width: 23px; height: 23px; stroke-width: 2.2; }
+.gd-scene { position: absolute; left: 50%; bottom: 0; width: 100%; max-width: 520px; height: auto; overflow: visible; transform: translateX(-50%); }
+.gd-hill { fill: color-mix(in oklab, var(--accent) 80%, #000000); }
+.gd-hill.is-far { fill: color-mix(in oklab, var(--accent) 90%, #000000); }
+.gd-stem { fill: none; stroke: color-mix(in oklab, var(--accent) 56%, #000000); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 100; }
+.gd-leaf { fill: color-mix(in oklab, var(--accent) 56%, #000000); transform-box: fill-box; transform-origin: 0% 100%; }
+.gd-leaf.is-left { transform-origin: 100% 100%; }
+.gd-flower { cursor: pointer; }
+.gd-flower text { fill: #16120E; font-family: var(--font); font-size: 15px; font-weight: 600; letter-spacing: -0.015em; text-anchor: middle; }
+.gd-tag rect { fill: #FFFFFF; }
+.gd-open { transition: transform 460ms var(--spring); }
+.gd-flower:active .gd-open { transform: scale(0.92); }
+.gd-spin { animation: bloom-turn 90s linear infinite; }
+.garden.is-entering .gd-stem { animation: stem-grow 900ms var(--ease-out) calc(320ms + var(--d) * 130ms) both; }
+.garden.is-entering .gd-leaf { animation: leaf-pop 560ms var(--spring) calc(760ms + var(--d) * 130ms) both; }
+.garden.is-entering .gd-grow { animation: flower-open 1100ms var(--spring) calc(820ms + var(--d) * 130ms) both; }
+.garden.is-entering .gd-tag { animation: fade-in 320ms ease calc(1300ms + var(--d) * 130ms) both; }
+.garden.is-entering .gd-vee { animation: vee-up 800ms var(--spring) 620ms both; }
+.garden.is-entering .gd-text > * { animation: text-up 700ms var(--ease-out) 360ms both; }
+.garden.is-entering .gd-text > p { animation-delay: 460ms; }
+@keyframes stem-grow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes leaf-pop { from { transform: scale(0); } }
+@keyframes flower-open { from { transform: scale(0) rotate(-140deg); } }
+@keyframes vee-up { from { transform: translateY(150px); } }
+@keyframes text-up { from { opacity: 0; transform: translateY(18px); } }
+.gd-white { --p1: #FFFFFF; --p2: #FFFFFF; --p3: #FFFFFF; --p-line: rgba(255, 255, 255, 0.7); --core: color-mix(in oklab, var(--accent) 84%, #000000); --core-ink: #FFFFFF; }
+.gd-dark { --p1: #1D1714; --p2: #1D1714; --p3: #1D1714; --p-line: rgba(29, 23, 20, 0.6); --core: #FFFFFF; --core-ink: #1D1714; }
+.gd-pale { --p1: color-mix(in oklab, var(--accent) 22%, #FFFFFF); --p2: color-mix(in oklab, var(--accent) 22%, #FFFFFF); --p3: color-mix(in oklab, var(--accent) 12%, #FFFFFF); --p-line: rgba(255, 255, 255, 0.6); --core: #1D1714; --core-ink: #FFFFFF; }
+</style>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" focusable="false"><defs><clipPath id="m-clip"><path d="M60 18C84.3 18 104 35.9 104 58S84.3 98 60 98c-5.5 0-10.8-.9-15.7-2.6-4.8 5.2-11.3 9.1-18.3 10.6 3.2-4.5 5.4-10 6.2-15.7C22.1 83 16 71.2 16 58 16 35.9 35.7 18 60 18Z"/></clipPath></defs></svg>
@@ -1143,7 +1311,7 @@ function welcomePace(state) {
 }
 
 const PAGES = {
-  today: (state) => ({ A: todayCards, B: todayStories, C: todayChat })[state.v.today](state),
+  today: (state) => ({ A: todayCards, B: todayStories, C: todayChat, D: todaySwipe })[state.v.today](state),
   favourites: (state) => ({ ship: favShip, A: favList, B: favGrid })[state.v.fav](state),
   history: (state) => ({ ship: histShip, A: histTimeline, B: histWeek, C: histMonth })[state.v.history](state),
   preferences: (state) => ({ A: prefsList, B: prefsCards })[state.v.prefs](state),
@@ -1229,13 +1397,375 @@ function phoneHTML(state, chat) {
 function screenHTML(state) {
   const onToday = !state.desktop && state.tab === "today";
   const chat = onToday && state.v.today === "C";
-  const classes = ["app", state.framed && "is-framed", state.desktop && "is-desktop", state.live && "is-live", onToday && state.v.today === "B" && "is-story", chat && "is-chat", state.tab === "welcome" && "is-welcome", state.island && "has-island"].filter(Boolean).join(" ");
+  const swipe = onToday && state.v.today === "D";
+  const classes = ["app", state.framed && "is-framed", state.desktop && "is-desktop", state.live && "is-live", onToday && state.v.today === "B" && "is-story", chat && "is-chat", swipe && "is-swipe", swipe && isGarden(state) && "is-garden", state.tab === "welcome" && "is-welcome", state.island && "has-island"].filter(Boolean).join(" ");
   const inner = state.desktop ? `${desktopHTML(state)}${state.sheet ? sheetLayer(state) : ""}<div class="toast-top" data-toast></div>` : phoneHTML(state, chat);
   return `<div class="${classes}" data-screen="${state.id}" data-theme="${state.theme}" data-accent="${state.accent}">${inner}</div>`;
 }
 
 const deviceHTML = (state) => `<div class="device"><span class="device-key k1"></span><span class="device-key k2"></span><span class="device-key k3"></span><span class="device-key k4"></span><div class="device-bezel">${screenHTML(state)}</div></div>`;
 const windowHTML = (state) => `<div class="window"><div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>Vocab</span><span></span></div>${screenHTML(state)}</div>`;
+</script>
+<script data-part="d">
+ICONS.again = `<path d="M4.25 12a7.75 7.75 0 1 0 2.27-5.48L4.25 8.75"/><path d="M4.25 4.75v4h4"/>`;
+ICONS.read = `<rect x="5.25" y="4.25" width="13.5" height="15.5" rx="3"/><path d="M9 9h6M9 12.5h6M9 16h3.5"/>`;
+
+const PETALS = {
+  verb: "M0 0C30-18 46-70 12-100C-14-86-22-34 0 0Z",
+  noun: "M0 0C25-12 36-86 0-100C-36-86-25-12 0 0Z",
+  adjective: "M0 0C16-14 36-62 25-88C19-102 5-101 0-89C-5-101-19-102-25-88C-36-62-16-14 0 0Z",
+  adverb: "M0 0C13-30 17-66 0-100C-17-66-13-30 0 0Z",
+};
+const BLOOM_RINGS = [
+  { name: "outer", color: "--p1", from: 0.06, to: 0.44, size: 1, turn: 0 },
+  { name: "middle", color: "--p2", from: 0.12, to: 0.62, size: 0.73, turn: 0.5 },
+  { name: "inner", color: "--p3", from: 0.5, to: 1, size: 0.48, turn: 0 },
+];
+const SURFACES = ["accent", "ink", "paper"];
+const FLOWERS = ["white", "dark", "pale"];
+const DECK_POSES = ["none", "translate3d(0, 7px, 0) rotate(5.6deg) scale(0.975)", "translate3d(0, 14px, 0) rotate(-6.6deg) scale(0.95)", "translate3d(0, 20px, 0) rotate(6deg) scale(0.92)"];
+const SWIPE_REACH = 112;
+let bloomCount = 0;
+
+function bloomParts(entry, core = false) {
+  bloomCount += 1;
+  const id = `bloom-${bloomCount}`;
+  const letters = [...entry.word];
+  const total = letters.length * Math.max(2, Math.ceil(12 / letters.length));
+  const shape = PETALS[entry.pos] || PETALS.noun;
+  const fit = Math.min(1.15, 15 / total);
+  const defs = BLOOM_RINGS.map((ring) => `<radialGradient id="${id}-${ring.name}" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="104"><stop offset="0.12" style="stop-color: var(${ring.color}); stop-opacity: ${ring.from}"/><stop offset="1" style="stop-color: var(${ring.color}); stop-opacity: ${ring.to}"/></radialGradient>`).join("");
+  const petals = BLOOM_RINGS.map((ring) => Array.from({ length: total }, (_, k) => {
+    const n = k % letters.length;
+    const value = letters[n].charCodeAt(0) - 97;
+    const long = (0.78 + (((value * 7) % 26) / 25) * 0.36) * ring.size;
+    const wide = ("aeiou".includes(letters[n]) ? 1.16 : 0.84) * ring.size * fit;
+    return `<path class="petal" d="${shape}" fill="url(#${id}-${ring.name})" style="--a: ${((360 / total) * (k + ring.turn)).toFixed(2)}deg; --w: ${wide.toFixed(3)}; --l: ${long.toFixed(3)}; --k: ${(k / total).toFixed(3)}; --n: ${n}"/>`;
+  }).join("")).join("");
+  const dots = Array.from({ length: 8 }, (_, k) => `<circle class="bloom-eye" r="2.3" cy="-15.5" transform="rotate(${k * 45})"/>`).join("");
+  return `<defs>${defs}</defs>${petals}${core ? `<circle class="bloom-core" r="25"/><circle class="bloom-eye" r="6.5"/>${dots}` : ""}`;
+}
+
+const bloomSVG = (entry, core = false) => `<svg class="bloom" viewBox="-122 -122 244 244" aria-hidden="true">${bloomParts(entry, core)}</svg>`;
+
+function seedlingSVG(entry) {
+  const total = Math.min(9, Math.max(6, entry.word.length));
+  const petals = Array.from({ length: total }, (_, k) => `<path d="${PETALS[entry.pos] || PETALS.noun}" transform="rotate(${(360 / total) * k}) scale(${(9.4 / total).toFixed(2)} 1)"/>`).join("");
+  return `<svg class="bloom" viewBox="-106 -106 212 212" aria-hidden="true"><g style="fill: var(--accent)">${petals}</g><circle r="27" style="fill: var(--bg)"/></svg>`;
+}
+
+function ensureSwipe(state) {
+  const ids = todaysWords(state.count);
+  const key = ids.join(",");
+  if (!state.swipe || state.swipe.key !== key) {
+    const got = ids.slice(0, state.swipeGot || 0);
+    state.swipe = { key, got, queue: ids.slice(got.length), flipped: Boolean(state.swipeFlipped), popped: "" };
+  }
+  return state.swipe;
+}
+
+const isGarden = (state) => ensureSwipe(state).queue.length === 0;
+
+function peekingVee() {
+  const line = `stroke="${M_INK}" stroke-linecap="round" stroke-linejoin="round"`;
+  return `<div class="peek" aria-hidden="true"><svg viewBox="0 0 120 84"><path d="${M_BODY}" fill="#FFFDFA" ${line} stroke-width="3.2"/><path d="M66 12.5 76.5 4" fill="none" style="stroke: var(--accent)" stroke-width="5.5" stroke-linecap="round"/><ellipse cx="38.5" cy="67" rx="5.4" ry="3.3" fill="#FF8C78" opacity=".45"/><ellipse cx="81.5" cy="67" rx="5.4" ry="3.3" fill="#FF8C78" opacity=".45"/><g class="peek-eyes"><g class="peek-lids"><ellipse cx="48.5" cy="55" rx="4.4" ry="5.9" fill="${M_INK}"/><ellipse cx="71.5" cy="55" rx="4.4" ry="5.9" fill="${M_INK}"/><circle cx="50.1" cy="52.5" r="1.6" fill="#FFFFFF"/><circle cx="73.1" cy="52.5" r="1.6" fill="#FFFFFF"/></g></g></svg></div>`;
+}
+
+function swipeCard(state, id, place) {
+  const entry = WORDS[id];
+  const surface = SURFACES[todaysWords(state.count).indexOf(id) % SURFACES.length];
+  const top = place === 0;
+  const many = entry.meanings.length;
+  const dots = Array.from({ length: 8 }, (_, k) => `<i style="--t: ${k * 45}deg"></i>`).join("");
+  const core = `<div class="sc-core" aria-hidden="true"><svg class="core-ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" pathLength="100"/></svg><span class="core-dots">${dots}</span>${icon("check", "core-got")}${icon("again", "core-again")}</div>`;
+  const turned = top && state.swipe.flipped;
+  const front = `<div class="sc-face sc-front" ${top ? 'data-action="swipe-flip"' : ""} ${turned ? "inert" : ""}><div class="sc-art">${bloomSVG(entry)}</div>${core}<div class="sc-bar">${levelChip(entry.level)}${saveButton(entry, state)}</div><div class="sc-text"><h2 style="--chars: ${entry.word.length}">${entry.word}</h2><p>${entry.ipa} · ${entry.pos}</p><button type="button" class="sc-hint press" data-action="swipe-flip">${icon("read")}${many > 1 ? `Tap for ${many} meanings` : "Tap for the meaning"}</button></div></div>`;
+  const back = top ? `<div class="sc-face sc-back" data-action="swipe-flip" ${turned ? "" : "inert"}><header class="sc-head"><div class="sc-art">${bloomSVG(entry, true)}</div><h3>${entry.word}</h3><p>${entry.ipa} · ${entry.pos}</p></header><div class="sc-body">${wordSections(entry)}</div></div>` : "";
+  return `<article class="sc sc-${surface} ${turned ? "is-flipped" : ""}" data-i="${place}" ${top ? "data-top" : 'aria-hidden="true" inert'}><div class="sc-turn">${front}${back}</div></article>`;
+}
+
+function swipeTitle(total, left) {
+  if (left === total) {
+    return "Today";
+  }
+  return left === 1 ? "Last one" : `${capitalise(numberWord(left))} to go`;
+}
+
+function swipeVars({ x = 0, y = 0, grip = 1 } = {}) {
+  const progress = Math.max(-1, Math.min(1, x / SWIPE_REACH));
+  return { "--dx": `${x.toFixed(1)}px`, "--dy": `${y.toFixed(1)}px`, "--rot": `${(x * 0.052 * grip).toFixed(2)}deg`, "--p": progress.toFixed(4), "--ap": Math.abs(progress).toFixed(4) };
+}
+
+const swipeSide = (x) => (x > 0 ? "got" : x < 0 ? "again" : "");
+
+function todaySwipe(state) {
+  const swipe = ensureSwipe(state);
+  const ids = todaysWords(state.count);
+  if (isGarden(state)) {
+    return gardenHTML(state, ids);
+  }
+  const drag = state.swipeDrag || {};
+  const vars = Object.entries(swipeVars(drag)).map(([name, value]) => `${name}: ${value}`).join("; ");
+  const classes = ["swipe", drag.x && "is-dragging", Math.abs(drag.x || 0) >= SWIPE_REACH && "is-armed", swipe.flipped && "is-turned"].filter(Boolean).join(" ");
+  const seeds = ids.map((id) => {
+    const grown = swipe.got.includes(id);
+    const cls = ["seed", grown && "is-grown", id === swipe.queue[0] && "is-now", id === swipe.popped && "is-pop"].filter(Boolean).join(" ");
+    return `<span class="${cls}" data-seed="${id}">${grown ? seedlingSVG(WORDS[id]) : ""}</span>`;
+  }).join("");
+  const cards = swipe.queue.slice(0, 4).map((id, place) => swipeCard(state, id, place)).join("");
+  const entry = WORDS[swipe.queue[0]];
+  return `<div class="${classes}" data-swipe data-side="${swipeSide(drag.x || 0)}" style="${vars}">
+    <header class="sw-hdr"><div><h1>${swipeTitle(ids.length, swipe.queue.length)}</h1><div class="seeds" role="img" aria-label="${swipe.got.length} of ${ids.length} in bloom" style="--seed: ${ids.length > 6 ? 19 : 26}px">${seeds}</div></div>${countPill(state)}</header>
+    <div class="sw-stage">${peekingVee()}${cards}<div class="peek-hands" aria-hidden="true"><i></i><i></i></div></div>
+    <div class="sw-acts"><button type="button" class="sw-act is-again press" data-action="swipe-again"><span>${icon("again")}</span>Again</button>${waveButton(entry)}<button type="button" class="sw-act is-got press" data-action="swipe-got"><span>${icon("check")}</span>Got it</button></div>
+  </div>`;
+}
+
+function gardenSpots(count) {
+  const known = {
+    1: [{ x: 214, y: 196, s: 1.4 }],
+    2: [{ x: 104, y: 290, s: 0.86 }, { x: 278, y: 152, s: 0.98 }],
+    3: [{ x: 76, y: 322, s: 0.72 }, { x: 204, y: 150, s: 0.96 }, { x: 322, y: 304, s: 0.7 }],
+  };
+  const heights = [318, 176, 252, 98, 300, 150, 226, 84, 326, 190];
+  return known[count] || Array.from({ length: count }, (_, k) => ({ x: 44 + (k * 305) / (count - 1), y: heights[k], s: Math.max(0.48, Math.min(0.64, 3 / count)) }));
+}
+
+function gardenFit(state, spots) {
+  if (state.framed) {
+    return { spots, scale: 1 };
+  }
+  const highest = Math.min(...spots.map((spot) => spot.y));
+  const tallest = Math.max(...spots.map((spot) => 640 - spot.y + 114 * spot.s));
+  const space = ((window.innerHeight - 186) / Math.min(window.innerWidth, 520)) * 393;
+  const lift = Math.max(0, Math.min(150, space - tallest));
+  return { scale: Math.min(1, space / tallest), spots: spots.map((spot) => ({ ...spot, y: spot.y - (lift * (500 - spot.y)) / (500 - highest) })) };
+}
+
+function gardenFlower(ids, id, k, spot) {
+  const root = { x: spot.x * 0.82 + 35, y: 560 };
+  const bend = k % 2 ? 26 : -26;
+  const c1 = { x: root.x + bend, y: root.y - (root.y - spot.y) * 0.34 };
+  const c2 = { x: spot.x - bend, y: root.y - (root.y - spot.y) * 0.66 };
+  const at = (t) => {
+    const mix = (key) => (1 - t) ** 3 * root[key] + 3 * (1 - t) ** 2 * t * c1[key] + 3 * (1 - t) * t ** 2 * c2[key] + t ** 3 * spot[key];
+    return `${mix("x").toFixed(1)} ${mix("y").toFixed(1)}`;
+  };
+  const size = Math.min(1, spot.s + 0.25).toFixed(2);
+  const leaves = `<g transform="translate(${at(0.36)}) scale(${size})"><path class="gd-leaf" d="M0 0C8-24 34-34 54-26C48-4 22 10 0 0Z"/></g><g transform="translate(${at(0.5)}) scale(${size})"><path class="gd-leaf is-left" d="M0 0C-8-24-34-34-54-26C-48-4-22 10 0 0Z"/></g>`;
+  const width = id.length * 8.1 + 26;
+  const tag = ids.length > 5 ? "" : `<g class="gd-tag" transform="translate(${spot.x} ${spot.y + 122 * spot.s + 18})"><rect x="${-width / 2}" y="-16" width="${width}" height="32" rx="16"/><text y="5">${id}</text></g>`;
+  return {
+    stem: `<g style="--d: ${k}"><path class="gd-stem" pathLength="100" d="M${root.x} ${root.y}C${c1.x} ${c1.y} ${c2.x} ${c2.y} ${spot.x} ${spot.y}"/>${leaves}</g>`,
+    flower: `<g class="gd-flower gd-${FLOWERS[k % FLOWERS.length]}" style="--d: ${k}" role="button" tabindex="0" aria-label="${id}" data-action="open-word" data-list="${ids.join(",")}" data-index="${k}"><g transform="translate(${spot.x} ${spot.y}) scale(${spot.s})"><circle r="112" fill="transparent"/><g class="gd-open"><g class="gd-grow"><g class="gd-spin">${bloomParts(WORDS[id], true)}</g></g></g></g>${tag}</g>`,
+  };
+}
+
+function gardenHTML(state, ids) {
+  const total = ids.length;
+  const { spots, scale } = gardenFit(state, gardenSpots(total));
+  const flowers = ids.map((id, k) => gardenFlower(ids, id, k, spots[k]));
+  const title = total === 1 ? "Your word is in bloom." : total === 2 ? "Both are in bloom." : `All ${numberWord(total)} are in bloom.`;
+  const seat = total === 1 ? { x: 36, y: 408, size: 142 } : { x: 138, y: 424, size: 122 };
+  const vee = mascotSVG({ pose: "wave" }).replace('class="mascot"', `x="${seat.x}" y="${seat.y}" width="${seat.size}" height="${seat.size}"`);
+  return `<div class="garden ${state.gardenEnter ? "is-entering" : ""}">
+    <svg class="gd-scene" viewBox="0 0 393 640" role="group" aria-label="Today’s words in bloom"><path class="gd-hill is-far" d="M-200 560C-60 470 110 476 214 508C320 540 470 520 593 470V700H-200Z"/><g transform="translate(196 640) scale(${scale.toFixed(3)}) translate(-196 -640)">${flowers.map((item) => item.stem).join("")}${flowers.map((item) => item.flower).join("")}</g><g class="gd-vee">${vee}</g><path class="gd-hill" d="M-200 600C-40 520 90 516 196 534C310 552 440 560 593 512V700H-200Z"/></svg>
+    <div class="gd-text"><h1>${title}</h1><p>${total === 1 ? "Tap it to read it again. A new seed arrives" : "Tap a flower to read it again. New seeds arrive"} tomorrow.</p></div>
+    <button type="button" class="gd-again press" data-action="swipe-restart" aria-label="Go through them again">${icon("again")}</button>
+  </div>`;
+}
+
+function paintSwipe(stage, drag) {
+  Object.entries(swipeVars(drag)).forEach(([name, value]) => stage.style.setProperty(name, value));
+  stage.dataset.side = swipeSide(drag.x || 0);
+  stage.classList.toggle("is-armed", Math.abs(drag.x || 0) >= SWIPE_REACH);
+}
+
+function springBack(stage, drag, speed) {
+  let { x, y } = drag;
+  let vx = speed;
+  let vy = 0;
+  let last = performance.now();
+  const step = (now) => {
+    if (!stage.isConnected || stage.classList.contains("is-dragging") || stage.classList.contains("is-busy")) {
+      return;
+    }
+    const time = Math.min(32, now - last) / 1000;
+    last = now;
+    vx += (-340 * x - 21 * vx) * time;
+    vy += (-340 * y - 21 * vy) * time;
+    x += vx * time;
+    y += vy * time;
+    if (Math.abs(x) + Math.abs(y) < 0.4 && Math.abs(vx) + Math.abs(vy) < 8) {
+      paintSwipe(stage, {});
+      return;
+    }
+    paintSwipe(stage, { x, y, grip: drag.grip });
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+function raiseDeck(stage, way) {
+  const from = { p: Number(stage.style.getPropertyValue("--p")) || way, ap: Number(stage.style.getPropertyValue("--ap")) || 0 };
+  const start = performance.now();
+  const step = (now) => {
+    if (!stage.isConnected) {
+      return;
+    }
+    const time = Math.min(1, (now - start) / 340);
+    const eased = 1 - (1 - time) ** 3;
+    stage.style.setProperty("--ap", String(from.ap + (1 - from.ap) * eased));
+    stage.style.setProperty("--p", String(from.p * (1 - eased)));
+    if (time < 1) {
+      requestAnimationFrame(step);
+    }
+  };
+  requestAnimationFrame(step);
+}
+
+function flyToSeed(stage, card, id) {
+  const box = stage.getBoundingClientRect();
+  const zoom = box.width / stage.offsetWidth;
+  const centre = (element) => {
+    const rect = element.getBoundingClientRect();
+    return { x: (rect.left + rect.width / 2 - box.left) / zoom, y: (rect.top + rect.height / 2 - box.top) / zoom };
+  };
+  const from = centre(card.querySelector(".sc-core"));
+  const to = centre(stage.querySelector(`[data-seed="${id}"]`));
+  const token = document.createElement("span");
+  token.className = "sw-token";
+  token.innerHTML = bloomSVG(WORDS[id], true);
+  stage.append(token);
+  token.animate([
+    { transform: `translate(${from.x}px, ${from.y}px) scale(0.9)`, easing: "cubic-bezier(0.3, 0, 0.6, 1)" },
+    { transform: `translate(${from.x * 0.45 + to.x * 0.55}px, ${from.y * 0.4 + to.y * 0.6}px) scale(0.62) rotate(140deg)`, offset: 0.55, easing: "cubic-bezier(0.3, 0, 0.3, 1)" },
+    { transform: `translate(${to.x}px, ${to.y}px) scale(0.18) rotate(320deg)` },
+  ], { duration: 520, fill: "forwards" });
+}
+
+function commitSwipe(id, kind, drag = { x: 0, y: 0, grip: 1 }) {
+  const state = inst(id);
+  const stage = rootOf(id)?.querySelector("[data-swipe]");
+  const card = stage?.querySelector("[data-top]");
+  if (!card || stage.classList.contains("is-busy")) {
+    return;
+  }
+  const [word, ...rest] = state.swipe.queue;
+  const got = kind === "got";
+  const finish = () => update(id, {
+    swipeDrag: null,
+    gardenEnter: got && rest.length === 0,
+    swipe: { ...state.swipe, flipped: false, popped: got ? word : "", got: got ? [...state.swipe.got, word] : state.swipe.got, queue: got ? rest : [...rest, word] },
+  }, { keepScroll: false });
+  if (reducedMotion.matches) {
+    finish();
+    return;
+  }
+  const width = card.offsetWidth;
+  const start = getComputedStyle(card).transform;
+  raiseDeck(stage, got ? 1 : -1);
+  stage.classList.remove("is-dragging", "is-armed");
+  stage.classList.add("is-busy");
+  stage.dataset.side = kind;
+  if (got) {
+    flyToSeed(stage, card, word);
+    card.animate([{ transform: start }, { transform: `translate3d(${width * 1.5}px, ${drag.y * 1.5 + 30}px, 0) rotate(${20 * drag.grip}deg)` }], { duration: 460, easing: "cubic-bezier(0.3, 0.2, 0.4, 1)", fill: "forwards" });
+    setTimeout(finish, 540);
+    return;
+  }
+  const away = `translate3d(${-width * 1.06}px, 14px, 0) rotate(${-11 * drag.grip}deg) scale(0.97)`;
+  const place = Math.min(rest.length, 3);
+  card.animate([
+    { transform: start, zIndex: 8, easing: "cubic-bezier(0.3, 0.4, 0.4, 1)" },
+    { transform: away, zIndex: 8, offset: 0.4 },
+    { transform: away, zIndex: place ? 0 : 8, offset: 0.401, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
+    { transform: DECK_POSES[place], zIndex: place ? 0 : 8, opacity: place === 3 ? 0 : 1 },
+  ], { duration: 760, fill: "forwards" });
+  setTimeout(finish, 780);
+}
+
+function bindSwipe(root, state) {
+  const stage = root.querySelector("[data-swipe]");
+  const card = stage?.querySelector("[data-top]");
+  if (!card) {
+    return;
+  }
+  state.swipe.popped = "";
+  let grab = null;
+
+  card.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0 || stage.classList.contains("is-busy")) {
+      return;
+    }
+    const box = card.getBoundingClientRect();
+    grab = { startX: event.clientX, startY: event.clientY, zoom: stage.getBoundingClientRect().width / stage.offsetWidth, grip: event.clientY > box.top + box.height * 0.6 ? -1 : 1, from: state.swipeDrag || { x: 0, y: 0 }, lastX: event.clientX, lastTime: event.timeStamp, speed: 0, drag: null };
+  });
+
+  card.addEventListener("pointermove", (event) => {
+    if (!grab) {
+      return;
+    }
+    if (event.buttons === 0) {
+      release();
+      return;
+    }
+    const x = (event.clientX - grab.startX) / grab.zoom;
+    const y = (event.clientY - grab.startY) / grab.zoom;
+    if (!grab.drag) {
+      if (Math.abs(x) < 7 || Math.abs(x) < Math.abs(y)) {
+        return;
+      }
+      card.setPointerCapture(event.pointerId);
+      stage.classList.add("is-dragging");
+    }
+    const time = Math.max(1, event.timeStamp - grab.lastTime);
+    grab.speed = grab.speed * 0.3 + ((event.clientX - grab.lastX) / grab.zoom / time) * 0.7;
+    grab.lastX = event.clientX;
+    grab.lastTime = event.timeStamp;
+    grab.drag = { x: grab.from.x + x, y: grab.from.y + y * 0.7, grip: grab.grip };
+    paintSwipe(stage, grab.drag);
+  });
+
+  const release = () => {
+    const held = grab;
+    grab = null;
+    if (!held?.drag) {
+      return;
+    }
+    const { drag, speed } = held;
+    state.swipeDrag = null;
+    stage.classList.remove("is-dragging");
+    card.dataset.dragged = "true";
+    setTimeout(() => card.removeAttribute("data-dragged"), 60);
+    const flung = Math.abs(speed) > 0.55 && Math.sign(speed) === Math.sign(drag.x);
+    if (Math.abs(drag.x) >= SWIPE_REACH || flung) {
+      commitSwipe(state.id, swipeSide(drag.x), drag);
+    } else {
+      springBack(stage, drag, speed * 1000);
+    }
+  };
+
+  card.addEventListener("pointerup", release);
+  card.addEventListener("pointercancel", release);
+  card.addEventListener("click", (event) => {
+    if (card.dataset.dragged) {
+      event.stopPropagation();
+    }
+  }, true);
+}
+
+function flipSwipe(id) {
+  const state = inst(id);
+  const stage = rootOf(id).querySelector("[data-swipe]");
+  const card = stage.querySelector("[data-top]");
+  const turned = !state.swipe.flipped;
+  state.swipe.flipped = turned;
+  stage.classList.toggle("is-turned", turned);
+  card.classList.toggle("is-flipped", turned);
+  card.querySelector(".sc-front").inert = turned;
+  card.querySelector(".sc-back").inert = !turned;
+}
 </script>
 <script data-part="c">
 const instances = new Map();
@@ -1310,6 +1840,7 @@ function afterRender(id) {
   bindCarousel(root, state);
   bindWheel(root, state);
   bindSheetDrag(root, state);
+  bindSwipe(root, state);
   animateTabPill(root, state);
   if (state.scrollEnd) {
     const viewport = root.querySelector("[data-viewport]");
@@ -1318,7 +1849,7 @@ function afterRender(id) {
   if (state.chat) {
     state.chat.seen = chatItems(state.chat).length;
   }
-  Object.assign(state, { sheetEnter: false, storyAnim: "", countMotion: "", prevTab: null, scrollEnd: false, scrollSmooth: false });
+  Object.assign(state, { sheetEnter: false, storyAnim: "", countMotion: "", prevTab: null, scrollEnd: false, scrollSmooth: false, gardenEnter: false });
 }
 
 function bindCarousel(root, state) {
@@ -1658,6 +2189,10 @@ const ACTIONS = {
     toast(id, readyText(inst(id).count), "sparkle");
   },
   "desk-select": (id, control) => update(id, { index: Number(control.dataset.index) }),
+  "swipe-flip": (id) => flipSwipe(id),
+  "swipe-got": (id) => commitSwipe(id, "got"),
+  "swipe-again": (id) => commitSwipe(id, "again"),
+  "swipe-restart": (id) => update(id, { swipe: null, swipeGot: 0, swipeFlipped: false }, { keepScroll: false }),
 };
 
 const SECTIONS = [
@@ -1680,6 +2215,33 @@ const SECTIONS = [
         { cap: "A · Saved, in dark mode", note: "Saving a word drops a confirmation out of the Dynamic Island.", state: { count: 3, theme: "dark", themeChoice: "dark", fixedTheme: true, saved: ["meander"], island: { text: "Saved to Favourites", icon: "bookmarkOn" }, v: { today: "A" } } },
         { cap: "B · All done", note: "After the last word: a recap and a sleepy Vee.", state: { count: 3, storyEnd: true, v: { today: "B" } } },
         { cap: "C · Word details", note: "Any word opens its full details in a sheet you can swipe down.", state: { count: 3, v: { today: "C" }, chatPreset: "three", scrollEnd: true, sheet: { type: "word", list: ["meander", "sensible", "semblance"], index: 1 } } },
+      ] },
+    ],
+  },
+  {
+    id: "swipe",
+    title: "Today · Swipe",
+    text: "D is a new way to meet the day’s words: a deck you swipe. Each letter is a petal, so every word grows its own flower. Swipe right when you’ve got it, or left to see it again. Once you’ve got them all, the day’s words bloom into a garden. Every phone here works, so drag a card.",
+    panels: [
+      { title: "One word a day", shots: [
+        { cap: "D · The card", tag: "New", note: "Vee holds up the card and watches as you drag it. Verbs, nouns, adjectives and adverbs each have their own petal shape.", state: { count: 1, v: { today: "D" } } },
+        { cap: "D · Turned over", tag: "New", note: "Tap the card for its meanings and example sentences.", state: { count: 1, swipeFlipped: true, v: { today: "D" } } },
+        { cap: "D · In bloom", tag: "New", note: "One word, one flower. Tap it to read the word again.", state: { count: 1, swipeGot: 1, v: { today: "D" } } },
+      ] },
+      { title: "Three words a day", shots: [
+        { cap: "D · The deck", tag: "New", note: "The dots under the title are today’s seeds. Each word you get turns one into its flower.", state: { count: 3, v: { today: "D" } } },
+        { cap: "D · Got it", tag: "New", note: "The ring round the flower’s centre fills as you drag. Once it closes, let go. The next flower opens underneath.", state: { count: 3, swipeDrag: { x: 100, y: -16, grip: 1 }, v: { today: "D" } } },
+        { cap: "D · Again", tag: "New", note: "Swipe left and the card slides back under the deck, so you’ll see it again.", state: { count: 3, swipeGot: 1, swipeDrag: { x: -114, y: 8, grip: 1 }, v: { today: "D" } } },
+      ] },
+      { title: "In use", shots: [
+        { cap: "D · Turned over", tag: "New", note: "Each card’s back matches its front.", state: { count: 3, swipeGot: 1, swipeFlipped: true, v: { today: "D" } } },
+        { cap: "D · Dark mode", tag: "New", note: "The last of three, with two already in bloom.", state: { count: 3, swipeGot: 2, theme: "dark", themeChoice: "dark", fixedTheme: true, v: { today: "D" } } },
+        { cap: "D · Today’s garden", tag: "New", note: "The last swipe fills the screen with colour, and the garden grows.", state: { count: 3, swipeGot: 3, v: { today: "D" } } },
+      ] },
+      { title: "Ten words a day", shots: [
+        { cap: "D · The deck", tag: "New", note: "Four in bloom and six to go.", state: { count: 10, swipeGot: 4, v: { today: "D" } } },
+        { cap: "D · The last card", tag: "New", note: "Nine in bloom, and the last card ready to swipe.", state: { count: 10, swipeGot: 9, v: { today: "D" } } },
+        { cap: "D · Today’s garden", tag: "New", note: "Ten words make a full garden.", state: { count: 10, swipeGot: 10, v: { today: "D" } } },
       ] },
     ],
   },
@@ -1891,7 +2453,7 @@ function renderLiveTools(narrow) {
   }
   const pressed = (on) => `aria-pressed="${on}"`;
   const modes = [["phone", "Phone"], ["desktop", "Desktop"]].map(([value, label]) => `<button type="button" data-board="live-mode" data-value="${value}" ${pressed(live.mode === value)}>${label}</button>`).join("");
-  const todays = ["A", "B", "C"].map((value) => `<button type="button" data-board="live-today" data-value="${value}" ${pressed(state.v.today === value)}>Today ${value}</button>`).join("");
+  const todays = ["A", "B", "C", "D"].map((value) => `<button type="button" data-board="live-today" data-value="${value}" ${pressed(state.v.today === value)}>Today ${value}</button>`).join("");
   const concepts = `<button type="button" data-board="live-concepts" ${pressed(state.v.fav !== "ship")}>Show concepts</button>`;
   const themes = [["light", "Light"], ["dark", "Dark"]].map(([value, label]) => `<button type="button" data-board="theme" data-value="${value}" ${pressed(board.theme === value)}>${label}</button>`).join("");
   live.tools.innerHTML = `<button type="button" class="lt-close" data-board="live-close">Close</button><span class="lt-sep"></span>${modes}<span class="lt-sep"></span>${todays}<span class="lt-sep"></span>${concepts}<span class="lt-sep"></span>${themes}`;
@@ -1932,7 +2494,7 @@ function boardAction(control) {
   }
   if (kind === "live-today") {
     const state = inst(live.id);
-    update(live.id, { tab: "today", v: { ...state.v, today: value }, storyEnd: false, index: 0 }, { keepScroll: false });
+    update(live.id, { tab: "today", v: { ...state.v, today: value }, storyEnd: false, index: 0, swipe: null, swipeGot: 0, swipeFlipped: false, swipeDrag: null }, { keepScroll: false });
   }
   if (kind === "live-concepts") {
     const state = inst(live.id);

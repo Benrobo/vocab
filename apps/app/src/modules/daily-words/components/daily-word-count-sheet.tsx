@@ -3,25 +3,15 @@ import {
   InformationCircleIcon,
   MinusSignIcon,
   PlusSignIcon,
-  SparklesIcon,
 } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
-import { useRouter } from "@tanstack/react-router";
 import { useState } from "react";
 import { AdaptiveSheet } from "@/components/adaptive-sheet";
 import { RollingNumber } from "@/components/rolling-number";
-import { showToast } from "@/components/toast-message";
 import { Button } from "@/components/ui/button";
-import { useSound } from "@/lib/use-sound";
-import { changeDailyWordCount } from "@/modules/daily-words/daily-selection";
-import {
-  formatDailyWordCount,
-  formatDailyWordsReady,
-} from "@/modules/daily-words/utils/daily-word-copy";
-import {
-  DAILY_WORD_COUNT_LIMITS,
-  useLearningPreferences,
-} from "@/modules/preferences/learning-preferences";
+import { useSound } from "@/hooks/use-sound";
+import { useDailyWords } from "@/modules/daily-words/hooks/use-daily-words";
+import { DAILY_WORD_COUNT_LIMITS } from "@/modules/preferences/learning-preferences";
 import { cn } from "@/utils/cn";
 
 const COUNT_SCALE = Array.from(
@@ -33,9 +23,8 @@ const STEP_BUTTON_CLASS =
   "size-15 text-foreground [&_svg:not([class*='size-'])]:size-5.5";
 
 export function DailyWordCountSheet() {
-  const router = useRouter();
   const playSound = useSound();
-  const { dailyWordCount } = useLearningPreferences();
+  const { dailyWordCount, changeWordCount } = useDailyWords();
   const [isOpen, setIsOpen] = useState(false);
   const [draftCount, setDraftCount] = useState(dailyWordCount);
   const isUnchanged = draftCount === dailyWordCount;
@@ -57,15 +46,9 @@ export function DailyWordCountSheet() {
     setIsOpen(false);
     playSound(isUnchanged ? "close" : "success");
 
-    if (isUnchanged) {
-      return;
+    if (!isUnchanged) {
+      changeWordCount(draftCount);
     }
-
-    changeDailyWordCount(draftCount);
-    void router.invalidate();
-    showToast(formatDailyWordsReady(draftCount), SparklesIcon, {
-      id: "daily-word-count",
-    });
   }
 
   return (
@@ -78,9 +61,10 @@ export function DailyWordCountSheet() {
         <Button
           variant="glass"
           size="sm"
-          className="h-9 gap-1.25 pr-2.75 pl-3.5"
+          aria-label={formatDailyWordCount(dailyWordCount)}
+          className="h-8 gap-0.75 pr-2 pl-3 text-sm"
         >
-          {formatDailyWordCount(dailyWordCount)}
+          {dailyWordCount} a day
           <HugeiconsIcon
             icon={ArrowDown01Icon}
             strokeWidth={2}
@@ -146,4 +130,8 @@ export function DailyWordCountSheet() {
       </Button>
     </AdaptiveSheet>
   );
+}
+
+function formatDailyWordCount(count: number): string {
+  return count === 1 ? "1 word a day" : `${count} words a day`;
 }

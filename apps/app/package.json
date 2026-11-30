@@ -10,7 +10,7 @@
     "type-check": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "vocabulary:check": "vitest run tests/vocabulary-word-files.test.ts tests/vocabulary-library.test.ts"
+    "vocabulary:check": "vitest run tests/vocabulary-library.test.ts"
   },
   "dependencies": {
     "@hugeicons/core-free-icons": "^4.4.0",

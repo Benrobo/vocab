@@ -14,23 +14,23 @@ const MEANING_PATTERN = /^[A-Z].*[^.]\.$/;
 const SENTENCE_PATTERN = /^["“‘]?[A-Z].*[.!?]["”’]?$/;
 const REPEATED_WORD_PATTERN = /\b(\w+)\s+\1\b/i;
 
-export const headwordSchema = z
+const headwordSchema = z
   .string()
   .regex(HEADWORD_PATTERN, "Use one lowercase word made only of letters a–z.");
 
-export const pronunciationSchema = z
+const pronunciationSchema = z
   .string()
   .regex(
     PRONUNCIATION_PATTERN,
     "Write British IPA between slashes using the allowed symbols, such as /ˈwɜːd/."
   );
 
-export const meaningSchema = proseSchema(MEANING_WORD_COUNT).regex(
+const meaningSchema = proseSchema(MEANING_WORD_COUNT).regex(
   MEANING_PATTERN,
   "Start a meaning with a capital letter and end it with one full stop."
 );
 
-export const exampleSentenceSchema = proseSchema(EXAMPLE_WORD_COUNT).regex(
+const exampleSentenceSchema = proseSchema(EXAMPLE_WORD_COUNT).regex(
   SENTENCE_PATTERN,
   "Write a complete sentence that starts with a capital letter and ends with . ! or ?"
 );
@@ -96,6 +96,10 @@ export const vocabularyWordSchema = z
       });
     }
   });
+
+export type VocabularyWord = z.infer<typeof vocabularyWordSchema>;
+
+export type VocabularyLevel = VocabularyWord["level"];
 
 export const vocabularyWordShapeSchema = z.strictObject({
   id: z.string(),

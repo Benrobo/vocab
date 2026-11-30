@@ -8,6 +8,9 @@ export const cn = createCn({
         {
           shadow: [
             "card",
+            "control",
+            "control-brand",
+            "deck-card",
             "glass",
             "knob",
             "press",

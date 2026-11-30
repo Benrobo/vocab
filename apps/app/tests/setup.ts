@@ -14,9 +14,8 @@ if (typeof window.matchMedia !== "function") {
   });
 }
 
-if (typeof Element.prototype.scrollTo !== "function") {
-  Element.prototype.scrollTo = () => undefined;
-}
+window.scrollTo = () => undefined;
+Element.prototype.scrollTo = () => undefined;
 
 afterEach(() => {
   cleanup();

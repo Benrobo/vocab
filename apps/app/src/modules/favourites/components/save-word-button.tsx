@@ -1,43 +1,33 @@
 import { Bookmark01Icon } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
-import type { ComponentProps } from "react";
-import { showToast } from "@/components/toast-message";
+import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import { useSound } from "@/lib/use-sound";
-import type { VocabularyWord } from "@/modules/vocabulary/vocabulary.types";
+import { useSound } from "@/hooks/use-sound";
+import type { VocabularyWord } from "@/modules/vocabulary/vocabulary.schema";
 
 type SaveWordButtonProps = {
   word: VocabularyWord;
-  hasLabel?: boolean;
-} & Pick<ComponentProps<typeof Button>, "variant" | "size" | "className">;
+  className?: string;
+};
 
-export function SaveWordButton({
-  word,
-  hasLabel = false,
-  variant = "ghost",
-  size = "icon-sm",
-  className,
-}: SaveWordButtonProps) {
+export function SaveWordButton({ word, className }: SaveWordButtonProps) {
   const playSound = useSound();
 
   function explainSavingIsComingSoon() {
     playSound("unavailable");
-    showToast("Saving words is coming soon", Bookmark01Icon, {
-      id: "saving-coming-soon",
-    });
+    toast.info("Saving words is coming soon", { id: "saving-coming-soon" });
   }
 
   return (
     <Button
-      variant={variant}
-      size={size}
+      variant="ghost"
+      size="icon-sm"
       aria-disabled="true"
       aria-label={`Save ${word.word}, coming soon`}
       onClick={explainSavingIsComingSoon}
       className={className}
     >
       <HugeiconsIcon icon={Bookmark01Icon} strokeWidth={1.8} aria-hidden />
-      {hasLabel ? "Save" : null}
     </Button>
   );
 }

@@ -1,15 +1,15 @@
 import { Switch } from "@/components/ui/switch";
-import { useSound } from "@/lib/use-sound";
+import { useSound } from "@/hooks/use-sound";
 import { PreferenceRow } from "@/modules/preferences/components/preferences-section";
-import { changeSoundsEnabled, useSoundsEnabled } from "@/modules/sounds/sounds";
+import { useSoundsEnabled } from "@/modules/sounds/hooks/use-sounds-enabled";
 
 export function SoundsSetting() {
-  const isEnabled = useSoundsEnabled();
+  const [isEnabled, saveIsEnabled] = useSoundsEnabled();
   const playSound = useSound();
 
   function switchSounds(isNowEnabled: boolean) {
     playSound("select");
-    changeSoundsEnabled(isNowEnabled);
+    saveIsEnabled(isNowEnabled);
   }
 
   return (

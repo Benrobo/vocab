@@ -1,13 +1,10 @@
-import { useEffect, useId, useRef, useState } from "react";
-import { watchPointer } from "@/lib/watch-pointer";
+import { useId, useState } from "react";
+import { useGaze } from "@/hooks/use-gaze";
 import { cn } from "@/utils/cn";
 
 const BODY_PATH =
   "M60 18C84.3 18 104 35.9 104 58S84.3 98 60 98c-5.5 0-10.8-.9-15.7-2.6-4.8 5.2-11.3 9.1-18.3 10.6 3.2-4.5 5.4-10 6.2-15.7C22.1 83 16 71.2 16 58 16 35.9 35.7 18 60 18Z";
-const FULL_VIEW_BOX = "0 0 120 120";
-const CROPPED_VIEW_BOX = "11 3 98 98";
 const OUTLINE_CLASS = "fill-none stroke-mascot-ink";
-const LIMB_CLASS = "fill-none stroke-mascot-limb";
 const FACE_CLASS =
   "transition-opacity duration-500 motion-reduce:transition-none";
 const GAZE_CLASS = "transition-[translate] duration-400 ease-out-soft";
@@ -16,40 +13,32 @@ const LONGEST_BLINK_HEAD_START_SECONDS = 8;
 type MascotProps = {
   mood?: "happy" | "sleepy";
   holding?: "bookmark" | "calendar";
-  isWaving?: boolean;
-  isCropped?: boolean;
-  isStill?: boolean;
+  isPeeking?: boolean;
   className?: string;
+};
+
+type HappyFaceProps = {
+  isBlinking: boolean;
+  hasMouth: boolean;
 };
 
 export function Mascot({
   mood = "happy",
   holding,
-  isWaving = false,
-  isCropped = false,
-  isStill = false,
+  isPeeking = false,
   className,
 }: MascotProps) {
-  const figureRef = useRef<SVGSVGElement>(null);
-  const clipId = `mascot-${useId().replace(/[^a-zA-Z0-9-]/g, "")}`;
   const isSleepy = mood === "sleepy";
-
-  useEffect(
-    () =>
-      figureRef.current && !isSleepy && !isStill
-        ? watchPointer(figureRef.current)
-        : undefined,
-    [isSleepy, isStill]
-  );
+  const figureRef = useGaze<SVGSVGElement>(!isSleepy);
+  const clipId = `mascot-${useId().replace(/[^a-zA-Z0-9-]/g, "")}`;
 
   return (
     <svg
       ref={figureRef}
-      viewBox={isCropped ? CROPPED_VIEW_BOX : FULL_VIEW_BOX}
+      viewBox="0 0 120 120"
       aria-hidden="true"
       className={cn(
-        "block h-auto origin-bottom overflow-visible",
-        !isStill && "motion-safe:animate-breathe",
+        "block h-auto origin-bottom overflow-visible motion-safe:animate-breathe",
         isSleepy && "motion-safe:[animation-duration:5.6s]",
         className
       )}
@@ -81,7 +70,7 @@ export function Mascot({
         className="fill-none stroke-mascot-mark"
       />
       <g className={cn(FACE_CLASS, isSleepy && "opacity-0")}>
-        <HappyFace isStill={isStill || isSleepy} />
+        <HappyFace isBlinking={!isSleepy} hasMouth={!isPeeking} />
       </g>
       <g className={cn(FACE_CLASS, !isSleepy && "opacity-0")}>
         <SleepyFace />
@@ -89,13 +78,12 @@ export function Mascot({
       {holding === "bookmark" ? <HeldBookmark /> : null}
       {holding === "calendar" ? <HeldCalendar /> : null}
       {holding ? <HoldingArms /> : null}
-      {isWaving ? <WavingArms isLowered={isSleepy} /> : null}
       {isSleepy ? <SleepingLetters /> : null}
     </svg>
   );
 }
 
-function HappyFace({ isStill }: { isStill: boolean }) {
+function HappyFace({ isBlinking, hasMouth }: HappyFaceProps) {
   const [blinkHeadStart] = useState(
     () => Math.random() * LONGEST_BLINK_HEAD_START_SECONDS
   );
@@ -109,12 +97,14 @@ function HappyFace({ isStill }: { isStill: boolean }) {
         )}
       >
         <Cheeks />
-        <path
-          d="M54.5 68c2.9 3.6 8.1 3.6 11 0"
-          strokeWidth={2.9}
-          strokeLinecap="round"
-          className={OUTLINE_CLASS}
-        />
+        {hasMouth ? (
+          <path
+            d="M54.5 68c2.9 3.6 8.1 3.6 11 0"
+            strokeWidth={2.9}
+            strokeLinecap="round"
+            className={OUTLINE_CLASS}
+          />
+        ) : null}
       </g>
       <g
         className={cn(
@@ -126,7 +116,7 @@ function HappyFace({ isStill }: { isStill: boolean }) {
           style={{ animationDelay: `-${blinkHeadStart}s` }}
           className={cn(
             "origin-center [transform-box:fill-box]",
-            !isStill && "motion-safe:animate-blink"
+            isBlinking && "motion-safe:animate-blink"
           )}
         >
           <ellipse
@@ -237,34 +227,6 @@ function HeldCalendar() {
   );
 }
 
-function WavingArms({ isLowered }: { isLowered: boolean }) {
-  return (
-    <>
-      <g
-        className={cn(
-          "origin-bottom-left transition-[rotate] duration-700 ease-out-soft [transform-box:fill-box] motion-reduce:transition-none",
-          isLowered ? "rotate-[130deg]" : "motion-safe:animate-wave"
-        )}
-      >
-        <path
-          d="M103.5 64c4-4.5 7-10.5 8-17"
-          strokeWidth={3.2}
-          strokeLinecap="round"
-          className={LIMB_CLASS}
-        />
-        <Hand x={111.9} y={44.5} className="stroke-mascot-limb" />
-      </g>
-      <path
-        d="M17.1 67c-4 3.6-6.8 8.6-7.8 14.5"
-        strokeWidth={3.2}
-        strokeLinecap="round"
-        className={LIMB_CLASS}
-      />
-      <Hand x={9} y={84} className="stroke-mascot-limb" />
-    </>
-  );
-}
-
 function HoldingArms() {
   return (
     <>
@@ -286,22 +248,14 @@ function HoldingArms() {
   );
 }
 
-function Hand({
-  x,
-  y,
-  className,
-}: {
-  x: number;
-  y: number;
-  className?: string;
-}) {
+function Hand({ x, y }: { x: number; y: number }) {
   return (
     <circle
       cx={x}
       cy={y}
       r="4.4"
       strokeWidth={2.8}
-      className={cn("fill-mascot-cream stroke-mascot-ink", className)}
+      className="fill-mascot-cream stroke-mascot-ink"
     />
   );
 }

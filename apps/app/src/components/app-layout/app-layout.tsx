@@ -1,13 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { AppMark } from "@/components/app-layout/app-mark";
 import {
   AppSidebarNavigation,
   AppTabBar,
 } from "@/components/app-layout/app-navigation";
 import { Mascot } from "@/components/mascot";
 import { Toaster } from "@/components/ui/sonner";
-import { useIsDesktopLayout } from "@/lib/use-is-desktop-layout";
+import { useIsDesktopLayout } from "@/hooks/use-media-query";
 
 const MAIN_CONTENT_ID = "main-content";
 const TOAST_OFFSET_ABOVE_TAB_BAR =
@@ -22,6 +21,8 @@ export function AppLayout({ children }: AppLayoutProps) {
   const isDesktopLayout = useIsDesktopLayout();
   const toastOffset = {
     bottom: isDesktopLayout ? TOAST_OFFSET_DESKTOP : TOAST_OFFSET_ABOVE_TAB_BAR,
+    left: 0,
+    right: 0,
   };
 
   return (
@@ -38,7 +39,7 @@ export function AppLayout({ children }: AppLayoutProps) {
           to="/"
           className="mb-6.5 flex items-center gap-2.5 rounded-md px-2.5 pt-1 font-bold text-[1.1875rem] tracking-[-0.022em]"
         >
-          <AppMark className="size-8.5" />
+          <AppMark />
           Vocab
         </Link>
         <AppSidebarNavigation />
@@ -66,5 +67,16 @@ export function AppLayout({ children }: AppLayoutProps) {
       <AppTabBar />
       <Toaster offset={toastOffset} mobileOffset={toastOffset} />
     </div>
+  );
+}
+
+function AppMark() {
+  return (
+    <span
+      aria-hidden
+      className="grid size-8.5 shrink-0 place-items-center rounded-[22.37%] bg-brand shadow-knob [--color-mascot-mark:var(--color-brand-foreground)]"
+    >
+      <Mascot className="mt-[8%] w-4/5" />
+    </span>
   );
 }

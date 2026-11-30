@@ -2,8 +2,7 @@ import "@/styles/globals.css";
 import { createRouter, RouterProvider } from "@tanstack/react-router";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { followAppearance } from "@/modules/appearance/appearance";
-import { SoundsProvider } from "@/modules/sounds/components/sounds-provider";
+import { storage } from "@/lib/storage";
 import { routeTree } from "@/routeTree.gen";
 
 const router = createRouter({
@@ -19,18 +18,16 @@ declare module "@tanstack/react-router" {
   }
 }
 
-followAppearance();
-
 const rootElement = document.getElementById("root");
 
 if (!rootElement) {
   throw new Error("The #root element is missing from index.html.");
 }
 
+await storage.load();
+
 createRoot(rootElement).render(
   <StrictMode>
-    <SoundsProvider>
-      <RouterProvider router={router} />
-    </SoundsProvider>
+    <RouterProvider router={router} />
   </StrictMode>
 );

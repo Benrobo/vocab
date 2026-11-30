@@ -14,11 +14,10 @@ grown and maintained.
 
 | Path (under `apps/app/src/modules/vocabulary/`) | Role |
 | --- | --- |
-| `vocabulary.schema.ts` | `vocabularyWordSchema`: the authoritative contract for one entry. |
-| `vocabulary.types.ts` | `VocabularyWord`, inferred from the schema. |
+| `vocabulary.schema.ts` | `vocabularyWordSchema`, the authoritative contract for one entry, and `VocabularyWord`, the type inferred from it. |
 | `constants/vocabulary.ts` | Levels, parts of speech and length limits. |
 | `data/words/<letter>.json` | One JSON file per starting letter: an array of entries. |
-| `vocabulary-library.ts` | Combines every letter file into `vocabularyLibrary`. |
+| `vocabulary-library.ts` | Loads every letter file into `vocabularyLibrary`. |
 
 Read the schema before writing. If it and this skill ever disagree, the schema
 wins; update this skill in the same change.
@@ -104,8 +103,8 @@ pronunciation or sense, choose a different word rather than guess.
 2. Write entries straight into the file. For a large letter, write the first 50
    with Write, then append batches of up to 50 by editing the final `]`.
    Keep the JSON valid after every step.
-3. A new letter file must also be imported and added to `vocabularyLibrary` in
-   `vocabulary-library.ts`.
+3. A new letter file is picked up automatically, so there is nothing to
+   register.
 4. Check one letter while working, from the repository root:
    `pnpm vocabulary:check -t "words/<letter>.json"`
    Fix exactly what it reports, then run `pnpm vocabulary:check` for the whole

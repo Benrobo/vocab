@@ -1,7 +1,7 @@
 import { useId } from "react";
-import { VocabularyWordRow } from "@/modules/vocabulary/components/vocabulary-word-row";
-import type { VocabularyWord } from "@/modules/vocabulary/vocabulary.types";
-import { formatUtcDay } from "@/utils/utc-day";
+import { VocabularyWordRow } from "@/modules/vocabulary/components/vocabulary-word-parts";
+import type { VocabularyWord } from "@/modules/vocabulary/vocabulary.schema";
+import { formatUtcDay } from "@/utils/date";
 
 type HistoryDaySectionProps = {
   utcDay: string;

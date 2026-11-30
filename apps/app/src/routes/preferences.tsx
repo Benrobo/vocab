@@ -12,14 +12,10 @@ import { vocabularyLibrary } from "@/modules/vocabulary/vocabulary-library";
 
 export const Route = createFileRoute("/preferences")({
   head: () => ({ meta: [{ title: "Preferences · Vocab" }] }),
-  loader: () => ({ libraryWordCount: vocabularyLibrary.length }),
-  codeSplitGroupings: [["loader", "component"]],
   component: PreferencesPage,
 });
 
 function PreferencesPage() {
-  const { libraryWordCount } = Route.useLoaderData();
-
   return (
     <>
       <PageHeader title="Preferences" />
@@ -42,7 +38,7 @@ function PreferencesPage() {
         <PreferencesSection title="About">
           <PreferenceRow
             label="Words in the library"
-            value={libraryWordCount}
+            value={vocabularyLibrary.length}
           />
           <PreferenceRow label="Spelling" value="British English" />
           <PreferenceRow label="Licence" value="MIT" />
