@@ -1,0 +1,8 @@
+/*
+!/apps
+!/package.json
+!/pnpm-lock.yaml
+!/pnpm-workspace.yaml
+!/tsconfig.base.json
+!/vercel.json
+/apps/app/dist
