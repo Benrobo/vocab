@@ -15,6 +15,18 @@
     ]
   },
   {
+    "id": "pacify",
+    "word": "pacify",
+    "pronunciation": "/ˈpæsɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make an angry or upset person calm."],
+    "examples": [
+      "The manager tried to pacify the angry customer with a free meal.",
+      "Only his favourite song could pacify the crying baby."
+    ]
+  },
+  {
     "id": "package",
     "word": "package",
     "pronunciation": "/ˈpækɪdʒ/",
@@ -59,6 +71,20 @@
     ]
   },
   {
+    "id": "pageant",
+    "word": "pageant",
+    "pronunciation": "/ˈpædʒənt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "An outdoor show in which people dress up to act events from history."
+    ],
+    "examples": [
+      "The town's history was told in a pageant with horses and bright costumes.",
+      "The children dressed as kings and queens for the village pageant."
+    ]
+  },
+  {
     "id": "painful",
     "word": "painful",
     "pronunciation": "/ˈpeɪnfl/",
@@ -83,6 +109,21 @@
     "examples": [
       "Restoring the old painting took years of painstaking work.",
       "Police carried out a painstaking search of the woodland."
+    ]
+  },
+  {
+    "id": "paint",
+    "word": "paint",
+    "pronunciation": "/peɪnt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To cover a wall or other surface with colour.",
+      "To make a picture using wet colours and a brush."
+    ],
+    "examples": [
+      "We are going to paint the kitchen yellow.",
+      "She painted a picture of her cat."
     ]
   },
   {
@@ -113,6 +154,33 @@
     "examples": [
       "You look pale, so perhaps you should sit down for a moment.",
       "We painted the bedroom a pale shade of blue."
+    ]
+  },
+  {
+    "id": "pallid",
+    "word": "pallid",
+    "pronunciation": "/ˈpælɪd/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Having skin with little colour, often because of illness."],
+    "examples": [
+      "After weeks in bed with a fever, she looked thin and pallid.",
+      "His pallid face worried the nurse, so she called a doctor."
+    ]
+  },
+  {
+    "id": "palm",
+    "word": "palm",
+    "pronunciation": "/pɑːm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The flat inside part of your hand.",
+      "A tall tree with long leaves at the top, found in hot countries."
+    ],
+    "examples": [
+      "He held the coin in the palm of his hand.",
+      "We sat under a palm on the beach."
     ]
   },
   {
@@ -168,6 +236,18 @@
     ]
   },
   {
+    "id": "panache",
+    "word": "panache",
+    "pronunciation": "/pəˈnæʃ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A confident and exciting style that people admire."],
+    "examples": [
+      "The chef tossed the pancake with panache, and everyone clapped.",
+      "He wears old hats and bright scarves with great panache."
+    ]
+  },
+  {
     "id": "pandemonium",
     "word": "pandemonium",
     "pronunciation": "/ˌpændəˈməʊniəm/",
@@ -177,6 +257,21 @@
     "examples": [
       "There was pandemonium in the stadium when the late goal went in.",
       "The fire alarm caused pandemonium in the crowded shopping centre."
+    ]
+  },
+  {
+    "id": "panel",
+    "word": "panel",
+    "pronunciation": "/ˈpænl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A small group chosen to discuss or decide something.",
+      "A flat piece of wood, glass or metal in a door or wall."
+    ],
+    "examples": [
+      "A panel of four judges will choose the best cake.",
+      "The front door has a glass panel that lets in light."
     ]
   },
   {
@@ -203,6 +298,20 @@
     "examples": [
       "The museum displays a panoply of medieval armour and weapons.",
       "The festival offers a panoply of music, food and street theatre."
+    ]
+  },
+  {
+    "id": "parachute",
+    "word": "parachute",
+    "pronunciation": "/ˈpærəʃuːt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large piece of cloth that helps you fall slowly from a plane."
+    ],
+    "examples": [
+      "She jumped from the plane, and her parachute opened.",
+      "The box came down slowly under a white parachute."
     ]
   },
   {
@@ -273,6 +382,18 @@
     ]
   },
   {
+    "id": "parapet",
+    "word": "parapet",
+    "pronunciation": "/ˈpærəpɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A low wall along the edge of a roof or bridge."],
+    "examples": [
+      "He leaned over the parapet of the bridge to look at the river.",
+      "A stone parapet stops people from falling off the flat roof."
+    ]
+  },
+  {
     "id": "paraphrase",
     "word": "paraphrase",
     "pronunciation": "/ˈpærəfreɪz/",
@@ -301,6 +422,21 @@
     ]
   },
   {
+    "id": "parched",
+    "word": "parched",
+    "pronunciation": "/pɑːtʃt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very dry because of hot weather.",
+      "Very thirsty and needing a drink."
+    ],
+    "examples": [
+      "Rain finally fell on the parched fields after months of sun.",
+      "I was parched after the race and drank two bottles of water."
+    ]
+  },
+  {
     "id": "pardon",
     "word": "pardon",
     "pronunciation": "/ˈpɑːdn/",
@@ -313,6 +449,42 @@
     "examples": [
       "The president refused to pardon the prisoners despite the public campaign.",
       "Pardon me for interrupting, but your taxi has arrived."
+    ]
+  },
+  {
+    "id": "pariah",
+    "word": "pariah",
+    "pronunciation": "/pəˈraɪə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A person that others dislike and refuse to spend time with."],
+    "examples": [
+      "After he lied to the team, he became a pariah and ate lunch alone.",
+      "The village treated her as a pariah for marrying an enemy soldier."
+    ]
+  },
+  {
+    "id": "parity",
+    "word": "parity",
+    "pronunciation": "/ˈpærəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Being equal, especially in pay or power."],
+    "examples": [
+      "Women in the factory are asking for parity of pay with men.",
+      "The smaller party wants parity with the bigger one in the debate."
+    ]
+  },
+  {
+    "id": "parlance",
+    "word": "parlance",
+    "pronunciation": "/ˈpɑːləns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The words and phrases used by a certain group of people."],
+    "examples": [
+      "In sailing parlance, the left side of a ship is called 'port'.",
+      "A 'bug' is computer parlance for a mistake in a program."
     ]
   },
   {
@@ -341,6 +513,20 @@
     "examples": [
       "The show opened with a clever parody of a cooking programme.",
       "Her song is a parody of the love ballads her parents used to play."
+    ]
+  },
+  {
+    "id": "parrot",
+    "word": "parrot",
+    "pronunciation": "/ˈpærət/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A bird with bright feathers that can sometimes copy what people say."
+    ],
+    "examples": [
+      "Their parrot can say hello and goodbye.",
+      "A green parrot was eating fruit in the tree."
     ]
   },
   {
@@ -424,6 +610,32 @@
     ]
   },
   {
+    "id": "patent",
+    "word": "patent",
+    "pronunciation": "/ˈpætnt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The official right to be the only one to make or sell an invention."
+    ],
+    "examples": [
+      "She has a patent on her new lock, so no one else can make it.",
+      "When the patent ended, other companies began to sell the same medicine."
+    ]
+  },
+  {
+    "id": "path",
+    "word": "path",
+    "pronunciation": "/pɑːθ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A narrow way that people can walk along."],
+    "examples": [
+      "Follow this path to get to the beach.",
+      "We walked along a narrow path through the trees."
+    ]
+  },
+  {
     "id": "pathetic",
     "word": "pathetic",
     "pronunciation": "/pəˈθetɪk/",
@@ -439,6 +651,32 @@
     ]
   },
   {
+    "id": "pathogen",
+    "word": "pathogen",
+    "pronunciation": "/ˈpæθədʒən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A tiny living thing or virus that causes disease."],
+    "examples": [
+      "Cooking meat well kills almost any pathogen inside it.",
+      "Scientists found the pathogen that was making the cows ill."
+    ]
+  },
+  {
+    "id": "pathos",
+    "word": "pathos",
+    "pronunciation": "/ˈpeɪθɒs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something in a story, film or play that makes people feel sad or sorry."
+    ],
+    "examples": [
+      "The old man's last letter adds pathos to the film.",
+      "Her songs are full of pathos and often make people cry."
+    ]
+  },
+  {
     "id": "patience",
     "word": "patience",
     "pronunciation": "/ˈpeɪʃns/",
@@ -450,6 +688,18 @@
     "examples": [
       "Teaching young children takes a great deal of patience.",
       "After an hour in the queue, I was starting to lose my patience."
+    ]
+  },
+  {
+    "id": "patrol",
+    "word": "patrol",
+    "pronunciation": "/pəˈtrəʊl/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To go around a place regularly to check that it is safe."],
+    "examples": [
+      "Guards patrol the museum all night.",
+      "Two police officers patrolled the streets near the stadium."
     ]
   },
   {
@@ -524,6 +774,44 @@
     ]
   },
   {
+    "id": "pear",
+    "word": "pear",
+    "pronunciation": "/peə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A green or yellow fruit that is narrow at the top."],
+    "examples": [
+      "I ate a sweet pear after lunch.",
+      "There is a pear tree in our garden."
+    ]
+  },
+  {
+    "id": "peasant",
+    "word": "peasant",
+    "pronunciation": "/ˈpeznt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A poor farmer, especially in the past."],
+    "examples": [
+      "The peasant worked in the lord's fields from morning to night.",
+      "Life was hard for a peasant when there was little rain."
+    ]
+  },
+  {
+    "id": "peat",
+    "word": "peat",
+    "pronunciation": "/piːt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Dark, wet earth made of old plants, sometimes dried and burned."
+    ],
+    "examples": [
+      "Families used to cut peat and dry it to burn on winter fires.",
+      "Wet land rich in peat stores a huge amount of carbon."
+    ]
+  },
+  {
     "id": "peculiar",
     "word": "peculiar",
     "pronunciation": "/pɪˈkjuːliə/",
@@ -536,6 +824,18 @@
     "examples": [
       "There's a peculiar smell coming from the fridge.",
       "This style of cooking is peculiar to the north of the country."
+    ]
+  },
+  {
+    "id": "pedagogy",
+    "word": "pedagogy",
+    "pronunciation": "/ˈpedəgɒdʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The study of how to teach, or a way of teaching."],
+    "examples": [
+      "New teachers study pedagogy before they work in a school.",
+      "The school's pedagogy is based on learning through play."
     ]
   },
   {
@@ -596,6 +896,20 @@
     ]
   },
   {
+    "id": "pejorative",
+    "word": "pejorative",
+    "pronunciation": "/pɪˈdʒɒrətɪv/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Used to say that someone or something is bad, like an insult."
+    ],
+    "examples": [
+      "He used 'cheap' in a pejorative way to say the shoes were bad.",
+      "For some people, 'old-fashioned' is a pejorative word."
+    ]
+  },
+  {
     "id": "penalty",
     "word": "penalty",
     "pronunciation": "/ˈpenəlti/",
@@ -623,6 +937,18 @@
     ]
   },
   {
+    "id": "penguin",
+    "word": "penguin",
+    "pronunciation": "/ˈpeŋgwɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A black and white sea bird that can swim but cannot fly."],
+    "examples": [
+      "A penguin uses its wings to swim.",
+      "The penguin walked across the ice to its baby."
+    ]
+  },
+  {
     "id": "pensive",
     "word": "pensive",
     "pronunciation": "/ˈpensɪv/",
@@ -634,6 +960,33 @@
     "examples": [
       "She looked pensive as she stared out of the train window.",
       "After the phone call, he was quiet and pensive for the rest of the evening."
+    ]
+  },
+  {
+    "id": "penury",
+    "word": "penury",
+    "pronunciation": "/ˈpenjəri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The state of being extremely poor."],
+    "examples": [
+      "Once rich and famous, the painter died in penury.",
+      "Losing their farm left the family in penury, with no money for food."
+    ]
+  },
+  {
+    "id": "pepper",
+    "word": "pepper",
+    "pronunciation": "/ˈpepə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A powder that gives food a hot taste.",
+      "A red, green or yellow vegetable that is often empty inside."
+    ],
+    "examples": [
+      "Please pass me the salt and pepper.",
+      "I cut a red pepper for the salad."
     ]
   },
   {
@@ -649,6 +1002,45 @@
     "examples": [
       "Dogs can perceive sounds that are far too high for humans to hear.",
       "Many people perceive the city as unsafe, although crime has fallen."
+    ]
+  },
+  {
+    "id": "peremptory",
+    "word": "peremptory",
+    "pronunciation": "/pəˈremptəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Giving orders in a way that expects people to obey at once."],
+    "examples": [
+      "The officer gave a peremptory order for us to leave the building.",
+      "Her peremptory tone made it clear that we could not ask questions."
+    ]
+  },
+  {
+    "id": "perennial",
+    "word": "perennial",
+    "pronunciation": "/pəˈreniəl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Always there, or coming back again and again.",
+      "Living for more than two years, like some plants."
+    ],
+    "examples": [
+      "Lack of money is a perennial problem for small charities.",
+      "Perennial plants grow back every spring."
+    ]
+  },
+  {
+    "id": "perfidious",
+    "word": "perfidious",
+    "pronunciation": "/pəˈfɪdiəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Not loyal and not to be trusted."],
+    "examples": [
+      "The king's perfidious brother secretly opened the gates to the enemy.",
+      "It was perfidious of him to sell his friend's secrets to a newspaper."
     ]
   },
   {
@@ -693,6 +1085,21 @@
     ]
   },
   {
+    "id": "perimeter",
+    "word": "perimeter",
+    "pronunciation": "/pəˈrɪmɪtə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The outside edge of an area.",
+      "The total distance around the edge of a shape."
+    ],
+    "examples": [
+      "A high fence runs around the perimeter of the airport.",
+      "A square with sides of five metres has a perimeter of twenty metres."
+    ]
+  },
+  {
     "id": "periphery",
     "word": "periphery",
     "pronunciation": "/pəˈrɪfəri/",
@@ -705,6 +1112,18 @@
     "examples": [
       "New housing estates are spreading across the periphery of the town.",
       "For years she stayed on the periphery of the band before joining as a singer."
+    ]
+  },
+  {
+    "id": "perish",
+    "word": "perish",
+    "pronunciation": "/ˈperɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To die, especially in a sudden or terrible way."],
+    "examples": [
+      "Hundreds of sailors perished when the ship sank.",
+      "Without water, the plants will perish in a few days."
     ]
   },
   {
@@ -722,6 +1141,56 @@
     ]
   },
   {
+    "id": "permafrost",
+    "word": "permafrost",
+    "pronunciation": "/ˈpɜːməfrɒst/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Ground that stays frozen all year."],
+    "examples": [
+      "Houses began to sink when the permafrost under them melted.",
+      "Scientists found an ancient animal in the permafrost of northern Russia."
+    ]
+  },
+  {
+    "id": "permanent",
+    "word": "permanent",
+    "pronunciation": "/ˈpɜːmənənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Lasting for a long time or for ever."],
+    "examples": [
+      "She was happy when her summer job became permanent.",
+      "The accident caused permanent damage to his eyes."
+    ]
+  },
+  {
+    "id": "permeate",
+    "word": "permeate",
+    "pronunciation": "/ˈpɜːmieɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To spread through every part of something."],
+    "examples": [
+      "The smell of fresh bread permeated the whole house.",
+      "Rain can permeate the soil and reach the roots of plants."
+    ]
+  },
+  {
+    "id": "permutation",
+    "word": "permutation",
+    "pronunciation": "/ˌpɜːmjuˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "One of the different orders in which things can be arranged."
+    ],
+    "examples": [
+      "The order C, A, B is one permutation of the first three letters.",
+      "We tried every permutation of seats, but someone was always unhappy."
+    ]
+  },
+  {
     "id": "pernicious",
     "word": "pernicious",
     "pronunciation": "/pəˈnɪʃəs/",
@@ -733,6 +1202,18 @@
     "examples": [
       "Gossip had a pernicious effect on morale in the office.",
       "The report warned of the pernicious influence of online scams on older people."
+    ]
+  },
+  {
+    "id": "perpetrate",
+    "word": "perpetrate",
+    "pronunciation": "/ˈpɜːpətreɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To do something wrong, such as a crime."],
+    "examples": [
+      "The police do not know who perpetrated the attack.",
+      "He used false names to perpetrate his crimes."
     ]
   },
   {
@@ -807,6 +1288,18 @@
     ]
   },
   {
+    "id": "perspicacious",
+    "word": "perspicacious",
+    "pronunciation": "/ˌpɜːspɪˈkeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Able to understand people and situations quickly and well."],
+    "examples": [
+      "A perspicacious teacher, she saw at once why the boy was unhappy.",
+      "His perspicacious advice saved the company from a bad deal."
+    ]
+  },
+  {
     "id": "persuade",
     "word": "persuade",
     "pronunciation": "/pəˈsweɪd/",
@@ -859,6 +1352,32 @@
     ]
   },
   {
+    "id": "petal",
+    "word": "petal",
+    "pronunciation": "/ˈpetl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "One of the thin, coloured parts around the centre of a flower."
+    ],
+    "examples": [
+      "A pink petal fell from the rose.",
+      "This flower has five white petals."
+    ]
+  },
+  {
+    "id": "petition",
+    "word": "petition",
+    "pronunciation": "/pəˈtɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A written request for change, signed by many people."],
+    "examples": [
+      "Two thousand people signed the petition to save the local hospital.",
+      "Parents sent the council a petition asking for a safer road."
+    ]
+  },
+  {
     "id": "petulant",
     "word": "petulant",
     "pronunciation": "/ˈpetjələnt/",
@@ -902,6 +1421,20 @@
     ]
   },
   {
+    "id": "pheromone",
+    "word": "pheromone",
+    "pronunciation": "/ˈferəməʊn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A chemical an animal gives off to send a message to its own kind."
+    ],
+    "examples": [
+      "Ants leave a pheromone on the ground to lead others to food.",
+      "A female moth uses a pheromone to attract a male from far away."
+    ]
+  },
+  {
     "id": "philanthropy",
     "word": "philanthropy",
     "pronunciation": "/fɪˈlænθrəpi/",
@@ -914,6 +1447,18 @@
     ]
   },
   {
+    "id": "pigeon",
+    "word": "pigeon",
+    "pronunciation": "/ˈpɪdʒɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A fat grey bird that often lives in cities."],
+    "examples": [
+      "A pigeon ate the bread that I dropped.",
+      "There was a pigeon on the roof of the station."
+    ]
+  },
+  {
     "id": "pile",
     "word": "pile",
     "pronunciation": "/paɪl/",
@@ -923,6 +1468,18 @@
     "examples": [
       "There's a pile of dirty washing on the bathroom floor.",
       "She put the letters in a neat pile by the door."
+    ]
+  },
+  {
+    "id": "pill",
+    "word": "pill",
+    "pronunciation": "/pɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small, round piece of medicine that you swallow."],
+    "examples": [
+      "Take one pill with water after breakfast.",
+      "The doctor gave me some pills for my headache."
     ]
   },
   {
@@ -968,6 +1525,110 @@
     ]
   },
   {
+    "id": "pinnacle",
+    "word": "pinnacle",
+    "pronunciation": "/ˈpɪnəkl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The most successful point of someone's work or life.",
+      "A high, pointed piece of rock or part of a building."
+    ],
+    "examples": [
+      "Winning the gold medal was the pinnacle of her career.",
+      "A climber waved from the top of the rocky pinnacle."
+    ]
+  },
+  {
+    "id": "pioneer",
+    "word": "pioneer",
+    "pronunciation": "/ˌpaɪəˈnɪə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "One of the first people to do something new.",
+      "One of the first people to settle in a new area."
+    ],
+    "examples": [
+      "She was a pioneer of modern medicine and found new ways to treat burns.",
+      "Each pioneer built a wooden house and started a farm."
+    ]
+  },
+  {
+    "id": "pious",
+    "word": "pious",
+    "pronunciation": "/ˈpaɪəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Having strong religious beliefs and following them carefully."
+    ],
+    "examples": [
+      "His pious grandmother prays five times a day.",
+      "The pious old man never missed a church service."
+    ]
+  },
+  {
+    "id": "pipe",
+    "word": "pipe",
+    "pronunciation": "/paɪp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A tube that carries water, gas or oil."],
+    "examples": [
+      "Water is coming out of a broken pipe in the kitchen.",
+      "A pipe carries gas to each house in the street."
+    ]
+  },
+  {
+    "id": "pirate",
+    "word": "pirate",
+    "pronunciation": "/ˈpaɪrət/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A person who attacks ships at sea to steal things."],
+    "examples": [
+      "The pirate hid his gold on a small island.",
+      "In the film, pirates attack a ship and take its food."
+    ]
+  },
+  {
+    "id": "pitfall",
+    "word": "pitfall",
+    "pronunciation": "/ˈpɪtfɔːl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A problem or danger that is not easy to see at first."],
+    "examples": [
+      "One pitfall of buying a house is paying more than it is worth.",
+      "The guide explains the common pitfalls of starting your own business."
+    ]
+  },
+  {
+    "id": "pithy",
+    "word": "pithy",
+    "pronunciation": "/ˈpɪθi/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Short, clever and full of meaning."],
+    "examples": [
+      "He ended his talk with a pithy line that we still remember.",
+      "Her advice was pithy: work hard, sleep well and be kind."
+    ]
+  },
+  {
+    "id": "pittance",
+    "word": "pittance",
+    "pronunciation": "/ˈpɪtns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A very small and unfair amount of money."],
+    "examples": [
+      "The factory pays its workers a pittance, not enough to feed a family.",
+      "She sold her paintings for a pittance, but now they are worth millions."
+    ]
+  },
+  {
     "id": "pivotal",
     "word": "pivotal",
     "pronunciation": "/ˈpɪvətl/",
@@ -996,6 +1657,46 @@
     ]
   },
   {
+    "id": "placebo",
+    "word": "placebo",
+    "pronunciation": "/pləˈsiːbəʊ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A treatment with no real medicine in it, often used in tests."
+    ],
+    "examples": [
+      "Half of the patients took the new medicine, and half took a placebo.",
+      "She felt better after taking the pill, but it was only a placebo."
+    ]
+  },
+  {
+    "id": "placid",
+    "word": "placid",
+    "pronunciation": "/ˈplæsɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Calm, peaceful and not easily upset."],
+    "examples": [
+      "Our placid old cat does not mind when children pick him up.",
+      "Small boats floated on the placid lake without moving."
+    ]
+  },
+  {
+    "id": "plagiarism",
+    "word": "plagiarism",
+    "pronunciation": "/ˈpleɪdʒərɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Copying someone else's work or ideas and saying they are yours."
+    ],
+    "examples": [
+      "The student failed because of plagiarism in her essay.",
+      "Copying a website without naming it is plagiarism."
+    ]
+  },
+  {
     "id": "plain",
     "word": "plain",
     "pronunciation": "/pleɪn/",
@@ -1011,6 +1712,18 @@
     ]
   },
   {
+    "id": "plaintiff",
+    "word": "plaintiff",
+    "pronunciation": "/ˈpleɪntɪf/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person who starts a court case against someone else."],
+    "examples": [
+      "The plaintiff said that the company had broken its contract.",
+      "The judge agreed with the plaintiff and gave her the money."
+    ]
+  },
+  {
     "id": "planet",
     "word": "planet",
     "pronunciation": "/ˈplænɪt/",
@@ -1022,6 +1735,34 @@
     "examples": [
       "Jupiter is the largest planet in our solar system.",
       "We all have a duty to look after the planet for future generations."
+    ]
+  },
+  {
+    "id": "plankton",
+    "word": "plankton",
+    "pronunciation": "/ˈplæŋktən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Tiny plants and animals that float in seas, rivers and lakes."
+    ],
+    "examples": [
+      "Some of the largest whales feed on tiny plankton.",
+      "Without plankton, many sea animals would have nothing to eat."
+    ]
+  },
+  {
+    "id": "platitude",
+    "word": "platitude",
+    "pronunciation": "/ˈplætɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something people say so often that it is no longer interesting or helpful."
+    ],
+    "examples": [
+      "She wanted real help, not platitudes like 'time heals everything'.",
+      "His speech was full of platitudes and had no new ideas."
     ]
   },
   {
@@ -1052,6 +1793,18 @@
     ]
   },
   {
+    "id": "pleasant",
+    "word": "pleasant",
+    "pronunciation": "/ˈpleznt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Nice and enjoyable, or friendly and polite."],
+    "examples": [
+      "We had a pleasant walk by the river this morning.",
+      "The new neighbours are very pleasant and always say hello."
+    ]
+  },
+  {
     "id": "pledge",
     "word": "pledge",
     "pronunciation": "/pledʒ/",
@@ -1061,6 +1814,18 @@
     "examples": [
       "Local businesses pledge thousands of pounds to the appeal every year.",
       "Both parties pledge to cut hospital waiting lists."
+    ]
+  },
+  {
+    "id": "plenary",
+    "word": "plenary",
+    "pronunciation": "/ˈpliːnəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Meant for everyone in a group, not just some of them."],
+    "examples": [
+      "All the members voted at the plenary meeting on Friday.",
+      "The conference starts with a plenary talk for everyone."
     ]
   },
   {
@@ -1099,6 +1864,30 @@
     "examples": [
       "The documentary highlighted the plight of families left homeless by the floods.",
       "Few people were aware of the plight of the factory workers."
+    ]
+  },
+  {
+    "id": "plinth",
+    "word": "plinth",
+    "pronunciation": "/plɪnθ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A block, often of stone, that a statue or column stands on."],
+    "examples": [
+      "The statue stands on a stone plinth in the middle of the square.",
+      "Only the empty plinth was left after thieves took the bronze lion."
+    ]
+  },
+  {
+    "id": "ploy",
+    "word": "ploy",
+    "pronunciation": "/plɔɪ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A clever trick or plan used to get what you want."],
+    "examples": [
+      "His headache was just a ploy to get out of washing the dishes.",
+      "Free gifts are a common ploy to make people spend more."
     ]
   },
   {
@@ -1145,6 +1934,20 @@
     ]
   },
   {
+    "id": "pluralism",
+    "word": "pluralism",
+    "pronunciation": "/ˈplʊərəlɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The idea that different groups and beliefs can exist together in peace."
+    ],
+    "examples": [
+      "The city's pluralism is clear when its mosques, temples and churches celebrate together.",
+      "Pluralism means accepting that your neighbours may have very different beliefs."
+    ]
+  },
+  {
     "id": "pocket",
     "word": "pocket",
     "pronunciation": "/ˈpɒkɪt/",
@@ -1154,6 +1957,20 @@
     "examples": [
       "I found a ten-pound note in the pocket of my old coat.",
       "Keep your phone in your front pocket when you're in a crowd."
+    ]
+  },
+  {
+    "id": "poem",
+    "word": "poem",
+    "pronunciation": "/ˈpəʊɪm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A piece of writing in short lines, often with words that sound alike."
+    ],
+    "examples": [
+      "She wrote a poem about her best friend.",
+      "We read a short poem in class today."
     ]
   },
   {
@@ -1169,6 +1986,21 @@
     ]
   },
   {
+    "id": "poise",
+    "word": "poise",
+    "pronunciation": "/pɔɪz/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A calm and confident way of behaving.",
+      "Good control of how you move and stand."
+    ],
+    "examples": [
+      "The young singer answered every question with poise.",
+      "Years of ballet gave her the poise to move easily in high heels."
+    ]
+  },
+  {
     "id": "poison",
     "word": "poison",
     "pronunciation": "/ˈpɔɪzn/",
@@ -1180,6 +2012,20 @@
     "examples": [
       "Keep rat poison well out of reach of children and pets.",
       "Some mushrooms contain a deadly poison."
+    ]
+  },
+  {
+    "id": "polemic",
+    "word": "polemic",
+    "pronunciation": "/pəˈlemɪk/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A speech or piece of writing that argues strongly for or against something."
+    ],
+    "examples": [
+      "His book is a polemic against fast food and the companies that sell it.",
+      "She published a fierce polemic that asked women to fight for the vote."
     ]
   },
   {
@@ -1212,6 +2058,18 @@
     ]
   },
   {
+    "id": "pollen",
+    "word": "pollen",
+    "pronunciation": "/ˈpɒlən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Fine powder from flowers that helps plants make seeds."],
+    "examples": [
+      "Bees carry pollen from one flower to another.",
+      "Pollen makes my eyes red and sore every spring."
+    ]
+  },
+  {
     "id": "pollute",
     "word": "pollute",
     "pronunciation": "/pəˈluːt/",
@@ -1221,6 +2079,46 @@
     "examples": [
       "Factories that pollute the river will face large fines.",
       "Old diesel cars pollute the air in city centres."
+    ]
+  },
+  {
+    "id": "polyglot",
+    "word": "polyglot",
+    "pronunciation": "/ˈpɒliglɒt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person who can speak several languages."],
+    "examples": [
+      "A true polyglot, she reads the news in seven languages.",
+      "The guide is a polyglot who can speak to most tourists in their own language."
+    ]
+  },
+  {
+    "id": "polymer",
+    "word": "polymer",
+    "pronunciation": "/ˈpɒlɪmə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A material made of many small chemical units joined in long chains."
+    ],
+    "examples": [
+      "Most plastic bags are made from a cheap polymer.",
+      "Rubber is a natural polymer that comes from trees."
+    ]
+  },
+  {
+    "id": "pompous",
+    "word": "pompous",
+    "pronunciation": "/ˈpɒmpəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Behaving or speaking as if you are more important than others."
+    ],
+    "examples": [
+      "The pompous old lawyer used long words to make us feel stupid.",
+      "He gave a pompous speech about how important his work was."
     ]
   },
   {
@@ -1257,6 +2155,21 @@
     "examples": [
       "We took a portable speaker to the beach.",
       "This portable heater is ideal for a small office."
+    ]
+  },
+  {
+    "id": "portfolio",
+    "word": "portfolio",
+    "pronunciation": "/pɔːtˈfəʊliəʊ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A collection of your best work to show people.",
+      "All the shares and other investments that someone has."
+    ],
+    "examples": [
+      "Bring a portfolio of your drawings to the art school interview.",
+      "Her portfolio includes shares in ten different companies."
     ]
   },
   {
@@ -1305,6 +2218,30 @@
     ]
   },
   {
+    "id": "posterity",
+    "word": "posterity",
+    "pronunciation": "/pɒˈsterəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["All the people who will live in the future."],
+    "examples": [
+      "The letters were kept for posterity in the city library.",
+      "We must protect these forests for posterity."
+    ]
+  },
+  {
+    "id": "posthumous",
+    "word": "posthumous",
+    "pronunciation": "/ˈpɒstʃəməs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Happening or published after someone's death."],
+    "examples": [
+      "The soldier's mother accepted a posthumous award for his courage.",
+      "His posthumous book, found in a drawer after he died, became famous."
+    ]
+  },
+  {
     "id": "postpone",
     "word": "postpone",
     "pronunciation": "/pəˈspəʊn/",
@@ -1314,6 +2251,20 @@
     "examples": [
       "We had to postpone the picnic because of the rain.",
       "The concert has been postponed until next spring."
+    ]
+  },
+  {
+    "id": "postulate",
+    "word": "postulate",
+    "pronunciation": "/ˈpɒstʃəleɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To say that something may be true, so you can test or discuss it."
+    ],
+    "examples": [
+      "Some scientists postulate that there is life on other planets.",
+      "The study postulates a link between sleep and memory."
     ]
   },
   {
@@ -1341,6 +2292,21 @@
     "examples": [
       "The market sells handmade pottery from local artists.",
       "My mum has started a pottery class on Tuesday evenings."
+    ]
+  },
+  {
+    "id": "pour",
+    "word": "pour",
+    "pronunciation": "/pɔː/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To make a liquid flow out of something, such as a bottle or cup.",
+      "To rain very hard."
+    ],
+    "examples": [
+      "Can you pour me a glass of water, please?",
+      "Take an umbrella, because it is pouring outside."
     ]
   },
   {
@@ -1399,6 +2365,18 @@
     ]
   },
   {
+    "id": "preamble",
+    "word": "preamble",
+    "pronunciation": "/ˈpriːæmbl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A short introduction to a speech, law or piece of writing."],
+    "examples": [
+      "The preamble to the law explains why it was written.",
+      "After a short preamble, she gave us the bad news."
+    ]
+  },
+  {
     "id": "precarious",
     "word": "precarious",
     "pronunciation": "/prɪˈkeəriəs/",
@@ -1422,6 +2400,42 @@
     "examples": [
       "The court's ruling sets a precedent for similar cases.",
       "There is no precedent for a storm of this size in the region."
+    ]
+  },
+  {
+    "id": "precept",
+    "word": "precept",
+    "pronunciation": "/ˈpriːsept/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A rule about how to think or behave."],
+    "examples": [
+      "A basic precept of many religions is to treat others with kindness.",
+      "Doctors follow the precept that they must do no harm."
+    ]
+  },
+  {
+    "id": "precious",
+    "word": "precious",
+    "pronunciation": "/ˈpreʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Rare and worth a lot of money.", "Very important to you."],
+    "examples": [
+      "The crown is covered in gold and precious stones.",
+      "These old family photos are precious to me."
+    ]
+  },
+  {
+    "id": "precipice",
+    "word": "precipice",
+    "pronunciation": "/ˈpresəpɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A very steep side of a high rock or mountain."],
+    "examples": [
+      "One wrong step could send a climber over the precipice.",
+      "We stood back from the edge of the precipice and looked at the sea below."
     ]
   },
   {
@@ -1463,6 +2477,47 @@
     ]
   },
   {
+    "id": "precursor",
+    "word": "precursor",
+    "pronunciation": "/priˈkɜːsə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something that comes before another thing and often leads to it."
+    ],
+    "examples": [
+      "This old machine was a precursor of the modern computer.",
+      "Dark clouds are often a precursor to heavy rain."
+    ]
+  },
+  {
+    "id": "predator",
+    "word": "predator",
+    "pronunciation": "/ˈpredətə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An animal that kills and eats other animals."],
+    "examples": [
+      "The lion is a powerful predator that hunts in groups.",
+      "Small birds go quiet when a predator is near."
+    ]
+  },
+  {
+    "id": "predecessor",
+    "word": "predecessor",
+    "pronunciation": "/ˈpriːdəsesə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The person who had a job before someone else.",
+      "Something that came before and was replaced by a newer one."
+    ],
+    "examples": [
+      "The new head teacher is much stricter than her predecessor.",
+      "This phone has a better camera than its predecessor."
+    ]
+  },
+  {
     "id": "predicament",
     "word": "predicament",
     "pronunciation": "/prɪˈdɪkəmənt/",
@@ -1489,6 +2544,18 @@
     ]
   },
   {
+    "id": "predilection",
+    "word": "predilection",
+    "pronunciation": "/ˌpriːdɪˈlekʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A special liking for something."],
+    "examples": [
+      "My aunt has a predilection for spicy food and puts chilli on everything.",
+      "The king's predilection for gold can be seen in every room."
+    ]
+  },
+  {
     "id": "prefer",
     "word": "prefer",
     "pronunciation": "/prɪˈfɜː/",
@@ -1498,6 +2565,18 @@
     "examples": [
       "I prefer tea to coffee in the mornings.",
       "Would you prefer to sit by the window or near the door?"
+    ]
+  },
+  {
+    "id": "pregnant",
+    "word": "pregnant",
+    "pronunciation": "/ˈpregnənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Having a baby growing inside the body."],
+    "examples": [
+      "My sister is pregnant, and her baby will be born in May.",
+      "He stood up to give his seat to a pregnant woman."
     ]
   },
   {
@@ -1515,6 +2594,21 @@
     ]
   },
   {
+    "id": "prelude",
+    "word": "prelude",
+    "pronunciation": "/ˈpreljuːd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something that happens before a bigger or more important event.",
+      "A short piece of music, often before a longer one."
+    ],
+    "examples": [
+      "The small fights on the border were only a prelude to war.",
+      "The pianist played a soft prelude before the main piece."
+    ]
+  },
+  {
     "id": "premise",
     "word": "premise",
     "pronunciation": "/ˈpremɪs/",
@@ -1526,6 +2620,18 @@
     "examples": [
       "The whole plan rests on the premise that prices will keep rising.",
       "The film has a simple premise: two strangers swap houses for a month."
+    ]
+  },
+  {
+    "id": "premonition",
+    "word": "premonition",
+    "pronunciation": "/ˌpreməˈnɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A feeling that something, usually bad, is going to happen."],
+    "examples": [
+      "She had a premonition of danger and decided not to get on the plane.",
+      "His premonition came true when the bridge fell the next day."
     ]
   },
   {
@@ -1558,6 +2664,20 @@
     ]
   },
   {
+    "id": "prerequisite",
+    "word": "prerequisite",
+    "pronunciation": "/ˌpriːˈrekwəzɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something you must have or do before you can do something else."
+    ],
+    "examples": [
+      "A driving licence is a prerequisite for this job.",
+      "Basic maths is a prerequisite for the science course."
+    ]
+  },
+  {
     "id": "prerogative",
     "word": "prerogative",
     "pronunciation": "/prɪˈrɒgətɪv/",
@@ -1572,6 +2692,18 @@
     ]
   },
   {
+    "id": "prescient",
+    "word": "prescient",
+    "pronunciation": "/ˈpresiənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Knowing or saying what will happen before it happens."],
+    "examples": [
+      "Her prescient warning about the flood saved many lives.",
+      "The old book now seems prescient, as it described phones like ours."
+    ]
+  },
+  {
     "id": "prescription",
     "word": "prescription",
     "pronunciation": "/prɪˈskrɪpʃn/",
@@ -1583,6 +2715,21 @@
     "examples": [
       "The doctor gave me a prescription for antibiotics.",
       "You can't buy this cream without a prescription."
+    ]
+  },
+  {
+    "id": "preserve",
+    "word": "preserve",
+    "pronunciation": "/prɪˈzɜːv/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To keep something safe or in good condition.",
+      "To stop food going bad, for example by adding salt."
+    ],
+    "examples": [
+      "The town wants to preserve its old buildings.",
+      "Long ago, people used salt to preserve meat for the winter."
     ]
   },
   {
@@ -1623,6 +2770,32 @@
     "examples": [
       "The children like to pretend that the sofa is a pirate ship.",
       "I tried to pretend I wasn't nervous before the interview."
+    ]
+  },
+  {
+    "id": "pretentious",
+    "word": "pretentious",
+    "pronunciation": "/prɪˈtenʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Trying to seem more important or clever than you really are."
+    ],
+    "examples": [
+      "He sounds pretentious when he uses long words just to seem clever.",
+      "The restaurant was pretentious, with tiny meals and huge prices."
+    ]
+  },
+  {
+    "id": "pretext",
+    "word": "pretext",
+    "pronunciation": "/ˈpriːtekst/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A false reason given to hide the real one."],
+    "examples": [
+      "He went into the office on the pretext of looking for his pen.",
+      "The army used the attack as a pretext for starting a war."
     ]
   },
   {
@@ -1669,6 +2842,18 @@
     ]
   },
   {
+    "id": "prey",
+    "word": "prey",
+    "pronunciation": "/preɪ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An animal that is hunted and eaten by another animal."],
+    "examples": [
+      "An owl can hear its prey moving in the dark.",
+      "Mice are easy prey for cats."
+    ]
+  },
+  {
     "id": "price",
     "word": "price",
     "pronunciation": "/praɪs/",
@@ -1693,6 +2878,30 @@
     "examples": [
       "She showed us her garden with obvious pride.",
       "His pride wouldn't let him ask his brother for money."
+    ]
+  },
+  {
+    "id": "priest",
+    "word": "priest",
+    "pronunciation": "/priːst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A person who leads religious ceremonies."],
+    "examples": [
+      "The priest spoke to us after church.",
+      "A young priest married them in a small church."
+    ]
+  },
+  {
+    "id": "prince",
+    "word": "prince",
+    "pronunciation": "/prɪns/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The son of a king or queen."],
+    "examples": [
+      "The young prince will be king one day.",
+      "In the story, a prince saves the sleeping girl."
     ]
   },
   {
@@ -1749,6 +2958,72 @@
     ]
   },
   {
+    "id": "probation",
+    "word": "probation",
+    "pronunciation": "/prəˈbeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A time when someone who broke the law must follow rules to avoid prison.",
+      "A time when a new worker is tested in a job."
+    ],
+    "examples": [
+      "The judge gave him a year's probation and did not send him to prison.",
+      "New staff are on probation for three months before they get a full contract."
+    ]
+  },
+  {
+    "id": "probe",
+    "word": "probe",
+    "pronunciation": "/prəʊb/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To ask questions to find out hidden information.",
+      "To touch or look inside something with a tool to examine it."
+    ],
+    "examples": [
+      "Reporters began to probe the minister's secret business deals.",
+      "The dentist probed the tooth to find where it hurt."
+    ]
+  },
+  {
+    "id": "probity",
+    "word": "probity",
+    "pronunciation": "/ˈprəʊbəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The quality of being completely honest."],
+    "examples": [
+      "Nobody doubted the judge's probity, because she treated every case fairly.",
+      "Voters expect probity from people who spend public money."
+    ]
+  },
+  {
+    "id": "proclaim",
+    "word": "proclaim",
+    "pronunciation": "/prəˈkleɪm/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To tell people something important publicly or officially."],
+    "examples": [
+      "The new government proclaimed a national holiday.",
+      "Huge signs proclaim that the shop has the lowest prices in town."
+    ]
+  },
+  {
+    "id": "proclivity",
+    "word": "proclivity",
+    "pronunciation": "/prəˈklɪvəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A natural habit of doing something, often something bad."],
+    "examples": [
+      "His proclivity for being late made his boss angry.",
+      "She has a proclivity for spending more money than she has."
+    ]
+  },
+  {
     "id": "procrastinate",
     "word": "procrastinate",
     "pronunciation": "/prəˈkræstɪneɪt/",
@@ -1758,6 +3033,18 @@
     "examples": [
       "I always procrastinate when I have an essay to write.",
       "If you procrastinate any longer, you'll miss the deadline."
+    ]
+  },
+  {
+    "id": "procure",
+    "word": "procure",
+    "pronunciation": "/prəˈkjʊə/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To get something, often when it is not easy."],
+    "examples": [
+      "The hospital managed to procure more beds.",
+      "He procured two tickets for the concert just before it started."
     ]
   },
   {
@@ -1772,6 +3059,44 @@
     "examples": [
       "The family fortune was lost by a prodigal grandson.",
       "Critics condemned the prodigal use of public money on the new offices."
+    ]
+  },
+  {
+    "id": "prodigy",
+    "word": "prodigy",
+    "pronunciation": "/ˈprɒdɪdʒi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A young person who is amazingly good at something."],
+    "examples": [
+      "The piano prodigy played her first big concert at eight.",
+      "At ten, he was a chess prodigy who could beat most adults."
+    ]
+  },
+  {
+    "id": "proficiency",
+    "word": "proficiency",
+    "pronunciation": "/prəˈfɪʃnsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The ability to do something well because of training and practice."
+    ],
+    "examples": [
+      "The job needs a high level of proficiency in Spanish.",
+      "You must pass a test to prove your proficiency as a pilot."
+    ]
+  },
+  {
+    "id": "profligate",
+    "word": "profligate",
+    "pronunciation": "/ˈprɒflɪgət/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Wasting money or other things in a careless way."],
+    "examples": [
+      "The profligate prince spent all his family's money on parties.",
+      "We cannot be profligate with water during such a dry summer."
     ]
   },
   {
@@ -1799,6 +3124,33 @@
     "examples": [
       "He offered profuse apologies for forgetting our anniversary.",
       "The patient was suffering from profuse sweating and a high fever."
+    ]
+  },
+  {
+    "id": "prognosis",
+    "word": "prognosis",
+    "pronunciation": "/prɒgˈnəʊsɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "What a doctor thinks will happen with a patient's illness.",
+      "What someone thinks will happen in the future."
+    ],
+    "examples": [
+      "The prognosis is good, and she should be well in a few weeks.",
+      "The prognosis for the company is bad, as sales keep falling."
+    ]
+  },
+  {
+    "id": "prohibit",
+    "word": "prohibit",
+    "pronunciation": "/prəˈhɪbɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To say officially that something is not allowed."],
+    "examples": [
+      "The rules prohibit smoking anywhere in the hospital.",
+      "Cars are prohibited in the city centre on Sundays."
     ]
   },
   {
@@ -1838,6 +3190,18 @@
     "examples": [
       "Several prominent scientists signed the letter.",
       "The poster was put in a prominent place near the entrance."
+    ]
+  },
+  {
+    "id": "promise",
+    "word": "promise",
+    "pronunciation": "/ˈprɒmɪs/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To tell someone that you will certainly do something."],
+    "examples": [
+      "I promise to call you when I get home.",
+      "Dad promised that he would not be late."
     ]
   },
   {
@@ -1882,6 +3246,20 @@
     ]
   },
   {
+    "id": "propaganda",
+    "word": "propaganda",
+    "pronunciation": "/ˌprɒpəˈgændə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Information, often false or unfair, used to influence what people think."
+    ],
+    "examples": [
+      "The film was propaganda to make people support the war.",
+      "During the election, both sides spread propaganda online."
+    ]
+  },
+  {
     "id": "propensity",
     "word": "propensity",
     "pronunciation": "/prəˈpensəti/",
@@ -1891,6 +3269,18 @@
     "examples": [
       "My dog has a propensity to steal socks from the washing basket.",
       "He has a propensity for exaggerating his own achievements."
+    ]
+  },
+  {
+    "id": "prophecy",
+    "word": "prophecy",
+    "pronunciation": "/ˈprɒfəsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A statement about the future, often in a religion or story."],
+    "examples": [
+      "According to the prophecy, a poor boy would one day become king.",
+      "The old woman's prophecy of a great flood came true."
     ]
   },
   {
@@ -1932,6 +3322,20 @@
     ]
   },
   {
+    "id": "proscribe",
+    "word": "proscribe",
+    "pronunciation": "/prəˈskraɪb/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To say officially that something is dangerous or not allowed."
+    ],
+    "examples": [
+      "The law proscribes the sale of these drugs.",
+      "The government proscribed the violent group last year."
+    ]
+  },
+  {
     "id": "prosecute",
     "word": "prosecute",
     "pronunciation": "/ˈprɒsɪkjuːt/",
@@ -1941,6 +3345,21 @@
     "examples": [
       "Shops will prosecute anyone caught stealing.",
       "Police decided not to prosecute the driver due to lack of evidence."
+    ]
+  },
+  {
+    "id": "prospectus",
+    "word": "prospectus",
+    "pronunciation": "/prəˈspektəs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A booklet with information about a school or university.",
+      "A document that tells people about a company whose shares are for sale."
+    ],
+    "examples": [
+      "The university prospectus describes all its courses and student housing.",
+      "Read the prospectus carefully before you buy shares in the company."
     ]
   },
   {
@@ -1959,6 +3378,18 @@
     ]
   },
   {
+    "id": "protect",
+    "word": "protect",
+    "pronunciation": "/prəˈtekt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To keep someone or something safe from harm."],
+    "examples": [
+      "This hat will protect your head from the sun.",
+      "The mother bear protects her babies from danger."
+    ]
+  },
+  {
     "id": "protest",
     "word": "protest",
     "pronunciation": "/prəˈtest/",
@@ -1970,6 +3401,18 @@
     "examples": [
       "Hundreds gathered outside the town hall to protest against the cuts.",
       "Residents continue to protest about the noise from the new airport."
+    ]
+  },
+  {
+    "id": "prototype",
+    "word": "prototype",
+    "pronunciation": "/ˈprəʊtətaɪp/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The first model of a new product, used for testing."],
+    "examples": [
+      "Engineers tested a prototype of the flying car for six months.",
+      "The first prototype was too heavy, so the team made a lighter one."
     ]
   },
   {
@@ -1987,6 +3430,33 @@
     ]
   },
   {
+    "id": "provenance",
+    "word": "provenance",
+    "pronunciation": "/ˈprɒvənəns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The place where something first came from.",
+      "The history of who has owned something."
+    ],
+    "examples": [
+      "The label shows the provenance of the meat.",
+      "The museum checked the painting's provenance before buying it."
+    ]
+  },
+  {
+    "id": "proverb",
+    "word": "proverb",
+    "pronunciation": "/ˈprɒvɜːb/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A well-known old sentence that gives advice about life."],
+    "examples": [
+      "There is an old proverb that says time is money.",
+      "My teacher likes the proverb 'Better late than never'."
+    ]
+  },
+  {
     "id": "provide",
     "word": "provide",
     "pronunciation": "/prəˈvaɪd/",
@@ -1996,6 +3466,34 @@
     "examples": [
       "The hotel will provide towels, so you don't need to pack any.",
       "Volunteers provide hot meals for homeless people every evening."
+    ]
+  },
+  {
+    "id": "province",
+    "word": "province",
+    "pronunciation": "/ˈprɒvɪns/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A large area that some countries are divided into, often with its own government."
+    ],
+    "examples": [
+      "Canada has ten provinces, and each province makes some of its own laws.",
+      "They moved to a farming province in the south of China."
+    ]
+  },
+  {
+    "id": "proviso",
+    "word": "proviso",
+    "pronunciation": "/prəˈvaɪzəʊ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something that must happen before you will agree to something."
+    ],
+    "examples": [
+      "He lent me his car with the proviso that I bring it back today.",
+      "She took the job with one proviso, that she could work from home."
     ]
   },
   {
@@ -2038,6 +3536,21 @@
     ]
   },
   {
+    "id": "proxy",
+    "word": "proxy",
+    "pronunciation": "/ˈprɒksi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A person you choose to act for you, such as by voting.",
+      "Something used to measure another thing that is hard to measure."
+    ],
+    "examples": [
+      "She was ill, so her brother voted as her proxy.",
+      "Some researchers use the size of a house as a proxy for wealth."
+    ]
+  },
+  {
     "id": "prudent",
     "word": "prudent",
     "pronunciation": "/ˈpruːdnt/",
@@ -2047,6 +3560,20 @@
     "examples": [
       "It would be prudent to save some money for emergencies.",
       "A prudent driver slows down well before a bend."
+    ]
+  },
+  {
+    "id": "pseudonym",
+    "word": "pseudonym",
+    "pronunciation": "/ˈsuːdənɪm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A name someone, often a writer, uses instead of their real one."
+    ],
+    "examples": [
+      "She wrote her first book under a pseudonym.",
+      "Nobody knew who he was because he always used a pseudonym."
     ]
   },
   {
@@ -2062,6 +3589,18 @@
     ]
   },
   {
+    "id": "puerile",
+    "word": "puerile",
+    "pronunciation": "/ˈpjʊəraɪl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Silly, like the behaviour of a young child."],
+    "examples": [
+      "The two politicians had a puerile argument about who was taller.",
+      "Nobody at work laughs at his puerile jokes about toilets."
+    ]
+  },
+  {
     "id": "pugnacious",
     "word": "pugnacious",
     "pronunciation": "/pʌgˈneɪʃəs/",
@@ -2071,6 +3610,44 @@
     "examples": [
       "The pugnacious presenter interrupted every guest on the show.",
       "Her pugnacious style of debate made her many enemies."
+    ]
+  },
+  {
+    "id": "pulmonary",
+    "word": "pulmonary",
+    "pronunciation": "/ˈpʌlmənəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Connected with the lungs."],
+    "examples": [
+      "Smoking for many years can cause serious pulmonary disease.",
+      "The patient had trouble breathing, so doctors tested her pulmonary function."
+    ]
+  },
+  {
+    "id": "pulse",
+    "word": "pulse",
+    "pronunciation": "/pʌls/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The regular beat that you can feel as blood moves around your body."
+    ],
+    "examples": [
+      "The nurse held my wrist and checked my pulse.",
+      "Your pulse gets faster when you run."
+    ]
+  },
+  {
+    "id": "pump",
+    "word": "pump",
+    "pronunciation": "/pʌmp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A machine or tool that moves water, air or gas."],
+    "examples": [
+      "I need a pump to put air in my bike tyres.",
+      "The village gets its water from a pump."
     ]
   },
   {
@@ -2088,6 +3665,18 @@
     ]
   },
   {
+    "id": "punctilious",
+    "word": "punctilious",
+    "pronunciation": "/pʌŋkˈtɪliəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Very careful to behave correctly and follow every rule."],
+    "examples": [
+      "The punctilious butler checks that every fork is in the right place.",
+      "She is punctilious about thanking people and writes a note for each gift."
+    ]
+  },
+  {
     "id": "punctual",
     "word": "punctual",
     "pronunciation": "/ˈpʌŋktʃuəl/",
@@ -2097,6 +3686,20 @@
     "examples": [
       "Our maths teacher is always punctual and expects us to be too.",
       "The trains here are famously punctual."
+    ]
+  },
+  {
+    "id": "pundit",
+    "word": "pundit",
+    "pronunciation": "/ˈpʌndɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "An expert who often gives opinions on television or in newspapers."
+    ],
+    "examples": [
+      "A football pundit on television said our team would lose, but we won.",
+      "Every political pundit had a different idea about who would win the election."
     ]
   },
   {
@@ -2150,6 +3753,18 @@
     "examples": [
       "You can purchase tickets online or at the box office.",
       "They saved for years to purchase their first home."
+    ]
+  },
+  {
+    "id": "purge",
+    "word": "purge",
+    "pronunciation": "/pɜːdʒ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To remove unwanted people or things from a place or group."],
+    "examples": [
+      "The new leader purged the party of anyone who disagreed with him.",
+      "It took hours to purge my computer of old files."
     ]
   },
   {

@@ -15,6 +15,36 @@
     ]
   },
   {
+    "id": "labyrinth",
+    "word": "labyrinth",
+    "pronunciation": "/ˈlæbərɪnθ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A place with so many paths that it is easy to get lost.",
+      "Something so complicated that it is hard to understand."
+    ],
+    "examples": [
+      "The old city is a labyrinth of narrow streets.",
+      "We had to find our way through a labyrinth of tax rules."
+    ]
+  },
+  {
+    "id": "lace",
+    "word": "lace",
+    "pronunciation": "/leɪs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Thin, pretty cloth with a pattern of small holes.",
+      "A thin string used to close a shoe."
+    ],
+    "examples": [
+      "Her white dress had lace on the sleeves.",
+      "Stop and tie your lace so you do not fall."
+    ]
+  },
+  {
     "id": "lachrymose",
     "word": "lachrymose",
     "pronunciation": "/ˈlækrɪməʊs/",
@@ -56,6 +86,18 @@
     ]
   },
   {
+    "id": "lacklustre",
+    "word": "lacklustre",
+    "pronunciation": "/ˈlæklʌstə/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Dull and without energy or excitement."],
+    "examples": [
+      "After a lacklustre first half, the team came back and won.",
+      "The singer gave a lacklustre show, and some fans left early."
+    ]
+  },
+  {
     "id": "laconic",
     "word": "laconic",
     "pronunciation": "/ləˈkɒnɪk/",
@@ -85,6 +127,35 @@
     ]
   },
   {
+    "id": "lagoon",
+    "word": "lagoon",
+    "pronunciation": "/ləˈguːn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A lake of sea water partly cut off from the sea by sand or rocks."
+    ],
+    "examples": [
+      "The water in the lagoon is calm and safe for swimming.",
+      "Rocks protect the lagoon from the big waves of the sea."
+    ]
+  },
+  {
+    "id": "lamb",
+    "word": "lamb",
+    "pronunciation": "/læm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A sheep that is still young.",
+      "The meat that comes from a young sheep."
+    ],
+    "examples": [
+      "The little lamb stayed close to its mother.",
+      "We had roast lamb for lunch on Sunday."
+    ]
+  },
+  {
     "id": "lament",
     "word": "lament",
     "pronunciation": "/ləˈment/",
@@ -94,6 +165,18 @@
     "examples": [
       "Older residents lament the loss of the village shop.",
       "Fans lamented the decision to close the historic stadium."
+    ]
+  },
+  {
+    "id": "lamp",
+    "word": "lamp",
+    "pronunciation": "/læmp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An object that gives light, often on a table."],
+    "examples": [
+      "Turn on the lamp so you can read.",
+      "There is a small lamp next to my bed."
     ]
   },
   {
@@ -196,6 +279,20 @@
     "examples": [
       "I always take my laptop when I work from the café.",
       "The battery on this old laptop only lasts about an hour."
+    ]
+  },
+  {
+    "id": "larceny",
+    "word": "larceny",
+    "pronunciation": "/ˈlɑːsəni/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The crime of stealing something, used mainly in American law."
+    ],
+    "examples": [
+      "He was found guilty of larceny for taking two bikes.",
+      "In New York, stealing a car can be a type of larceny."
     ]
   },
   {
@@ -303,6 +400,20 @@
     ]
   },
   {
+    "id": "lawsuit",
+    "word": "lawsuit",
+    "pronunciation": "/ˈlɔːsuːt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A case that a person or company takes to court against another."
+    ],
+    "examples": [
+      "She won her lawsuit against the company that sold the faulty heater.",
+      "To avoid a lawsuit, the hotel paid for his medical care."
+    ]
+  },
+  {
     "id": "lax",
     "word": "lax",
     "pronunciation": "/læks/",
@@ -327,6 +438,18 @@
     "examples": [
       "He is too lazy to wash up after dinner.",
       "We spent a lazy Sunday reading in the garden."
+    ]
+  },
+  {
+    "id": "leaf",
+    "word": "leaf",
+    "pronunciation": "/liːf/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A flat, usually green part of a plant or tree."],
+    "examples": [
+      "A yellow leaf fell from the tree.",
+      "There was a small insect on the leaf."
     ]
   },
   {
@@ -373,6 +496,18 @@
     ]
   },
   {
+    "id": "lectern",
+    "word": "lectern",
+    "pronunciation": "/ˈlektən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A tall stand that holds a speaker's book or notes."],
+    "examples": [
+      "The speaker put her notes on the lectern and began to talk.",
+      "A large Bible lay open on the lectern at the front of the church."
+    ]
+  },
+  {
     "id": "lecture",
     "word": "lecture",
     "pronunciation": "/ˈlektʃə/",
@@ -385,6 +520,18 @@
     "examples": [
       "The first lecture of the course starts at nine o'clock.",
       "I got a lecture from my mum about coming home so late."
+    ]
+  },
+  {
+    "id": "leeway",
+    "word": "leeway",
+    "pronunciation": "/ˈliːweɪ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The freedom to change something or do it your own way."],
+    "examples": [
+      "Teachers have some leeway in how they plan their lessons.",
+      "The fixed price gives us very little leeway."
     ]
   },
   {
@@ -418,6 +565,18 @@
     ]
   },
   {
+    "id": "legislation",
+    "word": "legislation",
+    "pronunciation": "/ˌledʒɪsˈleɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A law or group of laws made by a parliament."],
+    "examples": [
+      "New legislation makes it illegal to sell these toys.",
+      "Parliament passed legislation to protect people who rent their homes."
+    ]
+  },
+  {
     "id": "legitimate",
     "word": "legitimate",
     "pronunciation": "/lɪˈdʒɪtɪmət/",
@@ -447,6 +606,18 @@
     ]
   },
   {
+    "id": "lemon",
+    "word": "lemon",
+    "pronunciation": "/ˈlemən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A yellow fruit with sour juice."],
+    "examples": [
+      "I like a slice of lemon in my tea.",
+      "This lemon is too sour to eat."
+    ]
+  },
+  {
     "id": "lend",
     "word": "lend",
     "pronunciation": "/lend/",
@@ -473,6 +644,20 @@
     "examples": [
       "Many people thought the judge was too lenient with the drunk driver.",
       "Our new teacher is more lenient about late homework."
+    ]
+  },
+  {
+    "id": "lens",
+    "word": "lens",
+    "pronunciation": "/lenz/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A curved piece of glass or plastic used in glasses and cameras."
+    ],
+    "examples": [
+      "There was dust on the camera lens, so the photo was not clear.",
+      "One lens fell out of my glasses when I dropped them."
     ]
   },
   {
@@ -516,6 +701,35 @@
     ]
   },
   {
+    "id": "levy",
+    "word": "levy",
+    "pronunciation": "/ˈlevi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Extra money that people or companies must pay, such as a tax."
+    ],
+    "examples": [
+      "The council added a small levy on hotel rooms.",
+      "A new levy on plastic bags will help to pay for recycling."
+    ]
+  },
+  {
+    "id": "lexicon",
+    "word": "lexicon",
+    "pronunciation": "/ˈleksɪkən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "All the words used in a language, subject or group.",
+      "A book that lists words and their meanings."
+    ],
+    "examples": [
+      "New technology adds many words to the English lexicon.",
+      "He used an old Greek lexicon to find the word."
+    ]
+  },
+  {
     "id": "liable",
     "word": "liable",
     "pronunciation": "/ˈlaɪəbl/",
@@ -531,6 +745,49 @@
     ]
   },
   {
+    "id": "liaison",
+    "word": "liaison",
+    "pronunciation": "/liˈeɪzn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Communication between groups that work together.",
+      "A person who helps two groups communicate with each other."
+    ],
+    "examples": [
+      "Better liaison between the police and schools could keep children safer.",
+      "She is the liaison between the hospital and patients' families."
+    ]
+  },
+  {
+    "id": "lichen",
+    "word": "lichen",
+    "pronunciation": "/ˈlaɪkən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A slow-growing living thing that often covers rocks, walls and trees."
+    ],
+    "examples": [
+      "Yellow lichen covered the old stone wall.",
+      "Some types of lichen grow only where the air is clean."
+    ]
+  },
+  {
+    "id": "lien",
+    "word": "lien",
+    "pronunciation": "/ˈliːən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A legal right over someone's property until they pay what they owe."
+    ],
+    "examples": [
+      "The garage has a lien on the car until its owner pays for the repairs.",
+      "When he did not pay his taxes, a lien was put on his house."
+    ]
+  },
+  {
     "id": "lifestyle",
     "word": "lifestyle",
     "pronunciation": "/ˈlaɪfstaɪl/",
@@ -542,6 +799,32 @@
     "examples": [
       "Moving to the countryside gave us a much calmer lifestyle.",
       "Doctors say a healthy lifestyle can prevent many diseases."
+    ]
+  },
+  {
+    "id": "ligament",
+    "word": "ligament",
+    "pronunciation": "/ˈlɪgəmənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A strong band inside the body that joins bones together."],
+    "examples": [
+      "The footballer tore a ligament in his knee and missed the whole season.",
+      "Each ligament in your ankle helps to hold the bones in place."
+    ]
+  },
+  {
+    "id": "lighthouse",
+    "word": "lighthouse",
+    "pronunciation": "/ˈlaɪthaʊs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A tall building by the sea with a bright light that guides ships."
+    ],
+    "examples": [
+      "The light from the lighthouse helps ships at night.",
+      "We climbed to the top of the lighthouse and saw the sea."
     ]
   },
   {
@@ -566,6 +849,18 @@
     "examples": [
       "Regular exercise reduces the likelihood of heart disease.",
       "In all likelihood, the meeting will be postponed again."
+    ]
+  },
+  {
+    "id": "limbo",
+    "word": "limbo",
+    "pronunciation": "/ˈlɪmbəʊ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A state of not knowing what will happen next."],
+    "examples": [
+      "Without visas, the family is in limbo and cannot make any plans.",
+      "The building project is in limbo until the city finds more money."
     ]
   },
   {
@@ -642,6 +937,21 @@
     ]
   },
   {
+    "id": "liquidate",
+    "word": "liquidate",
+    "pronunciation": "/ˈlɪkwɪdeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To close a business and sell what it owns to pay its debts.",
+      "To sell something you own to get money."
+    ],
+    "examples": [
+      "The company could not pay its debts and had to be liquidated.",
+      "She had to liquidate some shares to buy her house."
+    ]
+  },
+  {
     "id": "litany",
     "word": "litany",
     "pronunciation": "/ˈlɪtəni/",
@@ -672,6 +982,21 @@
     ]
   },
   {
+    "id": "literally",
+    "word": "literally",
+    "pronunciation": "/ˈlɪtərəli/",
+    "partOfSpeech": "adverb",
+    "level": "intermediate",
+    "meanings": [
+      "Used to show that words mean exactly what they say.",
+      "Used to make what you are saying sound stronger."
+    ],
+    "examples": [
+      "The word 'biology' literally means the study of life.",
+      "I was so hungry that I could literally eat a horse."
+    ]
+  },
+  {
     "id": "litigious",
     "word": "litigious",
     "pronunciation": "/lɪˈtɪdʒəs/",
@@ -699,6 +1024,18 @@
     ]
   },
   {
+    "id": "liturgy",
+    "word": "liturgy",
+    "pronunciation": "/ˈlɪtədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The set words and actions used in a religious service."],
+    "examples": [
+      "The church's liturgy includes prayers that are hundreds of years old.",
+      "Parts of the liturgy are sung while everyone stands."
+    ]
+  },
+  {
     "id": "livelihood",
     "word": "livelihood",
     "pronunciation": "/ˈlaɪvlihʊd/",
@@ -708,6 +1045,32 @@
     "examples": [
       "Fishing has been the livelihood of this village for centuries.",
       "The drought threatened the livelihood of thousands of farmers."
+    ]
+  },
+  {
+    "id": "lively",
+    "word": "lively",
+    "pronunciation": "/ˈlaɪvli/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Full of energy and interest."],
+    "examples": [
+      "The market is lively on Saturdays, with music and street food.",
+      "She is a lively child who loves to dance."
+    ]
+  },
+  {
+    "id": "lizard",
+    "word": "lizard",
+    "pronunciation": "/ˈlɪzəd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small animal with dry skin, four short legs and a long tail."
+    ],
+    "examples": [
+      "A green lizard was sitting on the warm wall.",
+      "The lizard ran under a rock when it saw us."
     ]
   },
   {
@@ -726,6 +1089,18 @@
     ]
   },
   {
+    "id": "loathe",
+    "word": "loathe",
+    "pronunciation": "/ləʊð/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To hate someone or something very much."],
+    "examples": [
+      "I loathe getting up early on cold mornings.",
+      "The two men loathed each other and never spoke."
+    ]
+  },
+  {
     "id": "lobby",
     "word": "lobby",
     "pronunciation": "/ˈlɒbi/",
@@ -741,6 +1116,18 @@
     ]
   },
   {
+    "id": "lobster",
+    "word": "lobster",
+    "pronunciation": "/ˈlɒbstə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A sea animal with a hard shell and two large claws."],
+    "examples": [
+      "A lobster uses its big claws to catch food.",
+      "He ordered lobster, the most expensive dish on the menu."
+    ]
+  },
+  {
     "id": "local",
     "word": "local",
     "pronunciation": "/ˈləʊkl/",
@@ -752,6 +1139,18 @@
     "examples": [
       "We buy our vegetables from a local farm shop.",
       "The local newspaper reported on the new cycle path."
+    ]
+  },
+  {
+    "id": "lock",
+    "word": "lock",
+    "pronunciation": "/lɒk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To close something with a key so others cannot open it."],
+    "examples": [
+      "Remember to lock the door when you leave.",
+      "She locked her bike outside the shop."
     ]
   },
   {
@@ -801,6 +1200,21 @@
     ]
   },
   {
+    "id": "longevity",
+    "word": "longevity",
+    "pronunciation": "/lɒnˈdʒevəti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A long life, or how long someone lives.",
+      "How long something lasts or stays successful."
+    ],
+    "examples": [
+      "The village is known for the longevity of its people.",
+      "Good care adds to the longevity of your shoes."
+    ]
+  },
+  {
     "id": "loophole",
     "word": "loophole",
     "pronunciation": "/ˈluːphəʊl/",
@@ -824,6 +1238,20 @@
     "examples": [
       "Our loquacious taxi driver told us his whole life story.",
       "He is usually quiet, but becomes loquacious when the topic is football."
+    ]
+  },
+  {
+    "id": "lottery",
+    "word": "lottery",
+    "pronunciation": "/ˈlɒtəri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A game in which people buy numbers and can win a lot of money."
+    ],
+    "examples": [
+      "She won a million pounds in the lottery and bought a farm.",
+      "He buys a lottery ticket every Friday but has never won."
     ]
   },
   {
@@ -908,6 +1336,21 @@
     ]
   },
   {
+    "id": "lukewarm",
+    "word": "lukewarm",
+    "pronunciation": "/ˌluːkˈwɔːm/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Only a little warm, often when it should be hot.",
+      "Not very interested or excited."
+    ],
+    "examples": [
+      "I was late for breakfast, so my tea was lukewarm.",
+      "His plan got a lukewarm response, and few people liked it."
+    ]
+  },
+  {
     "id": "lull",
     "word": "lull",
     "pronunciation": "/lʌl/",
@@ -934,6 +1377,18 @@
     "examples": [
       "The watch has luminous hands so you can read it at night.",
       "Cyclists should wear a luminous jacket after dark."
+    ]
+  },
+  {
+    "id": "lung",
+    "word": "lung",
+    "pronunciation": "/lʌŋ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["One of two parts inside your chest that you use to breathe."],
+    "examples": [
+      "Smoking is bad for your lungs.",
+      "The doctor found a problem in his left lung."
     ]
   },
   {

@@ -46,17 +46,26 @@ each file readable, make diffs small, and let several agents write in parallel
 without duplicating words. The Zod schema is the contract for tests, agents
 and the future ingestion script. The library is bundled into its own
 `vocabulary-library` chunk, loaded only by Today and Preferences and cached
-separately from app code. It is about 200 KB gzipped, so the chunk-size warning
+separately from app code. It is about 320 KB gzipped, so the chunk-size warning
 limit is raised to fit it.
 
 ## Original, AI-written vocabulary content
 
-The roughly 2,000 entries were written by AI agents for this project following
-the `vocabulary-library` skill, then checked automatically for structure,
-formatting, duplicates, IPA symbols and headword use. Nothing was copied from a
-dictionary or dataset. Spelling and pronunciation are British (Standard
-Southern British IPA). Until an AI-backed ingestion script exists, agents grow
-the library with the skill. The script must reuse `vocabularyWordSchema`.
+The library's more than 3,300 entries were written by AI agents for this
+project following the `vocabulary-library` skill, then checked automatically
+for structure, formatting, duplicates, IPA symbols and headword use. Nothing was
+copied from a dictionary or dataset. Spelling and pronunciation are British
+(Standard Southern British IPA). Until an AI-backed ingestion script exists,
+agents grow the library with the skill. The script must reuse
+`vocabularyWordSchema`.
+
+The first 2,016 words were chosen without research. For the next 1,345, the
+owner asked for words to be researched online first, and for every meaning to be
+easy for a beginner, even at the hardest level. They came from published word
+lists and glossaries, which were used only to find and check words. Most went to
+Professional and Advanced, the smallest levels. Every level now has at least 678
+words, enough for two months at 10 a day without repeats. The first 2,016
+meanings haven't been rewritten for beginners.
 
 ## Meanings are always a list
 
@@ -66,12 +75,25 @@ avoids `string | string[]` unions.
 
 ## Random selection per UTC day
 
-`loadDailyWords` saves one random selection per UTC day and draws a new one when
-the day, the words-per-day count or the library changes. Changing the count
-saves it and draws the new words at once. `useDailyWords()` reads the saved
-words, so every component using it updates by itself. Nothing is refetched, and
-there is never a moment without words. No seeding, repetition prevention or
-local-midnight handling yet.
+`loadDailyWords` saves one random selection per UTC day. It draws a new one when
+the day changes, or if a saved word is no longer in the library.
+`useDailyWords()` reads the saved words, so every component using it updates by
+itself. Nothing is refetched, and there is never a moment without words. No
+seeding, repetition prevention or local-midnight handling yet.
+
+Words come from the reader's level: Beginner, Intermediate, Advanced or
+Professional. Mix uses every level, and is also the level for anything saved
+before levels were added.
+
+Changing the number of words used to replace today's words at once. That lost
+the reader's place, so the owner chose a simpler rule: today's words stay the
+same, and changes take effect the next day. In Preferences, changing the number
+or level shows a Save button. Saving doesn't load any words, and a toast says
+when the change takes effect. If someone opens Preferences before Today on a new
+day, `saveForTomorrow()` picks that day's words first, so the toast is always
+right. Today's words-a-day button was removed, because it could no longer change
+today's words. Finishing onboarding is the one exception. It clears any words
+saved before it, so the first words match the answers.
 
 ## dayjs for every date
 
@@ -159,6 +181,57 @@ one gives a 404 instead of the home page. Their names change with their
 contents, so browsers can keep them for a year. `.vercelignore` stays at the
 root and limits the files to what the build needs.
 
+## Onboarding before every page
+
+At first, new readers got one word a day by default. Now they choose how many
+words they get and their level before they see any page or word, so neither is
+chosen for them. Sounds are asked too, but start switched on. The theme was also
+a question at first. The owner wanted it as an icon in the top right corner
+instead, so people can change it at any point. The screens follow the board's
+"First open" section, with level and sounds added, the Ten words and Mix
+options, and a step count.
+
+The root route's `beforeLoad` checks this before any loader runs, so Today can't
+pick words early. It looks at the matched route instead of the address. An early
+version compared addresses, and `/onboarding/` redirected to itself until the
+page froze. Nothing about words is saved until the last step, so someone who
+leaves early starts again. The theme and sounds are saved as soon as they are
+chosen, as they are in Preferences. `vocab:onboarded` records that the reader
+has finished. Anyone who used Vocab before this is asked once too.
+
+The owner found the background too plain, and chose faint flowing lines over
+rings. They are one picture used as a CSS mask, so they need no JavaScript and
+take their colour from the theme. In the first drafts, they were squashed and
+dimmed behind the text, so phones hardly showed them. Now the picture is never
+narrower than 56rem, so phones show its left side curving through the space
+below the choices. The bar around the main button used to have a solid
+background, which cut the lines off. It now has one only on short screens, where
+the choices scroll behind it.
+
+## A theme that spreads from the button
+
+The owner wanted switching themes to feel sleek. The browser's View Transitions
+API keeps a picture of the old theme on screen, while the new one spreads out
+from the pressed button with a soft edge. Both the onboarding icon and the
+Appearance setting use it. It needs no library, and only one CSS value is
+animated. In Chrome, it ran at 60 frames a second even with the CPU slowed six
+times. The theme is saved inside `flushSync`, so React updates the page before
+the browser takes the second picture. With reduced motion, or in older browsers,
+the theme changes straight away.
+
+## Presses that spring back
+
+The owner found button presses jerky. Cards and theme tiles had their own
+transition classes, which replaced the animation in `press`, so they jumped
+between sizes. Those classes now belong only to the choices that don't use
+`press`. A press now shrinks in 50ms and springs back, and round buttons shrink
+further.
+
+A hook that made short presses last longer was tried, but the owner found it too
+complicated. `press` is now CSS only. In Chrome, touch taps of 50ms and 90ms
+showed the whole press. Mouse clicks of 60ms or longer showed all or most of it.
+A trackpad tap can be shorter than that, and may not show.
+
 ## Native-app design
 
 `design/vocab-app.html` is the approved board: a floating glass tab bar,
@@ -175,8 +248,8 @@ card to turn it over.
 
 Each word has its own flower, drawn from its letters: each letter is a petal,
 and the part of speech sets the petal's shape. The header is one compact row
-with a small flower that fills as words are finished, and the words-a-day
-button. The board ends in a garden, but the owner found that too complicated, so
+with a small flower that fills as words are finished, and a short title. The
+board ends in a garden, but the owner found that too complicated, so
 Today ends with a simple message and a Replay button. The board's row of seeds
 was also dropped.
 
@@ -220,7 +293,14 @@ sprite sheets, so they would have replaced Vee's look.
 `AdaptiveSheet` renders vaul's drawer (drag to dismiss, iOS-style motion) on
 touch layouts and a Radix dialog on desktop, with one API and the trigger
 inside it so focus returns where it started. Vaul leaves focus behind the sheet
-by default, so `Drawer` turns on `autoFocus`.
+by default, so `Drawer` turns on `autoFocus`. Every sheet uses it, so scrolling
+and the sheet's shape are handled in one place.
+
+The floating sheet's rounded corners match an iPhone's screen, but look wrong on
+Android. There, the drawer fills the width and sits flat on the bottom edge, with
+only its top corners rounded, as in Android's own apps. CSS can't tell the two
+apart, so `isAndroid()` checks the browser's user agent. An Android browser
+asking for the desktop site hides that, so it gets the floating sheet.
 
 Toasts are Sonner's own, called with `toast.success()`, `toast.info()` and
 `toast.error()`. An earlier version drew its own pill with `toast.custom()`,

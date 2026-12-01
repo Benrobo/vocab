@@ -255,6 +255,7 @@
   --animate-doze: doze 2.6s ease-in-out infinite;
   --animate-breathe: breathe 4.2s ease-in-out infinite;
   --animate-blink: blink 8s ease-in-out infinite;
+  --animate-wave: wave 0.6s ease-in-out 0.6s 4;
   --animate-flower-turn: flower-turn 120s linear infinite;
 
   @keyframes speak-ring {
@@ -391,6 +392,12 @@
       scale: 1 0.1;
     }
   }
+
+  @keyframes wave {
+    50% {
+      rotate: 16deg;
+    }
+  }
 }
 
 @theme inline {
@@ -404,21 +411,18 @@
 }
 
 @utility press {
-  transition-property: scale, background-color, color, box-shadow, opacity;
-  transition-duration: 460ms, 200ms, 200ms, 200ms, 200ms;
-  transition-timing-function: var(--ease-spring), ease, ease, ease, ease;
+  transition:
+    scale 600ms var(--ease-spring),
+    background-color 200ms,
+    color 200ms,
+    box-shadow 200ms,
+    opacity 200ms;
 
-  &:active:not(:disabled) {
-    scale: 0.96;
-    transition-duration: 110ms, 200ms, 200ms, 200ms, 200ms;
-    transition-timing-function: var(--ease-out-soft), ease, ease, ease, ease;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    transition-duration: 1ms;
-
+  @media (prefers-reduced-motion: no-preference) {
     &:active:not(:disabled) {
-      scale: 1;
+      scale: var(--press-scale, 0.95);
+      transition-duration: 50ms;
+      transition-timing-function: ease-out;
     }
   }
 }
@@ -493,6 +497,11 @@
     scale(var(--petal-width), var(--petal-length));
 }
 
+@utility flowing-lines {
+  background-color: var(--color-foreground);
+  mask: url("./flowing-lines.svg") 0 0 / max(100%, 56rem) 100%;
+}
+
 @utility scrollbar-none {
   scrollbar-width: none;
 
@@ -511,6 +520,37 @@
 
 [data-appearance="dark"] {
   color-scheme: dark;
+}
+
+@property --spread {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+  mask-image: radial-gradient(
+    circle at var(--spread-x) var(--spread-y),
+    #000000 calc(var(--spread) * 0.7),
+    transparent var(--spread)
+  );
+  animation: appearance-spread 1200ms cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+@keyframes appearance-spread {
+  to {
+    --spread: 210vmax;
+  }
 }
 
 @layer base {

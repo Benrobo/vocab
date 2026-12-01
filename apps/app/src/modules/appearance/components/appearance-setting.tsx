@@ -1,10 +1,13 @@
-import { Tick02Icon } from "@hugeicons/core-free-icons";
-import { HugeiconsIcon } from "@hugeicons/react";
-import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import {
+  ToggleGroup,
+  ToggleGroupCheck,
+  ToggleGroupItem,
+} from "@/components/ui/toggle-group";
 import { useSound } from "@/hooks/use-sound";
 import {
   type Appearance,
   useAppearance,
+  useSwitchAppearance,
 } from "@/modules/appearance/hooks/use-appearance";
 import { cn } from "@/utils/cn";
 
@@ -20,15 +23,14 @@ type ThemeScreenProps = {
 };
 
 export function AppearanceSetting() {
-  const [appearance, saveAppearance] = useAppearance();
+  const [appearance] = useAppearance();
+  const switchAppearance = useSwitchAppearance();
   const playSound = useSound();
 
-  function changeAppearance(newValue: string) {
-    const option = APPEARANCE_OPTIONS.find(({ value }) => value === newValue);
-
-    if (option && option.value !== appearance) {
+  function changeAppearance(newAppearance: Appearance, tile: HTMLElement) {
+    if (newAppearance !== appearance) {
       playSound("select");
-      saveAppearance(option.value);
+      switchAppearance(newAppearance, tile);
     }
   }
 
@@ -39,25 +41,20 @@ export function AppearanceSetting() {
       size="auto"
       aria-label="Appearance"
       value={appearance}
-      onValueChange={changeAppearance}
       className="grid w-full grid-cols-3 p-3.5"
     >
       {APPEARANCE_OPTIONS.map((option) => (
         <ToggleGroupItem
           key={option.value}
           value={option.value}
+          onClick={(event) =>
+            changeAppearance(option.value, event.currentTarget)
+          }
           className="w-full"
         >
           <ThemePreview appearance={option.value} />
           <span className="inline-flex items-center gap-1.5">
-            <span className="grid size-4.5 place-items-center rounded-full text-brand-foreground inset-ring-[1.5px] inset-ring-input transition-colors duration-200 group-data-[state=on]/toggle:bg-brand group-data-[state=on]/toggle:inset-ring-0">
-              <HugeiconsIcon
-                icon={Tick02Icon}
-                strokeWidth={3}
-                className="size-3 opacity-0 group-data-[state=on]/toggle:opacity-100"
-                aria-hidden
-              />
-            </span>
+            <ToggleGroupCheck />
             {option.label}
           </span>
         </ToggleGroupItem>

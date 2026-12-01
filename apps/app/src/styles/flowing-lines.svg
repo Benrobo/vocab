@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none" fill="none" stroke="#000000">
+  <title>Flowing lines</title>
+  <style>path { vector-effect: non-scaling-stroke; }</style>
+  <path d="M-60 600C430 120 960 770 1500 -30" stroke-opacity="0.05" />
+  <path d="M-60 612C430 118 960 768 1500 -17" stroke-opacity="0.08" />
+  <path d="M-60 625C430 116 960 766 1500 -4" stroke-opacity="0.10" />
+  <path d="M-60 637C430 115 960 765 1500 9" stroke-opacity="0.12" />
+  <path d="M-60 650C430 113 960 763 1500 22" stroke-opacity="0.13" />
+  <path d="M-60 662C430 111 960 761 1500 35" stroke-opacity="0.15" />
+  <path d="M-60 675C430 109 960 759 1500 48" stroke-opacity="0.16" />
+  <path d="M-60 687C430 107 960 757 1500 61" stroke-opacity="0.17" />
+  <path d="M-60 699C430 105 960 755 1500 74" stroke-opacity="0.18" />
+  <path d="M-60 712C430 104 960 754 1500 87" stroke-opacity="0.19" />
+  <path d="M-60 724C430 102 960 752 1500 100" stroke-opacity="0.20" />
+  <path d="M-60 737C430 100 960 750 1500 113" stroke-opacity="0.21" />
+  <path d="M-60 749C430 98 960 748 1500 126" stroke-opacity="0.22" />
+  <path d="M-60 762C430 96 960 746 1500 139" stroke-opacity="0.22" />
+  <path d="M-60 774C430 95 960 745 1500 152" stroke-opacity="0.23" />
+  <path d="M-60 786C430 93 960 743 1500 165" stroke-opacity="0.23" />
+  <path d="M-60 799C430 91 960 741 1500 178" stroke-opacity="0.23" />
+  <path d="M-60 811C430 89 960 739 1500 192" stroke-opacity="0.23" />
+  <path d="M-60 824C430 87 960 737 1500 205" stroke-opacity="0.23" />
+  <path d="M-60 836C430 85 960 735 1500 218" stroke-opacity="0.23" />
+  <path d="M-60 848C430 84 960 734 1500 231" stroke-opacity="0.22" />
+  <path d="M-60 861C430 82 960 732 1500 244" stroke-opacity="0.22" />
+  <path d="M-60 873C430 80 960 730 1500 257" stroke-opacity="0.21" />
+  <path d="M-60 886C430 78 960 728 1500 270" stroke-opacity="0.20" />
+  <path d="M-60 898C430 76 960 726 1500 283" stroke-opacity="0.19" />
+  <path d="M-60 911C430 75 960 725 1500 296" stroke-opacity="0.18" />
+  <path d="M-60 923C430 73 960 723 1500 309" stroke-opacity="0.17" />
+  <path d="M-60 935C430 71 960 721 1500 322" stroke-opacity="0.16" />
+  <path d="M-60 948C430 69 960 719 1500 335" stroke-opacity="0.15" />
+  <path d="M-60 960C430 67 960 717 1500 348" stroke-opacity="0.13" />
+  <path d="M-60 973C430 65 960 715 1500 361" stroke-opacity="0.12" />
+  <path d="M-60 985C430 64 960 714 1500 374" stroke-opacity="0.10" />
+  <path d="M-60 998C430 62 960 712 1500 387" stroke-opacity="0.08" />
+  <path d="M-60 1010C430 60 960 710 1500 400" stroke-opacity="0.05" />
+</svg>

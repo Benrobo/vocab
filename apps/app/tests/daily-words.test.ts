@@ -1,8 +1,9 @@
-import { act, renderHook } from "@testing-library/react";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import { storage } from "@/lib/storage";
-import { loadDailyWords } from "@/modules/daily-words/daily-words";
-import { useDailyWords } from "@/modules/daily-words/hooks/use-daily-words";
+import {
+  loadDailyWords,
+  saveForTomorrow,
+} from "@/modules/daily-words/daily-words";
 import { dayjs } from "@/utils/date";
 
 const MORNING = dayjs.utc("2026-11-29T08:00:00Z");
@@ -15,14 +16,30 @@ describe("daily words", () => {
     storage.remove("vocab:daily-selection");
   });
 
-  test("are one word, or as many different words as the reader chose", () => {
-    expect(loadDailyWords(MORNING)).toHaveLength(1);
+  test("are all different, and match the reader's number and level", () => {
+    storage.set("vocab:learning-preferences", {
+      dailyWordCount: 10,
+      level: "professional",
+    });
 
-    storage.set("vocab:learning-preferences", { dailyWordCount: 10 });
+    const words = loadDailyWords(MORNING);
 
-    const wordIds = loadDailyWords(MORNING).map((word) => word.id);
+    expect(new Set(words.map((word) => word.id)).size).toBe(10);
+    expect(new Set(words.map((word) => word.level))).toEqual(
+      new Set(["professional"])
+    );
+  });
 
-    expect(new Set(wordIds).size).toBe(10);
+  test("only follow a change from the next day", () => {
+    saveForTomorrow({ dailyWordCount: 10, level: "professional" }, MORNING);
+    expect(loadDailyWords(EVENING)).toHaveLength(1);
+
+    const words = loadDailyWords(NEXT_MORNING);
+
+    expect(words).toHaveLength(10);
+    expect(new Set(words.map((word) => word.level))).toEqual(
+      new Set(["professional"])
+    );
   });
 
   test("are one word when the saved number is out of range", () => {
@@ -67,20 +84,5 @@ describe("daily words", () => {
 
     expect(word?.id).not.toBe("no-such-word");
     expect(otherWords).toEqual([]);
-  });
-
-  test("update everywhere when the reader changes the number", () => {
-    const words = loadDailyWords();
-    const { result } = renderHook(() => useDailyWords());
-
-    expect(result.current.words).toEqual(words);
-
-    act(() => result.current.changeWordCount(3));
-
-    expect(result.current.dailyWordCount).toBe(3);
-    expect(result.current.words).toHaveLength(3);
-    expect(storage.get("vocab:learning-preferences")).toEqual({
-      dailyWordCount: 3,
-    });
   });
 });

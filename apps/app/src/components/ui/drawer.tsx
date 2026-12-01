@@ -1,6 +1,12 @@
 import type { ComponentProps } from "react";
 import { Drawer as DrawerPrimitive } from "vaul";
 import { cn } from "@/utils/cn";
+import { isAndroid } from "@/utils/device";
+
+const ANDROID_SHAPE =
+  "inset-x-0 bottom-0 rounded-t-2xl pb-[calc(env(safe-area-inset-bottom)+1.375rem)]";
+const FLOATING_SHAPE =
+  "inset-x-2 bottom-2 rounded-sheet pb-[max(1.375rem,env(safe-area-inset-bottom))] after:hidden";
 
 function Drawer({ ...props }: ComponentProps<typeof DrawerPrimitive.Root>) {
   return <DrawerPrimitive.Root data-slot="drawer" autoFocus {...props} />;
@@ -48,7 +54,8 @@ function DrawerContent({
       <DrawerPrimitive.Content
         data-slot="drawer-content"
         className={cn(
-          "group/drawer-content fixed inset-x-2 bottom-2 z-50 mx-auto flex max-h-[calc(100dvh-4rem)] max-w-xl flex-col rounded-sheet bg-popover px-5.5 pb-[max(1.375rem,env(safe-area-inset-bottom))] text-popover-foreground shadow-sheet outline-none after:hidden",
+          "group/drawer-content fixed z-50 mx-auto flex max-h-[calc(100dvh-4rem)] max-w-xl flex-col bg-popover px-5.5 text-popover-foreground shadow-sheet outline-none",
+          isAndroid() ? ANDROID_SHAPE : FLOATING_SHAPE,
           className
         )}
         {...props}

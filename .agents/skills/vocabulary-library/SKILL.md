@@ -6,9 +6,10 @@ description: "Add, write, repair, rebalance or rebuild entries in the app's Engl
 # Vocabulary library
 
 The library is original content written for this project by AI agents following
-this skill. It is not taken from any dictionary or external dataset. Until an
-automated, AI-backed ingestion script exists, this skill is how the library is
-grown and maintained.
+this skill. New words are found and checked using published sources, but every
+meaning and example is written for this project. No text is taken from a
+dictionary or external dataset. Until an automated, AI-backed ingestion script
+exists, this skill is how the library is grown and maintained.
 
 ## Where things live
 
@@ -49,6 +50,20 @@ wins; update this skill in the same change.
 Keys appear in this order. Entries are sorted alphabetically. The file is plain
 JSON: double quotes and no trailing commas or comments.
 
+## Finding new words
+
+Research words online before writing any entries.
+
+1. List the words the library already has, so you don't repeat them:
+   `git grep -h '"word":' -- apps/app/src/modules/vocabulary/data/words`
+2. Collect words from several trusted published sources, such as CEFR word
+   lists, academic word lists, learner dictionaries and subject glossaries. Only
+   add a word you found in at least one of them.
+3. Use sources to find a word and check its level, sense or pronunciation. Never
+   use their text. Don't copy their meanings or examples, or reproduce a whole
+   list.
+4. If a site blocks or limits requests, stop and use another one.
+
 ## Writing each field
 
 - **word / id**: one lowercase word, letters a–z only; `id` equals `word`. No
@@ -67,10 +82,13 @@ JSON: double quotes and no trailing commas or comments.
   different, not a rewording. Each is one plain sentence (4–28 words), starts
   with a capital, ends with a full stop, and never uses the headword or a word
   starting with it. Verbs start "To …"; nouns read as a noun phrase; adjectives
-  describe a quality ("Feeling …", "Having …").
+  describe a quality ("Feeling …", "Having …"). At every level, a beginner must
+  understand it. Use everyday words, keep it short, and never explain a word
+  with a harder one.
 - **examples**: exactly two different sentences (6–26 words) that a fluent
   speaker would naturally say or write, and that make the meaning clear from
-  context. Each contains the headword spelled exactly as listed; a suffix is
+  context. Keep the other words simple, so the headword is the hardest one. Each
+  contains the headword spelled exactly as listed; a suffix is
   fine only if the headword's spelling stays intact ("borrowed", not "applied"
   for "apply"). When there are several meanings, the examples may show
   different ones. Vary subjects and settings; no real people, brands or
@@ -86,7 +104,7 @@ JSON: double quotes and no trailing commas or comments.
     literary or professional writing (obsequious, fiduciary, recalcitrant,
     obfuscate, sinecure).
   Distribution follows the words. Across the library, beginner is the largest
-  level and professional the smallest (roughly 34 / 31 / 23 / 12 per cent).
+  level and professional the smallest (roughly 27 / 27 / 26 / 20 per cent).
 
 ## Quality bar
 
@@ -111,4 +129,5 @@ pronunciation or sense, choose a different word rather than guess.
    library and `pnpm type-check`.
 5. Run `pnpm format` so the files match Biome's formatting.
 
-Report what changed: entries added or edited per letter and the level split.
+Report what changed: entries added or edited per letter, the level split, and
+the name and link of each source you used.

@@ -71,6 +71,20 @@
     ]
   },
   {
+    "id": "ideology",
+    "word": "ideology",
+    "pronunciation": "/ˌaɪdiˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A set of beliefs that a group or political system is based on."
+    ],
+    "examples": [
+      "The two parties share the same ideology but disagree about taxes.",
+      "Schools were used to teach the government's ideology to young people."
+    ]
+  },
+  {
     "id": "idiosyncratic",
     "word": "idiosyncratic",
     "pronunciation": "/ˌɪdiəsɪŋˈkrætɪk/",
@@ -98,6 +112,18 @@
     "examples": [
       "The factory machines stood idle during the long strike.",
       "Don't worry about his threats, they are just idle talk."
+    ]
+  },
+  {
+    "id": "idyllic",
+    "word": "idyllic",
+    "pronunciation": "/ɪˈdɪlɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very peaceful, pleasant and beautiful."],
+    "examples": [
+      "They spent an idyllic week on a quiet island with white beaches.",
+      "She had an idyllic childhood, playing in woods and swimming in rivers."
     ]
   },
   {
@@ -304,6 +330,33 @@
     ]
   },
   {
+    "id": "immortal",
+    "word": "immortal",
+    "pronunciation": "/ɪˈmɔːtl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Living for ever and never dying."],
+    "examples": [
+      "In the story, the magic water makes the queen immortal.",
+      "The Greek gods were immortal, but human heroes could die."
+    ]
+  },
+  {
+    "id": "immune",
+    "word": "immune",
+    "pronunciation": "/ɪˈmjuːn/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Not able to catch a certain illness.",
+      "Not affected by something."
+    ],
+    "examples": [
+      "Most people become immune to the disease after having it once.",
+      "After years on stage, she is immune to bad reviews."
+    ]
+  },
+  {
     "id": "immutable",
     "word": "immutable",
     "pronunciation": "/ɪˈmjuːtəbl/",
@@ -331,6 +384,18 @@
     ]
   },
   {
+    "id": "impair",
+    "word": "impair",
+    "pronunciation": "/ɪmˈpeə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To damage something or make it weaker."],
+    "examples": [
+      "Loud music can impair your hearing over time.",
+      "Lack of sleep impaired his ability to drive safely."
+    ]
+  },
+  {
     "id": "impartial",
     "word": "impartial",
     "pronunciation": "/ɪmˈpɑːʃl/",
@@ -342,6 +407,34 @@
     "examples": [
       "A judge must remain impartial throughout the trial.",
       "We need impartial advice from someone with nothing to gain."
+    ]
+  },
+  {
+    "id": "impasse",
+    "word": "impasse",
+    "pronunciation": "/ˈɪmpæs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A situation in which people cannot agree, so nothing can move forward."
+    ],
+    "examples": [
+      "The talks reached an impasse, and both sides went home angry.",
+      "To break the impasse, the company offered the workers more pay."
+    ]
+  },
+  {
+    "id": "impeachment",
+    "word": "impeachment",
+    "pronunciation": "/ɪmˈpiːtʃmənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A formal process of accusing a public official of a serious crime."
+    ],
+    "examples": [
+      "The president faced impeachment after he was accused of taking secret payments.",
+      "Some members called for the judge's impeachment, but they had no proof."
     ]
   },
   {
@@ -369,6 +462,32 @@
     ]
   },
   {
+    "id": "impede",
+    "word": "impede",
+    "pronunciation": "/ɪmˈpiːd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make it harder for someone or something to move or make progress."
+    ],
+    "examples": [
+      "Fallen trees impeded the fire engines on their way to the fire.",
+      "Too little sleep can impede a child's progress at school."
+    ]
+  },
+  {
+    "id": "impending",
+    "word": "impending",
+    "pronunciation": "/ɪmˈpendɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Going to happen very soon, especially something bad."],
+    "examples": [
+      "Dark clouds warned us of the impending storm.",
+      "He could not sleep because of his impending exams."
+    ]
+  },
+  {
     "id": "imperative",
     "word": "imperative",
     "pronunciation": "/ɪmˈperətɪv/",
@@ -378,6 +497,33 @@
     "examples": [
       "It is imperative that patients take the full course of medicine.",
       "Clear communication is imperative during an emergency."
+    ]
+  },
+  {
+    "id": "impervious",
+    "word": "impervious",
+    "pronunciation": "/ɪmˈpɜːviəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Not changed or hurt by something.",
+      "Not letting water or gas pass through."
+    ],
+    "examples": [
+      "He seemed impervious to the cold and wore only a T-shirt.",
+      "The roof is covered with a material that is impervious to rain."
+    ]
+  },
+  {
+    "id": "impetuous",
+    "word": "impetuous",
+    "pronunciation": "/ɪmˈpetʃuəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Acting quickly, without thinking carefully first."],
+    "examples": [
+      "In an impetuous moment, she left her job and bought a boat.",
+      "He is too impetuous to read a contract before signing it."
     ]
   },
   {
@@ -392,6 +538,32 @@
     "examples": [
       "The flood gave fresh impetus to plans for better drainage.",
       "Winning the grant provided the impetus the project badly needed."
+    ]
+  },
+  {
+    "id": "implacable",
+    "word": "implacable",
+    "pronunciation": "/ɪmˈplækəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Having strong negative feelings or opinions that cannot be changed."
+    ],
+    "examples": [
+      "The king had an implacable enemy who turned down every offer of peace.",
+      "We begged her to change her mind, but she was implacable."
+    ]
+  },
+  {
+    "id": "implement",
+    "word": "implement",
+    "pronunciation": "/ˈɪmplɪment/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To start using a plan, law or system."],
+    "examples": [
+      "The school will implement its new phone rules in September.",
+      "The plan looked good, but it was never implemented."
     ]
   },
   {
@@ -452,6 +624,18 @@
     ]
   },
   {
+    "id": "impromptu",
+    "word": "impromptu",
+    "pronunciation": "/ɪmˈprɒmptjuː/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Done without any planning."],
+    "examples": [
+      "We had an impromptu picnic because the sun came out.",
+      "She gave an impromptu speech when she won the prize."
+    ]
+  },
+  {
     "id": "improve",
     "word": "improve",
     "pronunciation": "/ɪmˈpruːv/",
@@ -461,6 +645,21 @@
     "examples": [
       "Reading every day will improve your vocabulary.",
       "The weather improved in the afternoon, so we went to the beach."
+    ]
+  },
+  {
+    "id": "improvise",
+    "word": "improvise",
+    "pronunciation": "/ˈɪmprəvaɪz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To make or do something without a plan, using what you have.",
+      "To play music or act without preparing the notes or words."
+    ],
+    "examples": [
+      "We had no tent, so we improvised one with sticks and a sheet.",
+      "The actor forgot his lines and had to improvise."
     ]
   },
   {
@@ -493,6 +692,18 @@
     ]
   },
   {
+    "id": "impunity",
+    "word": "impunity",
+    "pronunciation": "/ɪmˈpjuːnəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Freedom from punishment when you do something wrong."],
+    "examples": [
+      "With no police in the area, thieves robbed shops with impunity.",
+      "Nobody should be able to break the law with impunity, however rich they are."
+    ]
+  },
+  {
     "id": "inadvertent",
     "word": "inadvertent",
     "pronunciation": "/ˌɪnədˈvɜːtənt/",
@@ -505,6 +716,33 @@
     ]
   },
   {
+    "id": "inane",
+    "word": "inane",
+    "pronunciation": "/ɪˈneɪn/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Silly, with no real meaning."],
+    "examples": [
+      "I turned off the television because the show was so inane.",
+      "He made an inane remark about the weather while everyone was crying."
+    ]
+  },
+  {
+    "id": "incendiary",
+    "word": "incendiary",
+    "pronunciation": "/ɪnˈsendiəri/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Made to start a fire.",
+      "Likely to make people very angry or violent."
+    ],
+    "examples": [
+      "An incendiary bomb set fire to the factory.",
+      "His incendiary speech made the crowd even angrier."
+    ]
+  },
+  {
     "id": "incentive",
     "word": "incentive",
     "pronunciation": "/ɪnˈsentɪv/",
@@ -514,6 +752,18 @@
     "examples": [
       "The bonus is an incentive for staff to meet their targets.",
       "Lower taxes give people an incentive to buy electric cars."
+    ]
+  },
+  {
+    "id": "inception",
+    "word": "inception",
+    "pronunciation": "/ɪnˈsepʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The start of an organisation, project or activity."],
+    "examples": [
+      "Since its inception ten years ago, the charity has built fifty schools.",
+      "She has led the project from its inception to its final day."
     ]
   },
   {
@@ -552,6 +802,58 @@
     "examples": [
       "Police are investigating an incident outside the stadium.",
       "The flight landed safely and without incident."
+    ]
+  },
+  {
+    "id": "incision",
+    "word": "incision",
+    "pronunciation": "/ɪnˈsɪʒn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A careful cut made in the body during an operation."],
+    "examples": [
+      "The doctor made a small incision and took out the piece of glass.",
+      "Keep the incision clean and dry until it heals."
+    ]
+  },
+  {
+    "id": "incisive",
+    "word": "incisive",
+    "pronunciation": "/ɪnˈsaɪsɪv/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Showing clear thinking and getting straight to the main point."
+    ],
+    "examples": [
+      "Her incisive questions showed that she had understood the problem.",
+      "He writes short, incisive articles about money."
+    ]
+  },
+  {
+    "id": "incite",
+    "word": "incite",
+    "pronunciation": "/ɪnˈsaɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To encourage people to do something violent, bad or against the law."
+    ],
+    "examples": [
+      "He was arrested for trying to incite violence in the street.",
+      "Her angry message incited people to break the shop windows."
+    ]
+  },
+  {
+    "id": "inclement",
+    "word": "inclement",
+    "pronunciation": "/ɪnˈklemənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Cold, wet or stormy, when describing the weather."],
+    "examples": [
+      "The outdoor concert will move inside in case of inclement weather.",
+      "Inclement weather, with snow and high winds, closed the airport."
     ]
   },
   {
@@ -596,6 +898,18 @@
     ]
   },
   {
+    "id": "incorrigible",
+    "word": "incorrigible",
+    "pronunciation": "/ɪnˈkɒrɪdʒəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Having bad habits that will never change."],
+    "examples": [
+      "My uncle is an incorrigible gossip who cannot keep a secret.",
+      "Even after ten warnings, the incorrigible boy kept arriving late."
+    ]
+  },
+  {
     "id": "increase",
     "word": "increase",
     "pronunciation": "/ɪnˈkriːs/",
@@ -610,6 +924,18 @@
     ]
   },
   {
+    "id": "incumbent",
+    "word": "incumbent",
+    "pronunciation": "/ɪnˈkʌmbənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The person who has an official job now."],
+    "examples": [
+      "The incumbent lost the vote, so the town has a new mayor.",
+      "Two people want to replace the incumbent as party leader."
+    ]
+  },
+  {
     "id": "indefatigable",
     "word": "indefatigable",
     "pronunciation": "/ˌɪndɪˈfætɪgəbl/",
@@ -619,6 +945,35 @@
     "examples": [
       "The indefatigable volunteers worked through the night to fill sandbags.",
       "She was an indefatigable campaigner for cleaner rivers."
+    ]
+  },
+  {
+    "id": "indelible",
+    "word": "indelible",
+    "pronunciation": "/ɪnˈdeləbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "So strong that you cannot forget it.",
+      "Impossible to wash off or remove, like some ink."
+    ],
+    "examples": [
+      "Her first trip to Africa left an indelible memory.",
+      "He wrote his name on the bag with an indelible pen."
+    ]
+  },
+  {
+    "id": "indemnify",
+    "word": "indemnify",
+    "pronunciation": "/ɪnˈdemnɪfaɪ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To promise to pay someone if they lose money or something is damaged."
+    ],
+    "examples": [
+      "The contract says the builder must indemnify us for any damage.",
+      "The insurance company agreed to indemnify the shop against theft."
     ]
   },
   {
@@ -638,6 +993,21 @@
     ]
   },
   {
+    "id": "indictment",
+    "word": "indictment",
+    "pronunciation": "/ɪnˈdaɪtmənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An official paper that says someone is accused of a serious crime.",
+      "A sign that something is bad or wrong."
+    ],
+    "examples": [
+      "The indictment said that he had stolen money from the bank.",
+      "The long queues for food are an indictment of the government."
+    ]
+  },
+  {
     "id": "indifferent",
     "word": "indifferent",
     "pronunciation": "/ɪnˈdɪfrənt/",
@@ -653,6 +1023,21 @@
     ]
   },
   {
+    "id": "indigenous",
+    "word": "indigenous",
+    "pronunciation": "/ɪnˈdɪdʒənəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Belonging to the first people who lived in a place.",
+      "Naturally found in a place and not brought from elsewhere."
+    ],
+    "examples": [
+      "Indigenous people have lived in this forest for thousands of years.",
+      "The kangaroo is indigenous to Australia."
+    ]
+  },
+  {
     "id": "indignant",
     "word": "indignant",
     "pronunciation": "/ɪnˈdɪgnənt/",
@@ -662,6 +1047,18 @@
     "examples": [
       "She was indignant when the waiter suggested she hadn't paid.",
       "Indignant residents packed the hall to protest about the closure."
+    ]
+  },
+  {
+    "id": "indolent",
+    "word": "indolent",
+    "pronunciation": "/ˈɪndələnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Lazy and not wanting to work."],
+    "examples": [
+      "The indolent young man stayed in bed until noon every day.",
+      "Hot afternoons made us too indolent to do anything but lie in the shade."
     ]
   },
   {
@@ -692,6 +1089,60 @@
     ]
   },
   {
+    "id": "ineffable",
+    "word": "ineffable",
+    "pronunciation": "/ɪnˈefəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Too great or beautiful to describe in words."],
+    "examples": [
+      "She felt an ineffable joy when she held her baby for the first time.",
+      "Poets have tried for centuries to describe the ineffable beauty of the stars."
+    ]
+  },
+  {
+    "id": "inept",
+    "word": "inept",
+    "pronunciation": "/ɪˈnept/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not good at doing something, or not done well."],
+    "examples": [
+      "He is so inept at cooking that he burns toast.",
+      "The inept repair made the roof leak even more."
+    ]
+  },
+  {
+    "id": "inert",
+    "word": "inert",
+    "pronunciation": "/ɪˈnɜːt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not moving, or not able to move.",
+      "Not changing when mixed with other chemicals."
+    ],
+    "examples": [
+      "The snake lay inert on the rock, so I thought it was dead.",
+      "Helium is an inert gas, so it does not burn."
+    ]
+  },
+  {
+    "id": "inertia",
+    "word": "inertia",
+    "pronunciation": "/ɪˈnɜːʃə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A lack of energy or desire to act or change.",
+      "The way things stay still or keep moving until a force changes this."
+    ],
+    "examples": [
+      "Many people stay with the same bank out of inertia, not because it is good.",
+      "When a bus stops suddenly, inertia keeps your body moving forward."
+    ]
+  },
+  {
     "id": "inevitable",
     "word": "inevitable",
     "pronunciation": "/ɪnˈevɪtəbl/",
@@ -704,6 +1155,42 @@
     ]
   },
   {
+    "id": "inexorable",
+    "word": "inexorable",
+    "pronunciation": "/ɪnˈeksərəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Going on in a way that nothing can stop or change."],
+    "examples": [
+      "Nothing could stop the inexorable rise of the sea.",
+      "He tried to ignore the inexorable passing of time."
+    ]
+  },
+  {
+    "id": "infallible",
+    "word": "infallible",
+    "pronunciation": "/ɪnˈfæləbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Never wrong and never making mistakes."],
+    "examples": [
+      "Even the best doctors are not infallible, so ask for a second opinion.",
+      "Grandma has an infallible way to stop onions from making her cry."
+    ]
+  },
+  {
+    "id": "infant",
+    "word": "infant",
+    "pronunciation": "/ˈɪnfənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A baby or a very young child."],
+    "examples": [
+      "The infant slept in his mother's arms.",
+      "An infant cannot eat hard food."
+    ]
+  },
+  {
     "id": "infection",
     "word": "infection",
     "pronunciation": "/ɪnˈfekʃn/",
@@ -713,6 +1200,32 @@
     "examples": [
       "Keep the cut clean to prevent infection.",
       "The doctor prescribed antibiotics for her ear infection."
+    ]
+  },
+  {
+    "id": "infer",
+    "word": "infer",
+    "pronunciation": "/ɪnˈfɜː/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To decide that something is probably true from what you know."
+    ],
+    "examples": [
+      "From his wet coat, I inferred that it was raining outside.",
+      "What can we infer about the girl from her letter?"
+    ]
+  },
+  {
+    "id": "inferno",
+    "word": "inferno",
+    "pronunciation": "/ɪnˈfɜːnəʊ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A very large and dangerous fire."],
+    "examples": [
+      "Within minutes, the small fire had become an inferno.",
+      "Firefighters worked all night to control the inferno at the factory."
     ]
   },
   {
@@ -743,6 +1256,20 @@
     ]
   },
   {
+    "id": "influx",
+    "word": "influx",
+    "pronunciation": "/ˈɪnflʌks/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A large number of people or things arriving at the same time."
+    ],
+    "examples": [
+      "The beach town gets an influx of tourists every summer.",
+      "The shop had an influx of orders just before the holidays."
+    ]
+  },
+  {
     "id": "inform",
     "word": "inform",
     "pronunciation": "/ɪnˈfɔːm/",
@@ -752,6 +1279,33 @@
     "examples": [
       "Please inform reception if you need a late checkout.",
       "We were informed that the train had been cancelled."
+    ]
+  },
+  {
+    "id": "infraction",
+    "word": "infraction",
+    "pronunciation": "/ɪnˈfrækʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["An act of breaking a rule or law."],
+    "examples": [
+      "Chewing gum in class was a minor infraction of the school rules.",
+      "Each parking infraction costs the driver fifty pounds."
+    ]
+  },
+  {
+    "id": "ingenious",
+    "word": "ingenious",
+    "pronunciation": "/ɪnˈdʒiːniəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Very clever and full of new ideas.",
+      "Made or planned in a clever new way."
+    ],
+    "examples": [
+      "The ingenious boy built a radio from old parts.",
+      "It was an ingenious plan, and it worked perfectly."
     ]
   },
   {
@@ -782,6 +1336,36 @@
     ]
   },
   {
+    "id": "inherit",
+    "word": "inherit",
+    "pronunciation": "/ɪnˈherɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To get money or things from someone after they die.",
+      "To be born with something your parents or family have, such as eye colour."
+    ],
+    "examples": [
+      "She will inherit the house from her grandmother.",
+      "He inherited his father's blue eyes and big smile."
+    ]
+  },
+  {
+    "id": "inhibit",
+    "word": "inhibit",
+    "pronunciation": "/ɪnˈhɪbɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To stop something from happening or make it slower.",
+      "To make someone too shy or nervous to act naturally."
+    ],
+    "examples": [
+      "Cold temperatures inhibit the growth of many plants.",
+      "Having his boss in the room inhibited him, so he said very little."
+    ]
+  },
+  {
     "id": "inimical",
     "word": "inimical",
     "pronunciation": "/ɪˈnɪmɪkl/",
@@ -809,6 +1393,20 @@
     ]
   },
   {
+    "id": "injunction",
+    "word": "injunction",
+    "pronunciation": "/ɪnˈdʒʌŋkʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A court order that says someone must do or not do something."
+    ],
+    "examples": [
+      "The judge gave an injunction to stop the company cutting down trees.",
+      "She got an injunction to keep him away from her home."
+    ]
+  },
+  {
     "id": "injury",
     "word": "injury",
     "pronunciation": "/ˈɪndʒəri/",
@@ -830,6 +1428,30 @@
     "examples": [
       "My pen leaked and left blue ink all over my shirt pocket.",
       "The printer has run out of black ink again."
+    ]
+  },
+  {
+    "id": "inkling",
+    "word": "inkling",
+    "pronunciation": "/ˈɪŋklɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A small idea that something might be true or might happen."],
+    "examples": [
+      "I had no inkling that my friends were planning a surprise party.",
+      "Her quick look at him gave us an inkling of the truth."
+    ]
+  },
+  {
+    "id": "inmate",
+    "word": "inmate",
+    "pronunciation": "/ˈɪnmeɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person who is kept in a prison."],
+    "examples": [
+      "Each inmate spends most of the day in a small cell.",
+      "One former inmate now helps other people who leave prison."
     ]
   },
   {
@@ -860,6 +1482,71 @@
     "examples": [
       "The jury decided he was innocent and he walked free.",
       "It was an innocent question, but she seemed offended."
+    ]
+  },
+  {
+    "id": "innocuous",
+    "word": "innocuous",
+    "pronunciation": "/ɪˈnɒkjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not harmful or likely to upset anyone."],
+    "examples": [
+      "Most spiders in this country are innocuous and do not bite people.",
+      "He was surprised when his innocuous question made her angry."
+    ]
+  },
+  {
+    "id": "innovation",
+    "word": "innovation",
+    "pronunciation": "/ˌɪnəˈveɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A new idea, product or way of doing something.",
+      "The use of new ideas or ways of doing things."
+    ],
+    "examples": [
+      "The electric car is an important innovation.",
+      "The company is known for innovation and clever ideas."
+    ]
+  },
+  {
+    "id": "innuendo",
+    "word": "innuendo",
+    "pronunciation": "/ˌɪnjuˈendəʊ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["An indirect remark that suggests something rude or unkind."],
+    "examples": [
+      "The newspaper used innuendo to make its readers think he had lied.",
+      "Her jokes were full of innuendo, and some people found them rude."
+    ]
+  },
+  {
+    "id": "insatiable",
+    "word": "insatiable",
+    "pronunciation": "/ɪnˈseɪʃəbl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Always wanting more and never satisfied."],
+    "examples": [
+      "She has an insatiable appetite for books and reads three a week.",
+      "His insatiable need for money led him to steal."
+    ]
+  },
+  {
+    "id": "inscrutable",
+    "word": "inscrutable",
+    "pronunciation": "/ɪnˈskruːtəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Very hard to understand, so you cannot tell what someone thinks or feels."
+    ],
+    "examples": [
+      "Her inscrutable smile gave nothing away.",
+      "The cat looked at me with an inscrutable face."
     ]
   },
   {
@@ -898,6 +1585,66 @@
     "examples": [
       "The documentary gives a fascinating insight into life on a submarine.",
       "Her years as a nurse gave her real insight into patients' fears."
+    ]
+  },
+  {
+    "id": "insinuate",
+    "word": "insinuate",
+    "pronunciation": "/ɪnˈsɪnjueɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To suggest something bad without saying it directly."],
+    "examples": [
+      "Are you trying to insinuate that I took the money?",
+      "The article insinuated that the player had cheated."
+    ]
+  },
+  {
+    "id": "insipid",
+    "word": "insipid",
+    "pronunciation": "/ɪnˈsɪpɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Having almost no taste.", "Dull and not at all interesting."],
+    "examples": [
+      "The soup was thin and insipid, so I added salt and pepper.",
+      "It was an insipid film with no jokes and no surprises."
+    ]
+  },
+  {
+    "id": "insolent",
+    "word": "insolent",
+    "pronunciation": "/ˈɪnsələnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very rude to someone you should respect."],
+    "examples": [
+      "The insolent boy shouted at his teacher and walked out.",
+      "His insolent reply made his grandmother very angry."
+    ]
+  },
+  {
+    "id": "insolvent",
+    "word": "insolvent",
+    "pronunciation": "/ɪnˈsɒlvənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Not having enough money to pay what you owe."],
+    "examples": [
+      "The airline became insolvent and could not pay its staff.",
+      "An insolvent company may have to sell everything it owns."
+    ]
+  },
+  {
+    "id": "insouciant",
+    "word": "insouciant",
+    "pronunciation": "/ɪnˈsuːsiənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Relaxed and not worried about anything."],
+    "examples": [
+      "While we panicked about the exam, he gave an insouciant smile.",
+      "She seemed insouciant about her debts and kept spending money."
     ]
   },
   {
@@ -961,6 +1708,20 @@
     ]
   },
   {
+    "id": "instigate",
+    "word": "instigate",
+    "pronunciation": "/ˈɪnstɪgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make something start, such as a fight or an official process."
+    ],
+    "examples": [
+      "Nobody knows who instigated the fight outside the club.",
+      "Local people managed to instigate changes to the road's speed limit."
+    ]
+  },
+  {
     "id": "instinct",
     "word": "instinct",
     "pronunciation": "/ˈɪnstɪŋkt/",
@@ -1006,6 +1767,46 @@
     ]
   },
   {
+    "id": "insular",
+    "word": "insular",
+    "pronunciation": "/ˈɪnsjələ/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Not interested in new people or ideas from outside your own group."
+    ],
+    "examples": [
+      "The village was insular and did not welcome new people.",
+      "Travel can help people become less insular."
+    ]
+  },
+  {
+    "id": "insulin",
+    "word": "insulin",
+    "pronunciation": "/ˈɪnsjəlɪn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A natural chemical in the body that controls sugar in the blood."
+    ],
+    "examples": [
+      "People whose bodies do not make insulin need to take it every day.",
+      "Insulin helps sugar move from the blood into the body's cells."
+    ]
+  },
+  {
+    "id": "insult",
+    "word": "insult",
+    "pronunciation": "/ɪnˈsʌlt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To say or do something rude that offends someone."],
+    "examples": [
+      "I did not mean to insult your cooking when I added salt.",
+      "He was told to leave for insulting the referee."
+    ]
+  },
+  {
     "id": "insurance",
     "word": "insurance",
     "pronunciation": "/ɪnˈʃʊərəns/",
@@ -1017,6 +1818,35 @@
     "examples": [
       "Our travel insurance covered the cost of the cancelled flights.",
       "Car insurance is much more expensive for young drivers."
+    ]
+  },
+  {
+    "id": "insurrection",
+    "word": "insurrection",
+    "pronunciation": "/ˌɪnsəˈrekʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A violent attempt by a group to take control of their country."
+    ],
+    "examples": [
+      "The army stopped the insurrection before the rebels reached the capital.",
+      "High bread prices led to an insurrection against the king."
+    ]
+  },
+  {
+    "id": "integrity",
+    "word": "integrity",
+    "pronunciation": "/ɪnˈtegrəti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Being honest and always doing what you believe is right.",
+      "Being whole and not damaged."
+    ],
+    "examples": [
+      "She is a leader of great integrity who never lies.",
+      "Engineers checked the integrity of the bridge after the flood."
     ]
   },
   {
@@ -1062,6 +1892,33 @@
     ]
   },
   {
+    "id": "interim",
+    "word": "interim",
+    "pronunciation": "/ˈɪntərɪm/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Lasting only until something permanent is ready."],
+    "examples": [
+      "An interim manager will run the team until a new one is found.",
+      "The report gives interim results, and the full study ends next year."
+    ]
+  },
+  {
+    "id": "interlude",
+    "word": "interlude",
+    "pronunciation": "/ˈɪntəluːd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A short time between two longer events or activities.",
+      "A short piece of music between parts of a show."
+    ],
+    "examples": [
+      "A sunny interlude between two storms let us go for a walk.",
+      "A piano played a gentle interlude while the actors changed their clothes."
+    ]
+  },
+  {
     "id": "international",
     "word": "international",
     "pronunciation": "/ˌɪntəˈnæʃnəl/",
@@ -1071,6 +1928,18 @@
     "examples": [
       "The airport handles both domestic and international flights.",
       "Our school has students from more than thirty countries, so it feels very international."
+    ]
+  },
+  {
+    "id": "internecine",
+    "word": "internecine",
+    "pronunciation": "/ˌɪntəˈniːsaɪn/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Happening between members of the same group or country."],
+    "examples": [
+      "Years of internecine fighting split the party into three groups.",
+      "The internecine war turned brother against brother."
     ]
   },
   {
@@ -1104,6 +1973,18 @@
     ]
   },
   {
+    "id": "intervene",
+    "word": "intervene",
+    "pronunciation": "/ˌɪntəˈviːn/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To step in to help or to stop something bad."],
+    "examples": [
+      "A teacher had to intervene when the boys started fighting.",
+      "The army intervened to help people after the earthquake."
+    ]
+  },
+  {
     "id": "interview",
     "word": "interview",
     "pronunciation": "/ˈɪntəvjuː/",
@@ -1116,6 +1997,47 @@
     "examples": [
       "I have a job interview at the bank on Thursday morning.",
       "The singer gave a rare interview to a local radio station."
+    ]
+  },
+  {
+    "id": "intestate",
+    "word": "intestate",
+    "pronunciation": "/ɪnˈtesteɪt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Having no will, which says who gets your things after you die."
+    ],
+    "examples": [
+      "He died intestate, so the law decided who got his house.",
+      "If you die intestate, your friends may not get anything."
+    ]
+  },
+  {
+    "id": "intimate",
+    "word": "intimate",
+    "pronunciation": "/ˈɪntɪmət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Having a very close relationship.",
+      "Very private and personal."
+    ],
+    "examples": [
+      "Only her most intimate friends knew that she was ill.",
+      "She wrote her most intimate thoughts in her diary."
+    ]
+  },
+  {
+    "id": "intimidate",
+    "word": "intimidate",
+    "pronunciation": "/ɪnˈtɪmɪdeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To frighten someone, often to make them do what you want."],
+    "examples": [
+      "The gang tried to intimidate shop owners into paying them money.",
+      "Do not let his loud voice intimidate you."
     ]
   },
   {
@@ -1133,6 +2055,18 @@
     ]
   },
   {
+    "id": "intrepid",
+    "word": "intrepid",
+    "pronunciation": "/ɪnˈtrepɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very brave and not afraid of danger."],
+    "examples": [
+      "The intrepid climbers reached the top in heavy snow.",
+      "The book is about an intrepid girl who sails around the world."
+    ]
+  },
+  {
     "id": "intricate",
     "word": "intricate",
     "pronunciation": "/ˈɪntrɪkət/",
@@ -1144,6 +2078,30 @@
     "examples": [
       "The carpet was woven with an intricate pattern of birds and flowers.",
       "The film has an intricate plot that rewards careful viewers."
+    ]
+  },
+  {
+    "id": "intrigue",
+    "word": "intrigue",
+    "pronunciation": "/ɪnˈtriːg/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To make someone very interested and want to know more."],
+    "examples": [
+      "The strange marks on the stone intrigued the scientists.",
+      "Stories about pirates have always intrigued me."
+    ]
+  },
+  {
+    "id": "intrinsic",
+    "word": "intrinsic",
+    "pronunciation": "/ɪnˈtrɪnzɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Being a basic and natural part of something."],
+    "examples": [
+      "Music is an intrinsic part of life in this village.",
+      "The old ring has little intrinsic value, but I love it."
     ]
   },
   {
@@ -1162,6 +2120,18 @@
     ]
   },
   {
+    "id": "introspection",
+    "word": "introspection",
+    "pronunciation": "/ˌɪntrəˈspekʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Careful thought about your own feelings and actions."],
+    "examples": [
+      "After much introspection, he saw that he had been unfair to his son.",
+      "A quiet week alone gave her time for introspection."
+    ]
+  },
+  {
     "id": "intuitive",
     "word": "intuitive",
     "pronunciation": "/ɪnˈtjuːɪtɪv/",
@@ -1174,6 +2144,48 @@
     "examples": [
       "She had an intuitive sense that something was wrong at home.",
       "The new software is so intuitive that nobody needed training."
+    ]
+  },
+  {
+    "id": "inundate",
+    "word": "inundate",
+    "pronunciation": "/ˈɪnʌndeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To give or send someone more than they can deal with.",
+      "To cover an area with a lot of water."
+    ],
+    "examples": [
+      "After the advert, we were inundated with phone calls.",
+      "Heavy rain inundated the fields next to the river."
+    ]
+  },
+  {
+    "id": "invade",
+    "word": "invade",
+    "pronunciation": "/ɪnˈveɪd/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To enter a country with an army to take control of it.",
+      "To enter a place in large numbers, often causing problems."
+    ],
+    "examples": [
+      "The king sent ten thousand soldiers to invade the island.",
+      "Hundreds of ants invaded our kitchen last summer."
+    ]
+  },
+  {
+    "id": "invective",
+    "word": "invective",
+    "pronunciation": "/ɪnˈvektɪv/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Rude and angry words used to attack someone."],
+    "examples": [
+      "His speech was pure invective, full of insults and no ideas.",
+      "She answered the stream of invective from the crowd with a calm smile."
     ]
   },
   {
@@ -1192,6 +2204,18 @@
     ]
   },
   {
+    "id": "inventory",
+    "word": "inventory",
+    "pronunciation": "/ˈɪnvəntri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A list of all the things in a place."],
+    "examples": [
+      "We made an inventory of the furniture before moving house.",
+      "The shop checks its inventory every month to see what is missing."
+    ]
+  },
+  {
     "id": "invest",
     "word": "invest",
     "pronunciation": "/ɪnˈvest/",
@@ -1207,6 +2231,30 @@
     ]
   },
   {
+    "id": "inveterate",
+    "word": "inveterate",
+    "pronunciation": "/ɪnˈvetərət/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Always doing something and unlikely to stop."],
+    "examples": [
+      "He is an inveterate liar who even lies about his breakfast.",
+      "As an inveterate traveller, she always has a suitcase ready."
+    ]
+  },
+  {
+    "id": "invidious",
+    "word": "invidious",
+    "pronunciation": "/ɪnˈvɪdiəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Unfair or likely to make people angry or jealous."],
+    "examples": [
+      "She was in the invidious position of choosing which friend would lose his job.",
+      "It would be invidious to say which of my children is the cleverest."
+    ]
+  },
+  {
     "id": "invite",
     "word": "invite",
     "pronunciation": "/ɪnˈvaɪt/",
@@ -1219,6 +2267,21 @@
     "examples": [
       "We want to invite all our neighbours to the barbecue.",
       "Readers are invited to send their comments to the editor."
+    ]
+  },
+  {
+    "id": "invoke",
+    "word": "invoke",
+    "pronunciation": "/ɪnˈvəʊk/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To use a law or rule as a reason for doing something.",
+      "To ask a god or spirit for help."
+    ],
+    "examples": [
+      "The company may invoke this rule and end the contract early.",
+      "Farmers invoked the rain god when their fields were dry."
     ]
   },
   {
@@ -1258,6 +2321,47 @@
     "examples": [
       "The old gates are made of iron and have rusted badly.",
       "Be careful, the iron is still hot."
+    ]
+  },
+  {
+    "id": "irony",
+    "word": "irony",
+    "pronunciation": "/ˈaɪrəni/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Saying the opposite of what you mean, often as a joke.",
+      "A strange or funny result that is the opposite of what you expect."
+    ],
+    "examples": [
+      "She said 'lovely weather' with irony as the rain poured down.",
+      "The irony is that the fire station burned down."
+    ]
+  },
+  {
+    "id": "irreverent",
+    "word": "irreverent",
+    "pronunciation": "/ɪˈrevərənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Not showing respect for things that people usually take seriously."
+    ],
+    "examples": [
+      "The comedy takes an irreverent look at kings and queens.",
+      "His irreverent jokes about the church upset some older people."
+    ]
+  },
+  {
+    "id": "irrigation",
+    "word": "irrigation",
+    "pronunciation": "/ˌɪrɪˈgeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A way of bringing water to dry land to help plants grow."],
+    "examples": [
+      "Thanks to irrigation, farmers can grow vegetables in the desert.",
+      "The village needs better irrigation because it has so little rain."
     ]
   },
   {
@@ -1314,6 +2418,30 @@
     "examples": [
       "Every item in the shop is half price this weekend.",
       "The first item on the agenda is the new budget."
+    ]
+  },
+  {
+    "id": "itinerant",
+    "word": "itinerant",
+    "pronunciation": "/aɪˈtɪnərənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Travelling from place to place, often to find work."],
+    "examples": [
+      "Itinerant farm workers come here every year to pick apples.",
+      "He spent years as an itinerant singer, playing in small towns."
+    ]
+  },
+  {
+    "id": "itinerary",
+    "word": "itinerary",
+    "pronunciation": "/aɪˈtɪnərəri/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A plan for a trip that says where you will go and when."],
+    "examples": [
+      "Our itinerary includes two days in Rome and three in Paris.",
+      "Please send me your itinerary so I can meet you at the airport."
     ]
   }
 ]

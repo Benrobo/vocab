@@ -189,6 +189,18 @@
     ]
   },
   {
+    "id": "underlying",
+    "word": "underlying",
+    "pronunciation": "/ˌʌndəˈlaɪɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Important as a cause, but not easy to see at first."],
+    "examples": [
+      "Stress was the underlying cause of his headaches.",
+      "To reduce crime, we must deal with underlying problems such as poverty."
+    ]
+  },
+  {
     "id": "undermine",
     "word": "undermine",
     "pronunciation": "/ˌʌndəˈmaɪn/",
@@ -212,6 +224,35 @@
     "examples": [
       "The council will undertake a full review of local bus routes.",
       "Few people would undertake such a long journey on foot."
+    ]
+  },
+  {
+    "id": "underwear",
+    "word": "underwear",
+    "pronunciation": "/ˈʌndəweə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Clothes that you wear next to your skin, under other clothes."
+    ],
+    "examples": [
+      "I keep my socks and underwear in this drawer.",
+      "He packed clean underwear for his trip."
+    ]
+  },
+  {
+    "id": "underwriter",
+    "word": "underwriter",
+    "pronunciation": "/ˈʌndəraɪtə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Someone at an insurance company who decides if it will insure a person or thing.",
+      "A bank or company that agrees to buy any shares nobody else buys."
+    ],
+    "examples": [
+      "The underwriter asked about his health before agreeing to insure him.",
+      "As underwriter, the bank had to buy all the unsold shares."
     ]
   },
   {
@@ -295,6 +336,18 @@
     ]
   },
   {
+    "id": "unkempt",
+    "word": "unkempt",
+    "pronunciation": "/ˌʌnˈkempt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Untidy because nobody has taken care of it."],
+    "examples": [
+      "His unkempt beard had bits of food in it.",
+      "The garden was unkempt, with grass as high as my knees."
+    ]
+  },
+  {
     "id": "unravel",
     "word": "unravel",
     "pronunciation": "/ʌnˈrævl/",
@@ -307,6 +360,20 @@
     "examples": [
       "My old jumper started to unravel at the sleeve.",
       "Detectives worked for months to unravel the mystery of the missing painting."
+    ]
+  },
+  {
+    "id": "unremitting",
+    "word": "unremitting",
+    "pronunciation": "/ˌʌnrɪˈmɪtɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Continuing all the time without stopping or becoming weaker."
+    ],
+    "examples": [
+      "After two weeks of unremitting rain, the river began to flood.",
+      "The unremitting noise of the traffic kept her awake every night."
     ]
   },
   {
@@ -331,6 +398,18 @@
     "examples": [
       "Remarkably, the driver walked away from the crash unscathed.",
       "Few businesses came through the recession unscathed."
+    ]
+  },
+  {
+    "id": "untenable",
+    "word": "untenable",
+    "pronunciation": "/ʌnˈtenəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Too weak or difficult to continue or defend."],
+    "examples": [
+      "After the scandal, the minister's position was untenable, so she left.",
+      "New facts have made his idea untenable."
     ]
   },
   {
@@ -533,6 +612,18 @@
     ]
   },
   {
+    "id": "upshot",
+    "word": "upshot",
+    "pronunciation": "/ˈʌpʃɒt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The final result of something, such as a discussion."],
+    "examples": [
+      "The upshot of the meeting was that we all got more pay.",
+      "He missed his train, and the upshot was that he lost the job."
+    ]
+  },
+  {
     "id": "upstairs",
     "word": "upstairs",
     "pronunciation": "/ˌʌpˈsteəz/",
@@ -568,6 +659,18 @@
     "examples": [
       "Foxes have adapted well to urban life and are often seen at night.",
       "More than half the world's population now lives in urban areas."
+    ]
+  },
+  {
+    "id": "urbane",
+    "word": "urbane",
+    "pronunciation": "/ɜːˈbeɪn/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Confident, polite and relaxed with other people."],
+    "examples": [
+      "Our urbane host knew exactly what to say to every guest.",
+      "In the film, he plays an urbane spy with perfect manners."
     ]
   },
   {

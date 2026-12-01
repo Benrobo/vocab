@@ -4,16 +4,28 @@ import {
   HeadContent,
   Link,
   Outlet,
+  redirect,
+  useMatch,
 } from "@tanstack/react-router";
 import { SoundProvider } from "@web-kits/audio/react";
 import { AppLayout } from "@/components/app-layout/app-layout";
 import { EmptyState } from "@/components/empty-state";
 import { Button } from "@/components/ui/button";
 import { useApplyAppearance } from "@/modules/appearance/hooks/use-appearance";
+import { hasOnboarded } from "@/modules/onboarding/onboarding";
 import { useSoundsEnabled } from "@/modules/sounds/hooks/use-sounds-enabled";
 
 export const Route = createRootRoute({
   head: () => ({ meta: [{ title: "Vocab" }] }),
+  beforeLoad: ({ matches }) => {
+    const isOnboarding = matches.some(
+      (match) => match.routeId === "/onboarding"
+    );
+
+    if (!isOnboarding && !hasOnboarded()) {
+      throw redirect({ to: "/onboarding", replace: true });
+    }
+  },
   component: RootLayout,
   notFoundComponent: NotFoundPage,
   errorComponent: ErrorPage,
@@ -21,15 +33,20 @@ export const Route = createRootRoute({
 
 function RootLayout() {
   const [areSoundsEnabled] = useSoundsEnabled();
+  const onboardingPage = useMatch({ from: "/onboarding", shouldThrow: false });
 
   useApplyAppearance();
 
   return (
     <SoundProvider enabled={areSoundsEnabled}>
       <HeadContent />
-      <AppLayout>
+      {onboardingPage ? (
         <Outlet />
-      </AppLayout>
+      ) : (
+        <AppLayout>
+          <Outlet />
+        </AppLayout>
+      )}
     </SoundProvider>
   );
 }

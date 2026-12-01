@@ -8,9 +8,9 @@ reasons live in [`docs/decisions.md`](docs/decisions.md).
 ## The product
 
 Vocab is a calm, frontend-only web app that gives people new English words
-every day. Each word has its pronunciation, part of speech, one or more
-meanings, two example sentences and a difficulty level. It will grow into a
-full-stack learning platform, one deliberate step at a time.
+every day, at the level they choose. Each word has its pronunciation, part of
+speech, one or more meanings, two example sentences and a difficulty level. It
+will grow into a full-stack learning platform, one deliberate step at a time.
 
 ## Repository
 
@@ -22,8 +22,8 @@ apps/app/            The web app (React, Vite, TanStack Router, Tailwind)
   src/hooks/         App-wide hooks: storage, media queries, sound, speech and gaze
   src/lib/speech/    The worker that says words with Kokoro
   src/lib/storage/   The storage adapters, and index.ts, which picks one
-  src/utils/         Domain-free helpers: dates, text and class names
-  src/styles/        globals.css: design tokens, themes, motion
+  src/utils/         Domain-free helpers: dates, text, class names and devices
+  src/styles/        globals.css (design tokens, themes, motion) and its picture
   tests/             Vitest suites, one file per subject
 design/              The approved design board (vocab-app.html)
 docs/decisions.md    Why things are the way they are
@@ -63,9 +63,10 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
 | Module        | Owns                                                                                                                              |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | `vocabulary`  | The word library: its schema and types, constants and letter files, and the word details, flower, buttons and small shared parts. |
-| `daily-words` | Today's words: drawing, saving and loading them, the swipe deck, and the words-per-day sheet and setting.                         |
-| `preferences` | The schema for learning preferences, and the inset preference section and row.                                                    |
-| `appearance`  | The system, light or dark theme: its hooks and setting.                                                                           |
+| `onboarding`  | The questions new readers answer before they see any other page, and whether they have finished.                                  |
+| `daily-words` | Today's words: drawing, saving and loading them, the swipe deck, and the words-per-day and level settings.                        |
+| `preferences` | The schema for learning preferences (words per day and level), and the inset preference section and row.                          |
+| `appearance`  | The system, light or dark theme: its hooks, setting and icon button.                                                              |
 | `sounds`      | Whether interface sounds play: its hook and setting.                                                                              |
 | `favourites`  | The save control, which only shows a "coming soon" toast. Not functional yet.                                                     |
 | `history`     | The section that will list a past day's words. Not functional yet.                                                                |
@@ -91,14 +92,16 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   components need the same state.
 - **Hooks live in a `hooks/` folder, one file per subject.** App-wide hooks go
   in `src/hooks/` and a module's hooks in its own `hooks/`. A file holds every
-  hook about its subject, as in `use-daily-words.ts`. Components get today's
-  words, and change how many there are, only through `useDailyWords()`.
+  hook about its subject, as in `use-appearance.ts`. Components get today's
+  words only through `useDailyWords()`. Save the number of words and the level
+  with `finishOnboarding()` in onboarding, and `saveForTomorrow()` after that.
 - Dependencies point one way:
+  `onboarding → appearance, daily-words, preferences, sounds`;
   `daily-words → favourites, preferences, vocabulary`;
-  `appearance, sounds → preferences`; `favourites, history → vocabulary`. Never
-  import sideways into another module's internals or create cycles.
-  `src/components`, `src/hooks`, `src/lib` and `src/utils` never import from
-  modules.
+  `appearance, sounds → preferences`;
+  `favourites, history, preferences → vocabulary`. Never import sideways into
+  another module's internals or create cycles. `src/components`, `src/hooks`,
+  `src/lib` and `src/utils` never import from modules.
 - Don't pass props through components that don't use them. Let the component
   that needs something import it or call its hook.
 - Routes compose module components and call module operations. Business logic
@@ -210,9 +213,41 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   variants with `cva`. Never use template literals in `className`.
 - App-level compositions live beside the kit in `src/components`
   (`AppLayout`, `PageHeader`, `EmptyState`, `NumberStepper`, `RollingNumber`,
-  `AdaptiveSheet`, `Mascot`) and are built from `ui/` pieces. Every empty,
+  `ChoiceCards`, `AdaptiveSheet`, `Mascot`) and are built from `ui/` pieces. Use
+  `ChoiceCards` to pick one option from a short list. Every empty,
   missing, error or finished page uses `EmptyState`. Shared components accept
   slots (`actions`, `children`) instead of importing domains.
+- Onboarding comes before every page. `beforeLoad` in `__root.tsx` sends new
+  readers to `/onboarding` before any loader runs, so no words are picked until
+  they finish. It checks the matched route, not the address, because
+  `/onboarding/` would otherwise redirect to itself forever. The onboarding page
+  doesn't use `AppLayout`, so it has no tab bar or sidebar. It loads Today's code
+  while the reader answers, so Today opens quickly when they finish, even on a
+  slow connection.
+- `OnboardingSteps` follows the board's "First open" screens. Its `steps` list
+  holds the questions in order: words a day, level and sounds. To add a
+  question, add it to that list. Words a day and level start with nothing
+  chosen, and readers can't continue until they pick one. They are saved
+  together at the end. Every option, including Mix, must fit without scrolling
+  on a 320×568 phone. The theme isn't a question. `AppearanceToggle` stays in
+  the top right corner of every onboarding screen instead.
+- Faint lines flow behind onboarding. The `flowing-lines` utility uses
+  `flowing-lines.svg` as a mask, so they match the theme. The picture is never
+  narrower than 56rem, so phones show its left side. `OnboardingFooter` is clear,
+  so the lines show behind it. On `short` screens, it sticks to the bottom with
+  a solid background, because the choices scroll behind it.
+- Switch the theme with `useSwitchAppearance()`, and give it the button that was
+  pressed. The new theme then spreads out from that button with a soft edge,
+  using a view transition. The rules are in `globals.css`. They apply to every
+  view transition of the whole page, so change them before adding another kind.
+  With reduced motion, or in browsers without view transitions, the theme
+  changes straight away.
+- Use `press` on everything people can tap. It is CSS only, with no hook or
+  JavaScript. It shrinks quickly when pressed and springs back when let go.
+  `--press-scale` sets how far it shrinks: 0.95 by default, or 0.9 for round
+  buttons. Never add `transition-*`, `duration-*` or `ease-*` to the same
+  element, because they replace its animation. With reduced motion, it doesn't
+  shrink.
 - Today is a deck of cards (`DailyWordDeck`) on every screen size. Swipe right
   or press Got it to finish a word. Swipe left or press Again to send it to the
   back of the deck. Tap a card to turn it over. When no cards are left, Today
@@ -232,14 +267,20 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   `animate-blink` tokens. `useGaze` sets `--gaze-x` and `--gaze-y`, which move
   its eyes, and its cheeks and mouth a little less, towards the pointer or the
   last tap. When nothing moves, it glances around. Asleep, it only breathes.
-  `isPeeking` hides its mouth, which would sit on the card's edge. All of it
+  `isPeeking` hides its mouth, which would sit on the card's edge. `isWaving`
+  adds waving arms, which turn light in dark mode so they can be seen. All of it
   stops with reduced motion. To animate a whole mascot, animate an element
   around it, because breathing already uses its own `animation`.
 - Use `motion/react` for dragging and anything that follows a finger. Simple
   enter and exit animations stay in CSS tokens. Both respect reduced motion. In
   code, check it with `usePrefersReducedMotion()`.
-- Sheets go through `AdaptiveSheet` (a vaul drawer below `lg`, a Radix dialog
-  from `lg` up). Sharing uses the Web Share API with a clipboard fallback.
+- `AdaptiveSheet` is the one reusable sheet, so use it for every sheet. It is a
+  vaul drawer below `lg` and a Radix dialog from `lg` up, and its content
+  scrolls if it doesn't fit. On Android, the drawer fills the width and sits flat
+  on the bottom edge, with only its top corners rounded. Everywhere else it
+  floats with every corner rounded, to match an iPhone's screen. `isAndroid()`
+  in `utils/device.ts` checks the device. Sharing uses the Web Share API with a
+  clipboard fallback.
 - Pronunciation goes through `useSpeech()`. `lib/speech/speech-worker.ts` runs
   Kokoro's Emma voice on the reader's device and makes each word from its IPA.
   Never store audio files for words or add the model to the repository. It
@@ -271,6 +312,8 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
   as Hugeicons data in `app-layout/navigation-icons.ts`. Don't pass them
   `strokeWidth`, because `HugeiconsIcon` would then apply that width and
   `currentColor` to every part, including the cut-out details.
+- Never use `outline-none` on a button, switch or choice. In Tailwind, it also
+  hides `focus-visible:outline-2`, so keyboard users can't see where they are.
 - Every surface handles its empty, unavailable, error, single and many states,
   keeps visible focus, labels controls, respects reduced motion and works from
   320px wide up. Unfinished features say so plainly ("coming soon") and must
@@ -297,19 +340,27 @@ Domain code lives in `apps/app/src/modules/<domain>/`:
 - Saved values can be missing, damaged or old, so read them through a Zod schema
   that ends in `.catch()` with a default, such as `z.boolean().catch(true)`. Use
   `satisfies` to check a value's type when you save it with `storage.set()`.
-- Keys: `vocab:learning-preferences`, `vocab:daily-selection`,
-  `vocab:appearance`, `vocab:sounds`. Write new keys in full with the `vocab:`
-  prefix, and never rename one, because that loses what people have saved.
+- Keys: `vocab:onboarded`, `vocab:learning-preferences`,
+  `vocab:daily-selection`, `vocab:appearance`, `vocab:sounds`. Write new keys in
+  full with the `vocab:` prefix, and never rename one, because that loses what
+  people have saved.
+- `vocab:onboarded` is `true` once the reader finishes onboarding.
+  `vocab:learning-preferences` holds the words per day and the level, which is
+  one of the four word levels or `mix`. If there is no saved level, it is `mix`.
 - `vocab:daily-selection` holds the UTC day, today's words (`wordIds`) and the
   ones still in the deck, in order (`remainingWordIds`), so the reader can carry
   on after a reload. New words replace all of it. It is not a history, so never
   build one from it.
 - The Today route's loader calls `loadDailyWords()` before the page opens. It
-  keeps today's saved words, or draws and saves new random ones if the day, the
-  word count or the library has changed. Days are UTC. `useDailyWords()` reads
-  the saved words, and `changeWordCount()` saves the new count and draws new
-  words straight away. Every component using the hook then updates, so nothing
-  has to be refetched.
+  keeps today's saved words. On a new UTC day, or if a saved word is no longer
+  in the library, it draws and saves new random ones from the reader's level.
+  Mix uses every level. `useDailyWords()` reads the saved words, and every
+  component using it updates by itself.
+- **Today's words never change because of a setting.** In Preferences, changing
+  the number of words or the level shows a Save button. Saving loads no new
+  words, and a toast says the change takes effect tomorrow. `saveForTomorrow()`
+  first makes sure today's words are already picked. Only `finishOnboarding()`
+  clears today's words, so the first ones match the reader's answers.
 - No IndexedDB adapter, other browser databases, global state libraries or
   storage migrations at this stage.
 
@@ -323,9 +374,11 @@ it. The words are data, kept as one JSON file per starting letter
 shape with `vocabularyWordShapeSchema`. The full content rules run in the tests
 (`pnpm vocabulary:check`), not at runtime. The content is original and written
 by AI agents for this project; never copy dictionary text or misstate where it
-came from. Use the `vocabulary-library` skill for any change to words, meanings,
-examples, pronunciations or levels. An AI-backed ingestion script is planned;
-it must reuse the same schema and checks.
+came from. Find new words by researching them online first, and write every
+meaning so that a beginner can understand it, whatever the word's level. Use the
+`vocabulary-library` skill for any change to words, meanings, examples,
+pronunciations or levels. An AI-backed ingestion script is planned; it must
+reuse the same schema and checks.
 
 ## Testing
 
@@ -333,8 +386,8 @@ it must reuse the same schema and checks.
   Tests live in `apps/app/tests/`, one file per subject, and are named after
   behaviour, not functions ("starts again when the day's words change").
 - **Keep the suite small.** Test only what would really break the app: the word
-  library, daily words (including the saved word count), storage, dates and the
-  deck. Test the deck with its buttons, because the library handles dragging,
+  library, onboarding, daily words (including the saved word count and level),
+  storage, dates and the deck. Test the deck with its buttons, because the library handles dragging,
   and try real swipes in a browser. Don't test decoration, layout, simple wording or what a library already
   does. Never check the same thing twice, or add an export or parameter just for
   a test. Time is the one exception: pass it in (`loadDailyWords(now)`) rather
@@ -357,19 +410,18 @@ dependencies the moment they are unused.
 
 ## Current boundaries
 
-Implemented: Today (random daily words per UTC day, stored in localStorage and
-shown as a swipe deck on every screen size), pronunciation, sharing, interface sounds, words-per-day, theme and sound
-preferences, the vocabulary library, and the Favourites and History pages with
-honest "coming soon" states.
+Implemented: onboarding, Today (random daily words per UTC day, from the
+reader's level or a mix of every level, stored in localStorage and shown as a
+swipe deck on every screen size), pronunciation, sharing, interface sounds,
+words-per-day, level, theme and sound preferences, the vocabulary library, and
+the Favourites and History pages with honest "coming soon" states.
 
 Not implemented yet, so do not build them unless the task asks: working
 favourites or their storage, persistent history or history tracking,
 history-based selection, repetition prevention or exclusion windows, seeded
-or deterministic selection, local-timezone or local-midnight resets,
-preserving a selection when the count changes, IndexedDB, storage migrations,
-difficulty-based filtering, personalised recommendations, quizzes, spaced
-repetition, statistics, streaks, authentication, a backend, external
-databases or sync.
+or deterministic selection, local-timezone or local-midnight resets, IndexedDB,
+storage migrations, personalised recommendations, quizzes, spaced repetition,
+statistics, streaks, authentication, a backend, external databases or sync.
 
 ## Skills
 

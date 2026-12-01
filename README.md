@@ -1,8 +1,9 @@
 # Vocab
 
-A calm web app for learning new English words every day. Each day brings a
-random word, or as many as you choose, with its pronunciation, part of speech,
-meanings, example sentences and difficulty level.
+A calm web app for learning new English words every day. When you first open it,
+you choose how many words you want each day and your level, or a mix of every
+level. Each word comes with its pronunciation, part of speech, meanings, example
+sentences and difficulty level.
 
 This is an early, frontend-only version. It stores everything in your browser
 with `localStorage`. Favourites and history have their pages but don't work
@@ -44,10 +45,12 @@ Features are organised by domain under `apps/app/src/modules/`. See
 
 ## Vocabulary library
 
-The library holds about 2,000 English words across four levels: beginner,
+The library holds more than 3,300 English words across four levels: beginner,
 intermediate, advanced and professional. Every definition and example sentence
 is original content written by AI agents for this project. None of it comes
-from a dictionary or an external dataset. Automated tests check every entry's
+from a dictionary or an external dataset. The newest 1,345 words were found and
+checked using published word lists, glossaries and dictionaries, and their
+meanings are written for beginners. Automated tests check every entry's
 structure, formatting and uniqueness. The content has been spot-checked rather
 than fully reviewed by a person, so corrections are welcome. Spelling and IPA
 pronunciations are British.

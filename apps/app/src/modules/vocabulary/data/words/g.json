@@ -1,5 +1,19 @@
 [
   {
+    "id": "gable",
+    "word": "gable",
+    "pronunciation": "/ˈgeɪbl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The top part of an end wall, shaped like a triangle under a sloping roof."
+    ],
+    "examples": [
+      "There is one small window high up in the gable, just under the roof.",
+      "The builders painted the gable white to match the walls below."
+    ]
+  },
+  {
     "id": "gadget",
     "word": "gadget",
     "pronunciation": "/ˈgædʒɪt/",
@@ -103,6 +117,20 @@
     ]
   },
   {
+    "id": "gargoyle",
+    "word": "gargoyle",
+    "pronunciation": "/ˈgɑːgɔɪl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An ugly stone figure on a building that carries rainwater off the roof."
+    ],
+    "examples": [
+      "When it rains, water pours from the mouth of each gargoyle.",
+      "A stone gargoyle with sharp teeth looks down from the church roof."
+    ]
+  },
+  {
     "id": "garish",
     "word": "garish",
     "pronunciation": "/ˈgeərɪʃ/",
@@ -124,6 +152,21 @@
     "examples": [
       "A garrulous passenger kept me awake for the entire overnight train journey.",
       "After a glass of wine, my normally quiet aunt becomes quite garrulous."
+    ]
+  },
+  {
+    "id": "gate",
+    "word": "gate",
+    "pronunciation": "/geɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A door in a fence or outside wall.",
+      "The place at an airport where you get on your plane."
+    ],
+    "examples": [
+      "Please close the gate so the dog cannot get out.",
+      "Our plane leaves from gate twelve at noon."
     ]
   },
   {
@@ -157,6 +200,32 @@
     ]
   },
   {
+    "id": "gender",
+    "word": "gender",
+    "pronunciation": "/ˈdʒendə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Being male, female or another identity, especially in society and culture."
+    ],
+    "examples": [
+      "The company pays everyone the same for the same work, whatever their gender.",
+      "The form asks for your name, age and gender."
+    ]
+  },
+  {
+    "id": "genealogy",
+    "word": "genealogy",
+    "pronunciation": "/ˌdʒiːniˈælədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The study of family history."],
+    "examples": [
+      "Through genealogy, she found a cousin she never knew in Canada.",
+      "His interest in genealogy began when he found his great-grandfather's letters."
+    ]
+  },
+  {
     "id": "generate",
     "word": "generate",
     "pronunciation": "/ˈdʒenəreɪt/",
@@ -186,6 +255,18 @@
     ]
   },
   {
+    "id": "genesis",
+    "word": "genesis",
+    "pronunciation": "/ˈdʒenəsɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The beginning of something."],
+    "examples": [
+      "A chat between two friends was the genesis of this huge company.",
+      "The museum shows the genesis of cinema, from the first moving pictures."
+    ]
+  },
+  {
     "id": "genial",
     "word": "genial",
     "pronunciation": "/ˈdʒiːniəl/",
@@ -195,6 +276,32 @@
     "examples": [
       "Our genial host made sure every guest had a drink and someone to talk to.",
       "Despite the long delay, the pilot remained genial and kept us informed."
+    ]
+  },
+  {
+    "id": "genome",
+    "word": "genome",
+    "pronunciation": "/ˈdʒiːnəʊm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "All the genes of a living thing, which control how it grows."
+    ],
+    "examples": [
+      "Scientists studied the rice genome to create stronger plants.",
+      "Small differences in the human genome help to make each of us unique."
+    ]
+  },
+  {
+    "id": "genre",
+    "word": "genre",
+    "pronunciation": "/ˈʒɒnrə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A type of book, film, music or art."],
+    "examples": [
+      "Horror is my favourite film genre because I like being scared.",
+      "The singer mixes jazz with pop, so her music has no single genre."
     ]
   },
   {
@@ -228,6 +335,30 @@
     ]
   },
   {
+    "id": "genus",
+    "word": "genus",
+    "pronunciation": "/ˈdʒiːnəs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A group of closely related kinds of animals or plants."],
+    "examples": [
+      "Lions and tigers belong to the same genus.",
+      "All roses are in one genus, although they look very different."
+    ]
+  },
+  {
+    "id": "geothermal",
+    "word": "geothermal",
+    "pronunciation": "/ˌdʒiːəʊˈθɜːml/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Coming from or using the heat deep inside the Earth."],
+    "examples": [
+      "Many homes in Iceland are heated with geothermal energy.",
+      "The geothermal power station uses steam from deep under the ground."
+    ]
+  },
+  {
     "id": "germane",
     "word": "germane",
     "pronunciation": "/dʒɜːˈmeɪn/",
@@ -251,6 +382,21 @@
     "examples": [
       "Critics accused the ruling party of trying to gerrymander the new districts.",
       "The court found that the map had been gerrymandered to weaken certain communities."
+    ]
+  },
+  {
+    "id": "gestation",
+    "word": "gestation",
+    "pronunciation": "/dʒeˈsteɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The time when a baby person or animal grows inside its mother.",
+      "The time it takes for an idea or plan to develop."
+    ],
+    "examples": [
+      "Elephants have a gestation of almost two years.",
+      "After five years of gestation, the plan is finally ready."
     ]
   },
   {
@@ -283,6 +429,32 @@
     ]
   },
   {
+    "id": "ghost",
+    "word": "ghost",
+    "pronunciation": "/gəʊst/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The spirit of a dead person that some people believe they can see."
+    ],
+    "examples": [
+      "People say there is a ghost in the old castle.",
+      "My little brother dressed up as a ghost for the party."
+    ]
+  },
+  {
+    "id": "giant",
+    "word": "giant",
+    "pronunciation": "/ˈdʒaɪənt/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Much bigger than other things of the same kind."],
+    "examples": [
+      "They made a giant cake for two hundred people.",
+      "A giant tree fell on our neighbour's car."
+    ]
+  },
+  {
     "id": "giggle",
     "word": "giggle",
     "pronunciation": "/ˈgɪgl/",
@@ -308,6 +480,18 @@
     "examples": [
       "I didn't catch every word, but I got the gist of what she was saying.",
       "Can you give me the gist of the report before the meeting starts?"
+    ]
+  },
+  {
+    "id": "glacier",
+    "word": "glacier",
+    "pronunciation": "/ˈglæsiə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A very large area of ice that moves slowly over land."],
+    "examples": [
+      "The glacier gets smaller each year as the climate gets warmer.",
+      "We wore special boots to walk on the ice of the glacier."
     ]
   },
   {
@@ -441,6 +625,18 @@
     ]
   },
   {
+    "id": "goat",
+    "word": "goat",
+    "pronunciation": "/gəʊt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An animal with horns that is kept for its milk or meat."],
+    "examples": [
+      "The goat climbed up the rocks to eat some grass.",
+      "This cheese is made with milk from a goat."
+    ]
+  },
+  {
     "id": "gorgeous",
     "word": "gorgeous",
     "pronunciation": "/ˈgɔːdʒəs/",
@@ -516,6 +712,18 @@
     ]
   },
   {
+    "id": "grandeur",
+    "word": "grandeur",
+    "pronunciation": "/ˈgrændʒə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The quality of being very large, beautiful and impressive."],
+    "examples": [
+      "Visitors are amazed by the grandeur of the palace and its golden halls.",
+      "Photos cannot show the true grandeur of these mountains."
+    ]
+  },
+  {
     "id": "grandiloquent",
     "word": "grandiloquent",
     "pronunciation": "/grænˈdɪləkwənt/",
@@ -525,6 +733,35 @@
     "examples": [
       "The mayor gave a grandiloquent speech that said almost nothing about the floods.",
       "His grandiloquent letters made even a simple request sound like a royal decree."
+    ]
+  },
+  {
+    "id": "grape",
+    "word": "grape",
+    "pronunciation": "/greɪp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small, round green, red or purple fruit that grows in groups."
+    ],
+    "examples": [
+      "I ate the last grape in the bowl.",
+      "People use grapes to make wine."
+    ]
+  },
+  {
+    "id": "grapple",
+    "word": "grapple",
+    "pronunciation": "/ˈgræpl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To try hard to understand or deal with a difficult problem.",
+      "To hold and fight with someone."
+    ],
+    "examples": [
+      "Schools must grapple with how to use new technology in class.",
+      "A guard grappled with the thief and pulled him to the floor."
     ]
   },
   {
@@ -540,6 +777,18 @@
     "examples": [
       "She grasped the rope with both hands and pulled herself up.",
       "It took me a while to grasp how the new tax rules worked."
+    ]
+  },
+  {
+    "id": "grate",
+    "word": "grate",
+    "pronunciation": "/greɪt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To rub food on a tool to cut it into tiny pieces."],
+    "examples": [
+      "Can you grate some cheese for the pizza?",
+      "Grate the carrots and put them in the salad."
     ]
   },
   {
@@ -583,6 +832,21 @@
     ]
   },
   {
+    "id": "gravity",
+    "word": "gravity",
+    "pronunciation": "/ˈgrævəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The force that makes things fall to the ground.",
+      "The great seriousness of a situation."
+    ],
+    "examples": [
+      "Gravity on the moon is weaker, so things weigh less there.",
+      "He did not understand the gravity of his mistake until people got hurt."
+    ]
+  },
+  {
     "id": "greedy",
     "word": "greedy",
     "pronunciation": "/ˈgriːdi/",
@@ -594,6 +858,18 @@
     "examples": [
       "Don't be greedy, leave some biscuits for your sister.",
       "The landlord was accused of being greedy when he doubled the rent."
+    ]
+  },
+  {
+    "id": "greenhouse",
+    "word": "greenhouse",
+    "pronunciation": "/ˈgriːnhaʊs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A building with glass or plastic walls for growing plants."],
+    "examples": [
+      "Grandad grows tomatoes in his greenhouse, even when it is cold outside.",
+      "It was hot inside the greenhouse because the sun shone through the glass."
     ]
   },
   {
@@ -650,6 +926,18 @@
     "examples": [
       "Workers raised a formal grievance about the unpaid overtime.",
       "He has nursed a grievance against his old school for years."
+    ]
+  },
+  {
+    "id": "grill",
+    "word": "grill",
+    "pronunciation": "/grɪl/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To cook food with strong heat from above or below."],
+    "examples": [
+      "We will grill some fish for dinner tonight.",
+      "He grilled the chicken until it was brown."
     ]
   },
   {
@@ -712,6 +1000,30 @@
     ]
   },
   {
+    "id": "grotto",
+    "word": "grotto",
+    "pronunciation": "/ˈgrɒtəʊ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A small cave, especially one made to look attractive."],
+    "examples": [
+      "The garden has a grotto with walls covered in sea shells.",
+      "Our boat entered a grotto where the water was bright blue."
+    ]
+  },
+  {
+    "id": "groundwater",
+    "word": "groundwater",
+    "pronunciation": "/ˈgraʊndwɔːtə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Water held under the earth in soil or between rocks."],
+    "examples": [
+      "The village gets its groundwater from a deep well.",
+      "Chemicals from the old factory leaked down into the groundwater."
+    ]
+  },
+  {
     "id": "gruelling",
     "word": "gruelling",
     "pronunciation": "/ˈgruːəlɪŋ/",
@@ -750,6 +1062,18 @@
     "examples": [
       "I can't guarantee that the parcel will arrive before Christmas.",
       "The manufacturer guarantees the washing machine for five years."
+    ]
+  },
+  {
+    "id": "guard",
+    "word": "guard",
+    "pronunciation": "/gɑːd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A person whose job is to keep a place or person safe."],
+    "examples": [
+      "The guard at the door asked to see our tickets.",
+      "Two guards stood outside the bank all night."
     ]
   },
   {

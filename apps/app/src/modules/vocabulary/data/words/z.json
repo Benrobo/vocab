@@ -26,6 +26,18 @@
     ]
   },
   {
+    "id": "zebra",
+    "word": "zebra",
+    "pronunciation": "/ˈzebrə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An African animal like a horse with black and white lines."],
+    "examples": [
+      "A zebra has black and white lines on its body.",
+      "We saw a lion and a zebra at the zoo."
+    ]
+  },
+  {
     "id": "zeitgeist",
     "word": "zeitgeist",
     "pronunciation": "/ˈzaɪtgaɪst/",

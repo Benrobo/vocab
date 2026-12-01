@@ -62,7 +62,7 @@ export function VocabularyWordRow({ word }: { word: VocabularyWord }) {
           {word.meanings[0]}
         </span>
       </span>
-      <LevelBars level={word.level} />
+      <VocabularyLevelBars level={word.level} />
       <span className="sr-only">
         Level: {VOCABULARY_LEVEL_LABELS[word.level]}
       </span>
@@ -73,18 +73,27 @@ export function VocabularyWordRow({ word }: { word: VocabularyWord }) {
 export function VocabularyLevelChip({ level }: { level: VocabularyLevel }) {
   return (
     <span className="inline-flex h-7 shrink-0 items-center gap-1.75 whitespace-nowrap rounded-full bg-deck-chip pr-2.75 pl-2.25 font-semibold text-[0.8125rem] tracking-[-0.004em]">
-      <LevelBars level={level} />
+      <VocabularyLevelBars level={level} />
       <span className="sr-only">Level: </span>
       {VOCABULARY_LEVEL_LABELS[level]}
     </span>
   );
 }
 
-function LevelBars({ level }: { level: VocabularyLevel }) {
+export function VocabularyLevelBars({
+  level,
+  className,
+}: {
+  level: VocabularyLevel;
+  className?: string;
+}) {
   const levelIndex = VOCABULARY_LEVELS.indexOf(level);
 
   return (
-    <span aria-hidden className="inline-flex h-3 items-end gap-[1.5px]">
+    <span
+      aria-hidden
+      className={cn("inline-flex h-3 items-end gap-[1.5px]", className)}
+    >
       {VOCABULARY_LEVELS.map((barLevel, index) => (
         <span
           key={barLevel}

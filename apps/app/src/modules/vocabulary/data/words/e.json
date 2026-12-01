@@ -14,6 +14,18 @@
     ]
   },
   {
+    "id": "eagle",
+    "word": "eagle",
+    "pronunciation": "/ˈiːgl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large, strong bird that catches small animals for food."],
+    "examples": [
+      "An eagle can see a small animal from very high up.",
+      "We saw an eagle flying above the mountains."
+    ]
+  },
+  {
     "id": "earn",
     "word": "earn",
     "pronunciation": "/ɜːn/",
@@ -26,6 +38,18 @@
     "examples": [
       "He wants to earn enough this summer to pay for a new bike.",
       "Through years of honest work, the small bakery managed to earn the trust of the whole town."
+    ]
+  },
+  {
+    "id": "earnest",
+    "word": "earnest",
+    "pronunciation": "/ˈɜːnɪst/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very serious and honest about what you say or do."],
+    "examples": [
+      "The earnest young man took notes on everything we said.",
+      "She made an earnest promise to pay back every penny."
     ]
   },
   {
@@ -57,6 +81,18 @@
     ]
   },
   {
+    "id": "eccentric",
+    "word": "eccentric",
+    "pronunciation": "/ɪkˈsentrɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Strange or unusual, often in a funny or harmless way."],
+    "examples": [
+      "My eccentric uncle wears a hat made of feathers every day.",
+      "It may seem eccentric, but she likes to sing to her plants."
+    ]
+  },
+  {
     "id": "eclectic",
     "word": "eclectic",
     "pronunciation": "/ɪˈklektɪk/",
@@ -68,6 +104,18 @@
     "examples": [
       "Her eclectic taste in music runs from folk songs to modern jazz.",
       "The café is furnished in an eclectic mix of antique chairs and bright modern lamps."
+    ]
+  },
+  {
+    "id": "eclipse",
+    "word": "eclipse",
+    "pronunciation": "/ɪˈklɪps/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A time when the sun or moon seems to go dark."],
+    "examples": [
+      "The sky went dark during the eclipse of the sun.",
+      "Never look straight at the sun, even during an eclipse."
     ]
   },
   {
@@ -86,6 +134,20 @@
     ]
   },
   {
+    "id": "ecosystem",
+    "word": "ecosystem",
+    "pronunciation": "/ˈiːkəʊsɪstəm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "All the plants and animals in a place and how they live together."
+    ],
+    "examples": [
+      "If the bees disappear, the whole ecosystem will suffer.",
+      "Plastic waste is damaging the delicate ecosystem of the sea."
+    ]
+  },
+  {
     "id": "edge",
     "word": "edge",
     "pronunciation": "/edʒ/",
@@ -98,6 +160,30 @@
     "examples": [
       "Don't put your glass so close to the edge of the table.",
       "The old knife had lost its edge and could barely slice bread."
+    ]
+  },
+  {
+    "id": "edict",
+    "word": "edict",
+    "pronunciation": "/ˈiːdɪkt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["An official order given by someone with power."],
+    "examples": [
+      "The queen's edict said that every child must learn to read.",
+      "The school head sent out an edict against phones in class."
+    ]
+  },
+  {
+    "id": "edifice",
+    "word": "edifice",
+    "pronunciation": "/ˈedɪfɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A large and impressive building."],
+    "examples": [
+      "The bank's head office is a huge stone edifice with tall columns.",
+      "Visitors stood in front of the grand edifice and looked up."
     ]
   },
   {
@@ -115,6 +201,18 @@
     ]
   },
   {
+    "id": "efficacy",
+    "word": "efficacy",
+    "pronunciation": "/ˈefɪkəsi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["How well something works, such as a medicine."],
+    "examples": [
+      "Scientists are testing the efficacy of the new medicine.",
+      "Some people doubt the efficacy of the new road safety plan."
+    ]
+  },
+  {
     "id": "efficient",
     "word": "efficient",
     "pronunciation": "/ɪˈfɪʃnt/",
@@ -126,6 +224,30 @@
     "examples": [
       "The new boiler is far more efficient and has cut our heating bills.",
       "She is an efficient manager who never lets meetings run over."
+    ]
+  },
+  {
+    "id": "effluent",
+    "word": "effluent",
+    "pronunciation": "/ˈefluənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Liquid waste that flows out of a factory or other place."],
+    "examples": [
+      "Effluent from the paper factory killed many fish in the river.",
+      "Dirty water must be cleaned before the effluent reaches the sea."
+    ]
+  },
+  {
+    "id": "effrontery",
+    "word": "effrontery",
+    "pronunciation": "/ɪˈfrʌntəri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Very rude behaviour by someone who feels no shame."],
+    "examples": [
+      "He broke my bike and then had the effrontery to ask for my car.",
+      "After arriving two hours late, she had the effrontery to complain."
     ]
   },
   {
@@ -152,6 +274,33 @@
     "examples": [
       "The report described an egregious waste of public money on an unused bridge.",
       "Forgetting the bride's name during his speech was an egregious mistake."
+    ]
+  },
+  {
+    "id": "elaborate",
+    "word": "elaborate",
+    "pronunciation": "/ɪˈlæbərət/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Having many parts or details and carefully made or planned."],
+    "examples": [
+      "The dancers wore elaborate costumes covered in feathers and gold.",
+      "He made an elaborate plan for her birthday, with six different surprises."
+    ]
+  },
+  {
+    "id": "elasticity",
+    "word": "elasticity",
+    "pronunciation": "/ˌiːlæˈstɪsəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The ability to stretch and go back to the same shape.",
+      "How much prices affect what people buy or sell."
+    ],
+    "examples": [
+      "An old rubber band loses its elasticity and breaks when you pull it.",
+      "Demand for bread has low elasticity, as people buy it at any price."
     ]
   },
   {
@@ -210,6 +359,33 @@
     ]
   },
   {
+    "id": "elegant",
+    "word": "elegant",
+    "pronunciation": "/ˈelɪgənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Beautiful in a simple and stylish way.",
+      "Clever and simple, like a good answer to a problem."
+    ],
+    "examples": [
+      "She looked elegant in her long black dress.",
+      "He found an elegant answer to the maths problem."
+    ]
+  },
+  {
+    "id": "elegy",
+    "word": "elegy",
+    "pronunciation": "/ˈelədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A sad poem or song, often about someone who has died."],
+    "examples": [
+      "The poet wrote an elegy for his brother, who died at sea.",
+      "She read a short elegy at her grandfather's funeral."
+    ]
+  },
+  {
     "id": "elicit",
     "word": "elicit",
     "pronunciation": "/iˈlɪsɪt/",
@@ -253,6 +429,18 @@
     ]
   },
   {
+    "id": "elite",
+    "word": "elite",
+    "pronunciation": "/eɪˈliːt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A small group with the most power, money or skill."],
+    "examples": [
+      "Only the country's rich elite could afford to study abroad.",
+      "He has joined the elite of world tennis after winning two big titles."
+    ]
+  },
+  {
     "id": "eloquent",
     "word": "eloquent",
     "pronunciation": "/ˈeləkwənt/",
@@ -267,6 +455,20 @@
     ]
   },
   {
+    "id": "elucidate",
+    "word": "elucidate",
+    "pronunciation": "/ɪˈluːsɪdeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make something easier to understand by explaining it more."
+    ],
+    "examples": [
+      "Could you elucidate your second point, as I did not follow it?",
+      "The notes at the back elucidate the more difficult parts of the poem."
+    ]
+  },
+  {
     "id": "elusive",
     "word": "elusive",
     "pronunciation": "/iˈluːsɪv/",
@@ -276,6 +478,33 @@
     "examples": [
       "The snow leopard is an elusive animal that few visitors ever see.",
       "For years, a league title remained elusive for the struggling club."
+    ]
+  },
+  {
+    "id": "emancipation",
+    "word": "emancipation",
+    "pronunciation": "/ɪˌmænsɪˈpeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The act of giving people freedom or equal rights."],
+    "examples": [
+      "The emancipation of slaves changed the country for ever.",
+      "She fought for the emancipation of women, including their right to vote."
+    ]
+  },
+  {
+    "id": "embargo",
+    "word": "embargo",
+    "pronunciation": "/ɪmˈbɑːgəʊ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An official order that stops trade with another country.",
+      "A rule that stops people from sharing news before a set time."
+    ],
+    "examples": [
+      "The government placed an embargo on selling guns to the country.",
+      "There is an embargo on the exam results until Friday."
     ]
   },
   {
@@ -293,6 +522,20 @@
     ]
   },
   {
+    "id": "embassy",
+    "word": "embassy",
+    "pronunciation": "/ˈembəsi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The office of people who officially represent their country abroad."
+    ],
+    "examples": [
+      "I lost my passport in Rome and went to the British embassy.",
+      "The embassy told its people to leave the country at once."
+    ]
+  },
+  {
     "id": "embellish",
     "word": "embellish",
     "pronunciation": "/ɪmˈbelɪʃ/",
@@ -305,6 +548,18 @@
     "examples": [
       "She used gold thread to embellish the edges of the cushion.",
       "My grandfather tends to embellish his fishing stories a little more each year."
+    ]
+  },
+  {
+    "id": "embezzle",
+    "word": "embezzle",
+    "pronunciation": "/ɪmˈbezl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To steal money that you look after in your job."],
+    "examples": [
+      "The bank worker embezzled thousands of pounds over ten years.",
+      "He used a secret account to embezzle money from the charity."
     ]
   },
   {
@@ -352,6 +607,30 @@
     ]
   },
   {
+    "id": "emissary",
+    "word": "emissary",
+    "pronunciation": "/ˈemɪsəri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person sent to give a message or do an official job."],
+    "examples": [
+      "The queen sent an emissary to offer peace to her enemy.",
+      "He flew to Cairo as the president's personal emissary."
+    ]
+  },
+  {
+    "id": "emission",
+    "word": "emission",
+    "pronunciation": "/ɪˈmɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Gas, light or heat that is sent out into the air."],
+    "examples": [
+      "Buses that run on electricity help cut harmful emissions in cities.",
+      "The new law limits the emission of gases from factories."
+    ]
+  },
+  {
     "id": "emollient",
     "word": "emollient",
     "pronunciation": "/iˈmɒliənt/",
@@ -367,6 +646,18 @@
     ]
   },
   {
+    "id": "empathy",
+    "word": "empathy",
+    "pronunciation": "/ˈempəθi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The ability to understand how another person feels."],
+    "examples": [
+      "Good nurses have empathy for people who are afraid or in pain.",
+      "Reading stories about other lives can help children develop empathy."
+    ]
+  },
+  {
     "id": "emphasise",
     "word": "emphasise",
     "pronunciation": "/ˈemfəsaɪz/",
@@ -378,6 +669,20 @@
     "examples": [
       "The doctor was careful to emphasise the importance of finishing the medicine.",
       "Bold lettering is used to emphasise the key dates on the poster."
+    ]
+  },
+  {
+    "id": "empirical",
+    "word": "empirical",
+    "pronunciation": "/ɪmˈpɪrɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Based on tests or things people have seen, not just on ideas."
+    ],
+    "examples": [
+      "There is empirical evidence that exercise helps people sleep.",
+      "Her idea is interesting, but it needs empirical proof."
     ]
   },
   {
@@ -405,6 +710,20 @@
     ]
   },
   {
+    "id": "enclave",
+    "word": "enclave",
+    "pronunciation": "/ˈenkleɪv/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A small area inside another place, where different people live."
+    ],
+    "examples": [
+      "An Italian enclave grew in the city around a single bakery.",
+      "The tiny enclave is completely surrounded by another country."
+    ]
+  },
+  {
     "id": "encomium",
     "word": "encomium",
     "pronunciation": "/enˈkəʊmiəm/",
@@ -416,6 +735,36 @@
     "examples": [
       "The retiring professor received a warm encomium from her former students.",
       "His review read less like criticism and more like an encomium."
+    ]
+  },
+  {
+    "id": "encompass",
+    "word": "encompass",
+    "pronunciation": "/ɪnˈkʌmpəs/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To include many different things.",
+      "To completely surround or cover an area."
+    ],
+    "examples": [
+      "The course encompasses art, music and history.",
+      "The park is so large that it encompasses three lakes and a forest."
+    ]
+  },
+  {
+    "id": "encounter",
+    "word": "encounter",
+    "pronunciation": "/ɪnˈkaʊntə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To have a problem while you are doing something.",
+      "To meet someone or something you did not expect."
+    ],
+    "examples": [
+      "If you encounter any problems, call me straight away.",
+      "We encountered a deer on our walk through the forest."
     ]
   },
   {
@@ -445,6 +794,18 @@
     "examples": [
       "New housing continues to encroach on the farmland around the city.",
       "He didn't want work to encroach on his weekends with the children."
+    ]
+  },
+  {
+    "id": "endeavour",
+    "word": "endeavour",
+    "pronunciation": "/ɪnˈdevə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To try very hard to do something."],
+    "examples": [
+      "We will endeavour to answer every email within two days.",
+      "She has always endeavoured to treat everyone fairly."
     ]
   },
   {
@@ -586,6 +947,54 @@
     ]
   },
   {
+    "id": "enjambment",
+    "word": "enjambment",
+    "pronunciation": "/ɪnˈdʒæmmənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["When a sentence in a poem runs on into the next line."],
+    "examples": [
+      "The enjambment pulls us quickly from one line of the poem to the next.",
+      "Notice the enjambment here, where the line ends in the middle of a sentence."
+    ]
+  },
+  {
+    "id": "enjoin",
+    "word": "enjoin",
+    "pronunciation": "/ɪnˈdʒɔɪn/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To formally or strongly tell someone to do something."],
+    "examples": [
+      "The priest enjoined the crowd to forgive their enemies.",
+      "Our faith enjoins us to share food with the poor."
+    ]
+  },
+  {
+    "id": "enmity",
+    "word": "enmity",
+    "pronunciation": "/ˈenməti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A strong feeling of hate between people or groups."],
+    "examples": [
+      "The enmity between the two families has lasted for fifty years.",
+      "After the war, old enmity slowly turned into friendship."
+    ]
+  },
+  {
+    "id": "ennui",
+    "word": "ennui",
+    "pronunciation": "/ɒnˈwiː/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A feeling of boredom because nothing seems interesting."],
+    "examples": [
+      "With no job or hobbies, he felt a deep sense of ennui.",
+      "She travelled the world to escape the ennui of her rich but empty life."
+    ]
+  },
+  {
     "id": "enormous",
     "word": "enormous",
     "pronunciation": "/ɪˈnɔːməs/",
@@ -595,6 +1004,18 @@
     "examples": [
       "An enormous oak tree stood in the middle of the field.",
       "Organising the festival took an enormous amount of work."
+    ]
+  },
+  {
+    "id": "ensue",
+    "word": "ensue",
+    "pronunciation": "/ɪnˈsjuː/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To happen after something else, often because of it."],
+    "examples": [
+      "If the power goes off, chaos will ensue.",
+      "He insulted the other driver, and a loud argument ensued."
     ]
   },
   {
@@ -624,6 +1045,30 @@
     ]
   },
   {
+    "id": "entomology",
+    "word": "entomology",
+    "pronunciation": "/ˌentəˈmɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The scientific study of insects."],
+    "examples": [
+      "She studied entomology because she had loved ants since childhood.",
+      "The museum's entomology room has thousands of beetles and butterflies."
+    ]
+  },
+  {
+    "id": "entourage",
+    "word": "entourage",
+    "pronunciation": "/ˈɒnturɑːʒ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A group of people who travel with someone important."],
+    "examples": [
+      "The singer arrived with an entourage of twenty assistants and guards.",
+      "The prince's entourage filled a whole floor of the hotel."
+    ]
+  },
+  {
     "id": "entrance",
     "word": "entrance",
     "pronunciation": "/ˈentrəns/",
@@ -636,6 +1081,47 @@
     "examples": [
       "Meet me by the main entrance of the museum at ten.",
       "The actor made a dramatic entrance in a long red cloak."
+    ]
+  },
+  {
+    "id": "entrepreneur",
+    "word": "entrepreneur",
+    "pronunciation": "/ˌɒntrəprəˈnɜː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who starts a business and takes risks to make money."
+    ],
+    "examples": [
+      "The young entrepreneur started her company in her parents' garage.",
+      "An entrepreneur often has to borrow money to start a business."
+    ]
+  },
+  {
+    "id": "entropy",
+    "word": "entropy",
+    "pronunciation": "/ˈentrəpi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "In science, a measure of how spread out or mixed up something is.",
+      "A slow change from order to a messy state."
+    ],
+    "examples": [
+      "When ice melts into water, its entropy increases.",
+      "Without rules, the club slowly fell into entropy."
+    ]
+  },
+  {
+    "id": "enumerate",
+    "word": "enumerate",
+    "pronunciation": "/ɪˈnjuːməreɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To name things one by one."],
+    "examples": [
+      "In her letter, she enumerated the reasons she was leaving.",
+      "There are too many problems to enumerate in one meeting."
     ]
   },
   {
@@ -668,6 +1154,34 @@
     ]
   },
   {
+    "id": "envoy",
+    "word": "envoy",
+    "pronunciation": "/ˈenvɔɪ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person sent by a government to talk to another government."
+    ],
+    "examples": [
+      "A peace envoy met leaders from both sides of the war.",
+      "The government sent a special envoy to the climate talks."
+    ]
+  },
+  {
+    "id": "enzyme",
+    "word": "enzyme",
+    "pronunciation": "/ˈenzaɪm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A natural substance that makes chemical changes happen faster in living things."
+    ],
+    "examples": [
+      "An enzyme in your mouth starts to break down bread as you chew.",
+      "Without this enzyme, the body cannot digest milk well."
+    ]
+  },
+  {
     "id": "ephemeral",
     "word": "ephemeral",
     "pronunciation": "/ɪˈfemərəl/",
@@ -677,6 +1191,109 @@
     "examples": [
       "Fame on social media is often ephemeral, gone within a week.",
       "The desert flowers are ephemeral, blooming for just a few days after rain."
+    ]
+  },
+  {
+    "id": "epicentre",
+    "word": "epicentre",
+    "pronunciation": "/ˈepɪsentə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The place on the ground directly above where an earthquake starts.",
+      "The central point of something important or difficult."
+    ],
+    "examples": [
+      "Houses near the epicentre of the earthquake fell down in seconds.",
+      "The market was the epicentre of the disease, and it soon spread."
+    ]
+  },
+  {
+    "id": "epidemic",
+    "word": "epidemic",
+    "pronunciation": "/ˌepɪˈdemɪk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A situation in which an illness spreads quickly to many people."
+    ],
+    "examples": [
+      "Schools closed for two weeks during the flu epidemic.",
+      "Clean water helped to end the epidemic in the village."
+    ]
+  },
+  {
+    "id": "epidermis",
+    "word": "epidermis",
+    "pronunciation": "/ˌepɪˈdɜːmɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The outer layer of skin."],
+    "examples": [
+      "A light burn hurts only the epidermis and soon gets better.",
+      "The epidermis protects the deeper layers of your skin from germs."
+    ]
+  },
+  {
+    "id": "epigram",
+    "word": "epigram",
+    "pronunciation": "/ˈepɪgræm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A short, clever and funny saying or poem."],
+    "examples": [
+      "She ended her speech with a witty epigram that made everyone laugh.",
+      "His best epigram is a joke about love in just ten words."
+    ]
+  },
+  {
+    "id": "epilogue",
+    "word": "epilogue",
+    "pronunciation": "/ˈepɪlɒg/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A short part at the end of a book, play or film."],
+    "examples": [
+      "The epilogue tells us what happened to the children as adults.",
+      "Do not read the epilogue first, or you will spoil the story."
+    ]
+  },
+  {
+    "id": "epiphany",
+    "word": "epiphany",
+    "pronunciation": "/ɪˈpɪfəni/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A moment when you suddenly understand something important."],
+    "examples": [
+      "I had an epiphany on the bus and knew I had to change jobs.",
+      "Meeting his grandfather was an epiphany that helped him understand his family."
+    ]
+  },
+  {
+    "id": "epistemology",
+    "word": "epistemology",
+    "pronunciation": "/ɪˌpɪstəˈmɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The study of what knowledge is and how we know things."],
+    "examples": [
+      "How can we know that anything is true is a basic question in epistemology.",
+      "In epistemology, we ask how a belief is different from knowledge."
+    ]
+  },
+  {
+    "id": "epithet",
+    "word": "epithet",
+    "pronunciation": "/ˈepɪθet/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A word or phrase used to describe someone, often with their name."
+    ],
+    "examples": [
+      "After the battle, the king earned the epithet 'the Brave'.",
+      "The critic's kindest epithet for the film was 'harmless'."
     ]
   },
   {
@@ -706,6 +1323,21 @@
     ]
   },
   {
+    "id": "equilibrium",
+    "word": "equilibrium",
+    "pronunciation": "/ˌiːkwɪˈlɪbriəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A state in which different things or forces are balanced.",
+      "A calm state of mind."
+    ],
+    "examples": [
+      "Prices reach equilibrium when people want to buy all that is for sale.",
+      "After the shock, it took her days to get back her equilibrium."
+    ]
+  },
+  {
     "id": "equipment",
     "word": "equipment",
     "pronunciation": "/ɪˈkwɪpmənt/",
@@ -720,6 +1352,21 @@
     ]
   },
   {
+    "id": "equity",
+    "word": "equity",
+    "pronunciation": "/ˈekwəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The value of something you own after taking away what you owe on it.",
+      "Fair treatment for everyone."
+    ],
+    "examples": [
+      "As they pay back their home loan, their equity in the house grows.",
+      "The group wants more equity in health care for rich and poor."
+    ]
+  },
+  {
     "id": "equivocate",
     "word": "equivocate",
     "pronunciation": "/ɪˈkwɪvəkeɪt/",
@@ -731,6 +1378,18 @@
     "examples": [
       "When asked about the budget cuts, the spokesperson began to equivocate.",
       "Please don't equivocate; just tell me whether the project is going ahead."
+    ]
+  },
+  {
+    "id": "eradicate",
+    "word": "eradicate",
+    "pronunciation": "/ɪˈrædɪkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To get rid of something bad completely."],
+    "examples": [
+      "Doctors worked for years to eradicate the disease.",
+      "The charity wants to eradicate hunger in the city."
     ]
   },
   {
@@ -761,6 +1420,47 @@
     ]
   },
   {
+    "id": "erroneous",
+    "word": "erroneous",
+    "pronunciation": "/ɪˈrəʊniəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Wrong, because it is based on information that is not correct."
+    ],
+    "examples": [
+      "The news story was erroneous, so the paper said sorry.",
+      "Many people have the erroneous idea that bats cannot see."
+    ]
+  },
+  {
+    "id": "erudite",
+    "word": "erudite",
+    "pronunciation": "/ˈerudaɪt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Knowing a lot from reading and studying."],
+    "examples": [
+      "The erudite professor could talk about any book in the library.",
+      "She wrote an erudite article about the history of maps."
+    ]
+  },
+  {
+    "id": "erupt",
+    "word": "erupt",
+    "pronunciation": "/ɪˈrʌpt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To throw out hot rock, fire or smoke, like a volcano.",
+      "To start suddenly and strongly, like a fight."
+    ],
+    "examples": [
+      "The volcano could erupt at any time, so people have left.",
+      "A fight erupted between fans after the game."
+    ]
+  },
+  {
     "id": "escape",
     "word": "escape",
     "pronunciation": "/ɪˈskeɪp/",
@@ -776,6 +1476,18 @@
     ]
   },
   {
+    "id": "escarpment",
+    "word": "escarpment",
+    "pronunciation": "/ɪˈskɑːpmənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A long, steep slope between a higher and a lower area."],
+    "examples": [
+      "From the top of the escarpment, we could see the flat land below.",
+      "A narrow path climbs the steep escarpment to the high fields."
+    ]
+  },
+  {
     "id": "eschew",
     "word": "eschew",
     "pronunciation": "/ɪsˈtʃuː/",
@@ -787,6 +1499,32 @@
     "examples": [
       "The chef prefers to eschew processed ingredients in favour of local produce.",
       "Many young writers eschew long sentences and flowery language."
+    ]
+  },
+  {
+    "id": "escort",
+    "word": "escort",
+    "pronunciation": "/ɪˈskɔːt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To go somewhere with someone to protect or guide them."],
+    "examples": [
+      "A guard will escort you to the manager's office.",
+      "Police cars escorted the president to the airport."
+    ]
+  },
+  {
+    "id": "escrow",
+    "word": "escrow",
+    "pronunciation": "/ˈeskrəʊ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A way of keeping money with someone else until an agreement is completed."
+    ],
+    "examples": [
+      "The buyer's money stays in escrow until the house is ready.",
+      "When the work was finished, the builder was paid from escrow."
     ]
   },
   {
@@ -818,6 +1556,21 @@
     ]
   },
   {
+    "id": "estate",
+    "word": "estate",
+    "pronunciation": "/ɪˈsteɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A large area of private land, usually with a big house.",
+      "An area with many houses that were built together."
+    ],
+    "examples": [
+      "The family owns an estate with a lake and a forest.",
+      "We live on a new housing estate near the school."
+    ]
+  },
+  {
     "id": "estimate",
     "word": "estimate",
     "pronunciation": "/ˈestɪmeɪt/",
@@ -827,6 +1580,125 @@
     "examples": [
       "Builders estimate that the repairs will take about three weeks.",
       "Can you estimate how many people came to the concert?"
+    ]
+  },
+  {
+    "id": "estuary",
+    "word": "estuary",
+    "pronunciation": "/ˈestʃuəri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The wide part of a river where it meets the sea."],
+    "examples": [
+      "Thousands of birds feed on the muddy banks of the estuary.",
+      "When the tide rises, sea water flows into the estuary."
+    ]
+  },
+  {
+    "id": "eternal",
+    "word": "eternal",
+    "pronunciation": "/ɪˈtɜːnl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Lasting for ever or seeming to never end."],
+    "examples": [
+      "Some religions teach that the soul is eternal.",
+      "Her eternal complaints make the rest of us tired."
+    ]
+  },
+  {
+    "id": "ethereal",
+    "word": "ethereal",
+    "pronunciation": "/ɪˈθɪəriəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["So light and delicate that it does not seem real."],
+    "examples": [
+      "The singer's soft, ethereal voice floated through the church.",
+      "Morning mist gave the lake an ethereal beauty."
+    ]
+  },
+  {
+    "id": "ethical",
+    "word": "ethical",
+    "pronunciation": "/ˈeθɪkl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Morally right, or connected with what is right and wrong."],
+    "examples": [
+      "Is it ethical to keep wild animals in zoos?",
+      "I buy from ethical companies that pay their workers fairly."
+    ]
+  },
+  {
+    "id": "ethnocentrism",
+    "word": "ethnocentrism",
+    "pronunciation": "/ˌeθnəʊˈsentrɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The habit of judging other cultures as less good than your own."
+    ],
+    "examples": [
+      "To avoid ethnocentrism, the students first learned why each custom mattered.",
+      "The old travel book is full of ethnocentrism and calls foreign food strange."
+    ]
+  },
+  {
+    "id": "ethos",
+    "word": "ethos",
+    "pronunciation": "/ˈiːθɒs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The beliefs and ideas that guide a person, group or organisation."
+    ],
+    "examples": [
+      "Helping others is part of the school's ethos.",
+      "The company's ethos is that happy workers do better work."
+    ]
+  },
+  {
+    "id": "etymology",
+    "word": "etymology",
+    "pronunciation": "/ˌetɪˈmɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The study of where words come from and how they have changed.",
+      "The history of one word."
+    ],
+    "examples": [
+      "He loves etymology and often tells us where words come from.",
+      "The etymology of 'window' goes back to old words for 'wind' and 'eye'."
+    ]
+  },
+  {
+    "id": "eulogy",
+    "word": "eulogy",
+    "pronunciation": "/ˈjuːlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A speech or piece of writing that praises someone, often at their funeral."
+    ],
+    "examples": [
+      "At the funeral, her son gave a moving eulogy about her life.",
+      "He cried as he read the eulogy for his best friend."
+    ]
+  },
+  {
+    "id": "euphemism",
+    "word": "euphemism",
+    "pronunciation": "/ˈjuːfəmɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A polite word or phrase used for something sad, rude or difficult."
+    ],
+    "examples": [
+      "People often say 'passed away' as a euphemism for 'died'.",
+      "The company used 'letting people go' as a euphemism for cutting jobs."
     ]
   },
   {
@@ -841,6 +1713,18 @@
     "examples": [
       "The euphoria of winning the final lasted for days.",
       "After the initial euphoria, the new parents felt utterly exhausted."
+    ]
+  },
+  {
+    "id": "eutrophication",
+    "word": "eutrophication",
+    "pronunciation": "/ˌjuːtrəfɪˈkeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["When plant food in water makes tiny plants grow too much."],
+    "examples": [
+      "Chemicals from farms caused eutrophication, and the lake turned green.",
+      "Eutrophication can leave so little oxygen in a pond that its fish die."
     ]
   },
   {
@@ -938,6 +1822,18 @@
     ]
   },
   {
+    "id": "evoke",
+    "word": "evoke",
+    "pronunciation": "/ɪˈvəʊk/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To bring a feeling, memory or picture into someone's mind."],
+    "examples": [
+      "The smell of fresh bread evokes memories of my grandmother's kitchen.",
+      "The photos are meant to evoke sympathy for the homeless."
+    ]
+  },
+  {
     "id": "evolve",
     "word": "evolve",
     "pronunciation": "/ɪˈvɒlv/",
@@ -988,6 +1884,18 @@
     "examples": [
       "Fishermen often exaggerate the size of the fish that got away.",
       "I'm not trying to exaggerate, but it was the worst meal I've ever had."
+    ]
+  },
+  {
+    "id": "exasperate",
+    "word": "exasperate",
+    "pronunciation": "/ɪgˈzæspəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To annoy someone very much."],
+    "examples": [
+      "His habit of losing his keys exasperates his wife.",
+      "The slow computer was beginning to exasperate everyone in the office."
     ]
   },
   {
@@ -1058,6 +1966,21 @@
     ]
   },
   {
+    "id": "excruciating",
+    "word": "excruciating",
+    "pronunciation": "/ɪkˈskruːʃieɪtɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Causing extremely strong pain.",
+      "Very embarrassing, boring or hard to watch."
+    ],
+    "examples": [
+      "He had an excruciating pain in his back and could not move.",
+      "There was an excruciating silence when nobody laughed at his joke."
+    ]
+  },
+  {
     "id": "excuse",
     "word": "excuse",
     "pronunciation": "/ɪkˈskjuːs/",
@@ -1069,6 +1992,18 @@
     "examples": [
       "He always has an excuse for arriving late to practice.",
       "Bad weather is no excuse for missing the deadline."
+    ]
+  },
+  {
+    "id": "executive",
+    "word": "executive",
+    "pronunciation": "/ɪgˈzekjətɪv/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person with an important management job in a company."],
+    "examples": [
+      "She is an executive at a large television company.",
+      "Every senior executive must agree before the company is sold."
     ]
   },
   {
@@ -1096,6 +2031,21 @@
     "examples": [
       "Walking the dog every day gives me plenty of exercise.",
       "For homework, please complete the grammar exercise on page twelve."
+    ]
+  },
+  {
+    "id": "exert",
+    "word": "exert",
+    "pronunciation": "/ɪgˈzɜːt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To use power or influence to make something happen.",
+      "To make yourself work very hard, with your body or mind."
+    ],
+    "examples": [
+      "Parents exert a strong influence on what their children eat.",
+      "Do not exert yourself too much so soon after your operation."
     ]
   },
   {
@@ -1138,6 +2088,46 @@
     ]
   },
   {
+    "id": "exile",
+    "word": "exile",
+    "pronunciation": "/ˈeksaɪl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The situation of being forced to live away from your own country."
+    ],
+    "examples": [
+      "The poet lived in exile until a new government let her come home.",
+      "After twenty years of exile, he saw his village again."
+    ]
+  },
+  {
+    "id": "existentialism",
+    "word": "existentialism",
+    "pronunciation": "/ˌegzɪˈstenʃəlɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The idea that people are free and must give their own lives meaning."
+    ],
+    "examples": [
+      "According to existentialism, our choices make us who we are.",
+      "Reading about existentialism made her ask what gave her own life meaning."
+    ]
+  },
+  {
+    "id": "exodus",
+    "word": "exodus",
+    "pronunciation": "/ˈeksədəs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The leaving of a place by many people at the same time."],
+    "examples": [
+      "When the factory closed, there was an exodus of young people from the town.",
+      "Every August sees an exodus from the hot city to the beach."
+    ]
+  },
+  {
     "id": "exonerate",
     "word": "exonerate",
     "pronunciation": "/ɪgˈzɒnəreɪt/",
@@ -1152,6 +2142,46 @@
     ]
   },
   {
+    "id": "exorbitant",
+    "word": "exorbitant",
+    "pronunciation": "/ɪgˈzɔːbɪtənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Costing much more than is fair."],
+    "examples": [
+      "The hotel charges an exorbitant price for a small bottle of water.",
+      "Rents in the city centre are so exorbitant that nurses cannot live there."
+    ]
+  },
+  {
+    "id": "exoskeleton",
+    "word": "exoskeleton",
+    "pronunciation": "/ˈeksəʊskelɪtn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A hard cover on the outside of an animal's body, such as a crab's."
+    ],
+    "examples": [
+      "As a crab grows, it leaves its old exoskeleton and makes a new one.",
+      "A beetle's exoskeleton protects the soft parts of its body."
+    ]
+  },
+  {
+    "id": "exotic",
+    "word": "exotic",
+    "pronunciation": "/ɪgˈzɒtɪk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Unusual and exciting because it comes from a place far away."
+    ],
+    "examples": [
+      "The market sells exotic fruits from all over the world.",
+      "We saw exotic birds with bright green and blue feathers."
+    ]
+  },
+  {
     "id": "expand",
     "word": "expand",
     "pronunciation": "/ɪkˈspænd/",
@@ -1163,6 +2193,30 @@
     "examples": [
       "Metal tends to expand when it is heated.",
       "The bakery plans to expand into the empty shop next door."
+    ]
+  },
+  {
+    "id": "expedient",
+    "word": "expedient",
+    "pronunciation": "/ɪkˈspiːdiənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Useful in a situation, but not always right or fair."],
+    "examples": [
+      "It was expedient for the leader to stay silent until after the election.",
+      "Telling a lie was the expedient choice, but she told the truth."
+    ]
+  },
+  {
+    "id": "expedite",
+    "word": "expedite",
+    "pronunciation": "/ˈekspədaɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To make something happen faster."],
+    "examples": [
+      "Please can you expedite my order? I need it by Friday.",
+      "Paying online will expedite your visa."
     ]
   },
   {
@@ -1276,6 +2330,44 @@
     ]
   },
   {
+    "id": "export",
+    "word": "export",
+    "pronunciation": "/ɪkˈspɔːt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To sell and send goods to another country."],
+    "examples": [
+      "Brazil exports coffee to countries all over the world.",
+      "The company makes shoes in Italy to export to Japan."
+    ]
+  },
+  {
+    "id": "expunge",
+    "word": "expunge",
+    "pronunciation": "/ɪkˈspʌndʒ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To remove information completely, for example from a list or record."
+    ],
+    "examples": [
+      "The judge agreed to expunge the crime from his record.",
+      "They expunged her name from the list by mistake."
+    ]
+  },
+  {
+    "id": "exquisite",
+    "word": "exquisite",
+    "pronunciation": "/ɪkˈskwɪzɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely beautiful and made with great care."],
+    "examples": [
+      "The museum has an exquisite collection of glass birds.",
+      "Her wedding dress was covered in exquisite gold flowers."
+    ]
+  },
+  {
     "id": "extinct",
     "word": "extinct",
     "pronunciation": "/ɪkˈstɪŋkt/",
@@ -1302,6 +2394,66 @@
     "examples": [
       "The new government vowed to extirpate corruption from every department.",
       "Farmers struggled to extirpate the weed once it had spread."
+    ]
+  },
+  {
+    "id": "extol",
+    "word": "extol",
+    "pronunciation": "/ɪkˈstəʊl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To praise someone or something very much."],
+    "examples": [
+      "My doctor loves to extol the benefits of walking every day.",
+      "The article extolled the city's parks, food and friendly people."
+    ]
+  },
+  {
+    "id": "extort",
+    "word": "extort",
+    "pronunciation": "/ɪkˈstɔːt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To get money from someone by using force or threats."],
+    "examples": [
+      "The gang tried to extort money from shop owners.",
+      "He was sent to prison for extorting thousands of pounds from old people."
+    ]
+  },
+  {
+    "id": "extraneous",
+    "word": "extraneous",
+    "pronunciation": "/ɪkˈstreɪniəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Not needed, or not connected with the main subject."],
+    "examples": [
+      "Cut any extraneous details so that your story is shorter.",
+      "Turn off the radio to keep out extraneous noise."
+    ]
+  },
+  {
+    "id": "extrapolate",
+    "word": "extrapolate",
+    "pronunciation": "/ɪkˈstræpəleɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To use facts you know to guess what will happen or be true."],
+    "examples": [
+      "From this week's sales, we can extrapolate how many we will sell this year.",
+      "You cannot extrapolate what all teenagers think from just ten people."
+    ]
+  },
+  {
+    "id": "extravagant",
+    "word": "extravagant",
+    "pronunciation": "/ɪkˈstrævəgənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Spending or costing much more money than is needed."],
+    "examples": [
+      "They had an extravagant wedding with five hundred guests.",
+      "It felt extravagant to buy three coats in one day."
     ]
   },
   {

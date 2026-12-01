@@ -15,6 +15,20 @@
     ]
   },
   {
+    "id": "taboo",
+    "word": "taboo",
+    "pronunciation": "/təˈbuː/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something people avoid doing or talking about because others find it offensive."
+    ],
+    "examples": [
+      "In some families, talking about money is a taboo.",
+      "For years, illness was a taboo that nobody spoke about at work."
+    ]
+  },
+  {
     "id": "tacit",
     "word": "tacit",
     "pronunciation": "/ˈtæsɪt/",
@@ -95,6 +109,21 @@
     ]
   },
   {
+    "id": "taint",
+    "word": "taint",
+    "pronunciation": "/teɪnt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make something dirty or unsafe by adding something harmful.",
+      "To damage how people think of someone or something."
+    ],
+    "examples": [
+      "Chemicals from the factory tainted the town's drinking water.",
+      "Rumours of cheating will taint his victory for ever."
+    ]
+  },
+  {
     "id": "talent",
     "word": "talent",
     "pronunciation": "/ˈtælənt/",
@@ -104,6 +133,18 @@
     "examples": [
       "She has a real talent for drawing animals.",
       "The school holds a talent show every summer."
+    ]
+  },
+  {
+    "id": "tangential",
+    "word": "tangential",
+    "pronunciation": "/tænˈdʒenʃl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Only a little connected with the main subject."],
+    "examples": [
+      "His question was tangential, so we didn't spend time on it.",
+      "The book is about trains, and cars are only a tangential part."
     ]
   },
   {
@@ -134,6 +175,18 @@
     ]
   },
   {
+    "id": "tantrum",
+    "word": "tantrum",
+    "pronunciation": "/ˈtæntrəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A sudden burst of anger, especially by a young child."],
+    "examples": [
+      "The little boy had a tantrum when his mother said no to sweets.",
+      "The star threw a tantrum because her room had the wrong flowers."
+    ]
+  },
+  {
     "id": "tap",
     "word": "tap",
     "pronunciation": "/tæp/",
@@ -146,6 +199,18 @@
     "examples": [
       "Please turn off the tap while you brush your teeth.",
       "I felt a tap on my shoulder and turned around."
+    ]
+  },
+  {
+    "id": "tape",
+    "word": "tape",
+    "pronunciation": "/teɪp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A long, thin strip of sticky material used to join things."],
+    "examples": [
+      "I used tape to close the box.",
+      "She put some tape on the torn page."
     ]
   },
   {
@@ -179,6 +244,36 @@
     ]
   },
   {
+    "id": "taxonomy",
+    "word": "taxonomy",
+    "pronunciation": "/tækˈsɒnəmi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The science of putting living things into groups.",
+      "A system for organising things into groups."
+    ],
+    "examples": [
+      "In taxonomy, whales are grouped with mammals, not with fish.",
+      "The library uses a simple taxonomy to organise its books by subject."
+    ]
+  },
+  {
+    "id": "tectonic",
+    "word": "tectonic",
+    "pronunciation": "/tekˈtɒnɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Connected with the structure and movement of the Earth's surface.",
+      "Very large and important, when describing a change."
+    ],
+    "examples": [
+      "Earthquakes often happen where two tectonic plates meet.",
+      "The internet caused a tectonic change in how people shop."
+    ]
+  },
+  {
     "id": "tedious",
     "word": "tedious",
     "pronunciation": "/ˈtiːdiəs/",
@@ -200,6 +295,18 @@
     "examples": [
       "As a teenager, I spent most weekends at the skate park.",
       "The library runs a book club for teenagers."
+    ]
+  },
+  {
+    "id": "telescope",
+    "word": "telescope",
+    "pronunciation": "/ˈtelɪskəʊp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A long tool that makes things far away look bigger."],
+    "examples": [
+      "We looked at the moon through a telescope.",
+      "He got a telescope so he can look at the stars."
     ]
   },
   {
@@ -227,6 +334,18 @@
     "examples": [
       "The temperature dropped below zero last night.",
       "Stay at home if you have a temperature."
+    ]
+  },
+  {
+    "id": "temple",
+    "word": "temple",
+    "pronunciation": "/ˈtempl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A building where people of some religions go to pray."],
+    "examples": [
+      "Please take off your shoes before you enter the temple.",
+      "We visited an old Buddhist temple on the hill."
     ]
   },
   {
@@ -267,6 +386,18 @@
     "examples": [
       "The tenacious reporter spent years uncovering the truth.",
       "She is a tenacious defender who never stops chasing the ball."
+    ]
+  },
+  {
+    "id": "tenant",
+    "word": "tenant",
+    "pronunciation": "/ˈtenənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person who pays rent to live in or use a building."],
+    "examples": [
+      "The new tenant will move into the flat next week.",
+      "Each tenant pays the owner rent on the first day of the month."
     ]
   },
   {
@@ -381,6 +512,18 @@
     ]
   },
   {
+    "id": "terrain",
+    "word": "terrain",
+    "pronunciation": "/təˈreɪn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A type of land, such as rocky or flat land."],
+    "examples": [
+      "This car can drive over rough terrain, such as rocks and sand.",
+      "Walking was slow because of the steep mountain terrain."
+    ]
+  },
+  {
     "id": "terrible",
     "word": "terrible",
     "pronunciation": "/ˈterəbl/",
@@ -443,6 +586,87 @@
     "examples": [
       "The packed theatre was a testament to the play's popularity.",
       "Her recovery is a testament to her courage and determination."
+    ]
+  },
+  {
+    "id": "testimony",
+    "word": "testimony",
+    "pronunciation": "/ˈtestɪməni/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A formal statement of what someone knows, especially in court."
+    ],
+    "examples": [
+      "Her testimony helped the court find out who had stolen the money.",
+      "Two witnesses gave testimony that they saw him near the house."
+    ]
+  },
+  {
+    "id": "tether",
+    "word": "tether",
+    "pronunciation": "/ˈteðə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To tie an animal or object to something so it cannot move away."
+    ],
+    "examples": [
+      "He tethered his horse to a tree and went into the shop.",
+      "Strong ropes tether the balloon to the ground until it is time to fly."
+    ]
+  },
+  {
+    "id": "texture",
+    "word": "texture",
+    "pronunciation": "/ˈtekstʃə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["How something feels when you touch or eat it."],
+    "examples": [
+      "This cream gives your skin a smooth texture.",
+      "I like the taste of mushrooms, but not their soft texture."
+    ]
+  },
+  {
+    "id": "therapy",
+    "word": "therapy",
+    "pronunciation": "/ˈθerəpi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Treatment for an illness, injury or problem, often without medicine."
+    ],
+    "examples": [
+      "After the accident, she needed therapy to learn to walk again.",
+      "Talking about his fears in therapy helped him feel less anxious."
+    ]
+  },
+  {
+    "id": "thermometer",
+    "word": "thermometer",
+    "pronunciation": "/θəˈmɒmɪtə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A tool that shows how hot or cold something is."],
+    "examples": [
+      "The thermometer shows that it is thirty degrees today.",
+      "The nurse used a thermometer to see if I had a fever."
+    ]
+  },
+  {
+    "id": "thesis",
+    "word": "thesis",
+    "pronunciation": "/ˈθiːsɪs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A long piece of writing about your research for a university degree.",
+      "An idea that someone tries to prove."
+    ],
+    "examples": [
+      "She spent three years writing her thesis on sea birds.",
+      "His thesis is that happy children learn more quickly."
     ]
   },
   {
@@ -529,6 +753,18 @@
     ]
   },
   {
+    "id": "thrift",
+    "word": "thrift",
+    "pronunciation": "/θrɪft/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The habit of saving money and spending it carefully."],
+    "examples": [
+      "Years of thrift helped them buy their own home.",
+      "Grandma taught us thrift by mending old clothes and saving every coin."
+    ]
+  },
+  {
     "id": "thrive",
     "word": "thrive",
     "pronunciation": "/θraɪv/",
@@ -538,6 +774,32 @@
     "examples": [
       "Tomatoes thrive in warm, sunny conditions.",
       "Some people thrive under pressure, while others struggle."
+    ]
+  },
+  {
+    "id": "throat",
+    "word": "throat",
+    "pronunciation": "/θrəʊt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The front of your neck, or the part inside where food and air go."
+    ],
+    "examples": [
+      "I have a cold and a very sore throat.",
+      "He put his hand on his throat and started to cough."
+    ]
+  },
+  {
+    "id": "thumb",
+    "word": "thumb",
+    "pronunciation": "/θʌm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The short, thick finger at the side of your hand."],
+    "examples": [
+      "The baby likes to suck her thumb.",
+      "I cut my thumb with a kitchen knife."
     ]
   },
   {
@@ -582,6 +844,18 @@
     ]
   },
   {
+    "id": "tide",
+    "word": "tide",
+    "pronunciation": "/taɪd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The regular rise and fall of the sea each day."],
+    "examples": [
+      "When the tide goes out, we can walk on the sand.",
+      "The tide came in and covered the rocks."
+    ]
+  },
+  {
     "id": "tidy",
     "word": "tidy",
     "pronunciation": "/ˈtaɪdi/",
@@ -610,6 +884,18 @@
     ]
   },
   {
+    "id": "timber",
+    "word": "timber",
+    "pronunciation": "/ˈtɪmbə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Wood that is used for building or making things."],
+    "examples": [
+      "The house is built from timber cut in the local forest.",
+      "Lorries carry timber from the forest to the furniture factory."
+    ]
+  },
+  {
     "id": "timetable",
     "word": "timetable",
     "pronunciation": "/ˈtaɪmteɪbl/",
@@ -622,6 +908,18 @@
     "examples": [
       "Check the train timetable before you leave the house.",
       "We have maths first thing on Monday, according to the new timetable."
+    ]
+  },
+  {
+    "id": "timorous",
+    "word": "timorous",
+    "pronunciation": "/ˈtɪmərəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Nervous and easily frightened."],
+    "examples": [
+      "The timorous mouse ran away at the smallest sound.",
+      "She spoke in such a timorous voice that we could hardly hear her."
     ]
   },
   {
@@ -739,6 +1037,20 @@
     ]
   },
   {
+    "id": "topography",
+    "word": "topography",
+    "pronunciation": "/təˈpɒgrəfi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The natural features of an area, such as its hills and rivers."
+    ],
+    "examples": [
+      "With its hills and deep valleys, the island's topography makes it hard to build roads.",
+      "The map shows the topography of the area, including every hill and stream."
+    ]
+  },
+  {
     "id": "torch",
     "word": "torch",
     "pronunciation": "/tɔːtʃ/",
@@ -748,6 +1060,18 @@
     "examples": [
       "We used a torch to find our way back to the tent.",
       "Keep a torch in the car in case you break down at night."
+    ]
+  },
+  {
+    "id": "tornado",
+    "word": "tornado",
+    "pronunciation": "/tɔːˈneɪdəʊ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A very strong wind that turns quickly in a tall column."],
+    "examples": [
+      "The tornado tore the roof off the school.",
+      "Families hid in their basements as the tornado came closer."
     ]
   },
   {
@@ -791,6 +1115,21 @@
     "examples": [
       "Negligence is the most common tort in personal injury cases.",
       "She studied the law of tort in her second year."
+    ]
+  },
+  {
+    "id": "tortuous",
+    "word": "tortuous",
+    "pronunciation": "/ˈtɔːtʃuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Having many turns and bends.",
+      "Long, complicated and hard to follow."
+    ],
+    "examples": [
+      "We drove slowly along the tortuous mountain road.",
+      "It took a year of tortuous talks to reach an agreement."
     ]
   },
   {
@@ -839,6 +1178,34 @@
     ]
   },
   {
+    "id": "tournament",
+    "word": "tournament",
+    "pronunciation": "/ˈtʊənəmənt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A competition with many games, until one person or team wins."
+    ],
+    "examples": [
+      "Our team won the school football tournament.",
+      "Sixteen players are in the tennis tournament."
+    ]
+  },
+  {
+    "id": "tourniquet",
+    "word": "tourniquet",
+    "pronunciation": "/ˈtʊənɪkeɪ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A band tied tightly around an arm or leg to stop heavy bleeding."
+    ],
+    "examples": [
+      "The soldier tied a tourniquet above the wound to stop the blood.",
+      "Write down the time when you put on a tourniquet, and get help fast."
+    ]
+  },
+  {
     "id": "towel",
     "word": "towel",
     "pronunciation": "/ˈtaʊəl/",
@@ -863,6 +1230,21 @@
     ]
   },
   {
+    "id": "toxic",
+    "word": "toxic",
+    "pronunciation": "/ˈtɒksɪk/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Containing something that can poison or harm people, animals or plants.",
+      "Very unpleasant and harmful to how you feel."
+    ],
+    "examples": [
+      "The fire filled the air with toxic smoke.",
+      "She left her job because the office was toxic and stressful."
+    ]
+  },
+  {
     "id": "trace",
     "word": "trace",
     "pronunciation": "/treɪs/",
@@ -878,6 +1260,20 @@
     ]
   },
   {
+    "id": "trachea",
+    "word": "trachea",
+    "pronunciation": "/trəˈkiːə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The tube in your neck and chest that carries air towards your lungs."
+    ],
+    "examples": [
+      "Air passes down the trachea on its way to the lungs.",
+      "A piece of food was stuck in his trachea, so he could not breathe."
+    ]
+  },
+  {
     "id": "tractable",
     "word": "tractable",
     "pronunciation": "/ˈtræktəbl/",
@@ -890,6 +1286,21 @@
     "examples": [
       "The horse was calm and tractable, even with a nervous rider.",
       "Breaking the task into stages made the problem far more tractable."
+    ]
+  },
+  {
+    "id": "trademark",
+    "word": "trademark",
+    "pronunciation": "/ˈtreɪdmɑːk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A name or picture that only one company can legally use.",
+      "Something that a person is well known for doing or wearing."
+    ],
+    "examples": [
+      "The blue bird is the company's trademark, so nobody else can use it.",
+      "A large red hat is the singer's trademark."
     ]
   },
   {
@@ -945,6 +1356,21 @@
     "examples": [
       "The fire was a tragedy for the whole community.",
       "We studied a Greek tragedy in our drama class."
+    ]
+  },
+  {
+    "id": "trailer",
+    "word": "trailer",
+    "pronunciation": "/ˈtreɪlə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A short video that advertises a film or television show.",
+      "A vehicle with no engine that another vehicle pulls."
+    ],
+    "examples": [
+      "I watched the trailer, and now I want to see the film.",
+      "The car was pulling a trailer with a small boat on it."
     ]
   },
   {
@@ -1086,6 +1512,20 @@
     ]
   },
   {
+    "id": "treason",
+    "word": "treason",
+    "pronunciation": "/ˈtriːzn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The crime of harming your own country, for example by helping its enemies."
+    ],
+    "examples": [
+      "He was accused of treason for selling army secrets to the enemy.",
+      "In the past, people found guilty of treason were often put to death."
+    ]
+  },
+  {
     "id": "treasure",
     "word": "treasure",
     "pronunciation": "/ˈtreʒə/",
@@ -1098,6 +1538,30 @@
     "examples": [
       "The children dug in the sand looking for buried treasure.",
       "The museum's greatest treasure is a gold crown from the ninth century."
+    ]
+  },
+  {
+    "id": "treatise",
+    "word": "treatise",
+    "pronunciation": "/ˈtriːtɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A long, serious piece of writing about one subject."],
+    "examples": [
+      "In 1750, he wrote a treatise on farming that filled three books.",
+      "Her treatise explains how the heart pumps blood around the body."
+    ]
+  },
+  {
+    "id": "treaty",
+    "word": "treaty",
+    "pronunciation": "/ˈtriːti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A formal written agreement between countries."],
+    "examples": [
+      "The two countries signed a peace treaty that ended the war.",
+      "Under the new treaty, these nations must protect the ocean."
     ]
   },
   {
@@ -1125,6 +1589,33 @@
     "examples": [
       "The new job puts tremendous pressure on her.",
       "The crowd gave the band a tremendous welcome."
+    ]
+  },
+  {
+    "id": "tremor",
+    "word": "tremor",
+    "pronunciation": "/ˈtremə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A small earthquake that shakes the ground.",
+      "A slight shaking in your body or voice that you cannot control."
+    ],
+    "examples": [
+      "A tremor shook the plates on the shelf, but nothing broke.",
+      "There was a tremor in his voice when he said goodbye."
+    ]
+  },
+  {
+    "id": "trenchant",
+    "word": "trenchant",
+    "pronunciation": "/ˈtrentʃənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Expressed in a strong, clear and direct way."],
+    "examples": [
+      "Her trenchant article showed exactly why the plan would fail.",
+      "He is known for his trenchant criticism of how the city treats its poor."
     ]
   },
   {
@@ -1157,6 +1648,56 @@
     ]
   },
   {
+    "id": "triage",
+    "word": "triage",
+    "pronunciation": "/ˈtriːɑːʒ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The process of deciding which patients need treatment first."
+    ],
+    "examples": [
+      "During triage, the nurse sent the man with chest pain to a doctor first.",
+      "Good triage saves lives when a hospital has too many patients."
+    ]
+  },
+  {
+    "id": "triangle",
+    "word": "triangle",
+    "pronunciation": "/ˈtraɪæŋgl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A flat shape with three straight sides."],
+    "examples": [
+      "Draw a triangle with three equal sides.",
+      "She cut the sandwich to make each piece a triangle."
+    ]
+  },
+  {
+    "id": "tribunal",
+    "word": "tribunal",
+    "pronunciation": "/traɪˈbjuːnl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A special court that deals with one kind of problem."],
+    "examples": [
+      "The tribunal decided that she had lost her job unfairly.",
+      "He took his landlord to a tribunal over the rent."
+    ]
+  },
+  {
+    "id": "tributary",
+    "word": "tributary",
+    "pronunciation": "/ˈtrɪbjətri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A river or stream that flows into a larger river."],
+    "examples": [
+      "The small tributary joins the main river just north of the town.",
+      "After heavy rain, each tributary brought more water into the river."
+    ]
+  },
+  {
     "id": "trigger",
     "word": "trigger",
     "pronunciation": "/ˈtrɪgə/",
@@ -1166,6 +1707,20 @@
     "examples": [
       "Smoke from the toaster triggered the fire alarm.",
       "Certain foods can trigger an allergic reaction."
+    ]
+  },
+  {
+    "id": "trinket",
+    "word": "trinket",
+    "pronunciation": "/ˈtrɪŋkɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A small, pretty object or piece of jewellery that is not worth much."
+    ],
+    "examples": [
+      "She bought a cheap trinket at the market for her little sister.",
+      "The shelves were full of trinkets from his travels."
     ]
   },
   {
@@ -1210,6 +1765,30 @@
     ]
   },
   {
+    "id": "trope",
+    "word": "trope",
+    "pronunciation": "/trəʊp/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["An idea, image or type of character often used in stories."],
+    "examples": [
+      "The evil twin is a common trope in television dramas.",
+      "The film avoids the tired trope of a princess who needs to be saved."
+    ]
+  },
+  {
+    "id": "trophy",
+    "word": "trophy",
+    "pronunciation": "/ˈtrəʊfi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A prize, such as a silver cup, for winning a competition."],
+    "examples": [
+      "The captain held the trophy above her head as the crowd cheered.",
+      "He keeps his first swimming trophy on a shelf in his bedroom."
+    ]
+  },
+  {
     "id": "tropical",
     "word": "tropical",
     "pronunciation": "/ˈtrɒpɪkl/",
@@ -1250,6 +1829,60 @@
     ]
   },
   {
+    "id": "trudge",
+    "word": "trudge",
+    "pronunciation": "/trʌdʒ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To walk slowly and with effort because you are tired or the ground is difficult."
+    ],
+    "examples": [
+      "We had to trudge home through the deep snow.",
+      "The tired soldiers trudged along the muddy road."
+    ]
+  },
+  {
+    "id": "truism",
+    "word": "truism",
+    "pronunciation": "/ˈtruːɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something so clearly right that it does not need to be said."
+    ],
+    "examples": [
+      "It is a truism that children grow up fast.",
+      "His book is full of truisms, such as 'money isn't everything'."
+    ]
+  },
+  {
+    "id": "truncate",
+    "word": "truncate",
+    "pronunciation": "/trʌŋˈkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To make something shorter by cutting off part of it."],
+    "examples": [
+      "The website truncates long titles so that they fit on a phone.",
+      "We had to truncate the meeting because the room was needed."
+    ]
+  },
+  {
+    "id": "tsunami",
+    "word": "tsunami",
+    "pronunciation": "/tsuːˈnɑːmi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A very large and dangerous wave, often caused by an earthquake under the sea."
+    ],
+    "examples": [
+      "After the earthquake, people ran to high ground in case of a tsunami.",
+      "The tsunami destroyed hundreds of homes along the coast."
+    ]
+  },
+  {
     "id": "tuition",
     "word": "tuition",
     "pronunciation": "/tjuˈɪʃn/",
@@ -1277,6 +1910,20 @@
     "examples": [
       "The winning goal was greeted with tumultuous applause.",
       "The country went through a tumultuous period after the revolution."
+    ]
+  },
+  {
+    "id": "tundra",
+    "word": "tundra",
+    "pronunciation": "/ˈtʌndrə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A large, flat, cold area with no trees, where the soil below stays frozen."
+    ],
+    "examples": [
+      "Only small plants can live in the frozen soil of the tundra.",
+      "Every spring, thousands of deer cross the tundra to find fresh food."
     ]
   },
   {
@@ -1334,6 +1981,30 @@
     ]
   },
   {
+    "id": "turpitude",
+    "word": "turpitude",
+    "pronunciation": "/ˈtɜːpɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Behaviour that is very bad and morally wrong."],
+    "examples": [
+      "The priest lost his position because of moral turpitude.",
+      "The newspapers were full of stories about the turpitude of the cruel king."
+    ]
+  },
+  {
+    "id": "turtle",
+    "word": "turtle",
+    "pronunciation": "/ˈtɜːtl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An animal with a hard shell that lives mainly in water."],
+    "examples": [
+      "The turtle pulled its head into its shell.",
+      "A sea turtle came to the beach to lay its eggs."
+    ]
+  },
+  {
     "id": "tutelage",
     "word": "tutelage",
     "pronunciation": "/ˈtjuːtəlɪdʒ/",
@@ -1345,6 +2016,20 @@
     "examples": [
       "Under the tutelage of a master carpenter, he learned to make furniture.",
       "The young pianist flourished under her tutelage."
+    ]
+  },
+  {
+    "id": "twilight",
+    "word": "twilight",
+    "pronunciation": "/ˈtwaɪlaɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The time just after sunset when there is still a little light."
+    ],
+    "examples": [
+      "In the twilight, we could just see the shape of the hills.",
+      "Bats come out at twilight to look for insects."
     ]
   },
   {

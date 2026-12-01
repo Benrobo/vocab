@@ -1,5 +1,20 @@
 [
   {
+    "id": "oasis",
+    "word": "oasis",
+    "pronunciation": "/əʊˈeɪsɪs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A place in a desert with water and plants.",
+      "A calm and pleasant place in the middle of a busy area."
+    ],
+    "examples": [
+      "After days in the desert, the travellers reached an oasis and drank.",
+      "The small park is an oasis of peace in the noisy city."
+    ]
+  },
+  {
     "id": "obdurate",
     "word": "obdurate",
     "pronunciation": "/ˈɒbdjərət/",
@@ -40,6 +55,20 @@
     ]
   },
   {
+    "id": "obituary",
+    "word": "obituary",
+    "pronunciation": "/əˈbɪtʃuəri/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A piece of writing about the life of someone who has just died."
+    ],
+    "examples": [
+      "The newspaper printed an obituary of the famous singer.",
+      "Her obituary said that she had taught for forty years."
+    ]
+  },
+  {
     "id": "objective",
     "word": "objective",
     "pronunciation": "/əbˈdʒektɪv/",
@@ -63,6 +92,18 @@
     "examples": [
       "Employers have a legal obligation to keep their staff safe.",
       "You are under no obligation to buy anything after the free trial."
+    ]
+  },
+  {
+    "id": "obliterate",
+    "word": "obliterate",
+    "pronunciation": "/əˈblɪtəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To destroy or remove something so that nothing is left."],
+    "examples": [
+      "The fire obliterated the old market, leaving only ash.",
+      "A few big waves can obliterate a sandcastle in seconds."
     ]
   },
   {
@@ -122,6 +163,18 @@
     ]
   },
   {
+    "id": "obsession",
+    "word": "obsession",
+    "pronunciation": "/əbˈseʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Something that you think about too much of the time."],
+    "examples": [
+      "Football is his obsession, and he talks about nothing else.",
+      "Her obsession with cleaning began when she moved into her new flat."
+    ]
+  },
+  {
     "id": "obsolete",
     "word": "obsolete",
     "pronunciation": "/ˈɒbsəliːt/",
@@ -164,6 +217,18 @@
     ]
   },
   {
+    "id": "obstreperous",
+    "word": "obstreperous",
+    "pronunciation": "/əbˈstrepərəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Noisy, difficult to control and refusing to behave."],
+    "examples": [
+      "Staff asked two obstreperous customers to leave after they began shouting.",
+      "The tired toddler became obstreperous and threw his shoes across the shop."
+    ]
+  },
+  {
     "id": "obtain",
     "word": "obtain",
     "pronunciation": "/əbˈteɪn/",
@@ -175,6 +240,21 @@
     "examples": [
       "You need to obtain a visa before you travel.",
       "The journalist obtained a copy of the secret report."
+    ]
+  },
+  {
+    "id": "obtuse",
+    "word": "obtuse",
+    "pronunciation": "/əbˈtjuːs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Slow to understand something, or not trying to understand it.",
+      "Between 90 and 180 degrees, when describing an angle."
+    ],
+    "examples": [
+      "Is he being deliberately obtuse, or does he really not understand?",
+      "An angle of 120 degrees is obtuse."
     ]
   },
   {
@@ -237,6 +317,18 @@
     ]
   },
   {
+    "id": "octopus",
+    "word": "octopus",
+    "pronunciation": "/ˈɒktəpəs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A sea animal with a soft body and eight long arms."],
+    "examples": [
+      "An octopus has eight arms and no bones.",
+      "The octopus hid between two rocks."
+    ]
+  },
+  {
     "id": "odd",
     "word": "odd",
     "pronunciation": "/ɒd/",
@@ -249,6 +341,30 @@
     "examples": [
       "It's odd that nobody answered the phone all morning.",
       "Three, five and seven are odd numbers."
+    ]
+  },
+  {
+    "id": "odious",
+    "word": "odious",
+    "pronunciation": "/ˈəʊdiəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely unpleasant and easy to hate."],
+    "examples": [
+      "The most odious man in the story steals money from his own mother.",
+      "Slavery was an odious trade that destroyed millions of lives."
+    ]
+  },
+  {
+    "id": "odyssey",
+    "word": "odyssey",
+    "pronunciation": "/ˈɒdəsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A long journey with many adventures."],
+    "examples": [
+      "Their two-year odyssey around the world began in a small van.",
+      "The film follows a lost dog on its odyssey home across three countries."
     ]
   },
   {
@@ -309,6 +425,34 @@
     ]
   },
   {
+    "id": "oligarchy",
+    "word": "oligarchy",
+    "pronunciation": "/ˈɒlɪgɑːki/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A country or group that is controlled by only a few powerful people."
+    ],
+    "examples": [
+      "The country became an oligarchy run by three rich families.",
+      "In an oligarchy, most people have no say in how things are run."
+    ]
+  },
+  {
+    "id": "oligopoly",
+    "word": "oligopoly",
+    "pronunciation": "/ˌɒlɪˈgɒpəli/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A situation in which only a few companies sell a certain thing."
+    ],
+    "examples": [
+      "Just three big airlines serve the country, so the market is an oligopoly.",
+      "In an oligopoly, when one company cuts its prices, the others often follow."
+    ]
+  },
+  {
     "id": "omelette",
     "word": "omelette",
     "pronunciation": "/ˈɒmlət/",
@@ -323,6 +467,18 @@
     ]
   },
   {
+    "id": "omen",
+    "word": "omen",
+    "pronunciation": "/ˈəʊmən/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A sign that something good or bad will happen."],
+    "examples": [
+      "The sailors saw the dark sky as a bad omen and stayed at home.",
+      "It felt like a good omen when the sun came out on our wedding day."
+    ]
+  },
+  {
     "id": "ominous",
     "word": "ominous",
     "pronunciation": "/ˈɒmɪnəs/",
@@ -332,6 +488,21 @@
     "examples": [
       "Ominous dark clouds gathered over the hills.",
       "There was an ominous silence after the head teacher entered the room."
+    ]
+  },
+  {
+    "id": "omission",
+    "word": "omission",
+    "pronunciation": "/əˈmɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something or someone that has been left out.",
+      "The act of leaving something or someone out."
+    ],
+    "examples": [
+      "Her name was a surprising omission from the list of winners.",
+      "The omission of the date made the letter hard to use as proof."
     ]
   },
   {
@@ -370,6 +541,59 @@
     "examples": [
       "Chop the onion finely and fry it in a little oil.",
       "Cutting an onion always makes my eyes water."
+    ]
+  },
+  {
+    "id": "onset",
+    "word": "onset",
+    "pronunciation": "/ˈɒnset/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The beginning of something, especially something unpleasant."
+    ],
+    "examples": [
+      "Birds fly south before the onset of winter.",
+      "Drink plenty of water at the onset of a fever."
+    ]
+  },
+  {
+    "id": "onslaught",
+    "word": "onslaught",
+    "pronunciation": "/ˈɒnslɔːt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A strong and violent attack.",
+      "A very large amount of something that is hard to deal with."
+    ],
+    "examples": [
+      "The soldiers tried to protect the town from the onslaught.",
+      "Shops get ready for an onslaught of customers in December."
+    ]
+  },
+  {
+    "id": "ontology",
+    "word": "ontology",
+    "pronunciation": "/ɒnˈtɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The study of what exists and what it means to be real."],
+    "examples": [
+      "Do numbers exist, or did we invent them? That is a question of ontology.",
+      "Her book on ontology asks what makes a thing real."
+    ]
+  },
+  {
+    "id": "onus",
+    "word": "onus",
+    "pronunciation": "/ˈəʊnəs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The duty or responsibility to do something."],
+    "examples": [
+      "The onus is on the driver to check the car before a trip.",
+      "The law puts the onus on shops to check a buyer's age."
     ]
   },
   {
@@ -415,6 +639,18 @@
     ]
   },
   {
+    "id": "opportunity",
+    "word": "opportunity",
+    "pronunciation": "/ˌɒpəˈtjuːnəti/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A chance to do something, often something good."],
+    "examples": [
+      "This job is a great opportunity to learn new skills.",
+      "I never had the opportunity to learn the piano."
+    ]
+  },
+  {
     "id": "opposite",
     "word": "opposite",
     "pronunciation": "/ˈɒpəzɪt/",
@@ -427,6 +663,20 @@
     "examples": [
       "My sister and I have opposite tastes in music.",
       "The bakery is on the opposite side of the road."
+    ]
+  },
+  {
+    "id": "oppress",
+    "word": "oppress",
+    "pronunciation": "/əˈpres/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To treat a group of people cruelly and take away their freedom."
+    ],
+    "examples": [
+      "The king used his army to oppress the poor.",
+      "For centuries, these people were oppressed and could not own land."
     ]
   },
   {
@@ -482,6 +732,30 @@
     ]
   },
   {
+    "id": "ordeal",
+    "word": "ordeal",
+    "pronunciation": "/ɔːˈdiːl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A very difficult, painful or frightening experience."],
+    "examples": [
+      "The climbers were safe after their two-day ordeal on the mountain.",
+      "Speaking in front of the class was an ordeal for him."
+    ]
+  },
+  {
+    "id": "ordinance",
+    "word": "ordinance",
+    "pronunciation": "/ˈɔːdɪnəns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A law or rule made by a government or a city."],
+    "examples": [
+      "A city ordinance says that dogs must be kept on a lead.",
+      "The new ordinance stops people parking near the school."
+    ]
+  },
+  {
     "id": "ordinary",
     "word": "ordinary",
     "pronunciation": "/ˈɔːdnri/",
@@ -509,6 +783,18 @@
     ]
   },
   {
+    "id": "organism",
+    "word": "organism",
+    "pronunciation": "/ˈɔːgənɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A living thing, especially one that is very small."],
+    "examples": [
+      "Every organism in the pond, from frogs to bacteria, needs water.",
+      "This tiny organism is too small to see without a microscope."
+    ]
+  },
+  {
     "id": "origin",
     "word": "origin",
     "pronunciation": "/ˈɒrɪdʒɪn/",
@@ -524,6 +810,45 @@
     ]
   },
   {
+    "id": "ornate",
+    "word": "ornate",
+    "pronunciation": "/ɔːˈneɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Covered with a lot of decoration."],
+    "examples": [
+      "The mirror has an ornate gold frame with flowers and birds.",
+      "I like simple furniture more than the ornate chairs in the palace."
+    ]
+  },
+  {
+    "id": "ornithology",
+    "word": "ornithology",
+    "pronunciation": "/ˌɔːnɪˈθɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The scientific study of birds."],
+    "examples": [
+      "His interest in ornithology began when he found a nest full of eggs.",
+      "Anyone who loves ornithology will enjoy watching the island's sea birds."
+    ]
+  },
+  {
+    "id": "orthodox",
+    "word": "orthodox",
+    "pronunciation": "/ˈɔːθədɒks/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Following ideas or methods that most people accept.",
+      "Following the traditional rules of a religion very closely."
+    ],
+    "examples": [
+      "When orthodox treatments did not help, she tried something new.",
+      "He grew up in an orthodox Jewish family."
+    ]
+  },
+  {
     "id": "oscillate",
     "word": "oscillate",
     "pronunciation": "/ˈɒsɪleɪt/",
@@ -536,6 +861,21 @@
     "examples": [
       "The fan blades oscillate slowly from side to side.",
       "Her mood seemed to oscillate between hope and despair."
+    ]
+  },
+  {
+    "id": "osmosis",
+    "word": "osmosis",
+    "pronunciation": "/ɒzˈməʊsɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The movement of water through a thin layer, such as a cell wall.",
+      "The slow learning of something without really trying."
+    ],
+    "examples": [
+      "Roots take in water from the soil by osmosis.",
+      "Living with musicians, she learned about jazz by osmosis."
     ]
   },
   {
@@ -582,6 +922,18 @@
     ]
   },
   {
+    "id": "ostracise",
+    "word": "ostracise",
+    "pronunciation": "/ˈɒstrəsaɪz/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To keep someone out of a group and refuse to talk to them."],
+    "examples": [
+      "The other children ostracised him because he was different.",
+      "She was ostracised by her village for speaking to the police."
+    ]
+  },
+  {
     "id": "otiose",
     "word": "otiose",
     "pronunciation": "/ˈəʊtiəʊs/",
@@ -620,6 +972,18 @@
     ]
   },
   {
+    "id": "outburst",
+    "word": "outburst",
+    "pronunciation": "/ˈaʊtbɜːst/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A sudden show of strong feeling, especially anger."],
+    "examples": [
+      "He said sorry for his angry outburst in the meeting.",
+      "An outburst of laughter came from the room next door."
+    ]
+  },
+  {
     "id": "outcome",
     "word": "outcome",
     "pronunciation": "/ˈaʊtkʌm/",
@@ -629,6 +993,18 @@
     "examples": [
       "We are still waiting to hear the outcome of the interview.",
       "Nobody could predict the outcome of the election."
+    ]
+  },
+  {
+    "id": "outcry",
+    "word": "outcry",
+    "pronunciation": "/ˈaʊtkraɪ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Strong public anger or complaints about something."],
+    "examples": [
+      "There was a public outcry when the council tried to close the library.",
+      "After the outcry over its prices, the company made its tickets cheaper."
     ]
   },
   {
@@ -672,6 +1048,20 @@
     ]
   },
   {
+    "id": "outpatient",
+    "word": "outpatient",
+    "pronunciation": "/ˈaʊtpeɪʃnt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A person who visits a hospital for treatment but does not stay overnight."
+    ],
+    "examples": [
+      "As an outpatient, he has his treatment in the morning and then goes home.",
+      "After a week in hospital, she went home but returned as an outpatient."
+    ]
+  },
+  {
     "id": "outrage",
     "word": "outrage",
     "pronunciation": "/ˈaʊtreɪdʒ/",
@@ -683,6 +1073,18 @@
     "examples": [
       "The decision to close the hospital caused public outrage.",
       "There was outrage when ticket prices doubled overnight."
+    ]
+  },
+  {
+    "id": "outskirts",
+    "word": "outskirts",
+    "pronunciation": "/ˈaʊtskɜːts/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The parts of a city or town furthest from its centre."],
+    "examples": [
+      "They live on the outskirts of the city, close to the fields.",
+      "A new shopping centre is being built on the outskirts of town."
     ]
   },
   {
@@ -701,6 +1103,32 @@
     ]
   },
   {
+    "id": "oval",
+    "word": "oval",
+    "pronunciation": "/ˈəʊvl/",
+    "partOfSpeech": "adjective",
+    "level": "beginner",
+    "meanings": ["Having a shape like an egg or a long circle."],
+    "examples": [
+      "She has an oval face and short hair.",
+      "We sat around an oval table in the kitchen."
+    ]
+  },
+  {
+    "id": "ovation",
+    "word": "ovation",
+    "pronunciation": "/əʊˈveɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Loud clapping from an audience that really enjoyed something."
+    ],
+    "examples": [
+      "The crowd stood up and gave the singer a long ovation.",
+      "Her brave speech received a five-minute ovation."
+    ]
+  },
+  {
     "id": "oven",
     "word": "oven",
     "pronunciation": "/ˈʌvn/",
@@ -712,6 +1140,36 @@
     "examples": [
       "Put the cake in the oven for forty minutes.",
       "Be careful, the oven door is very hot."
+    ]
+  },
+  {
+    "id": "overcome",
+    "word": "overcome",
+    "pronunciation": "/ˌəʊvəˈkʌm/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To deal with a problem or feeling successfully.",
+      "To win against someone."
+    ],
+    "examples": [
+      "Swimming lessons helped her to overcome her fear of water.",
+      "Our team had to overcome last year's winners in the final."
+    ]
+  },
+  {
+    "id": "overlap",
+    "word": "overlap",
+    "pronunciation": "/ˌəʊvəˈlæp/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To cover part of something else.",
+      "To happen partly at the same time, or share some parts."
+    ],
+    "examples": [
+      "The tiles on the roof overlap to keep the rain out.",
+      "Our holidays overlap by two days, so we can meet then."
     ]
   },
   {
@@ -781,6 +1239,18 @@
     ]
   },
   {
+    "id": "overthrow",
+    "word": "overthrow",
+    "pronunciation": "/ˌəʊvəˈθrəʊ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To remove a leader or government from power by force."],
+    "examples": [
+      "The army tried to overthrow the president during the night.",
+      "The rebels wanted to overthrow the king and choose their own leader."
+    ]
+  },
+  {
     "id": "overwhelm",
     "word": "overwhelm",
     "pronunciation": "/ˌəʊvəˈwelm/",
@@ -822,6 +1292,20 @@
     "examples": [
       "Plants release oxygen into the air during the day.",
       "Climbers often carry oxygen when they go above eight thousand metres."
+    ]
+  },
+  {
+    "id": "oxymoron",
+    "word": "oxymoron",
+    "pronunciation": "/ˌɒksɪˈmɔːrɒn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A phrase that puts together two words with opposite meanings."
+    ],
+    "examples": [
+      "The phrase 'a loud silence' is an example of an oxymoron.",
+      "The writer uses the oxymoron 'a happy sadness' to describe going home."
     ]
   }
 ]

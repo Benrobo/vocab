@@ -14,6 +14,47 @@
     ]
   },
   {
+    "id": "nail",
+    "word": "nail",
+    "pronunciation": "/neɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The hard part at the end of each finger and toe.",
+      "A thin, sharp piece of metal used to join pieces of wood."
+    ],
+    "examples": [
+      "She painted her nails red for the party.",
+      "He hit the nail with a hammer."
+    ]
+  },
+  {
+    "id": "naive",
+    "word": "naive",
+    "pronunciation": "/naɪˈiːv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Too ready to trust people because you do not know much about life."
+    ],
+    "examples": [
+      "I was naive to believe that he would pay me back.",
+      "It is naive to think that everything online is true."
+    ]
+  },
+  {
+    "id": "namesake",
+    "word": "namesake",
+    "pronunciation": "/ˈneɪmseɪk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A person or thing that is called the same as another."],
+    "examples": [
+      "I sometimes get letters meant for my namesake, the other Anna Hill.",
+      "Like his famous namesake, young Arthur dreams of becoming a king."
+    ]
+  },
+  {
     "id": "nap",
     "word": "nap",
     "pronunciation": "/næp/",
@@ -98,6 +139,30 @@
     ]
   },
   {
+    "id": "nausea",
+    "word": "nausea",
+    "pronunciation": "/ˈnɔːziə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The feeling that you are going to be sick."],
+    "examples": [
+      "The smell of old fish filled me with nausea.",
+      "This medicine may cause nausea, so take it with food."
+    ]
+  },
+  {
+    "id": "nave",
+    "word": "nave",
+    "pronunciation": "/neɪv/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The long middle part of a church where most people sit."],
+    "examples": [
+      "The bride walked slowly down the nave towards the front of the church.",
+      "Rows of wooden seats filled the nave from the doors to the choir."
+    ]
+  },
+  {
     "id": "navigate",
     "word": "navigate",
     "pronunciation": "/ˈnævɪgeɪt/",
@@ -110,6 +175,18 @@
     "examples": [
       "Sailors once used the stars to navigate across the open sea.",
       "New students often need help to navigate the university's enrolment system."
+    ]
+  },
+  {
+    "id": "navy",
+    "word": "navy",
+    "pronunciation": "/ˈneɪvi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The part of a country's armed forces that fights at sea."],
+    "examples": [
+      "He joined the navy because he loved ships and the sea.",
+      "The navy sent two ships to protect the fishing boats."
     ]
   },
   {
@@ -190,6 +267,18 @@
     "examples": [
       "The detective suspected the charity was a front for nefarious activities.",
       "Hackers can use stolen passwords for all kinds of nefarious purposes."
+    ]
+  },
+  {
+    "id": "negate",
+    "word": "negate",
+    "pronunciation": "/nɪˈgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To stop something from having any effect."],
+    "examples": [
+      "Eating cake after every run may negate the benefits of the exercise.",
+      "Higher rents have negated any increase in workers' pay."
     ]
   },
   {
@@ -276,6 +365,30 @@
     ]
   },
   {
+    "id": "neonatal",
+    "word": "neonatal",
+    "pronunciation": "/ˌniːəʊˈneɪtl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Connected with babies in their first weeks after birth."],
+    "examples": [
+      "Tiny babies are cared for in the hospital's neonatal unit.",
+      "She trained as a neonatal nurse because she wanted to help newborn babies."
+    ]
+  },
+  {
+    "id": "neophyte",
+    "word": "neophyte",
+    "pronunciation": "/ˈniːəfaɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person who has just started learning something."],
+    "examples": [
+      "As a political neophyte, she had a lot to learn about elections.",
+      "The sailing club welcomes neophytes and teaches them the basics."
+    ]
+  },
+  {
     "id": "nephew",
     "word": "nephew",
     "pronunciation": "/ˈnefjuː/",
@@ -332,6 +445,20 @@
     ]
   },
   {
+    "id": "neuron",
+    "word": "neuron",
+    "pronunciation": "/ˈnjʊərɒn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A cell that carries messages in the brain and around the body."
+    ],
+    "examples": [
+      "When you touch something hot, neurons quickly send a message to your brain.",
+      "Each neuron in the brain can connect to thousands of others."
+    ]
+  },
+  {
     "id": "neutral",
     "word": "neutral",
     "pronunciation": "/ˈnjuːtrəl/",
@@ -344,6 +471,20 @@
     "examples": [
       "The referee must stay neutral, whatever the crowd thinks.",
       "They painted the living room in neutral shades to make it feel bigger."
+    ]
+  },
+  {
+    "id": "nevertheless",
+    "word": "nevertheless",
+    "pronunciation": "/ˌnevəðəˈles/",
+    "partOfSpeech": "adverb",
+    "level": "intermediate",
+    "meanings": [
+      "Used to say that something is still true after what you just said."
+    ],
+    "examples": [
+      "The test was hard, but she nevertheless got a high mark.",
+      "It was raining. Nevertheless, we went for a walk."
     ]
   },
   {
@@ -389,6 +530,35 @@
     "examples": [
       "My niece has just started her first year at university.",
       "He taught his niece how to ride a bike in the park."
+    ]
+  },
+  {
+    "id": "nightmare",
+    "word": "nightmare",
+    "pronunciation": "/ˈnaɪtmeə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A very frightening dream.",
+      "A very bad or difficult experience."
+    ],
+    "examples": [
+      "My son woke up crying after a nightmare about monsters.",
+      "Finding a parking space here is a nightmare."
+    ]
+  },
+  {
+    "id": "nihilism",
+    "word": "nihilism",
+    "pronunciation": "/ˈnaɪɪlɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The belief that life has no meaning and nothing has any value."
+    ],
+    "examples": [
+      "The main character's nihilism makes him think that love and truth are worthless.",
+      "After years of war, some young writers turned to nihilism."
     ]
   },
   {
@@ -558,6 +728,18 @@
     ]
   },
   {
+    "id": "notebook",
+    "word": "notebook",
+    "pronunciation": "/ˈnəʊtbʊk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small book with empty pages for writing in."],
+    "examples": [
+      "I write new English words in my notebook.",
+      "She took a notebook and pen out of her bag."
+    ]
+  },
+  {
     "id": "notice",
     "word": "notice",
     "pronunciation": "/ˈnəʊtɪs/",
@@ -567,6 +749,18 @@
     "examples": [
       "Did you notice that the shop has changed its opening hours?",
       "I noticed a small scratch on the side of the new car."
+    ]
+  },
+  {
+    "id": "notion",
+    "word": "notion",
+    "pronunciation": "/ˈnəʊʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An idea, belief or understanding of something."],
+    "examples": [
+      "Where did you get the notion that I do not like cats?",
+      "She had only a vague notion of how the machine worked."
     ]
   },
   {
@@ -599,6 +793,21 @@
     ]
   },
   {
+    "id": "novelty",
+    "word": "novelty",
+    "pronunciation": "/ˈnɒvlti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The quality of being new, different and interesting.",
+      "Something that is new and different."
+    ],
+    "examples": [
+      "The novelty of my new phone lasted only a week.",
+      "When I was a child, eating in a restaurant was a novelty."
+    ]
+  },
+  {
     "id": "novice",
     "word": "novice",
     "pronunciation": "/ˈnɒvɪs/",
@@ -610,6 +819,18 @@
     "examples": [
       "This climbing route is too difficult for a complete novice.",
       "As a novice at chess, he lost every game in the first month."
+    ]
+  },
+  {
+    "id": "noxious",
+    "word": "noxious",
+    "pronunciation": "/ˈnɒkʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Harmful or poisonous to living things."],
+    "examples": [
+      "Workers wore masks to protect them from the noxious gas.",
+      "Noxious smoke from the burning tyres filled the street."
     ]
   },
   {

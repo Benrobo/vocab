@@ -87,6 +87,20 @@
     ]
   },
   {
+    "id": "warehouse",
+    "word": "warehouse",
+    "pronunciation": "/ˈweəhaʊs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A large building where goods are kept before they are sold or sent out."
+    ],
+    "examples": [
+      "The books are stored in a warehouse until people order them.",
+      "Workers at the warehouse load furniture onto lorries all day."
+    ]
+  },
+  {
     "id": "warn",
     "word": "warn",
     "pronunciation": "/wɔːn/",
@@ -113,6 +127,32 @@
     "examples": [
       "Police arrived with a warrant to search the flat.",
       "There is no warrant for such a harsh punishment."
+    ]
+  },
+  {
+    "id": "warranty",
+    "word": "warranty",
+    "pronunciation": "/ˈwɒrənti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A company's written promise to repair or replace a faulty product."
+    ],
+    "examples": [
+      "My laptop has a two-year warranty, so the repair was free.",
+      "Does the warranty cover damage caused by water?"
+    ]
+  },
+  {
+    "id": "warrior",
+    "word": "warrior",
+    "pronunciation": "/ˈwɒriə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A brave and skilled fighter, especially in the past."],
+    "examples": [
+      "The warrior carried a sword and a spear into battle.",
+      "An old song tells of a warrior who fought a hundred men."
     ]
   },
   {
@@ -145,6 +185,35 @@
     ]
   },
   {
+    "id": "waterfall",
+    "word": "waterfall",
+    "pronunciation": "/ˈwɔːtəfɔːl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A place where a river falls from a high place to a lower one."
+    ],
+    "examples": [
+      "We swam in the pool under the waterfall.",
+      "You can hear the waterfall from the road."
+    ]
+  },
+  {
+    "id": "watershed",
+    "word": "watershed",
+    "pronunciation": "/ˈwɔːtəʃed/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A time or event after which things are very different.",
+      "High land that separates areas where water flows to different rivers."
+    ],
+    "examples": [
+      "Winning the vote was a watershed in the fight for women's rights.",
+      "Rain on one side of the watershed flows east, and on the other, west."
+    ]
+  },
+  {
     "id": "wave",
     "word": "wave",
     "pronunciation": "/weɪv/",
@@ -157,6 +226,18 @@
     "examples": [
       "The children ran to the window to wave at the passing train.",
       "Fans waved flags as the cyclists sped past."
+    ]
+  },
+  {
+    "id": "wayward",
+    "word": "wayward",
+    "pronunciation": "/ˈweɪwəd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Difficult to control and often behaving badly."],
+    "examples": [
+      "The wayward boy kept running away from school.",
+      "She tried to push a wayward curl of hair back under her hat."
     ]
   },
   {
@@ -258,6 +339,30 @@
     ]
   },
   {
+    "id": "wetland",
+    "word": "wetland",
+    "pronunciation": "/ˈwetlənd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An area where the ground is often covered with water."],
+    "examples": [
+      "Thousands of birds stop at this wetland to feed each winter.",
+      "Wetlands can help prevent floods by holding extra rainwater."
+    ]
+  },
+  {
+    "id": "whale",
+    "word": "whale",
+    "pronunciation": "/weɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A very large sea animal that breathes air."],
+    "examples": [
+      "A whale came up near our boat to breathe.",
+      "The blue whale is the biggest animal in the world."
+    ]
+  },
+  {
     "id": "wheedle",
     "word": "wheedle",
     "pronunciation": "/ˈwiːdl/",
@@ -325,6 +430,32 @@
     ]
   },
   {
+    "id": "whistle",
+    "word": "whistle",
+    "pronunciation": "/ˈwɪsl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small object that makes a high sound when you blow it."],
+    "examples": [
+      "The teacher blew her whistle to start the race.",
+      "The dog runs back when it hears the whistle."
+    ]
+  },
+  {
+    "id": "whistleblower",
+    "word": "whistleblower",
+    "pronunciation": "/ˈwɪslbləʊə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person who reports that their company is doing something wrong."
+    ],
+    "examples": [
+      "A whistleblower told reporters that the factory was putting poison in the river.",
+      "The law protects any whistleblower from losing their job for telling the truth."
+    ]
+  },
+  {
     "id": "wholesale",
     "word": "wholesale",
     "pronunciation": "/ˈhəʊlseɪl/",
@@ -352,6 +483,20 @@
     ]
   },
   {
+    "id": "widow",
+    "word": "widow",
+    "pronunciation": "/ˈwɪdəʊ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A woman whose husband or wife has died and who has not married again."
+    ],
+    "examples": [
+      "She has been a widow since her husband died last year.",
+      "The old widow lives alone with her two cats."
+    ]
+  },
+  {
     "id": "wilderness",
     "word": "wilderness",
     "pronunciation": "/ˈwɪldənəs/",
@@ -363,6 +508,20 @@
     "examples": [
       "They spent a week hiking through the Canadian wilderness.",
       "The old garden had turned into a wilderness of weeds and brambles."
+    ]
+  },
+  {
+    "id": "wildfire",
+    "word": "wildfire",
+    "pronunciation": "/ˈwaɪldfaɪə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A large fire that spreads quickly through forest, grass or bushes."
+    ],
+    "examples": [
+      "The wildfire burned thousands of trees before rain put it out.",
+      "Families had to leave their homes as the wildfire came near."
     ]
   },
   {
@@ -409,6 +568,36 @@
     ]
   },
   {
+    "id": "windfall",
+    "word": "windfall",
+    "pronunciation": "/ˈwɪndfɔːl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Money that you get when you do not expect it.",
+      "A fruit that the wind has blown down from a tree."
+    ],
+    "examples": [
+      "She used a windfall from an old aunt to pay off her debts.",
+      "We made a pie with the windfalls under the apple tree."
+    ]
+  },
+  {
+    "id": "wing",
+    "word": "wing",
+    "pronunciation": "/wɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "One of the parts a bird or insect uses to fly.",
+      "One of the long, flat parts on each side of a plane."
+    ],
+    "examples": [
+      "The bird could not fly because its wing was broken.",
+      "I could see the wing of the plane from my seat."
+    ]
+  },
+  {
     "id": "winsome",
     "word": "winsome",
     "pronunciation": "/ˈwɪnsəm/",
@@ -433,6 +622,20 @@
     "examples": [
       "Please wipe the table after you've finished eating.",
       "The phone was wiped before it was sold."
+    ]
+  },
+  {
+    "id": "wire",
+    "word": "wire",
+    "pronunciation": "/ˈwaɪə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long, thin piece of metal, often used to carry electricity."
+    ],
+    "examples": [
+      "Do not touch that wire, because it is not safe.",
+      "The fence is made of wood and wire."
     ]
   },
   {
@@ -537,6 +740,18 @@
     ]
   },
   {
+    "id": "wolf",
+    "word": "wolf",
+    "pronunciation": "/wʊlf/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A wild animal like a large dog that often hunts in groups."],
+    "examples": [
+      "We heard a wolf in the forest at night.",
+      "A wolf looks a bit like a big dog."
+    ]
+  },
+  {
     "id": "wool",
     "word": "wool",
     "pronunciation": "/wʊl/",
@@ -566,6 +781,33 @@
     ]
   },
   {
+    "id": "workshop",
+    "word": "workshop",
+    "pronunciation": "/ˈwɜːkʃɒp/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A room or building where things are made or repaired.",
+      "A class where people learn by discussing and doing things."
+    ],
+    "examples": [
+      "My uncle repairs old bikes in his workshop.",
+      "At the weekend, I went to a workshop on writing poetry."
+    ]
+  },
+  {
+    "id": "worm",
+    "word": "worm",
+    "pronunciation": "/wɜːm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small, long, thin animal with a soft body and no legs."],
+    "examples": [
+      "A bird pulled a worm out of the ground.",
+      "I found a worm when I was digging in the garden."
+    ]
+  },
+  {
     "id": "worried",
     "word": "worried",
     "pronunciation": "/ˈwʌrid/",
@@ -592,6 +834,32 @@
     "examples": [
       "People have come to worship in this little chapel for eight hundred years.",
       "He worships his older sister and copies everything she does."
+    ]
+  },
+  {
+    "id": "worthwhile",
+    "word": "worthwhile",
+    "pronunciation": "/ˌwɜːθˈwaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Good or useful enough to deserve your time, money or effort."
+    ],
+    "examples": [
+      "The long climb was worthwhile because the view was amazing.",
+      "Teaching is hard but worthwhile work."
+    ]
+  },
+  {
+    "id": "wound",
+    "word": "wound",
+    "pronunciation": "/wuːnd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An injury, especially a cut or hole in the skin."],
+    "examples": [
+      "The nurse cleaned the wound on his leg.",
+      "She put a bandage on the wound to keep it clean."
     ]
   },
   {
@@ -646,6 +914,18 @@
     "examples": [
       "The storm wrecked dozens of boats in the harbour.",
       "One careless remark could wreck years of careful negotiations."
+    ]
+  },
+  {
+    "id": "wretched",
+    "word": "wretched",
+    "pronunciation": "/ˈretʃɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very unhappy or ill.", "Extremely bad or unpleasant."],
+    "examples": [
+      "I felt wretched all week because of a bad cold.",
+      "Many workers lived in wretched conditions, with no heating or clean water."
     ]
   },
   {

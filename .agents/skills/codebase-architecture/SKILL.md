@@ -66,8 +66,10 @@ Save and read data only through `storage` or `useStorage`, and check it with a
 Zod schema that ends in `.catch()`. Never call `localStorage` directly.
 
 Modules may depend on each other in one direction only. Today's graph:
+`onboarding → appearance, daily-words, preferences, sounds`;
 `daily-words → favourites, preferences, vocabulary`;
-`appearance, sounds → preferences`; `favourites, history → vocabulary`. Shared
+`appearance, sounds → preferences`;
+`favourites, history, preferences → vocabulary`. Shared
 components and hooks never import modules. When two modules need the same thing,
 move it to the lower layer instead of importing sideways.
 

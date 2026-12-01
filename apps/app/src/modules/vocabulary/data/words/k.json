@@ -44,6 +44,35 @@
     ]
   },
   {
+    "id": "keyboard",
+    "word": "keyboard",
+    "pronunciation": "/ˈkiːbɔːd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The part of a computer with letters that you press to write."
+    ],
+    "examples": [
+      "The letter A on my keyboard does not work.",
+      "She typed the message quickly on her keyboard."
+    ]
+  },
+  {
+    "id": "keystone",
+    "word": "keystone",
+    "pronunciation": "/ˈkiːstəʊn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The middle stone at the top of an arch, which holds it together.",
+      "The most important part of a plan or system."
+    ],
+    "examples": [
+      "The builders put the keystone in last to hold up the whole arch.",
+      "Trust is the keystone of any strong friendship."
+    ]
+  },
+  {
     "id": "kidnap",
     "word": "kidnap",
     "pronunciation": "/ˈkɪdnæp/",
@@ -55,6 +84,18 @@
     "examples": [
       "The gang planned to kidnap the banker's son and demand a ransom.",
       "Police said the journalist had been kidnapped on her way to the airport."
+    ]
+  },
+  {
+    "id": "kidney",
+    "word": "kidney",
+    "pronunciation": "/ˈkɪdni/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["One of two parts of your body that clean your blood."],
+    "examples": [
+      "She gave one kidney to her sick brother.",
+      "The doctor said that my kidneys are healthy."
     ]
   },
   {
@@ -85,6 +126,18 @@
     "examples": [
       "A moving car has kinetic energy that the brakes turn into heat.",
       "The dancers gave a kinetic performance that left the audience breathless."
+    ]
+  },
+  {
+    "id": "kingdom",
+    "word": "kingdom",
+    "pronunciation": "/ˈkɪŋdəm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A country that has a king or queen."],
+    "examples": [
+      "The old king ruled his kingdom for forty years.",
+      "The story is about a small kingdom by the sea."
     ]
   },
   {
@@ -184,6 +237,47 @@
     "examples": [
       "You will need to kneel on the floor to reach under the bed.",
       "The gardener used a cushion so she could kneel comfortably while weeding."
+    ]
+  },
+  {
+    "id": "knight",
+    "word": "knight",
+    "pronunciation": "/naɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "In the past, a soldier from a high social class who rode a horse."
+    ],
+    "examples": [
+      "The knight rode into battle in a heavy metal suit.",
+      "In the story, a brave knight saves the village from a dragon."
+    ]
+  },
+  {
+    "id": "knock",
+    "word": "knock",
+    "pronunciation": "/nɒk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To hit a door with your hand so someone will open it.",
+      "To hit something so that it moves or falls."
+    ],
+    "examples": [
+      "Please knock before you come into my room.",
+      "The cat knocked a glass off the table."
+    ]
+  },
+  {
+    "id": "knot",
+    "word": "knot",
+    "pronunciation": "/nɒt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The place where string or rope has been tied."],
+    "examples": [
+      "He tied the rope to the tree with a strong knot.",
+      "I cannot open the knot in my shoelace."
     ]
   },
   {

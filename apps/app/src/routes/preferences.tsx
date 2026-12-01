@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Mascot } from "@/components/mascot";
 import { PageHeader } from "@/components/page-header";
 import { AppearanceSetting } from "@/modules/appearance/components/appearance-setting";
-import { DailyWordCountSetting } from "@/modules/daily-words/components/daily-word-count-setting";
+import { DailyWordsSetting } from "@/modules/daily-words/components/daily-words-setting";
 import {
   PreferenceRow,
   PreferencesSection,
@@ -22,9 +22,9 @@ function PreferencesPage() {
       <div className="lg:max-w-180">
         <PreferencesSection
           title="Daily words"
-          footer="This draws new words for today."
+          footer="Today’s words stay the same. Changes take effect tomorrow."
         >
-          <DailyWordCountSetting />
+          <DailyWordsSetting />
         </PreferencesSection>
         <PreferencesSection title="Appearance">
           <AppearanceSetting />

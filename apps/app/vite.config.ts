@@ -4,7 +4,7 @@ import { tanstackRouter } from "@tanstack/router-plugin/vite";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
 
-const VOCABULARY_LIBRARY_CHUNK_LIMIT_KB = 900;
+const VOCABULARY_LIBRARY_CHUNK_LIMIT_KB = 1200;
 const SPEECH_THREAD_HEADERS = {
   "Cross-Origin-Opener-Policy": "same-origin",
   "Cross-Origin-Embedder-Policy": "require-corp",
