@@ -19,7 +19,6 @@ import { Mascot } from "@/components/mascot";
 import { Button } from "@/components/ui/button";
 import { usePrefersReducedMotion } from "@/hooks/use-media-query";
 import { useSound } from "@/hooks/use-sound";
-import { DailyWordCountSheet } from "@/modules/daily-words/components/daily-word-count-sheet";
 import { DailyWordDeckCard } from "@/modules/daily-words/components/daily-word-deck-card";
 import {
   loadDailyDeck,
@@ -113,11 +112,10 @@ function Deck() {
         />
         <h1
           aria-live="polite"
-          className="mr-auto whitespace-nowrap font-semibold text-[1.0625rem] leading-6 tracking-[-0.02em]"
+          className="whitespace-nowrap font-semibold text-[1.0625rem] leading-6 tracking-[-0.02em]"
         >
           {formatDeckTitle(words.length, cards.length)}
         </h1>
-        <DailyWordCountSheet />
       </header>
       <div className="relative mt-1.5 grid min-h-0 flex-1 place-items-center pt-15.5 pb-6 [container:deck/size] short:landscape:col-start-2 short:landscape:row-span-2 short:landscape:row-start-1">
         <div className="relative h-full max-h-184 w-[min(100cqw-3.625rem,150cqh,30rem)]">
@@ -305,7 +303,7 @@ function SwipeButton({ direction, progress, onSwipe }: SwipeButtonProps) {
     <button
       type="button"
       onClick={() => onSwipe(direction)}
-      className="press grid shrink-0 justify-items-center gap-1.25 rounded-3xl font-semibold text-muted-foreground text-xs leading-3.75"
+      className="press grid shrink-0 justify-items-center gap-1.25 rounded-3xl font-semibold text-muted-foreground text-xs leading-3.75 [--press-scale:0.9]"
     >
       <m.span
         data-armed={isArmed}

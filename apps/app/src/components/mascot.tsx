@@ -14,6 +14,7 @@ type MascotProps = {
   mood?: "happy" | "sleepy";
   holding?: "bookmark" | "calendar";
   isPeeking?: boolean;
+  isWaving?: boolean;
   className?: string;
 };
 
@@ -22,10 +23,17 @@ type HappyFaceProps = {
   hasMouth: boolean;
 };
 
+type HandProps = {
+  x: number;
+  y: number;
+  className?: string;
+};
+
 export function Mascot({
   mood = "happy",
   holding,
   isPeeking = false,
+  isWaving = false,
   className,
 }: MascotProps) {
   const isSleepy = mood === "sleepy";
@@ -78,6 +86,7 @@ export function Mascot({
       {holding === "bookmark" ? <HeldBookmark /> : null}
       {holding === "calendar" ? <HeldCalendar /> : null}
       {holding ? <HoldingArms /> : null}
+      {isWaving ? <WavingArms /> : null}
       {isSleepy ? <SleepingLetters /> : null}
     </svg>
   );
@@ -248,14 +257,37 @@ function HoldingArms() {
   );
 }
 
-function Hand({ x, y }: { x: number; y: number }) {
+function WavingArms() {
+  return (
+    <>
+      <g className="origin-bottom-left [transform-box:fill-box] motion-safe:animate-wave">
+        <path
+          d="M103.5 64c4-4.5 7-10.5 8-17"
+          strokeWidth={3.2}
+          strokeLinecap="round"
+          className="fill-none stroke-foreground"
+        />
+        <Hand x={111.9} y={44.5} className="stroke-foreground" />
+      </g>
+      <path
+        d="M17.1 67c-4 3.6-6.8 8.6-7.8 14.5"
+        strokeWidth={3.2}
+        strokeLinecap="round"
+        className="fill-none stroke-foreground"
+      />
+      <Hand x={9} y={84} className="stroke-foreground" />
+    </>
+  );
+}
+
+function Hand({ x, y, className }: HandProps) {
   return (
     <circle
       cx={x}
       cy={y}
       r="4.4"
       strokeWidth={2.8}
-      className="fill-mascot-cream stroke-mascot-ink"
+      className={cn("fill-mascot-cream stroke-mascot-ink", className)}
     />
   );
 }

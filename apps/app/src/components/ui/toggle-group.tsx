@@ -1,18 +1,22 @@
+import { Tick02Icon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import { cva, type VariantProps } from "class-variance-authority";
 import { ToggleGroup as ToggleGroupPrimitive } from "radix-ui";
 import { type ComponentProps, createContext, useContext } from "react";
 import { cn } from "@/utils/cn";
 
 const toggleVariants = cva(
-  "group/toggle inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full font-semibold text-muted-foreground text-sm outline-none transition-[background-color,color,box-shadow] duration-200 ease-out-soft hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-2 disabled:pointer-events-none disabled:opacity-45 data-[state=on]:text-foreground motion-reduce:transition-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  "group/toggle inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full font-semibold text-muted-foreground text-sm hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-2 disabled:pointer-events-none disabled:opacity-45 data-[state=on]:text-foreground [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        default: "hover:bg-accent data-[state=on]:bg-accent",
+        default: "transition-colors hover:bg-accent data-[state=on]:bg-accent",
         outline:
-          "border border-input hover:bg-accent data-[state=on]:bg-accent",
-        segmented: "data-[state=on]:bg-card data-[state=on]:shadow-thumb",
+          "border border-input transition-colors hover:bg-accent data-[state=on]:bg-accent",
+        segmented:
+          "transition-colors data-[state=on]:bg-card data-[state=on]:shadow-thumb",
         tile: "press flex-col gap-2 rounded-2xl",
+        card: "press justify-start gap-3.5 whitespace-normal rounded-2xl bg-card text-left shadow-card data-[state=on]:shadow-selected",
       },
       size: {
         default: "h-9 min-w-9 px-3",
@@ -88,4 +92,23 @@ function ToggleGroupItem({
   );
 }
 
-export { ToggleGroup, ToggleGroupItem };
+function ToggleGroupCheck({ className }: { className?: string }) {
+  return (
+    <span
+      data-slot="toggle-group-check"
+      className={cn(
+        "grid size-4.5 shrink-0 place-items-center rounded-full text-brand-foreground inset-ring-[1.5px] inset-ring-input transition-colors duration-200 group-data-[state=on]/toggle:bg-brand group-data-[state=on]/toggle:inset-ring-0",
+        className
+      )}
+    >
+      <HugeiconsIcon
+        icon={Tick02Icon}
+        strokeWidth={3}
+        className="size-2/3 opacity-0 group-data-[state=on]/toggle:opacity-100"
+        aria-hidden
+      />
+    </span>
+  );
+}
+
+export { ToggleGroup, ToggleGroupCheck, ToggleGroupItem };

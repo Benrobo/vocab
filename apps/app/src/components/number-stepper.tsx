@@ -6,7 +6,7 @@ import { ButtonGroup } from "@/components/ui/button-group";
 import { useSound } from "@/hooks/use-sound";
 
 const STEP_BUTTON_CLASS =
-  "h-8.5 w-11.5 rounded-none text-foreground hover:bg-accent hover:text-foreground";
+  "h-8.5 w-11.5 rounded-none text-foreground hover:bg-accent hover:text-foreground focus-visible:-outline-offset-2";
 
 type NumberStepperProps = {
   label: string;

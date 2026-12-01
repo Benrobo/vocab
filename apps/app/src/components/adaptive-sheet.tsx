@@ -64,7 +64,7 @@ export function AdaptiveSheet({
           <DialogDescription className={DESCRIPTION_CLASS}>
             {description}
           </DialogDescription>
-          {children}
+          <SheetBody>{children}</SheetBody>
         </DialogContent>
       </Dialog>
     );
@@ -85,7 +85,7 @@ export function AdaptiveSheet({
         <DrawerDescription className={DESCRIPTION_CLASS}>
           {description}
         </DrawerDescription>
-        {children}
+        <SheetBody>{children}</SheetBody>
       </DrawerContent>
     </Drawer>
   );
@@ -97,6 +97,14 @@ function SheetBar({ title, close }: { title: ReactNode; close: ReactNode }) {
       <span aria-hidden />
       <div className="text-center">{title}</div>
       {close}
+    </div>
+  );
+}
+
+function SheetBody({ children }: { children: ReactNode }) {
+  return (
+    <div className="-mx-2 -mb-4 min-h-0 overflow-y-auto px-2 pb-4">
+      {children}
     </div>
   );
 }
