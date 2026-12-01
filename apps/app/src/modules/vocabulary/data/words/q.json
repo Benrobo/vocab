@@ -86,6 +86,21 @@
     ]
   },
   {
+    "id": "quash",
+    "word": "quash",
+    "pronunciation": "/kwɒʃ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To say officially that a court's decision no longer counts.",
+      "To stop something from continuing, such as a story or protest."
+    ],
+    "examples": [
+      "The court quashed the guilty decision, and he left prison that day.",
+      "She wrote a post to quash stories that the shop was closing."
+    ]
+  },
+  {
     "id": "queasy",
     "word": "queasy",
     "pronunciation": "/ˈkwiːzi/",
@@ -98,6 +113,21 @@
     "examples": [
       "The winding mountain road made me feel queasy.",
       "Some staff felt queasy about the way the data was being used."
+    ]
+  },
+  {
+    "id": "quell",
+    "word": "quell",
+    "pronunciation": "/kwel/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To stop violence or protests, often by using force.",
+      "To stop or calm a bad feeling."
+    ],
+    "examples": [
+      "The army was sent to quell the fighting in the streets.",
+      "She took a deep breath to quell her fear."
     ]
   },
   {
@@ -130,6 +160,18 @@
     ]
   },
   {
+    "id": "quest",
+    "word": "quest",
+    "pronunciation": "/kwest/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A long search for something that is difficult to find."],
+    "examples": [
+      "Scientists continue their quest to find a cure for the disease.",
+      "The heroes set out on a quest to find the lost treasure."
+    ]
+  },
+  {
     "id": "queue",
     "word": "queue",
     "pronunciation": "/kjuː/",
@@ -151,6 +193,18 @@
     "examples": [
       "Let's not quibble over a few pounds when the deal is so good.",
       "Reviewers quibbled about the ending but praised the acting."
+    ]
+  },
+  {
+    "id": "quiescent",
+    "word": "quiescent",
+    "pronunciation": "/kwiˈesnt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Quiet and not active for now."],
+    "examples": [
+      "The volcano has been quiescent for a century, but it could erupt again.",
+      "The disease can stay quiescent for years before new symptoms appear."
     ]
   },
   {
@@ -177,6 +231,20 @@
     "examples": [
       "The café is full of quirky furniture collected from flea markets.",
       "Her quirky sense of humour makes her talks easy to remember."
+    ]
+  },
+  {
+    "id": "quixotic",
+    "word": "quixotic",
+    "pronunciation": "/kwɪkˈsɒtɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Having good ideas or hopes that are not practical or likely to happen."
+    ],
+    "examples": [
+      "His quixotic plan to end all war in one year made us smile.",
+      "Planting a forest in the desert seemed quixotic, but she still tried."
     ]
   },
   {

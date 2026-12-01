@@ -14,6 +14,18 @@
     ]
   },
   {
+    "id": "jail",
+    "word": "jail",
+    "pronunciation": "/dʒeɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A place where people are kept as a punishment for a crime."],
+    "examples": [
+      "The thief was sent to jail for two years.",
+      "He was in jail for stealing cars."
+    ]
+  },
+  {
     "id": "jargon",
     "word": "jargon",
     "pronunciation": "/ˈdʒɑːgən/",
@@ -25,6 +37,18 @@
     "examples": [
       "The contract was so full of legal jargon that I had to ask a friend to explain it.",
       "Good teachers avoid jargon when they introduce a new subject to beginners."
+    ]
+  },
+  {
+    "id": "jaunt",
+    "word": "jaunt",
+    "pronunciation": "/dʒɔːnt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A short trip that you make for fun."],
+    "examples": [
+      "We took a quick jaunt to the coast to eat fish and chips.",
+      "Their weekend jaunt to Paris ended with a visit to a chocolate shop."
     ]
   },
   {
@@ -58,6 +82,32 @@
     ]
   },
   {
+    "id": "jelly",
+    "word": "jelly",
+    "pronunciation": "/ˈdʒeli/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A soft, sweet food made from fruit juice that shakes when moved."
+    ],
+    "examples": [
+      "The children had jelly and ice cream at the party.",
+      "She made red jelly with strawberries in it."
+    ]
+  },
+  {
+    "id": "jellyfish",
+    "word": "jellyfish",
+    "pronunciation": "/ˈdʒelifɪʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A soft, clear sea animal that can hurt you if you touch it."],
+    "examples": [
+      "Do not touch the jellyfish, because it can hurt you.",
+      "A jellyfish moved slowly through the clear blue water."
+    ]
+  },
+  {
     "id": "jeopardise",
     "word": "jeopardise",
     "pronunciation": "/ˈdʒepədaɪz/",
@@ -83,6 +133,32 @@
     "examples": [
       "She keeps her grandmother's jewellery in a small wooden box.",
       "The market stall sells handmade jewellery and leather bags."
+    ]
+  },
+  {
+    "id": "jingoism",
+    "word": "jingoism",
+    "pronunciation": "/ˈdʒɪŋgəʊɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The strong belief that your country is best, often with support for war."
+    ],
+    "examples": [
+      "The newspaper's jingoism made people cheer for war.",
+      "Loving your country does not have to lead to jingoism or hate."
+    ]
+  },
+  {
+    "id": "jocular",
+    "word": "jocular",
+    "pronunciation": "/ˈdʒɒkjələ/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Meant to be funny, or enjoying making jokes."],
+    "examples": [
+      "His jocular speech had the wedding guests laughing from start to finish.",
+      "She was in a jocular mood and teased everyone in the office."
     ]
   },
   {
@@ -142,6 +218,20 @@
     ]
   },
   {
+    "id": "jubilation",
+    "word": "jubilation",
+    "pronunciation": "/ˌdʒuːbɪˈleɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A feeling of great happiness, especially because of a success."
+    ],
+    "examples": [
+      "There was jubilation in the streets when the war ended.",
+      "The players ran to their fans in jubilation after the winning goal."
+    ]
+  },
+  {
     "id": "judgement",
     "word": "judgement",
     "pronunciation": "/ˈdʒʌdʒmənt/",
@@ -166,6 +256,21 @@
     "examples": [
       "With judicious use of the budget, the school bought new computers and books.",
       "A judicious editor cut the chapter without losing its best ideas."
+    ]
+  },
+  {
+    "id": "juggernaut",
+    "word": "juggernaut",
+    "pronunciation": "/ˈdʒʌgənɔːt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A very large lorry.",
+      "Something so powerful that nothing can stop it."
+    ],
+    "examples": [
+      "A huge juggernaut got stuck under the low bridge.",
+      "What began as a small website is now an advertising juggernaut."
     ]
   },
   {
@@ -225,6 +330,21 @@
     ]
   },
   {
+    "id": "jurisdiction",
+    "word": "jurisdiction",
+    "pronunciation": "/ˌdʒʊərɪsˈdɪkʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The official power to make legal decisions.",
+      "The area where a court or other group has this power."
+    ],
+    "examples": [
+      "The court has no jurisdiction over crimes in other countries.",
+      "The case was moved because it was outside the city's jurisdiction."
+    ]
+  },
+  {
     "id": "jurisprudence",
     "word": "jurisprudence",
     "pronunciation": "/ˌdʒʊərɪsˈpruːdns/",
@@ -237,6 +357,33 @@
     "examples": [
       "She studied jurisprudence before specialising in human rights law.",
       "The ruling marked a turning point in the country's employment jurisprudence."
+    ]
+  },
+  {
+    "id": "jurist",
+    "word": "jurist",
+    "pronunciation": "/ˈdʒʊərɪst/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person who knows a lot about law, such as a judge."],
+    "examples": [
+      "The jurist has written many books about human rights law.",
+      "As a respected jurist, she was asked to help write the new laws."
+    ]
+  },
+  {
+    "id": "jury",
+    "word": "jury",
+    "pronunciation": "/ˈdʒʊəri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A group of people in a court who decide if someone is guilty.",
+      "A group of people who choose the winner of a competition."
+    ],
+    "examples": [
+      "The jury decided that the man was not guilty.",
+      "A jury of famous chefs chose the best cake."
     ]
   },
   {

@@ -14,6 +14,18 @@
     ]
   },
   {
+    "id": "badge",
+    "word": "badge",
+    "pronunciation": "/bædʒ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small sign on your clothes that shows who you are."],
+    "examples": [
+      "All the nurses wear a badge with their name on it.",
+      "Show your badge to the guard before you go in."
+    ]
+  },
+  {
     "id": "badinage",
     "word": "badinage",
     "pronunciation": "/ˈbædɪnɑːʒ/",
@@ -100,6 +112,56 @@
     ]
   },
   {
+    "id": "ballad",
+    "word": "ballad",
+    "pronunciation": "/ˈbæləd/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A slow love song.", "A poem or song that tells a story."],
+    "examples": [
+      "The band ended the concert with a slow, romantic ballad.",
+      "An old ballad tells the story of a sailor lost at sea."
+    ]
+  },
+  {
+    "id": "ballast",
+    "word": "ballast",
+    "pronunciation": "/ˈbæləst/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Heavy material carried by a ship or balloon to keep it steady."
+    ],
+    "examples": [
+      "Empty ships often carry water as ballast so they do not roll over.",
+      "To rise higher, the balloon pilot threw out some ballast."
+    ]
+  },
+  {
+    "id": "balloon",
+    "word": "balloon",
+    "pronunciation": "/bəˈluːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small, thin rubber bag that you fill with air or gas."],
+    "examples": [
+      "The little girl cried when her balloon flew away.",
+      "We put a red balloon on the door for the party."
+    ]
+  },
+  {
+    "id": "ballot",
+    "word": "ballot",
+    "pronunciation": "/ˈbælət/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A way of voting in secret, usually on paper."],
+    "examples": [
+      "Members will choose their new leader in a secret ballot.",
+      "The workers held a ballot on whether to accept the pay offer."
+    ]
+  },
+  {
     "id": "ban",
     "word": "ban",
     "pronunciation": "/bæn/",
@@ -156,6 +218,18 @@
     ]
   },
   {
+    "id": "banner",
+    "word": "banner",
+    "pronunciation": "/ˈbænə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A long piece of cloth with words or pictures on it."],
+    "examples": [
+      "We hung a birthday banner across the front of the house.",
+      "The marchers carried a banner asking for cleaner air."
+    ]
+  },
+  {
     "id": "barber",
     "word": "barber",
     "pronunciation": "/ˈbɑːbə/",
@@ -185,6 +259,30 @@
     ]
   },
   {
+    "id": "bark",
+    "word": "bark",
+    "pronunciation": "/bɑːk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To make the short, loud sound that a dog makes."],
+    "examples": [
+      "Our dog barks when someone comes to the door.",
+      "I could hear a dog bark outside all night."
+    ]
+  },
+  {
+    "id": "barn",
+    "word": "barn",
+    "pronunciation": "/bɑːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large farm building for animals or crops."],
+    "examples": [
+      "The farmer keeps his cows in the barn in winter.",
+      "The old barn was full of dry grass."
+    ]
+  },
+  {
     "id": "barrage",
     "word": "barrage",
     "pronunciation": "/ˈbærɑːʒ/",
@@ -197,6 +295,18 @@
     "examples": [
       "The minister faced a barrage of questions from reporters.",
       "The town was shaken by an artillery barrage that lasted all night."
+    ]
+  },
+  {
+    "id": "barren",
+    "word": "barren",
+    "pronunciation": "/ˈbærən/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Too dry or poor for plants to grow."],
+    "examples": [
+      "Nothing but rock and dust covered the barren hills.",
+      "After years without rain, the fields were completely barren."
     ]
   },
   {
@@ -215,6 +325,20 @@
     ]
   },
   {
+    "id": "barter",
+    "word": "barter",
+    "pronunciation": "/ˈbɑːtə/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To exchange goods or services for others without using money."
+    ],
+    "examples": [
+      "The villagers barter eggs and milk for tools.",
+      "She bartered guitar lessons for help with her garden."
+    ]
+  },
+  {
     "id": "basement",
     "word": "basement",
     "pronunciation": "/ˈbeɪsmənt/",
@@ -229,6 +353,49 @@
     ]
   },
   {
+    "id": "bask",
+    "word": "bask",
+    "pronunciation": "/bɑːsk/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To lie or sit enjoying warm sunshine.",
+      "To enjoy the praise or attention that people give you."
+    ],
+    "examples": [
+      "Our cat loves to bask in the sun by the window.",
+      "The team basked in the cheers of the crowd after the win."
+    ]
+  },
+  {
+    "id": "basket",
+    "word": "basket",
+    "pronunciation": "/ˈbɑːskɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A light container, often with a handle, for carrying things."
+    ],
+    "examples": [
+      "She put the apples in a basket.",
+      "Take a basket when you enter the shop."
+    ]
+  },
+  {
+    "id": "bathos",
+    "word": "bathos",
+    "pronunciation": "/ˈbeɪθɒs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A sudden change in writing from serious to silly or ordinary."
+    ],
+    "examples": [
+      "The sad speech falls into bathos when the king asks for a sandwich.",
+      "The writer uses bathos for laughs, jumping from death to dirty socks."
+    ]
+  },
+  {
     "id": "battery",
     "word": "battery",
     "pronunciation": "/ˈbætri/",
@@ -240,6 +407,32 @@
     "examples": [
       "My phone battery always runs out by the evening.",
       "The torch needs a new battery before we go camping."
+    ]
+  },
+  {
+    "id": "battlement",
+    "word": "battlement",
+    "pronunciation": "/ˈbætlmənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A low castle wall at the top, with gaps for shooting through."
+    ],
+    "examples": [
+      "A soldier stood behind the battlement and watched the road below.",
+      "From each battlement, the castle guards could shoot arrows at their enemies."
+    ]
+  },
+  {
+    "id": "bean",
+    "word": "bean",
+    "pronunciation": "/biːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A seed from a plant that people cook and eat."],
+    "examples": [
+      "I had beans on toast for breakfast.",
+      "There is only one green bean left on my plate."
     ]
   },
   {
@@ -266,6 +459,18 @@
     "examples": [
       "The sleeping baby wore a beatific smile.",
       "The painting shows the saint gazing upwards with a beatific expression."
+    ]
+  },
+  {
+    "id": "beetle",
+    "word": "beetle",
+    "pronunciation": "/ˈbiːtl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An insect with hard covers over its wings."],
+    "examples": [
+      "A black beetle walked across the kitchen floor.",
+      "The beetle opened its wings and flew away."
     ]
   },
   {
@@ -314,6 +519,42 @@
     ]
   },
   {
+    "id": "behemoth",
+    "word": "behemoth",
+    "pronunciation": "/bɪˈhiːmɒθ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Something extremely large and powerful, such as a company."],
+    "examples": [
+      "The small family shop could not compete with an online behemoth.",
+      "A steel behemoth of a ship blocked our view of the harbour."
+    ]
+  },
+  {
+    "id": "belittle",
+    "word": "belittle",
+    "pronunciation": "/bɪˈlɪtl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make a person or their work seem unimportant."],
+    "examples": [
+      "A good boss would never belittle staff in front of others.",
+      "He belittled her success by saying she had just been lucky."
+    ]
+  },
+  {
+    "id": "bell",
+    "word": "bell",
+    "pronunciation": "/bel/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A metal object that makes a ringing sound."],
+    "examples": [
+      "The school bell rings at nine o'clock.",
+      "My bike has a small bell on it."
+    ]
+  },
+  {
     "id": "bellicose",
     "word": "bellicose",
     "pronunciation": "/ˈbelɪkəʊs/",
@@ -338,6 +579,18 @@
     ]
   },
   {
+    "id": "bellwether",
+    "word": "bellwether",
+    "pronunciation": "/ˈbelweðə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Something that shows how a situation is likely to change."],
+    "examples": [
+      "The town is a bellwether, because it usually votes for the winning party.",
+      "New car sales are often a bellwether for the whole economy."
+    ]
+  },
+  {
     "id": "belong",
     "word": "belong",
     "pronunciation": "/bɪˈlɒŋ/",
@@ -350,6 +603,20 @@
     "examples": [
       "Does this umbrella belong to you?",
       "After a few months at the club, she finally felt she could belong there."
+    ]
+  },
+  {
+    "id": "belt",
+    "word": "belt",
+    "pronunciation": "/belt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A long, thin piece of leather or cloth worn around the waist."
+    ],
+    "examples": [
+      "These trousers are too big, so I need a belt.",
+      "He wore a brown belt with his blue jeans."
     ]
   },
   {
@@ -461,6 +728,33 @@
     ]
   },
   {
+    "id": "bereft",
+    "word": "bereft",
+    "pronunciation": "/bɪˈreft/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Having completely lost something important.",
+      "Very sad and lonely because you have lost someone."
+    ],
+    "examples": [
+      "After so many defeats, the team was bereft of hope.",
+      "He felt bereft when his best friend moved away."
+    ]
+  },
+  {
+    "id": "berry",
+    "word": "berry",
+    "pronunciation": "/ˈberi/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small, round fruit that grows on a plant."],
+    "examples": [
+      "A bird took a red berry from the tree.",
+      "Do not eat that berry, because it may be poisonous."
+    ]
+  },
+  {
     "id": "besiege",
     "word": "besiege",
     "pronunciation": "/bɪˈsiːdʒ/",
@@ -505,6 +799,18 @@
     ]
   },
   {
+    "id": "beverage",
+    "word": "beverage",
+    "pronunciation": "/ˈbevərɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A formal word for any drink except water."],
+    "examples": [
+      "Your meal comes with a free hot beverage, such as tea.",
+      "No food or beverage is allowed inside the library."
+    ]
+  },
+  {
     "id": "bewildered",
     "word": "bewildered",
     "pronunciation": "/bɪˈwɪldəd/",
@@ -531,6 +837,18 @@
     ]
   },
   {
+    "id": "bibliophile",
+    "word": "bibliophile",
+    "pronunciation": "/ˈbɪbliəfaɪl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person who loves or collects books."],
+    "examples": [
+      "Every wall of the bibliophile's house was covered with books.",
+      "This shop of rare old books is a dream for any bibliophile."
+    ]
+  },
+  {
     "id": "bid",
     "word": "bid",
     "pronunciation": "/bɪd/",
@@ -546,6 +864,18 @@
     ]
   },
   {
+    "id": "biennial",
+    "word": "biennial",
+    "pronunciation": "/baɪˈeniəl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Happening once every two years."],
+    "examples": [
+      "The biennial art show was held last year, so the next is next year.",
+      "Our biennial meeting gives members time to make long plans."
+    ]
+  },
+  {
     "id": "bifurcate",
     "word": "bifurcate",
     "pronunciation": "/ˈbaɪfəkeɪt/",
@@ -555,6 +885,32 @@
     "examples": [
       "The river begins to bifurcate a few miles north of the city.",
       "At the hill's foot, the path bifurcates into two narrow trails."
+    ]
+  },
+  {
+    "id": "bigotry",
+    "word": "bigotry",
+    "pronunciation": "/ˈbɪgətri/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Unfair hatred of people who are different or have different beliefs."
+    ],
+    "examples": [
+      "The mayor spoke out against bigotry after the attack on the mosque.",
+      "She faced bigotry when she first came to the small town."
+    ]
+  },
+  {
+    "id": "bilateral",
+    "word": "bilateral",
+    "pronunciation": "/ˌbaɪˈlætərəl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Involving two groups or countries."],
+    "examples": [
+      "The two countries signed a bilateral deal on fishing.",
+      "Leaders met for bilateral talks about the border between them."
     ]
   },
   {
@@ -573,6 +929,73 @@
     ]
   },
   {
+    "id": "biodiversity",
+    "word": "biodiversity",
+    "pronunciation": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The many different plants and animals that live in a place."],
+    "examples": [
+      "Cutting down the forest will harm its biodiversity.",
+      "Planting more kinds of wild flowers can improve biodiversity in a garden."
+    ]
+  },
+  {
+    "id": "biography",
+    "word": "biography",
+    "pronunciation": "/baɪˈɒgrəfi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The story of a person's life, written by someone else."],
+    "examples": [
+      "I am reading a biography of a famous dancer.",
+      "His biography describes how he grew up on a farm."
+    ]
+  },
+  {
+    "id": "biomass",
+    "word": "biomass",
+    "pronunciation": "/ˈbaɪəʊmæs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Plant or animal material used to make energy.",
+      "The total amount of living things in an area."
+    ],
+    "examples": [
+      "The power station burns biomass, such as wood, to make electricity.",
+      "Trees make up most of the biomass in this forest."
+    ]
+  },
+  {
+    "id": "biome",
+    "word": "biome",
+    "pronunciation": "/ˈbaɪəʊm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A large natural area, such as a desert, with its own plants and animals."
+    ],
+    "examples": [
+      "Rainforest is a warm, wet biome with a huge number of plants.",
+      "Each desert biome has animals that need very little water."
+    ]
+  },
+  {
+    "id": "biopsy",
+    "word": "biopsy",
+    "pronunciation": "/ˈbaɪɒpsi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A test where doctors take a small piece of the body to look for illness."
+    ],
+    "examples": [
+      "The doctor did a biopsy to find out if the lump was cancer.",
+      "She was relieved when her biopsy showed nothing serious."
+    ]
+  },
+  {
     "id": "biscuit",
     "word": "biscuit",
     "pronunciation": "/ˈbɪskɪt/",
@@ -585,6 +1008,21 @@
     ]
   },
   {
+    "id": "bitter",
+    "word": "bitter",
+    "pronunciation": "/ˈbɪtə/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Having a strong, sharp taste that is not sweet.",
+      "Feeling angry and sad because you think something was unfair."
+    ],
+    "examples": [
+      "This coffee is too bitter, so I need some sugar.",
+      "He is still bitter about losing his job."
+    ]
+  },
+  {
     "id": "bizarre",
     "word": "bizarre",
     "pronunciation": "/bɪˈzɑː/",
@@ -594,6 +1032,18 @@
     "examples": [
       "I had a bizarre dream about swimming in a sea of custard.",
       "It's bizarre that the shop closes at lunchtime on a Saturday."
+    ]
+  },
+  {
+    "id": "blade",
+    "word": "blade",
+    "pronunciation": "/bleɪd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The flat, sharp part of a knife or tool."],
+    "examples": [
+      "Be careful, because the blade of this knife is very sharp.",
+      "The blade broke when he cut the wood."
     ]
   },
   {
@@ -682,6 +1132,18 @@
     ]
   },
   {
+    "id": "blemish",
+    "word": "blemish",
+    "pronunciation": "/ˈblemɪʃ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A small mark that spoils how something looks."],
+    "examples": [
+      "The apples were bright red and did not have a single blemish.",
+      "He used cream to hide a blemish on his chin."
+    ]
+  },
+  {
     "id": "blend",
     "word": "blend",
     "pronunciation": "/blend/",
@@ -726,6 +1188,18 @@
     ]
   },
   {
+    "id": "block",
+    "word": "block",
+    "pronunciation": "/blɒk/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To be in the way so that nothing can pass."],
+    "examples": [
+      "A big tree fell and blocked the road.",
+      "Please do not block the door with your bags."
+    ]
+  },
+  {
     "id": "blunt",
     "word": "blunt",
     "pronunciation": "/blʌnt/",
@@ -767,6 +1241,18 @@
     "examples": [
       "He likes to boast about how fast his new car is.",
       "The village boasts two excellent pubs and a medieval church."
+    ]
+  },
+  {
+    "id": "bogus",
+    "word": "bogus",
+    "pronunciation": "/ˈbəʊgəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Not real or true, but made to seem so."],
+    "examples": [
+      "He used a bogus ticket to get into the show.",
+      "The caller gave a bogus name and asked for my bank details."
     ]
   },
   {
@@ -826,6 +1312,21 @@
     ]
   },
   {
+    "id": "bombard",
+    "word": "bombard",
+    "pronunciation": "/bɒmˈbɑːd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To attack a place again and again with bombs or guns.",
+      "To send or ask someone too many things at once."
+    ],
+    "examples": [
+      "Enemy ships bombarded the town for two days.",
+      "Fans began to bombard the singer with messages."
+    ]
+  },
+  {
     "id": "bombastic",
     "word": "bombastic",
     "pronunciation": "/bɒmˈbæstɪk/",
@@ -837,6 +1338,33 @@
     "examples": [
       "The candidate's bombastic speech was short on actual policies.",
       "His bombastic style of writing makes simple ideas sound complicated."
+    ]
+  },
+  {
+    "id": "bone",
+    "word": "bone",
+    "pronunciation": "/bəʊn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["One of the hard parts inside a person's or animal's body."],
+    "examples": [
+      "He fell off his bike and broke a bone in his arm.",
+      "The dog carried a big bone into the garden."
+    ]
+  },
+  {
+    "id": "bonus",
+    "word": "bonus",
+    "pronunciation": "/ˈbəʊnəs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Extra money added to your usual pay.",
+      "Something good that you get and did not expect."
+    ],
+    "examples": [
+      "Everyone who worked over the holiday got a bonus.",
+      "The flat is cheap, and the sea view is a bonus."
     ]
   },
   {
@@ -910,6 +1438,21 @@
     ]
   },
   {
+    "id": "bounty",
+    "word": "bounty",
+    "pronunciation": "/ˈbaʊnti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Money offered for catching someone or doing something difficult.",
+      "Large amounts of good things, especially food from nature."
+    ],
+    "examples": [
+      "There was a bounty of a thousand dollars on the thief's head.",
+      "Each autumn, the village enjoys the bounty of its apple trees."
+    ]
+  },
+  {
     "id": "bowdlerise",
     "word": "bowdlerise",
     "pronunciation": "/ˈbaʊdləraɪz/",
@@ -962,6 +1505,33 @@
     ]
   },
   {
+    "id": "brackish",
+    "word": "brackish",
+    "pronunciation": "/ˈbrækɪʃ/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Slightly salty, like water where a river meets the sea."],
+    "examples": [
+      "The well water was too brackish to drink.",
+      "Some fish can live in brackish water near the mouth of a river."
+    ]
+  },
+  {
+    "id": "branch",
+    "word": "branch",
+    "pronunciation": "/brɑːntʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A part of a tree that grows out from its trunk.",
+      "One of several shops or offices of the same company."
+    ],
+    "examples": [
+      "A small bird sat on a branch of the tree.",
+      "The bank has a branch in our town."
+    ]
+  },
+  {
     "id": "brandish",
     "word": "brandish",
     "pronunciation": "/ˈbrændɪʃ/",
@@ -1001,6 +1571,21 @@
     "examples": [
       "In a brazen attack, thieves stole the statue in broad daylight.",
       "She told a brazen lie and didn't even blush."
+    ]
+  },
+  {
+    "id": "breach",
+    "word": "breach",
+    "pronunciation": "/briːtʃ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "An act that breaks a law, rule or agreement.",
+      "A gap made in a wall or other barrier."
+    ],
+    "examples": [
+      "Selling the house without telling her was a breach of their agreement.",
+      "Water rushed through a breach in the sea wall."
     ]
   },
   {
@@ -1073,6 +1658,18 @@
     ]
   },
   {
+    "id": "brick",
+    "word": "brick",
+    "pronunciation": "/brɪk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A hard block of baked clay used for building."],
+    "examples": [
+      "The workers built the wall one brick at a time.",
+      "We live in a red brick house near the station."
+    ]
+  },
+  {
     "id": "bride",
     "word": "bride",
     "pronunciation": "/braɪd/",
@@ -1100,6 +1697,20 @@
     ]
   },
   {
+    "id": "brinkmanship",
+    "word": "brinkmanship",
+    "pronunciation": "/ˈbrɪŋkmənʃɪp/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Pushing a dangerous situation as far as possible to get what you want."
+    ],
+    "examples": [
+      "Their brinkmanship over the border nearly led to war.",
+      "Talks on pay became a game of brinkmanship until the final hour."
+    ]
+  },
+  {
     "id": "brittle",
     "word": "brittle",
     "pronunciation": "/ˈbrɪtl/",
@@ -1112,6 +1723,32 @@
     "examples": [
       "Old plastic becomes brittle after years in the sun.",
       "Her brittle laugh suggested she was close to tears."
+    ]
+  },
+  {
+    "id": "broadcast",
+    "word": "broadcast",
+    "pronunciation": "/ˈbrɔːdkɑːst/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To send out a programme on television, radio or the internet."
+    ],
+    "examples": [
+      "The match will be broadcast live on Saturday evening.",
+      "They broadcast local news on the radio every hour."
+    ]
+  },
+  {
+    "id": "broker",
+    "word": "broker",
+    "pronunciation": "/ˈbrəʊkə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person who buys and sells things for other people."],
+    "examples": [
+      "A broker helped us find cheaper insurance for the van.",
+      "She works as a broker, buying and selling shares for clients."
     ]
   },
   {
@@ -1143,6 +1780,18 @@
     ]
   },
   {
+    "id": "browser",
+    "word": "browser",
+    "pronunciation": "/ˈbraʊzə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A computer program that you use to look at websites."],
+    "examples": [
+      "Open the page in a different browser if it will not load.",
+      "My browser remembers the websites that I visit most."
+    ]
+  },
+  {
     "id": "brush",
     "word": "brush",
     "pronunciation": "/brʌʃ/",
@@ -1154,6 +1803,18 @@
     "examples": [
       "Use a soft brush to paint the window frames.",
       "She keeps a hair brush in her handbag."
+    ]
+  },
+  {
+    "id": "brusque",
+    "word": "brusque",
+    "pronunciation": "/bruːsk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Using few words in a way that seems rude."],
+    "examples": [
+      "His brusque reply made her feel that he did not want to help.",
+      "The doctor was kind, but he seemed brusque when he was busy."
     ]
   },
   {
@@ -1169,6 +1830,18 @@
     "examples": [
       "The dictator ran a brutal regime for over twenty years.",
       "The critic gave the play a brutal review."
+    ]
+  },
+  {
+    "id": "bubble",
+    "word": "bubble",
+    "pronunciation": "/ˈbʌbl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small ball of air or gas, often in a liquid."],
+    "examples": [
+      "The children ran around the garden trying to catch a soap bubble.",
+      "You can see tiny bubbles in a glass of lemonade."
     ]
   },
   {
@@ -1198,6 +1871,33 @@
     ]
   },
   {
+    "id": "budget",
+    "word": "budget",
+    "pronunciation": "/ˈbʌdʒɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A plan for how to spend money.",
+      "The amount of money you have for something."
+    ],
+    "examples": [
+      "We made a budget so we could save for a holiday.",
+      "The film was made on a very small budget."
+    ]
+  },
+  {
+    "id": "bulb",
+    "word": "bulb",
+    "pronunciation": "/bʌlb/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The glass part of an electric lamp that gives light."],
+    "examples": [
+      "This room is dark because the bulb is broken.",
+      "Dad put a new bulb in the lamp."
+    ]
+  },
+  {
     "id": "bulk",
     "word": "bulk",
     "pronunciation": "/bʌlk/",
@@ -1213,6 +1913,18 @@
     ]
   },
   {
+    "id": "bullet",
+    "word": "bullet",
+    "pronunciation": "/ˈbʊlɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small piece of metal that is fired from a gun."],
+    "examples": [
+      "The police found a bullet in the wall.",
+      "A bullet hit the car but did not hurt the driver."
+    ]
+  },
+  {
     "id": "bully",
     "word": "bully",
     "pronunciation": "/ˈbʊli/",
@@ -1222,6 +1934,18 @@
     "examples": [
       "The school has strict rules for pupils who bully others.",
       "Nobody should be allowed to bully staff into working unpaid hours."
+    ]
+  },
+  {
+    "id": "bulwark",
+    "word": "bulwark",
+    "pronunciation": "/ˈbʊlwək/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person or thing that protects something from harm."],
+    "examples": [
+      "A free press is a bulwark against bad government.",
+      "Her savings were a bulwark against hard times."
     ]
   },
   {
@@ -1251,6 +1975,18 @@
     "examples": [
       "A bumptious young executive lectured us on how to do our jobs.",
       "His bumptious manner made him few friends in the department."
+    ]
+  },
+  {
+    "id": "bunch",
+    "word": "bunch",
+    "pronunciation": "/bʌntʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A group of similar things held, tied or growing together."],
+    "examples": [
+      "He gave his mother a bunch of flowers.",
+      "I bought a bunch of bananas at the market."
     ]
   },
   {
@@ -1324,6 +2060,21 @@
     ]
   },
   {
+    "id": "burn",
+    "word": "burn",
+    "pronunciation": "/bɜːn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To hurt or damage something with fire or heat.",
+      "To be on fire."
+    ],
+    "examples": [
+      "Do not touch the hot pan, or you will burn your hand.",
+      "We watched the wood burn in the fireplace."
+    ]
+  },
+  {
     "id": "burst",
     "word": "burst",
     "pronunciation": "/bɜːst/",
@@ -1354,6 +2105,18 @@
     ]
   },
   {
+    "id": "bush",
+    "word": "bush",
+    "pronunciation": "/bʊʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A plant like a small tree with many branches."],
+    "examples": [
+      "The cat is hiding under a bush.",
+      "There is a rose bush next to our front door."
+    ]
+  },
+  {
     "id": "bustling",
     "word": "bustling",
     "pronunciation": "/ˈbʌslɪŋ/",
@@ -1377,6 +2140,33 @@
     "examples": [
       "A butterfly landed on the flowers outside the kitchen window.",
       "The children watched a caterpillar turn into a butterfly."
+    ]
+  },
+  {
+    "id": "button",
+    "word": "button",
+    "pronunciation": "/ˈbʌtn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A small object that you use to close a shirt or coat.",
+      "A small thing you press to make a machine work."
+    ],
+    "examples": [
+      "A button fell off my coat this morning.",
+      "Press the green button to start the machine."
+    ]
+  },
+  {
+    "id": "buttress",
+    "word": "buttress",
+    "pronunciation": "/ˈbʌtrəs/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To make an idea, argument or system stronger."],
+    "examples": [
+      "She used new facts to buttress her argument.",
+      "The government spent millions to buttress the weak banks."
     ]
   },
   {

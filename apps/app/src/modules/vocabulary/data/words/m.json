@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "maelstrom",
+    "word": "maelstrom",
+    "pronunciation": "/ˈmeɪlstrɒm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A situation full of confusion and strong feelings.",
+      "A powerful current that pulls sea water round and round."
+    ],
+    "examples": [
+      "The young family was caught in the maelstrom of war.",
+      "The small boat was pulled into the maelstrom and sank."
+    ]
+  },
+  {
     "id": "magazine",
     "word": "magazine",
     "pronunciation": "/ˌmægəˈziːn/",
@@ -39,6 +54,18 @@
     "examples": [
       "The champion was magnanimous in victory and praised her opponent's courage.",
       "It was magnanimous of him to share the credit with the junior staff."
+    ]
+  },
+  {
+    "id": "magnate",
+    "word": "magnate",
+    "pronunciation": "/ˈmægneɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A rich and powerful person in business."],
+    "examples": [
+      "The oil magnate owns three planes and a football club.",
+      "A newspaper magnate paid for the new city library."
     ]
   },
   {
@@ -97,6 +124,45 @@
     ]
   },
   {
+    "id": "malady",
+    "word": "malady",
+    "pronunciation": "/ˈmælədi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["An illness, or a serious problem in a society."],
+    "examples": [
+      "The doctor had never seen this strange malady before.",
+      "He said that greed was the main malady of modern life."
+    ]
+  },
+  {
+    "id": "malaise",
+    "word": "malaise",
+    "pronunciation": "/məˈleɪz/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A problem in a group that is hard to explain.",
+      "A general feeling of being ill or unhappy without a clear reason."
+    ],
+    "examples": [
+      "There is a malaise in the team, and nobody can say what is wrong.",
+      "Her first symptoms were a headache and a general feeling of malaise."
+    ]
+  },
+  {
+    "id": "malevolent",
+    "word": "malevolent",
+    "pronunciation": "/məˈlevələnt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Wanting to harm other people."],
+    "examples": [
+      "The malevolent king laughed as the village burned.",
+      "She gave her enemy a cold, malevolent stare."
+    ]
+  },
+  {
     "id": "malfeasance",
     "word": "malfeasance",
     "pronunciation": "/mælˈfiːzns/",
@@ -120,6 +186,18 @@
     "examples": [
       "She was upset by the malicious rumours spreading around the office.",
       "Never open attachments from strangers, as they may contain malicious software."
+    ]
+  },
+  {
+    "id": "malignant",
+    "word": "malignant",
+    "pronunciation": "/məˈlɪgnənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Made of cancer cells that can spread and cause death."],
+    "examples": [
+      "Tests showed that the lump was malignant, so treatment began at once.",
+      "Doctors removed the malignant cells before the cancer could spread."
     ]
   },
   {
@@ -177,6 +255,18 @@
     ]
   },
   {
+    "id": "mangrove",
+    "word": "mangrove",
+    "pronunciation": "/ˈmæŋgrəʊv/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A tropical tree that grows in muddy ground near the sea."],
+    "examples": [
+      "The roots of each mangrove rise above the salty mud.",
+      "Mangroves protect the coast from waves and give young fish a safe home."
+    ]
+  },
+  {
     "id": "manifest",
     "word": "manifest",
     "pronunciation": "/ˈmænɪfest/",
@@ -214,6 +304,33 @@
     "examples": [
       "The company manufactures bicycle parts in a factory outside the city.",
       "Most of the toys sold here are manufactured overseas."
+    ]
+  },
+  {
+    "id": "manuscript",
+    "word": "manuscript",
+    "pronunciation": "/ˈmænjuskrɪpt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A writer's book or other work before it is printed.",
+      "A very old book or paper written by hand."
+    ],
+    "examples": [
+      "She sent her manuscript to ten publishers before one said yes.",
+      "The library keeps a thousand-year-old manuscript behind glass."
+    ]
+  },
+  {
+    "id": "marathon",
+    "word": "marathon",
+    "pronunciation": "/ˈmærəθən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A running race of about 42 kilometres."],
+    "examples": [
+      "He trained for six months to run his first marathon.",
+      "By the end of the marathon, her legs were so tired that she could hardly walk."
     ]
   },
   {
@@ -288,6 +405,18 @@
     ]
   },
   {
+    "id": "mattress",
+    "word": "mattress",
+    "pronunciation": "/ˈmætrəs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The thick, soft part of a bed that you lie on."],
+    "examples": [
+      "This mattress is too hard for me to sleep on.",
+      "We bought a new mattress for our bed."
+    ]
+  },
+  {
     "id": "mature",
     "word": "mature",
     "pronunciation": "/məˈtʃʊə/",
@@ -317,6 +446,32 @@
     ]
   },
   {
+    "id": "maverick",
+    "word": "maverick",
+    "pronunciation": "/ˈmævərɪk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person who thinks and acts in their own way, not like others."
+    ],
+    "examples": [
+      "A maverick in the kitchen, he puts chocolate in his fish soup.",
+      "She is a political maverick who often votes against her own party."
+    ]
+  },
+  {
+    "id": "maxim",
+    "word": "maxim",
+    "pronunciation": "/ˈmæksɪm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A short saying that gives a rule for how to behave."],
+    "examples": [
+      "My father's favourite maxim was 'Think before you speak'.",
+      "The shop follows the old maxim that the customer is always right."
+    ]
+  },
+  {
     "id": "maximum",
     "word": "maximum",
     "pronunciation": "/ˈmæksɪməm/",
@@ -328,6 +483,30 @@
     "examples": [
       "The lift can carry a maximum of eight people.",
       "Turn the oven up to the maximum and bake the bread for ten minutes."
+    ]
+  },
+  {
+    "id": "mayhem",
+    "word": "mayhem",
+    "pronunciation": "/ˈmeɪhem/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A wild situation with a lot of confusion and noise."],
+    "examples": [
+      "There was mayhem in the kitchen when a mouse ran across the floor.",
+      "Heavy snow caused mayhem on the roads all morning."
+    ]
+  },
+  {
+    "id": "mayor",
+    "word": "mayor",
+    "pronunciation": "/meə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The leader of a town or city."],
+    "examples": [
+      "The mayor opened the new park on Saturday.",
+      "People in our city choose a new mayor every four years."
     ]
   },
   {
@@ -469,6 +648,18 @@
     ]
   },
   {
+    "id": "meek",
+    "word": "meek",
+    "pronunciation": "/miːk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Quiet, gentle and likely to do what others say."],
+    "examples": [
+      "He seems meek, but he will fight for what he believes in.",
+      "The meek girl never argued, even when others took her seat."
+    ]
+  },
+  {
     "id": "melancholy",
     "word": "melancholy",
     "pronunciation": "/ˈmelənkəli/",
@@ -505,6 +696,44 @@
     "examples": [
       "The snow began to melt as soon as the sun came out.",
       "Melt the butter in a pan before adding the flour."
+    ]
+  },
+  {
+    "id": "membrane",
+    "word": "membrane",
+    "pronunciation": "/ˈmembreɪn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A very thin layer that covers or separates parts of a living thing."
+    ],
+    "examples": [
+      "Under an egg's shell, you can see a thin white membrane.",
+      "Each cell has a membrane that controls what gets in and out."
+    ]
+  },
+  {
+    "id": "memento",
+    "word": "memento",
+    "pronunciation": "/məˈmentəʊ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["An object you keep to remember a person, place or event."],
+    "examples": [
+      "I kept the train ticket as a memento of our first trip together.",
+      "His grandmother's watch is a memento that he will never sell."
+    ]
+  },
+  {
+    "id": "memoir",
+    "word": "memoir",
+    "pronunciation": "/ˈmemwɑː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A book that someone writes about part of their own life."],
+    "examples": [
+      "In her memoir, she writes about growing up during the war.",
+      "The old actor's memoir is full of funny stories from his film days."
     ]
   },
   {
@@ -561,6 +790,20 @@
     ]
   },
   {
+    "id": "mentor",
+    "word": "mentor",
+    "pronunciation": "/ˈmentɔː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person with experience who helps and advises someone with less."
+    ],
+    "examples": [
+      "My mentor helped me a lot in my first year as a teacher.",
+      "The young chef found a mentor in the restaurant's owner."
+    ]
+  },
+  {
     "id": "menu",
     "word": "menu",
     "pronunciation": "/ˈmenjuː/",
@@ -573,6 +816,20 @@
     "examples": [
       "The waiter brought us the menu and a jug of water.",
       "Click the settings menu to change the language."
+    ]
+  },
+  {
+    "id": "mercantilism",
+    "word": "mercantilism",
+    "pronunciation": "/ˈmɜːkəntɪlɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The old idea that countries get rich by selling more than they buy abroad."
+    ],
+    "examples": [
+      "Under mercantilism, countries taxed foreign goods and tried to sell more abroad.",
+      "Mercantilism taught rulers to bring as much gold into the country as possible."
     ]
   },
   {
@@ -599,6 +856,20 @@
     "examples": [
       "The band's mercurial lead singer was famous for walking off stage.",
       "Working for such a mercurial boss left everyone on edge."
+    ]
+  },
+  {
+    "id": "mercy",
+    "word": "mercy",
+    "pronunciation": "/ˈmɜːsi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Kindness shown by someone who has the power to punish or harm you."
+    ],
+    "examples": [
+      "The prisoners asked the king for mercy, and he let them go.",
+      "She showed no mercy to her opponent and won every game."
     ]
   },
   {
@@ -670,6 +941,85 @@
     ]
   },
   {
+    "id": "metabolism",
+    "word": "metabolism",
+    "pronunciation": "/məˈtæbəlɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The way your body changes food into energy."],
+    "examples": [
+      "Regular exercise can speed up your metabolism.",
+      "Small animals have a fast metabolism, so they need to eat often."
+    ]
+  },
+  {
+    "id": "metadata",
+    "word": "metadata",
+    "pronunciation": "/ˈmetədeɪtə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Information that describes other information, such as a photo's date."
+    ],
+    "examples": [
+      "The photo's metadata shows when and where it was taken.",
+      "Good metadata, such as titles and dates, makes files easier to find."
+    ]
+  },
+  {
+    "id": "metamorphosis",
+    "word": "metamorphosis",
+    "pronunciation": "/ˌmetəˈmɔːfəsɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A complete change in a person or thing.",
+      "The way some animals change into a different form as they grow."
+    ],
+    "examples": [
+      "In ten years, the quiet village has gone through a complete metamorphosis.",
+      "We studied the metamorphosis by which a young insect becomes a butterfly."
+    ]
+  },
+  {
+    "id": "metaphor",
+    "word": "metaphor",
+    "pronunciation": "/ˈmetəfə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A way of describing something as if it were something else."],
+    "examples": [
+      "The phrase 'a heart of ice' is a metaphor for being unkind.",
+      "In the poem, the road is a metaphor for life."
+    ]
+  },
+  {
+    "id": "metaphysics",
+    "word": "metaphysics",
+    "pronunciation": "/ˌmetəˈfɪzɪks/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The study of deep questions about what is real and why things exist."
+    ],
+    "examples": [
+      "Whether time is real is one of the great questions of metaphysics.",
+      "In her metaphysics class, students discussed why anything exists at all."
+    ]
+  },
+  {
+    "id": "metastasis",
+    "word": "metastasis",
+    "pronunciation": "/məˈtæstəsɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The spread of cancer from one part of the body to another."],
+    "examples": [
+      "Early treatment may prevent metastasis and save the patient's life.",
+      "The scan showed no sign of metastasis, so the cancer had not spread."
+    ]
+  },
+  {
     "id": "methodical",
     "word": "methodical",
     "pronunciation": "/məˈθɒdɪkl/",
@@ -691,6 +1041,58 @@
     "examples": [
       "The restorers did a meticulous job on the old painting.",
       "He keeps meticulous records of every penny he spends."
+    ]
+  },
+  {
+    "id": "metonymy",
+    "word": "metonymy",
+    "pronunciation": "/məˈtɒnəmi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Using the name of one thing to mean something closely linked to it."
+    ],
+    "examples": [
+      "Saying 'the crown' when you mean the king is an example of metonymy.",
+      "The writer uses metonymy when she says 'the stage' to mean acting."
+    ]
+  },
+  {
+    "id": "mettle",
+    "word": "mettle",
+    "pronunciation": "/ˈmetl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The courage and strength to succeed in a difficult situation."
+    ],
+    "examples": [
+      "The long climb will test the mettle of even the strongest walkers.",
+      "She proved her mettle by finishing the race with an injured foot."
+    ]
+  },
+  {
+    "id": "microcosm",
+    "word": "microcosm",
+    "pronunciation": "/ˈmaɪkrəʊkɒzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A small place or group that is like a much larger one."],
+    "examples": [
+      "With people from fifty countries, our school is a microcosm of the world.",
+      "The village is a microcosm of the whole country and its problems."
+    ]
+  },
+  {
+    "id": "microscope",
+    "word": "microscope",
+    "pronunciation": "/ˈmaɪkrəskəʊp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A tool that makes very small things look bigger."],
+    "examples": [
+      "We looked at a tiny insect under the microscope.",
+      "Scientists use a microscope to see very small things."
     ]
   },
   {
@@ -751,6 +1153,33 @@
     ]
   },
   {
+    "id": "minaret",
+    "word": "minaret",
+    "pronunciation": "/ˌmɪnəˈret/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A tall, thin tower that is part of a mosque."],
+    "examples": [
+      "The call to prayer rang out from the minaret.",
+      "You can see the mosque's tall minaret from across the city."
+    ]
+  },
+  {
+    "id": "mineral",
+    "word": "mineral",
+    "pronunciation": "/ˈmɪnərəl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A natural material from the ground, such as salt or iron.",
+      "A natural substance in some foods that keeps your body healthy."
+    ],
+    "examples": [
+      "Salt is a mineral that people have used for thousands of years.",
+      "Milk contains calcium, a mineral that is good for your bones."
+    ]
+  },
+  {
     "id": "minimal",
     "word": "minimal",
     "pronunciation": "/ˈmɪnɪməl/",
@@ -760,6 +1189,33 @@
     "examples": [
       "The storm caused only minimal damage to the village.",
       "The flat is decorated in a minimal style with white walls."
+    ]
+  },
+  {
+    "id": "minutiae",
+    "word": "minutiae",
+    "pronunciation": "/maɪˈnjuːʃiiː/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Very small and often unimportant details."],
+    "examples": [
+      "We spent the meeting on minutiae, such as the colour of the chairs.",
+      "The book describes the minutiae of palace life, right down to the soap."
+    ]
+  },
+  {
+    "id": "miracle",
+    "word": "miracle",
+    "pronunciation": "/ˈmɪrəkl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A wonderful event that people believe was caused by God.",
+      "Something lucky that you did not think was possible."
+    ],
+    "examples": [
+      "The villagers believed that the sudden rain was a miracle from God.",
+      "It was a miracle that nobody was hurt in the crash."
     ]
   },
   {
@@ -847,6 +1303,18 @@
     ]
   },
   {
+    "id": "mishap",
+    "word": "mishap",
+    "pronunciation": "/ˈmɪshæp/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A small accident or mistake that is not very serious."],
+    "examples": [
+      "After a mishap with the paint, our dog was blue for a week.",
+      "We reached the hotel without mishap, right on time."
+    ]
+  },
+  {
     "id": "misleading",
     "word": "misleading",
     "pronunciation": "/ˌmɪsˈliːdɪŋ/",
@@ -858,6 +1326,18 @@
     "examples": [
       "The advert was banned for making misleading claims about weight loss.",
       "The sign was misleading, and we ended up at the wrong entrance."
+    ]
+  },
+  {
+    "id": "misnomer",
+    "word": "misnomer",
+    "pronunciation": "/ˌmɪsˈnəʊmə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A name that gives the wrong idea about something."],
+    "examples": [
+      "A starfish is not a fish, so its name is a misnomer.",
+      "The name 'Quiet Street' is a misnomer, as it is full of traffic."
     ]
   },
   {
@@ -875,6 +1355,20 @@
     ]
   },
   {
+    "id": "mistrial",
+    "word": "mistrial",
+    "pronunciation": "/ˌmɪsˈtraɪəl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A court case that does not count because of a serious mistake."
+    ],
+    "examples": [
+      "The judge declared a mistrial when a member of the jury spoke to a reporter.",
+      "After the mistrial, the whole case had to begin again."
+    ]
+  },
+  {
     "id": "mitigate",
     "word": "mitigate",
     "pronunciation": "/ˈmɪtɪgeɪt/",
@@ -884,6 +1378,20 @@
     "examples": [
       "New flood barriers should help mitigate the risk to homes by the river.",
       "The company took steps to mitigate the impact of the job cuts."
+    ]
+  },
+  {
+    "id": "mitosis",
+    "word": "mitosis",
+    "pronunciation": "/maɪˈtəʊsɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The process in which one cell divides into two that are the same."
+    ],
+    "examples": [
+      "During mitosis, a single cell divides to make two new ones.",
+      "When you cut your finger, mitosis makes new skin cells."
     ]
   },
   {
@@ -956,6 +1464,20 @@
     ]
   },
   {
+    "id": "mogul",
+    "word": "mogul",
+    "pronunciation": "/ˈməʊgl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A very rich and powerful person, especially in films or the media."
+    ],
+    "examples": [
+      "The film mogul decides which stories reach the big screen.",
+      "She began by selling phones and is now a media mogul."
+    ]
+  },
+  {
     "id": "moist",
     "word": "moist",
     "pronunciation": "/mɔɪst/",
@@ -965,6 +1487,20 @@
     "examples": [
       "Keep the soil moist until the seeds start to grow.",
       "This chocolate cake is lovely and moist."
+    ]
+  },
+  {
+    "id": "molecule",
+    "word": "molecule",
+    "pronunciation": "/ˈmɒlɪkjuːl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A very small part of a substance, made of atoms joined together."
+    ],
+    "examples": [
+      "A water molecule has two hydrogen atoms and one oxygen atom.",
+      "Each molecule moves faster when the liquid gets hotter."
     ]
   },
   {
@@ -994,6 +1530,47 @@
     ]
   },
   {
+    "id": "momentum",
+    "word": "momentum",
+    "pronunciation": "/məˈmentəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The power that keeps something moving or growing.",
+      "In science, how much movement an object has because of its weight and speed."
+    ],
+    "examples": [
+      "The campaign gained momentum, and thousands of people joined.",
+      "A heavy train has a lot of momentum, so it takes a long time to stop."
+    ]
+  },
+  {
+    "id": "monetary",
+    "word": "monetary",
+    "pronunciation": "/ˈmʌnɪtri/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Connected with money, especially all the money in a country."
+    ],
+    "examples": [
+      "The old letters have little monetary value, but the family loves them.",
+      "The bank changed its monetary policy to slow down rising prices."
+    ]
+  },
+  {
+    "id": "moniker",
+    "word": "moniker",
+    "pronunciation": "/ˈmɒnɪkə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A name or nickname, often used in a funny way."],
+    "examples": [
+      "He got the moniker 'Sleepy' because he always yawned in class.",
+      "She writes crime stories under the moniker 'Mrs Midnight'."
+    ]
+  },
+  {
     "id": "monitor",
     "word": "monitor",
     "pronunciation": "/ˈmɒnɪtə/",
@@ -1008,6 +1585,73 @@
     ]
   },
   {
+    "id": "monk",
+    "word": "monk",
+    "pronunciation": "/mʌŋk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A religious man who lives a simple life, usually with other men."
+    ],
+    "examples": [
+      "The monk gets up at four every morning to pray.",
+      "A Buddhist monk in orange robes welcomed us to the temple."
+    ]
+  },
+  {
+    "id": "monolith",
+    "word": "monolith",
+    "pronunciation": "/ˈmɒnəlɪθ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A very large block of stone that stands alone.",
+      "A large organisation that is slow to change."
+    ],
+    "examples": [
+      "Ancient people raised this monolith, but nobody knows why.",
+      "The company is a monolith that takes years to make any decision."
+    ]
+  },
+  {
+    "id": "monologue",
+    "word": "monologue",
+    "pronunciation": "/ˈmɒnəlɒg/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A long speech by one person in a play, film or conversation."
+    ],
+    "examples": [
+      "She performed a five-minute monologue, alone on the dark stage.",
+      "I tried to speak, but nobody could stop his monologue about golf."
+    ]
+  },
+  {
+    "id": "monopoly",
+    "word": "monopoly",
+    "pronunciation": "/məˈnɒpəli/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Complete control of selling something, with no competition."],
+    "examples": [
+      "One company has a monopoly on train travel, so tickets are expensive.",
+      "New laws ended the state's monopoly on selling electricity."
+    ]
+  },
+  {
+    "id": "monotheism",
+    "word": "monotheism",
+    "pronunciation": "/ˈmɒnəʊθiɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The belief that there is only one God."],
+    "examples": [
+      "Islam, Judaism and Christianity are all examples of monotheism.",
+      "Monotheism replaced the older belief in many gods."
+    ]
+  },
+  {
     "id": "monotonous",
     "word": "monotonous",
     "pronunciation": "/məˈnɒtənəs/",
@@ -1017,6 +1661,47 @@
     "examples": [
       "Packing boxes all day is monotonous work.",
       "The lecturer spoke in such a monotonous voice that half the class fell asleep."
+    ]
+  },
+  {
+    "id": "monster",
+    "word": "monster",
+    "pronunciation": "/ˈmɒnstə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large, ugly and frightening animal in stories."],
+    "examples": [
+      "In the film, a monster comes out of the sea.",
+      "My son thinks there is a monster under his bed."
+    ]
+  },
+  {
+    "id": "montage",
+    "word": "montage",
+    "pronunciation": "/ˌmɒnˈtɑːʒ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A picture, film or piece of music made by joining many different parts."
+    ],
+    "examples": [
+      "The film ends with a montage of scenes from her childhood.",
+      "We made a montage of family photos to hang in the hall."
+    ]
+  },
+  {
+    "id": "monument",
+    "word": "monument",
+    "pronunciation": "/ˈmɒnjumənt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A statue or building made to remember a person or event.",
+      "An old building or place that is important in history."
+    ],
+    "examples": [
+      "The stone monument has the names of all the soldiers who died.",
+      "Thousands of tourists visit this ancient monument each year."
     ]
   },
   {
@@ -1064,6 +1749,56 @@
     ]
   },
   {
+    "id": "morbid",
+    "word": "morbid",
+    "pronunciation": "/ˈmɔːbɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Too interested in death and other sad or frightening things."
+    ],
+    "examples": [
+      "He has a morbid interest in famous murders.",
+      "Let us not be morbid and talk about funerals at a birthday party."
+    ]
+  },
+  {
+    "id": "mordant",
+    "word": "mordant",
+    "pronunciation": "/ˈmɔːdnt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Funny in a clever but unkind way."],
+    "examples": [
+      "Her mordant jokes about politicians make people laugh and feel bad for them.",
+      "With mordant humour, he called his tiny, cold flat 'the palace'."
+    ]
+  },
+  {
+    "id": "moreover",
+    "word": "moreover",
+    "pronunciation": "/mɔːrˈəʊvə/",
+    "partOfSpeech": "adverb",
+    "level": "intermediate",
+    "meanings": ["Used to add another fact or reason to what you just said."],
+    "examples": [
+      "The flat is cheap and, moreover, it is close to my office.",
+      "Cycling is good for you. Moreover, it does not pollute the air."
+    ]
+  },
+  {
+    "id": "moribund",
+    "word": "moribund",
+    "pronunciation": "/ˈmɒrɪbʌnd/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["No longer active or successful, and close to ending."],
+    "examples": [
+      "The moribund theatre needs new money, or it will close this year.",
+      "Online shopping has left many high streets moribund, with empty shops everywhere."
+    ]
+  },
+  {
     "id": "morose",
     "word": "morose",
     "pronunciation": "/məˈrəʊs/",
@@ -1073,6 +1808,21 @@
     "examples": [
       "He sat in morose silence for the rest of the journey.",
       "The usually cheerful coach looked morose after the defeat."
+    ]
+  },
+  {
+    "id": "morphology",
+    "word": "morphology",
+    "pronunciation": "/mɔːˈfɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The form of animals and plants, or the study of it.",
+      "The forms of words, or the study of how they are built."
+    ],
+    "examples": [
+      "The morphology of a bird's beak shows what kind of food it eats.",
+      "In morphology, 'unhappy' can be split into 'un' and 'happy'."
     ]
   },
   {
@@ -1087,6 +1837,44 @@
     "examples": [
       "They took out a mortgage to buy their first flat.",
       "Rising interest rates have made mortgage payments more expensive."
+    ]
+  },
+  {
+    "id": "mosaic",
+    "word": "mosaic",
+    "pronunciation": "/məʊˈzeɪɪk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A picture or pattern made from many small pieces of stone or glass."
+    ],
+    "examples": [
+      "The floor has a mosaic of fish made from tiny blue stones.",
+      "Children used bits of broken plates to make a colourful mosaic."
+    ]
+  },
+  {
+    "id": "mosquito",
+    "word": "mosquito",
+    "pronunciation": "/məˈskiːtəʊ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small flying insect that bites people and animals."],
+    "examples": [
+      "A mosquito bit me on the arm last night.",
+      "Close the window, or a mosquito will come in."
+    ]
+  },
+  {
+    "id": "moth",
+    "word": "moth",
+    "pronunciation": "/mɒθ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An insect like a butterfly that usually flies at night."],
+    "examples": [
+      "A brown moth was flying around the lamp.",
+      "The moth flew in through the window at night."
     ]
   },
   {
@@ -1148,6 +1936,18 @@
     ]
   },
   {
+    "id": "moustache",
+    "word": "moustache",
+    "pronunciation": "/məˈstɑːʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Hair that grows between the nose and the mouth."],
+    "examples": [
+      "My grandfather has a big white moustache.",
+      "He has a moustache but no beard."
+    ]
+  },
+  {
     "id": "mud",
     "word": "mud",
     "pronunciation": "/mʌd/",
@@ -1174,6 +1974,18 @@
     ]
   },
   {
+    "id": "multitude",
+    "word": "multitude",
+    "pronunciation": "/ˈmʌltɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A very large number of people or things."],
+    "examples": [
+      "There are a multitude of reasons to learn another language.",
+      "She thanked the multitude of people who had sent her letters."
+    ]
+  },
+  {
     "id": "mundane",
     "word": "mundane",
     "pronunciation": "/mʌnˈdeɪn/",
@@ -1188,6 +2000,20 @@
     ]
   },
   {
+    "id": "municipal",
+    "word": "municipal",
+    "pronunciation": "/mjuːˈnɪsɪpl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Belonging to or connected with a town or city and its government."
+    ],
+    "examples": [
+      "The municipal swimming pool is cheaper than the private one.",
+      "Municipal workers clean the city's streets every night."
+    ]
+  },
+  {
     "id": "munificent",
     "word": "munificent",
     "pronunciation": "/mjuːˈnɪfɪsnt/",
@@ -1199,6 +2025,18 @@
     "examples": [
       "A munificent gift from a former student paid for the new library.",
       "The museum thanked its munificent patrons at the opening dinner."
+    ]
+  },
+  {
+    "id": "mural",
+    "word": "mural",
+    "pronunciation": "/ˈmjʊərəl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A large picture painted on a wall."],
+    "examples": [
+      "Local artists painted a mural of birds on the side of the school.",
+      "The old mural in the station shows how the city once looked."
     ]
   },
   {
@@ -1271,6 +2109,35 @@
     "examples": [
       "Their friendship is based on mutual respect.",
       "We met through a mutual friend at a wedding."
+    ]
+  },
+  {
+    "id": "mutualism",
+    "word": "mutualism",
+    "pronunciation": "/ˈmjuːtʃuəlɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A relationship in which two kinds of living things help each other."
+    ],
+    "examples": [
+      "Bees get food from flowers and carry their pollen, a good example of mutualism.",
+      "Through mutualism, small fish get food by eating tiny pests off bigger fish."
+    ]
+  },
+  {
+    "id": "myopic",
+    "word": "myopic",
+    "pronunciation": "/maɪˈɒpɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Thinking only about now and not about what may happen later.",
+      "Not able to see things clearly if they are far away."
+    ],
+    "examples": [
+      "It was myopic to cut down all the trees for quick money.",
+      "She is myopic, so she needs glasses to drive."
     ]
   },
   {

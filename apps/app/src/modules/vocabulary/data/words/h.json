@@ -14,6 +14,18 @@
     ]
   },
   {
+    "id": "habitat",
+    "word": "habitat",
+    "pronunciation": "/ˈhæbɪtæt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The place where an animal or plant normally lives."],
+    "examples": [
+      "The panda's natural habitat is the mountain forests of China.",
+      "Cutting down trees destroys the habitat of many birds."
+    ]
+  },
+  {
     "id": "hackneyed",
     "word": "hackneyed",
     "pronunciation": "/ˈhæknid/",
@@ -38,6 +50,18 @@
     "examples": [
       "Critics dismissed the book as a hagiography written by the singer's own manager.",
       "The monastery library holds a medieval hagiography of its founder."
+    ]
+  },
+  {
+    "id": "haiku",
+    "word": "haiku",
+    "pronunciation": "/ˈhaɪkuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A very short Japanese poem, often about nature."],
+    "examples": [
+      "She wrote a haiku about snow falling on a quiet lake.",
+      "In English, a haiku often has just three short lines."
     ]
   },
   {
@@ -69,6 +93,45 @@
     ]
   },
   {
+    "id": "hallmark",
+    "word": "hallmark",
+    "pronunciation": "/ˈhɔːlmɑːk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A feature that is typical of a person or thing.",
+      "A mark on gold or silver that shows it is real."
+    ],
+    "examples": [
+      "Short, simple sentences are the hallmark of her writing.",
+      "Look for the hallmark inside the ring to check that it is gold."
+    ]
+  },
+  {
+    "id": "hallway",
+    "word": "hallway",
+    "pronunciation": "/ˈhɔːlweɪ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The space inside a front door that leads to other rooms."],
+    "examples": [
+      "Leave your shoes in the hallway, please.",
+      "There is a mirror in our hallway, next to the front door."
+    ]
+  },
+  {
+    "id": "halt",
+    "word": "halt",
+    "pronunciation": "/hɔːlt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To stop, or to make something stop."],
+    "examples": [
+      "Work on the bridge was halted because of strong winds.",
+      "The soldiers were told to halt at the river and wait."
+    ]
+  },
+  {
     "id": "hammer",
     "word": "hammer",
     "pronunciation": "/ˈhæmə/",
@@ -94,6 +157,18 @@
     "examples": [
       "Heavy snow continued to hamper the search for the missing climbers.",
       "The project was hampered by a lack of money and staff."
+    ]
+  },
+  {
+    "id": "hamster",
+    "word": "hamster",
+    "pronunciation": "/ˈhæmstə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small pet like a mouse with a very short tail."],
+    "examples": [
+      "My hamster sleeps all day and runs at night.",
+      "The hamster put some nuts in its cheeks."
     ]
   },
   {
@@ -226,6 +301,20 @@
     ]
   },
   {
+    "id": "harp",
+    "word": "harp",
+    "pronunciation": "/hɑːp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large musical instrument with many strings, played with the fingers."
+    ],
+    "examples": [
+      "She used both hands to play the harp.",
+      "The harp was taller than the little girl."
+    ]
+  },
+  {
     "id": "harsh",
     "word": "harsh",
     "pronunciation": "/hɑːʃ/",
@@ -310,6 +399,18 @@
     ]
   },
   {
+    "id": "havoc",
+    "word": "havoc",
+    "pronunciation": "/ˈhævək/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A lot of damage or confusion."],
+    "examples": [
+      "The storm caused havoc, with fallen trees on every road.",
+      "The puppy created havoc in the kitchen while we were out."
+    ]
+  },
+  {
     "id": "hazard",
     "word": "hazard",
     "pronunciation": "/ˈhæzəd/",
@@ -367,6 +468,20 @@
     ]
   },
   {
+    "id": "hearsay",
+    "word": "hearsay",
+    "pronunciation": "/ˈhɪəseɪ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Things that other people have told you but you do not know are true."
+    ],
+    "examples": [
+      "The judge said it was hearsay, because the man had not seen the crime himself.",
+      "Do not believe the story about her, as it is only hearsay."
+    ]
+  },
+  {
     "id": "heater",
     "word": "heater",
     "pronunciation": "/ˈhiːtə/",
@@ -420,6 +535,33 @@
     ]
   },
   {
+    "id": "heed",
+    "word": "heed",
+    "pronunciation": "/hiːd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To listen to advice or a warning and act on it."],
+    "examples": [
+      "The sailors did not heed the storm warning and went out to sea.",
+      "I wish I had heeded my mother's advice about saving money."
+    ]
+  },
+  {
+    "id": "heel",
+    "word": "heel",
+    "pronunciation": "/hiːl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The back part of your foot.",
+      "The raised part under the back of a shoe."
+    ],
+    "examples": [
+      "My new shoes hurt my left heel.",
+      "The heel of her shoe broke on the stairs."
+    ]
+  },
+  {
     "id": "hegemony",
     "word": "hegemony",
     "pronunciation": "/hɪˈgeməni/",
@@ -446,6 +588,32 @@
     ]
   },
   {
+    "id": "heirloom",
+    "word": "heirloom",
+    "pronunciation": "/ˈeəluːm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A special object that a family keeps and passes down for many years."
+    ],
+    "examples": [
+      "This gold watch is a family heirloom from my great-grandfather.",
+      "She keeps the silver spoons safe because they are heirlooms."
+    ]
+  },
+  {
+    "id": "helicopter",
+    "word": "helicopter",
+    "pronunciation": "/ˈhelɪkɒptə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An aircraft with long, thin parts on top that spin around."],
+    "examples": [
+      "A helicopter took the injured man to hospital.",
+      "We could hear a helicopter flying over our house."
+    ]
+  },
+  {
     "id": "helmet",
     "word": "helmet",
     "pronunciation": "/ˈhelmɪt/",
@@ -457,6 +625,44 @@
     "examples": [
       "Always wear a helmet when you ride your bike on the road.",
       "The builder's helmet had a small torch fixed to the front."
+    ]
+  },
+  {
+    "id": "herb",
+    "word": "herb",
+    "pronunciation": "/hɜːb/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A plant used to make food taste better or to make medicine."],
+    "examples": [
+      "Mint is a herb that people put in tea.",
+      "We grow fresh herbs in pots by the kitchen window."
+    ]
+  },
+  {
+    "id": "herbivore",
+    "word": "herbivore",
+    "pronunciation": "/ˈhɜːbɪvɔː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["An animal that eats only plants."],
+    "examples": [
+      "A cow is a herbivore, so it eats grass but not meat.",
+      "Flat back teeth help a herbivore to chew leaves."
+    ]
+  },
+  {
+    "id": "heredity",
+    "word": "heredity",
+    "pronunciation": "/həˈredəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The way that features pass from parents to children through genes."
+    ],
+    "examples": [
+      "Heredity explains why many children have the same eye colour as a parent.",
+      "Both heredity and diet can affect how tall a child becomes."
     ]
   },
   {
@@ -589,6 +795,18 @@
     ]
   },
   {
+    "id": "hilarious",
+    "word": "hilarious",
+    "pronunciation": "/hɪˈleəriəs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["So funny that you laugh a lot."],
+    "examples": [
+      "The film was hilarious, and we laughed all the way through.",
+      "My grandfather tells hilarious stories about his time at school."
+    ]
+  },
+  {
     "id": "hinder",
     "word": "hinder",
     "pronunciation": "/ˈhɪndə/",
@@ -630,6 +848,18 @@
     "examples": [
       "She kept looking at her watch, but he didn't take the hint and leave.",
       "The soup had just a hint of ginger."
+    ]
+  },
+  {
+    "id": "hinterland",
+    "word": "hinterland",
+    "pronunciation": "/ˈhɪntəlænd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The land far from the coast, a large river or a big city."],
+    "examples": [
+      "Most tourists stay by the beach and never visit the hinterland.",
+      "Trains carry fruit from farms in the hinterland to the busy port."
     ]
   },
   {
@@ -699,6 +929,18 @@
     "examples": [
       "My grandfather's hobby is building model ships.",
       "Photography started as a hobby, but now it's my job."
+    ]
+  },
+  {
+    "id": "hole",
+    "word": "hole",
+    "pronunciation": "/həʊl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An empty space or opening in something."],
+    "examples": [
+      "There is a hole in my sock.",
+      "The dog made a big hole in the garden."
     ]
   },
   {
@@ -774,6 +1016,20 @@
     ]
   },
   {
+    "id": "homogeneous",
+    "word": "homogeneous",
+    "pronunciation": "/ˌhɒməˈdʒiːniəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Made up of parts or people that are all the same or very similar."
+    ],
+    "examples": [
+      "The village is quite homogeneous, and most families have lived there for years.",
+      "Keep stirring the paint until it is a homogeneous colour."
+    ]
+  },
+  {
     "id": "honest",
     "word": "honest",
     "pronunciation": "/ˈɒnɪst/",
@@ -786,6 +1042,42 @@
     "examples": [
       "He was honest enough to hand in the wallet he found.",
       "To be honest, I didn't enjoy the film very much."
+    ]
+  },
+  {
+    "id": "honey",
+    "word": "honey",
+    "pronunciation": "/ˈhʌni/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A sweet, sticky food that bees make."],
+    "examples": [
+      "I like to put honey on my toast in the morning.",
+      "She drank hot water with lemon and honey for her cough."
+    ]
+  },
+  {
+    "id": "hook",
+    "word": "hook",
+    "pronunciation": "/hʊk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A curved object for hanging things or catching fish."],
+    "examples": [
+      "Hang your coat on the hook behind the door.",
+      "The fish took the food off the hook and swam away."
+    ]
+  },
+  {
+    "id": "horde",
+    "word": "horde",
+    "pronunciation": "/hɔːd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A very large group of people, often moving together."],
+    "examples": [
+      "A horde of shoppers ran in when the doors opened.",
+      "Hordes of tourists fill the narrow streets every summer."
     ]
   },
   {
@@ -804,6 +1096,33 @@
     ]
   },
   {
+    "id": "hormone",
+    "word": "hormone",
+    "pronunciation": "/ˈhɔːməʊn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A chemical in the body that controls things such as growth."],
+    "examples": [
+      "One hormone helps children to grow while they sleep.",
+      "Changes in hormone levels can affect how teenagers feel."
+    ]
+  },
+  {
+    "id": "horn",
+    "word": "horn",
+    "pronunciation": "/hɔːn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A hard, pointed part on the head of some animals.",
+      "The part of a car that makes a loud warning sound."
+    ],
+    "examples": [
+      "The goat has one broken horn.",
+      "The driver used his horn when a child ran into the road."
+    ]
+  },
+  {
     "id": "horrible",
     "word": "horrible",
     "pronunciation": "/ˈhɒrəbl/",
@@ -813,6 +1132,32 @@
     "examples": [
       "The medicine tasted horrible, but it worked.",
       "Stop being horrible to your little brother."
+    ]
+  },
+  {
+    "id": "hospice",
+    "word": "hospice",
+    "pronunciation": "/ˈhɒspɪs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A place that cares for people who are dying."],
+    "examples": [
+      "Nurses at the hospice kept Grandad comfortable in his last days.",
+      "We raised money for the hospice that looked after my aunt."
+    ]
+  },
+  {
+    "id": "hostage",
+    "word": "hostage",
+    "pronunciation": "/ˈhɒstɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person kept as a prisoner until others do what is demanded."
+    ],
+    "examples": [
+      "The bank robbers let one hostage go when they received food.",
+      "Every hostage came home safely after two weeks of talks."
     ]
   },
   {
@@ -927,6 +1272,18 @@
     ]
   },
   {
+    "id": "hurricane",
+    "word": "hurricane",
+    "pronunciation": "/ˈhʌrɪkən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A dangerous storm with very strong winds and heavy rain."],
+    "examples": [
+      "The hurricane destroyed hundreds of homes near the sea.",
+      "Everyone left the island before the hurricane arrived."
+    ]
+  },
+  {
     "id": "hurry",
     "word": "hurry",
     "pronunciation": "/ˈhʌri/",
@@ -954,6 +1311,60 @@
     "examples": [
       "I hurt my back lifting the sofa.",
       "His careless comment really hurt her feelings."
+    ]
+  },
+  {
+    "id": "hydrology",
+    "word": "hydrology",
+    "pronunciation": "/haɪˈdrɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The scientific study of water on and under the Earth's surface."
+    ],
+    "examples": [
+      "Experts in hydrology can predict when the river will flood.",
+      "Before building the dam, they studied the valley's hydrology for two years."
+    ]
+  },
+  {
+    "id": "hydrophobic",
+    "word": "hydrophobic",
+    "pronunciation": "/ˌhaɪdrəˈfəʊbɪk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Keeping water away and not mixing with it."],
+    "examples": [
+      "The coat has a hydrophobic surface, so rain runs straight off it.",
+      "Wax is hydrophobic, which is why it keeps shoes dry."
+    ]
+  },
+  {
+    "id": "hygiene",
+    "word": "hygiene",
+    "pronunciation": "/ˈhaɪdʒiːn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Keeping yourself and things around you clean to stop illness."
+    ],
+    "examples": [
+      "Washing your hands before cooking is an important part of hygiene.",
+      "The restaurant was closed because of its poor kitchen hygiene."
+    ]
+  },
+  {
+    "id": "hyperbole",
+    "word": "hyperbole",
+    "pronunciation": "/haɪˈpɜːbəli/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Making something sound much bigger, better or worse than it really is."
+    ],
+    "examples": [
+      "Saying 'I've told you a million times' is an example of hyperbole.",
+      "Adverts often use hyperbole, such as 'the best coffee on Earth'."
     ]
   },
   {

@@ -12,6 +12,30 @@
     ]
   },
   {
+    "id": "dainty",
+    "word": "dainty",
+    "pronunciation": "/ˈdeɪnti/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Small, pretty and delicate."],
+    "examples": [
+      "She drank her tea from a dainty cup with gold edges.",
+      "The shoes looked too dainty for a muddy walk."
+    ]
+  },
+  {
+    "id": "daisy",
+    "word": "daisy",
+    "pronunciation": "/ˈdeɪzi/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small white flower with a yellow centre."],
+    "examples": [
+      "She picked a daisy and gave it to her mum.",
+      "The grass was full of little white daisy flowers."
+    ]
+  },
+  {
     "id": "damage",
     "word": "damage",
     "pronunciation": "/ˈdæmɪdʒ/",
@@ -118,6 +142,20 @@
     ]
   },
   {
+    "id": "debenture",
+    "word": "debenture",
+    "pronunciation": "/dɪˈbentʃə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An official paper showing a loan to a company that pays interest."
+    ],
+    "examples": [
+      "Each debenture pays its owner five per cent interest a year.",
+      "To build a new factory, the company sold debentures to the public."
+    ]
+  },
+  {
     "id": "debilitate",
     "word": "debilitate",
     "pronunciation": "/dɪˈbɪlɪteɪt/",
@@ -129,6 +167,21 @@
     "examples": [
       "The illness can debilitate patients for months after the fever passes.",
       "Years of underfunding have debilitated the local bus service."
+    ]
+  },
+  {
+    "id": "debris",
+    "word": "debris",
+    "pronunciation": "/ˈdebriː/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Broken pieces left after something is destroyed.",
+      "Bits of waste or rubbish lying around."
+    ],
+    "examples": [
+      "After the storm, the road was covered in debris.",
+      "The workers cleared leaves and other debris from the garden."
     ]
   },
   {
@@ -144,6 +197,30 @@
     "examples": [
       "It took him five years to pay off his student debt.",
       "Many families fell into debt after losing their jobs."
+    ]
+  },
+  {
+    "id": "debunk",
+    "word": "debunk",
+    "pronunciation": "/ˌdiːˈbʌŋk/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To show that an idea or belief is false."],
+    "examples": [
+      "Scientists quickly debunked the claim that the drink cures colds.",
+      "Her book tries to debunk common myths about sleep."
+    ]
+  },
+  {
+    "id": "debut",
+    "word": "debut",
+    "pronunciation": "/ˈdeɪbjuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The first time a performer or player appears in public."],
+    "examples": [
+      "She made her debut for the national team at seventeen.",
+      "The actor was nervous before his debut on the London stage."
     ]
   },
   {
@@ -188,6 +265,18 @@
     "examples": [
       "It is hard to find a decent cup of coffee near the station.",
       "He is a decent man who always helps his neighbours."
+    ]
+  },
+  {
+    "id": "deciduous",
+    "word": "deciduous",
+    "pronunciation": "/dɪˈsɪdʒuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Losing its leaves every year, usually in autumn."],
+    "examples": [
+      "The oak is a deciduous tree, so its branches are bare in winter.",
+      "In autumn, deciduous forests turn red, orange and gold."
     ]
   },
   {
@@ -277,6 +366,21 @@
     ]
   },
   {
+    "id": "decree",
+    "word": "decree",
+    "pronunciation": "/dɪˈkriː/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An official order from a leader or government.",
+      "An official decision made by a court."
+    ],
+    "examples": [
+      "The king made a decree that nobody could cut down the trees.",
+      "The judge signed the decree that ended their marriage."
+    ]
+  },
+  {
     "id": "dedicate",
     "word": "dedicate",
     "pronunciation": "/ˈdedɪkeɪt/",
@@ -289,6 +393,32 @@
     "examples": [
       "She decided to dedicate her career to protecting endangered birds.",
       "The author dedicated the novel to her late father."
+    ]
+  },
+  {
+    "id": "deer",
+    "word": "deer",
+    "pronunciation": "/dɪə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large wild animal that eats grass and can run fast."],
+    "examples": [
+      "We saw a deer between the trees in the forest.",
+      "A young deer ran across the road in front of our car."
+    ]
+  },
+  {
+    "id": "defamation",
+    "word": "defamation",
+    "pronunciation": "/ˌdefəˈmeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Saying or writing something false that makes people think badly of someone."
+    ],
+    "examples": [
+      "The actor took the newspaper to court for defamation.",
+      "Writing lies about someone online can be defamation."
     ]
   },
   {
@@ -306,6 +436,30 @@
     ]
   },
   {
+    "id": "defect",
+    "word": "defect",
+    "pronunciation": "/ˈdiːfekt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A fault in how something was made or how it works."],
+    "examples": [
+      "The cars were called back because of a defect in the brakes.",
+      "Check the glass for any defect before you buy it."
+    ]
+  },
+  {
+    "id": "defendant",
+    "word": "defendant",
+    "pronunciation": "/dɪˈfendənt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The person in court who is accused of something."],
+    "examples": [
+      "The defendant told the court that he was at home that night.",
+      "When the judge said 'not guilty', the defendant began to cry."
+    ]
+  },
+  {
     "id": "deference",
     "word": "deference",
     "pronunciation": "/ˈdefərəns/",
@@ -317,6 +471,18 @@
     "examples": [
       "In deference to the family's wishes, the funeral was kept private.",
       "Junior staff treated the senior partner with exaggerated deference."
+    ]
+  },
+  {
+    "id": "defiance",
+    "word": "defiance",
+    "pronunciation": "/dɪˈfaɪəns/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Open refusal to obey someone or something."],
+    "examples": [
+      "In defiance of the ban, hundreds of people met in the square.",
+      "The boy folded his arms in defiance and would not move."
     ]
   },
   {
@@ -332,6 +498,18 @@
     "examples": [
       "The government promised to reduce the budget deficit within four years.",
       "The team came back from a two-goal deficit to win the match."
+    ]
+  },
+  {
+    "id": "deflation",
+    "word": "deflation",
+    "pronunciation": "/dɪˈfleɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A fall in the prices of most things in a country."],
+    "examples": [
+      "During deflation, people often wait to buy things at lower prices.",
+      "Prices fell for a second year, and experts warned of long-term deflation."
     ]
   },
   {
@@ -391,6 +569,18 @@
     ]
   },
   {
+    "id": "delegate",
+    "word": "delegate",
+    "pronunciation": "/ˈdelɪgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To give part of your work or power to someone else."],
+    "examples": [
+      "A good manager knows when to delegate work to the team.",
+      "She delegated the shopping to her brother and cooked the meal herself."
+    ]
+  },
+  {
     "id": "deleterious",
     "word": "deleterious",
     "pronunciation": "/ˌdeləˈtɪəriəs/",
@@ -447,6 +637,21 @@
     ]
   },
   {
+    "id": "delineate",
+    "word": "delineate",
+    "pronunciation": "/dɪˈlɪnieɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To describe or explain something clearly and in detail.",
+      "To show exactly where the edge of something is."
+    ],
+    "examples": [
+      "The contract delineates what each worker must do.",
+      "A white fence delineates the edge of the garden."
+    ]
+  },
+  {
     "id": "deliver",
     "word": "deliver",
     "pronunciation": "/dɪˈlɪvə/",
@@ -491,6 +696,18 @@
     ]
   },
   {
+    "id": "demarcate",
+    "word": "demarcate",
+    "pronunciation": "/ˈdiːmɑːkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To show or mark the edges of an area."],
+    "examples": [
+      "White lines demarcate the parking spaces outside the shop.",
+      "The border was demarcated with a row of stones."
+    ]
+  },
+  {
     "id": "demeanour",
     "word": "demeanour",
     "pronunciation": "/dɪˈmiːnə/",
@@ -502,6 +719,21 @@
     "examples": [
       "Despite the bad news, she kept a calm and cheerful demeanour.",
       "The witness's nervous demeanour made the jury doubt his story."
+    ]
+  },
+  {
+    "id": "demise",
+    "word": "demise",
+    "pronunciation": "/dɪˈmaɪz/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The end of something that was once strong or successful.",
+      "A person's death, in formal language."
+    ],
+    "examples": [
+      "Online shopping led to the demise of many small shops.",
+      "After the old man's demise, his children sold the farm."
     ]
   },
   {
@@ -616,6 +848,47 @@
     ]
   },
   {
+    "id": "deplore",
+    "word": "deplore",
+    "pronunciation": "/dɪˈplɔː/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To feel or say strongly that something is very bad."],
+    "examples": [
+      "We deplore all violence at football matches.",
+      "Many readers deplored the newspaper's decision to print the photos."
+    ]
+  },
+  {
+    "id": "deploy",
+    "word": "deploy",
+    "pronunciation": "/dɪˈplɔɪ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To send soldiers or equipment to where they are needed.",
+      "To use something in an effective way."
+    ],
+    "examples": [
+      "Soldiers were deployed to help after the earthquake.",
+      "The airline will deploy larger planes during the summer."
+    ]
+  },
+  {
+    "id": "deposition",
+    "word": "deposition",
+    "pronunciation": "/ˌdepəˈzɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A formal statement for a court by someone who promises it is true."
+    ],
+    "examples": [
+      "Her deposition described exactly what she saw on the night of the crash.",
+      "Lawyers read his deposition in court because he was too ill to attend."
+    ]
+  },
+  {
     "id": "deprecate",
     "word": "deprecate",
     "pronunciation": "/ˈdeprəkeɪt/",
@@ -631,6 +904,18 @@
     ]
   },
   {
+    "id": "depreciation",
+    "word": "depreciation",
+    "pronunciation": "/dɪˌpriːʃiˈeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A fall in the value of something over time."],
+    "examples": [
+      "Because of depreciation, a new car is worth less after one year.",
+      "The company's accounts include the depreciation of its old machines."
+    ]
+  },
+  {
     "id": "deprive",
     "word": "deprive",
     "pronunciation": "/dɪˈpraɪv/",
@@ -642,6 +927,18 @@
     "examples": [
       "The new road will deprive the village of its peace and quiet.",
       "Many prisoners were deprived of sleep during questioning."
+    ]
+  },
+  {
+    "id": "derelict",
+    "word": "derelict",
+    "pronunciation": "/ˈderəlɪkt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Empty, not cared for and in bad condition."],
+    "examples": [
+      "The derelict house had broken windows and no roof.",
+      "They turned a derelict factory into a busy art centre."
     ]
   },
   {
@@ -669,6 +966,20 @@
     "examples": [
       "She seems to derive real pleasure from her garden.",
       "Many English words are derived from Latin and French."
+    ]
+  },
+  {
+    "id": "derogatory",
+    "word": "derogatory",
+    "pronunciation": "/dɪˈrɒgətri/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Rude and showing that you do not respect someone or something."
+    ],
+    "examples": [
+      "He was sent home for making derogatory remarks about a teammate.",
+      "That word is derogatory, so please do not use it about anyone."
     ]
   },
   {
@@ -768,6 +1079,18 @@
     ]
   },
   {
+    "id": "despise",
+    "word": "despise",
+    "pronunciation": "/dɪˈspaɪz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To hate someone or something and have no respect for them."],
+    "examples": [
+      "She despises people who are cruel to animals.",
+      "The two brothers grew to despise each other after years of fighting."
+    ]
+  },
+  {
     "id": "despondent",
     "word": "despondent",
     "pronunciation": "/dɪˈspɒndənt/",
@@ -791,6 +1114,18 @@
     "examples": [
       "For dessert, there is apple pie with custard.",
       "I was too full to have any dessert after the main course."
+    ]
+  },
+  {
+    "id": "destination",
+    "word": "destination",
+    "pronunciation": "/ˌdestɪˈneɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The place where someone or something is going."],
+    "examples": [
+      "The train will reach its final destination at six o'clock.",
+      "The island is a popular holiday destination for families."
     ]
   },
   {
@@ -864,6 +1199,20 @@
     ]
   },
   {
+    "id": "detective",
+    "word": "detective",
+    "pronunciation": "/dɪˈtektɪv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A person, often in the police, who finds out who did a crime."
+    ],
+    "examples": [
+      "The detective asked us where we were on Sunday night.",
+      "I like stories about a detective who catches thieves."
+    ]
+  },
+  {
     "id": "deter",
     "word": "deter",
     "pronunciation": "/dɪˈtɜː/",
@@ -890,6 +1239,20 @@
     ]
   },
   {
+    "id": "determinism",
+    "word": "determinism",
+    "pronunciation": "/dɪˈtɜːmɪnɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The belief that everything is caused by earlier events, leaving no free choice."
+    ],
+    "examples": [
+      "If determinism is true, did I really choose to become a teacher?",
+      "He rejects determinism because he believes that people are free to change."
+    ]
+  },
+  {
     "id": "detrimental",
     "word": "detrimental",
     "pronunciation": "/ˌdetrɪˈmentl/",
@@ -899,6 +1262,20 @@
     "examples": [
       "Too much screen time can be detrimental to children's sleep.",
       "The new tax could have a detrimental effect on small businesses."
+    ]
+  },
+  {
+    "id": "detritus",
+    "word": "detritus",
+    "pronunciation": "/dɪˈtraɪtəs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Small pieces of waste left after something is used or breaks down."
+    ],
+    "examples": [
+      "After the concert, the field was covered in cups, bags and other detritus.",
+      "Crabs feed on detritus, such as bits of dead plants, on the sea floor."
     ]
   },
   {
@@ -917,6 +1294,18 @@
     ]
   },
   {
+    "id": "deviate",
+    "word": "deviate",
+    "pronunciation": "/ˈdiːvieɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To do something differently from the usual or planned way."],
+    "examples": [
+      "The pilot had to deviate from his route because of a storm.",
+      "Follow the recipe exactly, and do not deviate from it."
+    ]
+  },
+  {
     "id": "devious",
     "word": "devious",
     "pronunciation": "/ˈdiːviəs/",
@@ -928,6 +1317,44 @@
     "examples": [
       "The villain came up with a devious plan to steal the jewels.",
       "She used devious methods to get her rival removed from the team."
+    ]
+  },
+  {
+    "id": "devise",
+    "word": "devise",
+    "pronunciation": "/dɪˈvaɪz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To invent or plan a new way of doing something."],
+    "examples": [
+      "The teacher devised a game to help us learn new words.",
+      "We need to devise a better way to store our bikes."
+    ]
+  },
+  {
+    "id": "devoid",
+    "word": "devoid",
+    "pronunciation": "/dɪˈvɔɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Completely without a certain thing or quality."],
+    "examples": [
+      "The room was devoid of furniture except for one small chair.",
+      "His voice was cold and devoid of any feeling."
+    ]
+  },
+  {
+    "id": "devolution",
+    "word": "devolution",
+    "pronunciation": "/ˌdiːvəˈluːʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Giving some powers from a country's main government to smaller, local ones."
+    ],
+    "examples": [
+      "After devolution, the region could make its own laws on schools.",
+      "Many people want devolution so that decisions are made closer to home."
     ]
   },
   {
@@ -960,6 +1387,61 @@
     ]
   },
   {
+    "id": "diagnosis",
+    "word": "diagnosis",
+    "pronunciation": "/ˌdaɪəgˈnəʊsɪs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A doctor's decision about what illness or problem someone has."
+    ],
+    "examples": [
+      "The doctor needs more tests before she can make a diagnosis.",
+      "An early diagnosis can make the illness much easier to treat."
+    ]
+  },
+  {
+    "id": "dialectic",
+    "word": "dialectic",
+    "pronunciation": "/ˌdaɪəˈlektɪk/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A way of finding the truth by discussing opposite ideas."],
+    "examples": [
+      "Through dialectic, the two thinkers tested their views and found common ground.",
+      "The class used dialectic, arguing both sides to find a better answer."
+    ]
+  },
+  {
+    "id": "dialysis",
+    "word": "dialysis",
+    "pronunciation": "/daɪˈæləsɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Treatment that cleans the blood when the kidneys do not work well."
+    ],
+    "examples": [
+      "He goes to hospital for dialysis three times a week.",
+      "A new kidney would mean that she no longer needs dialysis."
+    ]
+  },
+  {
+    "id": "diamond",
+    "word": "diamond",
+    "pronunciation": "/ˈdaɪəmənd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A very hard, clear stone that costs a lot of money.",
+      "A shape with four equal sides that stands on one of its points."
+    ],
+    "examples": [
+      "He gave her a ring with a small diamond in it.",
+      "The kite was shaped like a red diamond."
+    ]
+  },
+  {
     "id": "diaphanous",
     "word": "diaphanous",
     "pronunciation": "/daɪˈæfənəs/",
@@ -989,6 +1471,34 @@
     ]
   },
   {
+    "id": "diaspora",
+    "word": "diaspora",
+    "pronunciation": "/daɪˈæspərə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "People from one country or culture who live in many different places."
+    ],
+    "examples": [
+      "Members of the Irish diaspora live in America, Australia and beyond.",
+      "The charity gets much of its money from the diaspora overseas."
+    ]
+  },
+  {
+    "id": "diatribe",
+    "word": "diatribe",
+    "pronunciation": "/ˈdaɪətraɪb/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A long, angry speech or piece of writing against someone or something."
+    ],
+    "examples": [
+      "His answer turned into a ten-minute diatribe against modern music.",
+      "She wrote a diatribe about the company's poor service and posted it online."
+    ]
+  },
+  {
     "id": "dichotomy",
     "word": "dichotomy",
     "pronunciation": "/daɪˈkɒtəmi/",
@@ -1000,6 +1510,33 @@
     "examples": [
       "The book challenges the simple dichotomy between science and art.",
       "There is a growing dichotomy between rich and poor areas of the city."
+    ]
+  },
+  {
+    "id": "dictator",
+    "word": "dictator",
+    "pronunciation": "/dɪkˈteɪtə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A leader who has total power and often rules by force."],
+    "examples": [
+      "The dictator put anyone who disagreed with him in prison.",
+      "People danced in the streets when the dictator lost power."
+    ]
+  },
+  {
+    "id": "diction",
+    "word": "diction",
+    "pronunciation": "/ˈdɪkʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "How clearly someone says words.",
+      "A writer's choice of words."
+    ],
+    "examples": [
+      "Thanks to her clear diction, we could hear every word.",
+      "The poem's simple diction makes it sound like a child is speaking."
     ]
   },
   {
@@ -1073,6 +1610,35 @@
     ]
   },
   {
+    "id": "dignity",
+    "word": "dignity",
+    "pronunciation": "/ˈdɪgnəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Calm behaviour that makes people respect you.",
+      "The right to be treated with respect."
+    ],
+    "examples": [
+      "She lost the election but accepted the result with dignity.",
+      "Every patient should be treated with kindness and dignity."
+    ]
+  },
+  {
+    "id": "digress",
+    "word": "digress",
+    "pronunciation": "/daɪˈgres/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To start talking about something that is not your main subject."
+    ],
+    "examples": [
+      "Our teacher often digresses and tells us stories about her travels.",
+      "I must not digress, so let us get back to the plan."
+    ]
+  },
+  {
     "id": "dilapidated",
     "word": "dilapidated",
     "pronunciation": "/dɪˈlæpɪdeɪtɪd/",
@@ -1113,6 +1679,18 @@
     ]
   },
   {
+    "id": "diligent",
+    "word": "diligent",
+    "pronunciation": "/ˈdɪlɪdʒənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Working hard and with great care."],
+    "examples": [
+      "Ana is a diligent student who checks every answer twice.",
+      "After months of diligent work, they finished repairing the old boat."
+    ]
+  },
+  {
     "id": "diminish",
     "word": "diminish",
     "pronunciation": "/dɪˈmɪnɪʃ/",
@@ -1124,6 +1702,18 @@
     "examples": [
       "The pain should diminish over the next few days.",
       "Nothing can diminish what she achieved during her career."
+    ]
+  },
+  {
+    "id": "dingy",
+    "word": "dingy",
+    "pronunciation": "/ˈdɪndʒi/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Dark, dirty and not pleasant."],
+    "examples": [
+      "He rented a dingy room with one tiny window.",
+      "A coat of white paint made the dingy kitchen look bright."
     ]
   },
   {
@@ -1187,6 +1777,45 @@
     ]
   },
   {
+    "id": "discipline",
+    "word": "discipline",
+    "pronunciation": "/ˈdɪsəplɪn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The ability to control yourself and work hard.",
+      "The act of making people obey rules."
+    ],
+    "examples": [
+      "It takes discipline to get up early and run every day.",
+      "Some parents want the school to have stricter discipline."
+    ]
+  },
+  {
+    "id": "disclose",
+    "word": "disclose",
+    "pronunciation": "/dɪsˈkləʊz/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To give people information that was secret."],
+    "examples": [
+      "The company refused to disclose how much it paid its director.",
+      "He later disclosed that he had been very ill."
+    ]
+  },
+  {
+    "id": "discord",
+    "word": "discord",
+    "pronunciation": "/ˈdɪskɔːd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Disagreement or arguing between people."],
+    "examples": [
+      "Money problems caused discord in the family.",
+      "There was so much discord in the band that two members left."
+    ]
+  },
+  {
     "id": "discount",
     "word": "discount",
     "pronunciation": "/ˈdɪskaʊnt/",
@@ -1225,6 +1854,30 @@
     "examples": [
       "Please be discreet; nobody else knows about the surprise party yet.",
       "The hotel staff were polite and discreet about their famous guests."
+    ]
+  },
+  {
+    "id": "discrepancy",
+    "word": "discrepancy",
+    "pronunciation": "/dɪˈskrepənsi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A difference between two things that should be the same."],
+    "examples": [
+      "There is a discrepancy between the price online and the price in the shop.",
+      "Police noticed a discrepancy in the two men's stories."
+    ]
+  },
+  {
+    "id": "discrimination",
+    "word": "discrimination",
+    "pronunciation": "/dɪˌskrɪmɪˈneɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Unfair treatment of people because of who they are."],
+    "examples": [
+      "The law protects older workers from discrimination because of their age.",
+      "She said the club was guilty of discrimination against women."
     ]
   },
   {
@@ -1272,6 +1925,18 @@
     ]
   },
   {
+    "id": "dishevelled",
+    "word": "dishevelled",
+    "pronunciation": "/dɪˈʃevld/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Having very untidy hair or clothes."],
+    "examples": [
+      "He got off the night bus looking tired and dishevelled.",
+      "She tried to brush her dishevelled hair before the photo."
+    ]
+  },
+  {
     "id": "disingenuous",
     "word": "disingenuous",
     "pronunciation": "/ˌdɪsɪnˈdʒenjuəs/",
@@ -1283,6 +1948,20 @@
     "examples": [
       "It is disingenuous of the firm to claim it knew nothing about the risks.",
       "Her apology sounded disingenuous to everyone in the room."
+    ]
+  },
+  {
+    "id": "dismay",
+    "word": "dismay",
+    "pronunciation": "/dɪsˈmeɪ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A worried, sad or shocked feeling after something bad and surprising happens."
+    ],
+    "examples": [
+      "To my dismay, the last bus had already left.",
+      "Fans watched in dismay as their team lost again."
     ]
   },
   {
@@ -1302,6 +1981,18 @@
     ]
   },
   {
+    "id": "disparage",
+    "word": "disparage",
+    "pronunciation": "/dɪˈspærɪdʒ/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To say that someone or something is not good or important."],
+    "examples": [
+      "It is wrong to disparage people because of the job they do.",
+      "She never disparaged other singers, even when they were rude to her."
+    ]
+  },
+  {
     "id": "disparate",
     "word": "disparate",
     "pronunciation": "/ˈdɪspərət/",
@@ -1311,6 +2002,18 @@
     "examples": [
       "The festival brings together disparate groups from across the region.",
       "She managed to combine disparate styles into one coherent design."
+    ]
+  },
+  {
+    "id": "dispassionate",
+    "word": "dispassionate",
+    "pronunciation": "/dɪsˈpæʃənət/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Calm and fair, and not led by your feelings."],
+    "examples": [
+      "A judge must take a dispassionate look at the facts.",
+      "Her dispassionate report did not blame anyone for the accident."
     ]
   },
   {
@@ -1339,6 +2042,30 @@
     "examples": [
       "The witness seemed to dissemble when asked about the missing money.",
       "Politicians who dissemble too often eventually lose the public's trust."
+    ]
+  },
+  {
+    "id": "disseminate",
+    "word": "disseminate",
+    "pronunciation": "/dɪˈsemɪneɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To share information or ideas with many people."],
+    "examples": [
+      "The group uses the internet to disseminate news about health.",
+      "Doctors need a fast way to disseminate new research."
+    ]
+  },
+  {
+    "id": "dissent",
+    "word": "dissent",
+    "pronunciation": "/dɪˈsent/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Strong disagreement with what most people or leaders think."],
+    "examples": [
+      "The government tried to stop all dissent by closing newspapers.",
+      "There was some dissent at the meeting, but most people agreed."
     ]
   },
   {
@@ -1371,6 +2098,21 @@
     ]
   },
   {
+    "id": "dissonance",
+    "word": "dissonance",
+    "pronunciation": "/ˈdɪsənəns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Musical notes that do not sound pleasant together.",
+      "A lack of agreement between ideas, words or actions."
+    ],
+    "examples": [
+      "The piece uses dissonance to make the listener feel nervous.",
+      "There is clear dissonance between what he says and what he does."
+    ]
+  },
+  {
     "id": "distinct",
     "word": "distinct",
     "pronunciation": "/dɪˈstɪŋkt/",
@@ -1383,6 +2125,21 @@
     "examples": [
       "The region has its own distinct dialect and traditions.",
       "There was a distinct smell of gas in the kitchen."
+    ]
+  },
+  {
+    "id": "distinguish",
+    "word": "distinguish",
+    "pronunciation": "/dɪˈstɪŋgwɪʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To see or understand how two things are different.",
+      "To be what makes one person or thing different from others."
+    ],
+    "examples": [
+      "It is hard to distinguish the twins because they look so similar.",
+      "Its long tail distinguishes this bird from all the others."
     ]
   },
   {
@@ -1412,6 +2169,33 @@
     "examples": [
       "Please do not distract the driver while the bus is moving.",
       "Notifications on my phone constantly distract me from my work."
+    ]
+  },
+  {
+    "id": "distress",
+    "word": "distress",
+    "pronunciation": "/dɪˈstres/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A feeling of great worry, sadness or pain.",
+      "Serious danger in which help is needed quickly."
+    ],
+    "examples": [
+      "The news of the accident caused the whole family great distress.",
+      "The coastguard sent a boat to help a ship in distress."
+    ]
+  },
+  {
+    "id": "ditch",
+    "word": "ditch",
+    "pronunciation": "/dɪtʃ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A long, narrow hole for water beside a road or field."],
+    "examples": [
+      "The car went off the road and into a ditch.",
+      "After the rain, the ditch was full of water."
     ]
   },
   {
@@ -1457,6 +2241,18 @@
     ]
   },
   {
+    "id": "dividend",
+    "word": "dividend",
+    "pronunciation": "/ˈdɪvɪdend/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Part of a company's profit that it pays to its owners."],
+    "examples": [
+      "The company made less money this year, so it paid a smaller dividend.",
+      "Each owner receives a dividend of ten pence for every share."
+    ]
+  },
+  {
     "id": "divulge",
     "word": "divulge",
     "pronunciation": "/daɪˈvʌldʒ/",
@@ -1481,6 +2277,33 @@
     ]
   },
   {
+    "id": "docile",
+    "word": "docile",
+    "pronunciation": "/ˈdəʊsaɪl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Quiet, calm and easy to control."],
+    "examples": [
+      "This docile horse is perfect for children who are learning to ride.",
+      "The usually docile dog barked at the stranger."
+    ]
+  },
+  {
+    "id": "docket",
+    "word": "docket",
+    "pronunciation": "/ˈdɒkɪt/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A list showing what is in a package.",
+      "In the US, a list of cases waiting for a court."
+    ],
+    "examples": [
+      "Check the boxes against the docket and sign it.",
+      "With forty cases on the docket, the American judge faced a busy week."
+    ]
+  },
+  {
     "id": "document",
     "word": "document",
     "pronunciation": "/ˈdɒkjumənt/",
@@ -1496,6 +2319,18 @@
     ]
   },
   {
+    "id": "dogged",
+    "word": "dogged",
+    "pronunciation": "/ˈdɒgɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Refusing to give up, even when something is difficult."],
+    "examples": [
+      "Through dogged effort, she learned to walk again after the accident.",
+      "The reporter was dogged and kept asking until she got an answer."
+    ]
+  },
+  {
     "id": "dogmatic",
     "word": "dogmatic",
     "pronunciation": "/dɒgˈmætɪk/",
@@ -1507,6 +2342,34 @@
     "examples": [
       "The professor was so dogmatic that students stopped asking questions.",
       "We need practical solutions, not a dogmatic approach to the problem."
+    ]
+  },
+  {
+    "id": "dolphin",
+    "word": "dolphin",
+    "pronunciation": "/ˈdɒlfɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A clever sea animal that looks like a big fish but breathes air."
+    ],
+    "examples": [
+      "A dolphin jumped out of the water near our boat.",
+      "We saw a mother dolphin swimming with her baby."
+    ]
+  },
+  {
+    "id": "domicile",
+    "word": "domicile",
+    "pronunciation": "/ˈdɒmɪsaɪl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The country or place that the law says is your permanent home."
+    ],
+    "examples": [
+      "He works in many countries, but his legal domicile is Scotland.",
+      "The tax you pay may depend on your domicile."
     ]
   },
   {
@@ -1552,6 +2415,71 @@
     ]
   },
   {
+    "id": "dose",
+    "word": "dose",
+    "pronunciation": "/dəʊs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The amount of medicine that you take at one time."],
+    "examples": [
+      "Take one dose of this medicine before you go to bed.",
+      "The doctor gave him a stronger dose to stop the pain."
+    ]
+  },
+  {
+    "id": "dossier",
+    "word": "dossier",
+    "pronunciation": "/ˈdɒsieɪ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A collection of papers with facts about a person or subject."
+    ],
+    "examples": [
+      "The police kept a thick dossier on the gang's leader.",
+      "Her dossier on the accident includes letters, photos and maps."
+    ]
+  },
+  {
+    "id": "doubt",
+    "word": "doubt",
+    "pronunciation": "/daʊt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A feeling that something may not be true or right."],
+    "examples": [
+      "I have no doubt that you will pass the exam.",
+      "If you are in any doubt, ask your teacher for help."
+    ]
+  },
+  {
+    "id": "dove",
+    "word": "dove",
+    "pronunciation": "/dʌv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A bird, often white, that is used as a sign of peace."],
+    "examples": [
+      "A white dove flew over the church.",
+      "The artist painted a dove to show peace."
+    ]
+  },
+  {
+    "id": "downfall",
+    "word": "downfall",
+    "pronunciation": "/ˈdaʊnfɔːl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A sudden loss of power, money or success.",
+      "Something that causes a person to fail."
+    ],
+    "examples": [
+      "The book describes the downfall of a powerful king.",
+      "Greed was his downfall, as he always wanted more money."
+    ]
+  },
+  {
     "id": "download",
     "word": "download",
     "pronunciation": "/ˌdaʊnˈləʊd/",
@@ -1563,6 +2491,18 @@
     "examples": [
       "You can download the timetable from the school website.",
       "It took ages to download the film on the hotel wifi."
+    ]
+  },
+  {
+    "id": "dozen",
+    "word": "dozen",
+    "pronunciation": "/ˈdʌzn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A group of twelve things or people."],
+    "examples": [
+      "I bought a dozen eggs to make some cakes.",
+      "There were a dozen children at her birthday party."
     ]
   },
   {
@@ -1580,6 +2520,18 @@
     ]
   },
   {
+    "id": "drain",
+    "word": "drain",
+    "pronunciation": "/dreɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A pipe or hole that carries away dirty water."],
+    "examples": [
+      "The water is not going down the drain.",
+      "Leaves blocked the drain, and the street was full of water."
+    ]
+  },
+  {
     "id": "drastic",
     "word": "drastic",
     "pronunciation": "/ˈdræstɪk/",
@@ -1589,6 +2541,18 @@
     "examples": [
       "The company took drastic measures to cut costs, including closing two offices.",
       "There has been a drastic fall in the number of bees."
+    ]
+  },
+  {
+    "id": "drawback",
+    "word": "drawback",
+    "pronunciation": "/ˈdrɔːbæk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A problem that makes something less good or useful."],
+    "examples": [
+      "The only drawback of this flat is the noise from the road.",
+      "Electric cars are quiet, but one drawback is their high price."
     ]
   },
   {
@@ -1618,6 +2582,18 @@
     ]
   },
   {
+    "id": "drill",
+    "word": "drill",
+    "pronunciation": "/drɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A tool or machine used to make holes."],
+    "examples": [
+      "I need a drill to make a hole in this wall.",
+      "The noise of the drill woke the baby."
+    ]
+  },
+  {
     "id": "drip",
     "word": "drip",
     "pronunciation": "/drɪp/",
@@ -1629,6 +2605,33 @@
     "examples": [
       "Water continued to drip from the ceiling after the storm.",
       "The tap in the bathroom has been dripping all night."
+    ]
+  },
+  {
+    "id": "drop",
+    "word": "drop",
+    "pronunciation": "/drɒp/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To let something fall, often by accident.",
+      "To fall or go down."
+    ],
+    "examples": [
+      "Be careful not to drop those glasses.",
+      "It gets cold here when temperatures drop at night."
+    ]
+  },
+  {
+    "id": "drought",
+    "word": "drought",
+    "pronunciation": "/draʊt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A long time with little or no rain."],
+    "examples": [
+      "Many plants died during the long drought last summer.",
+      "The river is almost dry because of the drought."
     ]
   },
   {
@@ -1662,6 +2665,18 @@
     ]
   },
   {
+    "id": "duck",
+    "word": "duck",
+    "pronunciation": "/dʌk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A bird with short legs that swims on water."],
+    "examples": [
+      "A duck and its babies were swimming on the lake.",
+      "The duck came out of the water and walked to us."
+    ]
+  },
+  {
     "id": "dull",
     "word": "dull",
     "pronunciation": "/dʌl/",
@@ -1674,6 +2689,20 @@
     ]
   },
   {
+    "id": "duplicity",
+    "word": "duplicity",
+    "pronunciation": "/djuːˈplɪsəti/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Dishonest behaviour in which you say one thing but do another."
+    ],
+    "examples": [
+      "She was hurt by his duplicity when she learned he had two families.",
+      "Their duplicity was clear when the letters showed they had lied to both sides."
+    ]
+  },
+  {
     "id": "durable",
     "word": "durable",
     "pronunciation": "/ˈdjʊərəbl/",
@@ -1683,6 +2712,18 @@
     "examples": [
       "These boots are made from durable leather that will last for years.",
       "Engineers need a durable material that can survive salt water."
+    ]
+  },
+  {
+    "id": "duress",
+    "word": "duress",
+    "pronunciation": "/djuˈres/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Threats or force used to make someone do something."],
+    "examples": [
+      "The contract is not legal because he signed it under duress.",
+      "She said the police got her statement through duress, not free choice."
     ]
   },
   {
@@ -1728,6 +2769,18 @@
     "examples": [
       "Try not to dwell on your mistakes; learn from them and move on.",
       "Few animals can dwell in such a dry and rocky landscape."
+    ]
+  },
+  {
+    "id": "dwindle",
+    "word": "dwindle",
+    "pronunciation": "/ˈdwɪndl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To slowly become smaller or fewer."],
+    "examples": [
+      "Our food began to dwindle after a week in the mountains.",
+      "The number of fish in the lake has dwindled over the years."
     ]
   },
   {

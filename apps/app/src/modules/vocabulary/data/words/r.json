@@ -29,6 +29,20 @@
     ]
   },
   {
+    "id": "radiology",
+    "word": "radiology",
+    "pronunciation": "/ˌreɪdiˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The area of medicine that uses pictures of the inside of the body."
+    ],
+    "examples": [
+      "The doctor sent me to radiology for a picture of my broken wrist.",
+      "She works in radiology, studying scans to find signs of disease."
+    ]
+  },
+  {
     "id": "railway",
     "word": "railway",
     "pronunciation": "/ˈreɪlweɪ/",
@@ -58,6 +72,60 @@
     ]
   },
   {
+    "id": "raise",
+    "word": "raise",
+    "pronunciation": "/reɪz/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To move something to a higher position.",
+      "To collect money for a purpose."
+    ],
+    "examples": [
+      "Please raise your hand if you have a question.",
+      "The school raised money for new books."
+    ]
+  },
+  {
+    "id": "rally",
+    "word": "rally",
+    "pronunciation": "/ˈræli/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A large public meeting to support an idea or person."],
+    "examples": [
+      "Thousands of people went to a rally against the new law.",
+      "The mayor spoke at an election rally in the town square."
+    ]
+  },
+  {
+    "id": "ramble",
+    "word": "ramble",
+    "pronunciation": "/ˈræmbl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To talk for a long time in a confused way.",
+      "To walk in the countryside for pleasure."
+    ],
+    "examples": [
+      "He began to ramble about his childhood and forgot the question.",
+      "On Sundays, we ramble along quiet country paths until lunch."
+    ]
+  },
+  {
+    "id": "ramification",
+    "word": "ramification",
+    "pronunciation": "/ˌræmɪfɪˈkeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["One of many results of an action, often hard to predict."],
+    "examples": [
+      "One ramification of the new road was that many small shops lost customers.",
+      "Think about the ramifications before you sell the family home."
+    ]
+  },
+  {
     "id": "rampant",
     "word": "rampant",
     "pronunciation": "/ˈræmpənt/",
@@ -69,6 +137,18 @@
     "examples": [
       "Corruption was rampant in the city government during those years.",
       "Weeds grew rampant in the garden while the house stood empty."
+    ]
+  },
+  {
+    "id": "rancour",
+    "word": "rancour",
+    "pronunciation": "/ˈræŋkə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Strong anger and hate that last for a long time."],
+    "examples": [
+      "The brothers divided the farm without rancour and stayed friends.",
+      "Ten years after the divorce, her voice was still full of rancour."
     ]
   },
   {
@@ -84,6 +164,18 @@
     "examples": [
       "The winners were picked in a random draw from all the entries.",
       "A random stranger started telling me about his holiday on the bus."
+    ]
+  },
+  {
+    "id": "ransom",
+    "word": "ransom",
+    "pronunciation": "/ˈrænsəm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Money demanded for setting a prisoner free."],
+    "examples": [
+      "The kidnappers wanted a million pounds in ransom for the boy.",
+      "The family paid the ransom, and she came home the next day."
     ]
   },
   {
@@ -178,6 +270,45 @@
     ]
   },
   {
+    "id": "ravenous",
+    "word": "ravenous",
+    "pronunciation": "/ˈrævənəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["So hungry that you want to eat a lot at once."],
+    "examples": [
+      "I missed lunch, so I was ravenous by five o'clock.",
+      "Ravenous after their swim, the boys ate three pizzas."
+    ]
+  },
+  {
+    "id": "ravine",
+    "word": "ravine",
+    "pronunciation": "/rəˈviːn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A deep, narrow valley with steep sides."],
+    "examples": [
+      "A small river runs along the bottom of the ravine.",
+      "Our guide helped us climb down into the rocky ravine."
+    ]
+  },
+  {
+    "id": "rebel",
+    "word": "rebel",
+    "pronunciation": "/ˈrebl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who fights against a government or leader.",
+      "A person who does not like to obey rules."
+    ],
+    "examples": [
+      "The rebels took control of the city after a week of fighting.",
+      "She was a rebel at school and refused to wear the uniform."
+    ]
+  },
+  {
     "id": "rebuke",
     "word": "rebuke",
     "pronunciation": "/rɪˈbjuːk/",
@@ -189,6 +320,18 @@
     "examples": [
       "The judge rebuked the lawyer for interrupting the witness.",
       "She did not rebuke the child but calmly explained why it was wrong."
+    ]
+  },
+  {
+    "id": "rebuttal",
+    "word": "rebuttal",
+    "pronunciation": "/rɪˈbʌtl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A statement that tries to show that something is not true."],
+    "examples": [
+      "The company published a rebuttal, showing that its food was safe.",
+      "In her rebuttal, she used the other team's own figures against them."
     ]
   },
   {
@@ -204,6 +347,20 @@
     ]
   },
   {
+    "id": "recant",
+    "word": "recant",
+    "pronunciation": "/rɪˈkænt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To say publicly that you no longer believe something you said before."
+    ],
+    "examples": [
+      "The scientist was told to recant his ideas or go to prison.",
+      "She later recanted and admitted that she had never seen the man."
+    ]
+  },
+  {
     "id": "receipt",
     "word": "receipt",
     "pronunciation": "/rɪˈsiːt/",
@@ -216,6 +373,20 @@
     "examples": [
       "Keep your receipt in case you need to return the shoes.",
       "Please confirm receipt of this letter by email."
+    ]
+  },
+  {
+    "id": "recession",
+    "word": "recession",
+    "pronunciation": "/rɪˈseʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A difficult time when a country earns less and many people lose jobs."
+    ],
+    "examples": [
+      "Many shops closed during the recession because people spent less.",
+      "The country came out of recession, and companies began to hire again."
     ]
   },
   {
@@ -245,6 +416,20 @@
     "examples": [
       "This recipe for chocolate cake has been in our family for generations.",
       "Too much work and too little sleep is a recipe for disaster."
+    ]
+  },
+  {
+    "id": "reciprocate",
+    "word": "reciprocate",
+    "pronunciation": "/rɪˈsɪprəkeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To behave or feel the same way towards someone as they do towards you."
+    ],
+    "examples": [
+      "They invited us to dinner, so we want to reciprocate next month.",
+      "He loved her for years, but she never reciprocated his feelings."
     ]
   },
   {
@@ -335,6 +520,20 @@
     ]
   },
   {
+    "id": "recourse",
+    "word": "recourse",
+    "pronunciation": "/rɪˈkɔːs/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Something or someone that can help you in a difficult situation."
+    ],
+    "examples": [
+      "If the landlord will not fix the roof, your only recourse is the court.",
+      "The two countries ended their argument without recourse to war."
+    ]
+  },
+  {
     "id": "recover",
     "word": "recover",
     "pronunciation": "/rɪˈkʌvə/",
@@ -348,6 +547,20 @@
     "examples": [
       "It took her several weeks to recover from the operation.",
       "Police recovered most of the stolen paintings from a warehouse."
+    ]
+  },
+  {
+    "id": "recrimination",
+    "word": "recrimination",
+    "pronunciation": "/rɪˌkrɪmɪˈneɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An angry statement that blames someone who is also blaming you."
+    ],
+    "examples": [
+      "After the team lost, the players turned on each other in bitter recrimination.",
+      "Their meeting ended in recriminations, with each side blaming the other."
     ]
   },
   {
@@ -374,6 +587,18 @@
     "examples": [
       "The company promised to rectify the fault at no extra cost.",
       "We need to rectify this error before the report goes to the board."
+    ]
+  },
+  {
+    "id": "rectitude",
+    "word": "rectitude",
+    "pronunciation": "/ˈrektɪtjuːd/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Honest and morally correct behaviour."],
+    "examples": [
+      "The judge was known for her rectitude and never accepted gifts.",
+      "He was a man of such rectitude that he gave back even a lost coin."
     ]
   },
   {
@@ -406,6 +631,18 @@
     ]
   },
   {
+    "id": "redress",
+    "word": "redress",
+    "pronunciation": "/rɪˈdres/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To put right something that is wrong or unfair."],
+    "examples": [
+      "The new law tries to redress years of unfair treatment.",
+      "The money cannot fully redress the harm to these families."
+    ]
+  },
+  {
     "id": "reduce",
     "word": "reduce",
     "pronunciation": "/rɪˈdjuːs/",
@@ -430,6 +667,34 @@
     "examples": [
       "Two hundred workers were made redundant when the factory closed.",
       "Delete the redundant sentences and the paragraph will read much better."
+    ]
+  },
+  {
+    "id": "referee",
+    "word": "referee",
+    "pronunciation": "/ˌrefəˈriː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "The person who makes sure players follow the rules in a game."
+    ],
+    "examples": [
+      "The referee blew her whistle to stop the game.",
+      "The player argued with the referee and had to leave."
+    ]
+  },
+  {
+    "id": "referendum",
+    "word": "referendum",
+    "pronunciation": "/ˌrefəˈrendəm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A vote in which the people of a country decide one important question."
+    ],
+    "examples": [
+      "The country held a referendum on whether to change its flag.",
+      "In the referendum, most people voted yes to the new law."
     ]
   },
   {
@@ -547,6 +812,20 @@
     ]
   },
   {
+    "id": "rehabilitation",
+    "word": "rehabilitation",
+    "pronunciation": "/ˌriːəˌbɪlɪˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "Helping someone return to normal life after illness, prison or addiction."
+    ],
+    "examples": [
+      "After six weeks of rehabilitation, he could walk without help.",
+      "The prison's rehabilitation programme teaches people skills for work."
+    ]
+  },
+  {
     "id": "rehearse",
     "word": "rehearse",
     "pronunciation": "/rɪˈhɜːs/",
@@ -573,6 +852,18 @@
     "examples": [
       "The film only reinforces old stereotypes about older people.",
       "Builders used steel bars to reinforce the concrete walls."
+    ]
+  },
+  {
+    "id": "reiterate",
+    "word": "reiterate",
+    "pronunciation": "/riˈɪtəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To say something again to make it clear or strong."],
+    "examples": [
+      "Let me reiterate that nobody will lose their job.",
+      "The doctor reiterated her warning about smoking."
     ]
   },
   {
@@ -617,6 +908,20 @@
     ]
   },
   {
+    "id": "relativism",
+    "word": "relativism",
+    "pronunciation": "/ˈrelətɪvɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The belief that right and wrong can differ between people or cultures."
+    ],
+    "examples": [
+      "Relativism says that an act can be wrong in one culture but right in another.",
+      "She rejects relativism and believes that cruelty is wrong everywhere."
+    ]
+  },
+  {
     "id": "relax",
     "word": "relax",
     "pronunciation": "/rɪˈlæks/",
@@ -629,6 +934,21 @@
     "examples": [
       "After a long day, I like to relax with a book and a cup of tea.",
       "The school has relaxed its rules about uniform."
+    ]
+  },
+  {
+    "id": "relegate",
+    "word": "relegate",
+    "pronunciation": "/ˈrelɪgeɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To move someone or something to a lower or less important place.",
+      "To move a sports team down to a lower group."
+    ],
+    "examples": [
+      "The old sofa was relegated to the garage.",
+      "If we lose today, our team will be relegated."
     ]
   },
   {
@@ -677,6 +997,18 @@
     ]
   },
   {
+    "id": "relic",
+    "word": "relic",
+    "pronunciation": "/ˈrelɪk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["An object, idea or habit that is left from the past."],
+    "examples": [
+      "The farmer found a Roman relic in his field.",
+      "This dusty typewriter is a relic from my grandfather's office."
+    ]
+  },
+  {
     "id": "relinquish",
     "word": "relinquish",
     "pronunciation": "/rɪˈlɪŋkwɪʃ/",
@@ -698,6 +1030,20 @@
     "examples": [
       "Many witnesses were reluctant to speak to the police.",
       "She was reluctant to leave the party so early."
+    ]
+  },
+  {
+    "id": "remand",
+    "word": "remand",
+    "pronunciation": "/rɪˈmɑːnd/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To order an accused person to stay in prison, or be free, until trial."
+    ],
+    "examples": [
+      "The judge decided to remand him in prison until his trial in June.",
+      "She was remanded on bail and told to return to court next month."
     ]
   },
   {
@@ -757,6 +1103,34 @@
     ]
   },
   {
+    "id": "remission",
+    "word": "remission",
+    "pronunciation": "/rɪˈmɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A time when a serious illness gets better or its signs disappear."
+    ],
+    "examples": [
+      "Her cancer has been in remission for three years, and she feels well.",
+      "The new drug helped half of the patients go into remission."
+    ]
+  },
+  {
+    "id": "remnant",
+    "word": "remnant",
+    "pronunciation": "/ˈremnənt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A small part left after the rest has been used or destroyed."
+    ],
+    "examples": [
+      "This broken wall is the last remnant of the old castle.",
+      "She made a doll's dress from a remnant of blue cloth."
+    ]
+  },
+  {
     "id": "remonstrate",
     "word": "remonstrate",
     "pronunciation": "/ˈremənstreɪt/",
@@ -813,6 +1187,18 @@
     ]
   },
   {
+    "id": "renal",
+    "word": "renal",
+    "pronunciation": "/ˈriːnl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Connected with the kidneys."],
+    "examples": [
+      "Patients with renal failure may need a new kidney.",
+      "High blood pressure can lead to renal disease if it is not treated."
+    ]
+  },
+  {
     "id": "renew",
     "word": "renew",
     "pronunciation": "/rɪˈnjuː/",
@@ -825,6 +1211,30 @@
     "examples": [
       "Don't forget to renew your passport before it expires.",
       "The two sides renewed their efforts to reach a peace deal."
+    ]
+  },
+  {
+    "id": "renovation",
+    "word": "renovation",
+    "pronunciation": "/ˌrenəˈveɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Work done to repair and improve an old building."],
+    "examples": [
+      "The theatre is closed for renovation and will open again in spring.",
+      "During the renovation, workers found old paintings behind the walls."
+    ]
+  },
+  {
+    "id": "renowned",
+    "word": "renowned",
+    "pronunciation": "/rɪˈnaʊnd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Known and respected by many people."],
+    "examples": [
+      "The city is renowned for its beautiful old buildings.",
+      "She is a renowned doctor who has saved many lives."
     ]
   },
   {
@@ -855,6 +1265,45 @@
     ]
   },
   {
+    "id": "reparation",
+    "word": "reparation",
+    "pronunciation": "/ˌrepəˈreɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Money or help given to people because you harmed them."],
+    "examples": [
+      "The company paid reparations to families made ill by its waste.",
+      "The victims want an apology and reparation for their losses."
+    ]
+  },
+  {
+    "id": "repeat",
+    "word": "repeat",
+    "pronunciation": "/rɪˈpiːt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To say or do something again."],
+    "examples": [
+      "Could you repeat your name, please?",
+      "Listen to the word and repeat it three times."
+    ]
+  },
+  {
+    "id": "repel",
+    "word": "repel",
+    "pronunciation": "/rɪˈpel/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To push or keep something away.",
+      "To make someone feel strong dislike."
+    ],
+    "examples": [
+      "This candle has a smell that repels mosquitoes.",
+      "The smell of the old meat repelled us, and we ran outside."
+    ]
+  },
+  {
     "id": "repercussion",
     "word": "repercussion",
     "pronunciation": "/ˌriːpəˈkʌʃn/",
@@ -866,6 +1315,21 @@
     "examples": [
       "The closure of the mine had serious repercussions for the whole town.",
       "Nobody fully considered the repercussion of cutting the bus service."
+    ]
+  },
+  {
+    "id": "repertoire",
+    "word": "repertoire",
+    "pronunciation": "/ˈrepətwɑː/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "All the songs, plays or pieces that someone can perform.",
+      "All the things that someone knows how to do."
+    ],
+    "examples": [
+      "The choir added two African songs to its repertoire.",
+      "Soup is the only dish in my cooking repertoire."
     ]
   },
   {
@@ -898,6 +1362,69 @@
     ]
   },
   {
+    "id": "replete",
+    "word": "replete",
+    "pronunciation": "/rɪˈpliːt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Full of something, or with a lot of it."],
+    "examples": [
+      "The book is replete with photos of wild animals.",
+      "The city's history is replete with stories of brave women."
+    ]
+  },
+  {
+    "id": "reply",
+    "word": "reply",
+    "pronunciation": "/rɪˈplaɪ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An answer to a question, letter or message."],
+    "examples": [
+      "I sent him a message but got no reply.",
+      "Thank you for your quick reply to my email."
+    ]
+  },
+  {
+    "id": "repository",
+    "word": "repository",
+    "pronunciation": "/rɪˈpɒzətri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A place where a lot of things or information are kept."],
+    "examples": [
+      "The library is a repository of old maps and letters.",
+      "Students save their research papers in an online repository."
+    ]
+  },
+  {
+    "id": "reprehensible",
+    "word": "reprehensible",
+    "pronunciation": "/ˌreprɪˈhensəbl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Very bad and morally wrong."],
+    "examples": [
+      "Stealing money from a sick man is reprehensible.",
+      "The judge called the attack cruel and reprehensible."
+    ]
+  },
+  {
+    "id": "reprieve",
+    "word": "reprieve",
+    "pronunciation": "/rɪˈpriːv/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A delay or rest from something bad.",
+      "An official order that stops or delays a prisoner's death."
+    ],
+    "examples": [
+      "The rain stopped for an hour and gave us a short reprieve.",
+      "The prisoner was given a reprieve just before he was due to die."
+    ]
+  },
+  {
     "id": "reprimand",
     "word": "reprimand",
     "pronunciation": "/ˈreprɪmɑːnd/",
@@ -912,6 +1439,20 @@
     ]
   },
   {
+    "id": "reproach",
+    "word": "reproach",
+    "pronunciation": "/rɪˈprəʊtʃ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To tell someone sadly that they did something wrong or disappointed you."
+    ],
+    "examples": [
+      "She reproached him for forgetting their anniversary.",
+      "Do not reproach yourself, because it was not your fault."
+    ]
+  },
+  {
     "id": "reprobate",
     "word": "reprobate",
     "pronunciation": "/ˈreprəbeɪt/",
@@ -923,6 +1464,20 @@
     "examples": [
       "Her uncle was a charming old reprobate who gambled away his inheritance.",
       "The hero of the novel is a reprobate who slowly learns to care for others."
+    ]
+  },
+  {
+    "id": "republic",
+    "word": "republic",
+    "pronunciation": "/rɪˈpʌblɪk/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A country with no king or queen, usually led by a president."
+    ],
+    "examples": [
+      "Ireland is a republic, so it has a president and no king.",
+      "After the king lost power, the country became a republic."
     ]
   },
   {
@@ -1182,6 +1737,18 @@
     ]
   },
   {
+    "id": "resurgence",
+    "word": "resurgence",
+    "pronunciation": "/rɪˈsɜːdʒəns/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A time when something becomes popular or active again."],
+    "examples": [
+      "There has been a resurgence of interest in old records among young people.",
+      "Doctors fear a resurgence of the disease this winter."
+    ]
+  },
+  {
     "id": "retain",
     "word": "retain",
     "pronunciation": "/rɪˈteɪn/",
@@ -1194,6 +1761,20 @@
     "examples": [
       "The village has retained much of its old character.",
       "I read the chapter twice but couldn't retain any of the dates."
+    ]
+  },
+  {
+    "id": "retaliate",
+    "word": "retaliate",
+    "pronunciation": "/rɪˈtælieɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To do something bad to someone because they did something bad to you."
+    ],
+    "examples": [
+      "When his brother pushed him, he wanted to retaliate.",
+      "The army retaliated by bombing the enemy's airport."
     ]
   },
   {
@@ -1226,6 +1807,36 @@
     ]
   },
   {
+    "id": "retract",
+    "word": "retract",
+    "pronunciation": "/rɪˈtrækt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To say that something you said earlier was not true.",
+      "To pull a part back inside."
+    ],
+    "examples": [
+      "The newspaper had to retract its story about the actor.",
+      "A cat can retract its claws when it does not need them."
+    ]
+  },
+  {
+    "id": "retreat",
+    "word": "retreat",
+    "pronunciation": "/rɪˈtriːt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To move back from an enemy or danger.",
+      "To go to a quiet or safe place."
+    ],
+    "examples": [
+      "The soldiers had to retreat when the enemy attacked.",
+      "After dinner, she retreated to her room to read."
+    ]
+  },
+  {
     "id": "reveal",
     "word": "reveal",
     "pronunciation": "/rɪˈviːl/",
@@ -1238,6 +1849,18 @@
     "examples": [
       "The survey revealed that most people sleep less than seven hours.",
       "When the curtain rose, it revealed a stage covered in snow."
+    ]
+  },
+  {
+    "id": "revenge",
+    "word": "revenge",
+    "pronunciation": "/rɪˈvendʒ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Harm done to someone because they hurt you."],
+    "examples": [
+      "He broke his brother's toy in revenge for losing his bike.",
+      "The story is about a man who wants revenge on his enemies."
     ]
   },
   {
@@ -1266,6 +1889,20 @@
     "examples": [
       "Many musicians still revere him as the greatest guitarist of his generation.",
       "The ancient forest is revered by the people who live around it."
+    ]
+  },
+  {
+    "id": "revoke",
+    "word": "revoke",
+    "pronunciation": "/rɪˈvəʊk/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To officially take away a right or say that something is no longer allowed."
+    ],
+    "examples": [
+      "The city can revoke a taxi driver's licence for dangerous driving.",
+      "His visa was revoked, so he had to leave the country."
     ]
   },
   {
@@ -1299,6 +1936,18 @@
     ]
   },
   {
+    "id": "rhyme",
+    "word": "rhyme",
+    "pronunciation": "/raɪm/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To end with the same sound as another word."],
+    "examples": [
+      "The word 'cat' rhymes with 'hat'.",
+      "Not all poems have lines that rhyme."
+    ]
+  },
+  {
     "id": "rhythm",
     "word": "rhythm",
     "pronunciation": "/ˈrɪðəm/",
@@ -1328,6 +1977,33 @@
     ]
   },
   {
+    "id": "ridiculous",
+    "word": "ridiculous",
+    "pronunciation": "/rɪˈdɪkjələs/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["So silly that you cannot take it seriously."],
+    "examples": [
+      "He looked ridiculous in his father's huge shoes.",
+      "That's a ridiculous price for a cup of coffee!"
+    ]
+  },
+  {
+    "id": "rift",
+    "word": "rift",
+    "pronunciation": "/rɪft/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A serious disagreement that harms a relationship.",
+      "A large crack in the ground or rock."
+    ],
+    "examples": [
+      "An argument about money caused a rift between the two sisters.",
+      "Steam rose from a deep rift in the rock."
+    ]
+  },
+  {
     "id": "rigid",
     "word": "rigid",
     "pronunciation": "/ˈrɪdʒɪd/",
@@ -1340,6 +2016,35 @@
     "examples": [
       "The tent is held up by a rigid metal frame.",
       "The school had rigid rules about what pupils could wear."
+    ]
+  },
+  {
+    "id": "rigorous",
+    "word": "rigorous",
+    "pronunciation": "/ˈrɪgərəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Done carefully and with great attention to detail.",
+      "Very strict or hard to do."
+    ],
+    "examples": [
+      "Every new medicine goes through rigorous tests before it is sold.",
+      "The soldiers complete six months of rigorous training."
+    ]
+  },
+  {
+    "id": "riot",
+    "word": "riot",
+    "pronunciation": "/ˈraɪət/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A situation in which a crowd behaves violently in a public place."
+    ],
+    "examples": [
+      "Shop windows were broken during the riot in the city centre.",
+      "Police were called when a riot started outside the prison."
     ]
   },
   {
@@ -1416,6 +2121,18 @@
     ]
   },
   {
+    "id": "robot",
+    "word": "robot",
+    "pronunciation": "/ˈrəʊbɒt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A machine that can do some jobs by itself."],
+    "examples": [
+      "A small robot cleans the floor while we are out.",
+      "The factory uses a robot to build cars."
+    ]
+  },
+  {
     "id": "robust",
     "word": "robust",
     "pronunciation": "/rəʊˈbʌst/",
@@ -1431,6 +2148,45 @@
     ]
   },
   {
+    "id": "rocket",
+    "word": "rocket",
+    "pronunciation": "/ˈrɒkɪt/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A very fast vehicle used to travel into space."],
+    "examples": [
+      "The rocket took three people into space.",
+      "We watched the rocket go up into the sky."
+    ]
+  },
+  {
+    "id": "rogue",
+    "word": "rogue",
+    "pronunciation": "/rəʊg/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person who cheats or tricks others.",
+      "A person who behaves badly but that people still like."
+    ],
+    "examples": [
+      "The rogue sold fake tickets to dozens of tourists.",
+      "My uncle is a lovable rogue who always cheats at cards."
+    ]
+  },
+  {
+    "id": "rope",
+    "word": "rope",
+    "pronunciation": "/rəʊp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A strong, thick string used to tie, pull or lift things."],
+    "examples": [
+      "Tie the boat to the wall with this rope.",
+      "The climbers used a long rope to go up the cliff."
+    ]
+  },
+  {
     "id": "rotate",
     "word": "rotate",
     "pronunciation": "/rəʊˈteɪt/",
@@ -1443,6 +2199,18 @@
     "examples": [
       "The earth rotates once every twenty four hours.",
       "The nurses rotate between day and night shifts each month."
+    ]
+  },
+  {
+    "id": "rotunda",
+    "word": "rotunda",
+    "pronunciation": "/rəʊˈtʌndə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A round building or room, often with a curved roof."],
+    "examples": [
+      "In the museum's rotunda, light falls from a round window high above.",
+      "Our footsteps rang around the stone walls of the empty rotunda."
     ]
   },
   {
@@ -1578,6 +2346,18 @@
     ]
   },
   {
+    "id": "rumour",
+    "word": "rumour",
+    "pronunciation": "/ˈruːmə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Information that people share but that may not be true."],
+    "examples": [
+      "There is a rumour that our school will close next year.",
+      "The rumour about their divorce was false."
+    ]
+  },
+  {
     "id": "rural",
     "word": "rural",
     "pronunciation": "/ˈrʊərəl/",
@@ -1587,6 +2367,18 @@
     "examples": [
       "Many rural areas still have very slow internet connections.",
       "She swapped city life for a quiet rural village."
+    ]
+  },
+  {
+    "id": "ruse",
+    "word": "ruse",
+    "pronunciation": "/ruːz/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A trick used to make people believe something false."],
+    "examples": [
+      "The phone call was a ruse to get her out of the house.",
+      "He pretended to be a doctor, but the nurse saw through his ruse."
     ]
   },
   {

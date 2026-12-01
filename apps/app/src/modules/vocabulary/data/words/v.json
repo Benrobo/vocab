@@ -1,5 +1,19 @@
 [
   {
+    "id": "vaccination",
+    "word": "vaccination",
+    "pronunciation": "/ˌvæksɪˈneɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A medical treatment, often an injection, that protects you against a disease."
+    ],
+    "examples": [
+      "You need a vaccination against yellow fever before you travel there.",
+      "The baby cried for a moment after her vaccination."
+    ]
+  },
+  {
     "id": "vacillate",
     "word": "vacillate",
     "pronunciation": "/ˈvæsəleɪt/",
@@ -129,6 +143,20 @@
     ]
   },
   {
+    "id": "vandal",
+    "word": "vandal",
+    "pronunciation": "/ˈvændl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person who damages things on purpose, especially in public places."
+    ],
+    "examples": [
+      "Vandals broke every window in the bus stop last night.",
+      "A vandal painted rude words on the school wall."
+    ]
+  },
+  {
     "id": "vanish",
     "word": "vanish",
     "pronunciation": "/ˈvænɪʃ/",
@@ -141,6 +169,18 @@
     "examples": [
       "The cat seemed to vanish every time we tried to take it to the vet.",
       "Many small local shops have vanished from the high street in recent years."
+    ]
+  },
+  {
+    "id": "vanity",
+    "word": "vanity",
+    "pronunciation": "/ˈvænəti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Too much pride in how you look or what you can do."],
+    "examples": [
+      "His vanity is clear from the mirrors on every wall of his house.",
+      "Out of vanity, she refused to wear her glasses in photos."
     ]
   },
   {
@@ -157,6 +197,20 @@
     "examples": [
       "The market sells a wide variety of cheeses from all over the country.",
       "I enjoy this job because there is so much variety in what I do each day."
+    ]
+  },
+  {
+    "id": "vascular",
+    "word": "vascular",
+    "pronunciation": "/ˈvæskjələ/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Connected with the tubes that carry blood or other liquids in living things."
+    ],
+    "examples": [
+      "Smoking can damage the body's vascular system and slow the flow of blood.",
+      "A tree's vascular system carries water from its roots to its leaves."
     ]
   },
   {
@@ -183,6 +237,21 @@
     "examples": [
       "The desert stretched out before them, vast and empty under the burning sun.",
       "The vast majority of students passed the exam on their first attempt."
+    ]
+  },
+  {
+    "id": "vector",
+    "word": "vector",
+    "pronunciation": "/ˈvektə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "An insect or other living thing that passes on a disease.",
+      "In maths, something that has both size and direction."
+    ],
+    "examples": [
+      "The mosquito is a vector for malaria, a serious disease.",
+      "We drew the wind as a vector, with an arrow to show its speed and direction."
     ]
   },
   {
@@ -229,6 +298,18 @@
     ]
   },
   {
+    "id": "velocity",
+    "word": "velocity",
+    "pronunciation": "/vəˈlɒsəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The speed at which something moves in one direction."],
+    "examples": [
+      "Scientists measured the velocity of the rocket as it left the ground.",
+      "The ball's velocity changes when the player hits it back."
+    ]
+  },
+  {
     "id": "venal",
     "word": "venal",
     "pronunciation": "/ˈviːnl/",
@@ -243,6 +324,35 @@
     ]
   },
   {
+    "id": "vendetta",
+    "word": "vendetta",
+    "pronunciation": "/venˈdetə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A long fight in which people keep trying to hurt each other."
+    ],
+    "examples": [
+      "The vendetta between the two families began with a murder fifty years ago.",
+      "He believes that the newspaper has a personal vendetta against him."
+    ]
+  },
+  {
+    "id": "veneer",
+    "word": "veneer",
+    "pronunciation": "/vəˈnɪə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A thin layer of good wood stuck onto cheaper material.",
+      "A pleasant appearance that hides someone's true feelings or character."
+    ],
+    "examples": [
+      "The table is made of cheap wood with an oak veneer on top.",
+      "Behind his veneer of politeness, he was very angry."
+    ]
+  },
+  {
     "id": "venerable",
     "word": "venerable",
     "pronunciation": "/ˈvenərəbl/",
@@ -254,6 +364,20 @@
     "examples": [
       "The venerable old oak in the square is said to be over five hundred years old.",
       "She joined a venerable law firm that had been founded in the eighteenth century."
+    ]
+  },
+  {
+    "id": "ventricle",
+    "word": "ventricle",
+    "pronunciation": "/ˈventrɪkl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "One of the two lower parts of the heart that push blood out."
+    ],
+    "examples": [
+      "The right ventricle of the heart sends blood to the lungs.",
+      "Each ventricle fills with blood and then pushes it out."
     ]
   },
   {
@@ -298,6 +422,18 @@
     ]
   },
   {
+    "id": "verbatim",
+    "word": "verbatim",
+    "pronunciation": "/vɜːˈbeɪtɪm/",
+    "partOfSpeech": "adverb",
+    "level": "advanced",
+    "meanings": ["Using exactly the same words as someone else used."],
+    "examples": [
+      "The reporter wrote down his answer verbatim, without changing a word.",
+      "She can repeat whole scenes from the film verbatim."
+    ]
+  },
+  {
     "id": "verbose",
     "word": "verbose",
     "pronunciation": "/vɜːˈbəʊs/",
@@ -307,6 +443,18 @@
     "examples": [
       "The report was so verbose that nobody managed to read it to the end.",
       "Try to cut your verbose introduction down to two clear sentences."
+    ]
+  },
+  {
+    "id": "verdant",
+    "word": "verdant",
+    "pronunciation": "/ˈvɜːdnt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Covered with healthy green plants or grass."],
+    "examples": [
+      "After the rains, the dry brown hills became verdant again.",
+      "From the train, we saw verdant fields full of sheep."
     ]
   },
   {
@@ -353,6 +501,48 @@
     ]
   },
   {
+    "id": "vernacular",
+    "word": "vernacular",
+    "pronunciation": "/vəˈnækjələ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The everyday language that people in an area speak."],
+    "examples": [
+      "He wrote his songs in the local vernacular, not in formal English.",
+      "In the vernacular of the village, a small river is called a beck."
+    ]
+  },
+  {
+    "id": "versatility",
+    "word": "versatility",
+    "pronunciation": "/ˌvɜːsəˈtɪləti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The ability to do many different things.",
+      "The quality of being useful in many different ways."
+    ],
+    "examples": [
+      "The actor showed her versatility by playing a queen, a thief and a robot.",
+      "Cooks love eggs for their versatility, as you can boil, fry or bake them."
+    ]
+  },
+  {
+    "id": "verse",
+    "word": "verse",
+    "pronunciation": "/vɜːs/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "One part of a song or poem.",
+      "Writing that is arranged in lines, like a poem."
+    ],
+    "examples": [
+      "We sang the first verse of the song together.",
+      "The play is written in verse, and many of its lines rhyme."
+    ]
+  },
+  {
     "id": "version",
     "word": "version",
     "pronunciation": "/ˈvɜːʃn/",
@@ -368,6 +558,18 @@
     ]
   },
   {
+    "id": "vertebrate",
+    "word": "vertebrate",
+    "pronunciation": "/ˈvɜːtɪbrət/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Any animal that has a row of bones down its back."],
+    "examples": [
+      "A frog is a vertebrate because it has a line of bones down its back.",
+      "Fish, birds and humans are all vertebrates, but insects are not."
+    ]
+  },
+  {
     "id": "vertical",
     "word": "vertical",
     "pronunciation": "/ˈvɜːtɪkl/",
@@ -379,6 +581,35 @@
     "examples": [
       "The climbers faced an almost vertical wall of rock near the summit.",
       "Draw a vertical line down the middle of the page to make two columns."
+    ]
+  },
+  {
+    "id": "vertigo",
+    "word": "vertigo",
+    "pronunciation": "/ˈvɜːtɪgəʊ/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "The feeling that everything is turning around you, so you may fall."
+    ],
+    "examples": [
+      "She gets vertigo when she looks down from a high building.",
+      "An ear infection gave him vertigo, and he could not stand up."
+    ]
+  },
+  {
+    "id": "vessel",
+    "word": "vessel",
+    "pronunciation": "/ˈvesl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A large boat or ship.",
+      "A tube that carries blood through the body."
+    ],
+    "examples": [
+      "The fishing vessel returned to the harbour before the storm.",
+      "The doctor found a blocked blood vessel in his leg."
     ]
   },
   {
@@ -411,6 +642,20 @@
     ]
   },
   {
+    "id": "veto",
+    "word": "veto",
+    "pronunciation": "/ˈviːtəʊ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To use your power to stop something from happening or becoming law."
+    ],
+    "examples": [
+      "The president can veto a new law even after parliament agrees to it.",
+      "Mum vetoed our plan to keep a snake as a pet."
+    ]
+  },
+  {
     "id": "vex",
     "word": "vex",
     "pronunciation": "/veks/",
@@ -435,6 +680,47 @@
     "examples": [
       "Without more customers, the shop is no longer financially viable.",
       "Solar power has become a viable alternative to coal in many countries."
+    ]
+  },
+  {
+    "id": "vibrant",
+    "word": "vibrant",
+    "pronunciation": "/ˈvaɪbrənt/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": [
+      "Full of life and energy.",
+      "Having a strong, bright colour that is easy to notice."
+    ],
+    "examples": [
+      "The city has a vibrant music scene, with concerts every night.",
+      "She wore a vibrant orange scarf with her black coat."
+    ]
+  },
+  {
+    "id": "vicarious",
+    "word": "vicarious",
+    "pronunciation": "/vɪˈkeəriəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Felt by watching or reading about others, not by doing something yourself."
+    ],
+    "examples": [
+      "He gets a vicarious thrill from watching other people climb mountains.",
+      "Reading travel books gives her vicarious pleasure, as she cannot fly."
+    ]
+  },
+  {
+    "id": "vicinity",
+    "word": "vicinity",
+    "pronunciation": "/vəˈsɪnəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The area around or near a place."],
+    "examples": [
+      "There are several good restaurants in the vicinity of the hotel.",
+      "Police asked people in the vicinity if they had heard a gunshot."
     ]
   },
   {
@@ -505,6 +791,18 @@
     ]
   },
   {
+    "id": "villain",
+    "word": "villain",
+    "pronunciation": "/ˈvɪlən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A bad person, especially in a story, film or play."],
+    "examples": [
+      "The villain in the film wants to rule the world.",
+      "At the end of the play, the villain goes to prison."
+    ]
+  },
+  {
     "id": "vindicate",
     "word": "vindicate",
     "pronunciation": "/ˈvɪndɪkeɪt/",
@@ -517,6 +815,18 @@
     "examples": [
       "New evidence would finally vindicate the man who had spent ten years in prison.",
       "The strong sales figures vindicated her decision to launch the product early."
+    ]
+  },
+  {
+    "id": "vindictive",
+    "word": "vindictive",
+    "pronunciation": "/vɪnˈdɪktɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Wanting to hurt someone because you think they hurt you."],
+    "examples": [
+      "Her vindictive boss gave her all the worst jobs after she complained.",
+      "He was not vindictive and soon forgave the boys who broke his window."
     ]
   },
   {
@@ -548,6 +858,21 @@
     ]
   },
   {
+    "id": "virtue",
+    "word": "virtue",
+    "pronunciation": "/ˈvɜːtʃuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A good quality in a person's character.",
+      "An advantage or useful quality of something."
+    ],
+    "examples": [
+      "Patience is an important virtue in a teacher.",
+      "The main virtue of this phone is its low price."
+    ]
+  },
+  {
     "id": "virtuoso",
     "word": "virtuoso",
     "pronunciation": "/ˌvɜːtʃuˈəʊsəʊ/",
@@ -562,6 +887,21 @@
     ]
   },
   {
+    "id": "virulent",
+    "word": "virulent",
+    "pronunciation": "/ˈvɪrələnt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Very dangerous and able to make people ill quickly.",
+      "Full of strong hate or anger."
+    ],
+    "examples": [
+      "A virulent form of flu spread through the town.",
+      "The singer was upset by the virulent messages she got online."
+    ]
+  },
+  {
     "id": "visa",
     "word": "visa",
     "pronunciation": "/ˈviːzə/",
@@ -573,6 +913,20 @@
     "examples": [
       "You will need a visa if you plan to work there for more than three months.",
       "His student visa expires at the end of the summer."
+    ]
+  },
+  {
+    "id": "visceral",
+    "word": "visceral",
+    "pronunciation": "/ˈvɪsərəl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": [
+      "Coming from deep, strong feelings, not from careful thinking."
+    ],
+    "examples": [
+      "I had a visceral fear of the dark as a child.",
+      "Her visceral reaction to the sad news was to run outside."
     ]
   },
   {
@@ -628,6 +982,18 @@
     ]
   },
   {
+    "id": "vivacious",
+    "word": "vivacious",
+    "pronunciation": "/vɪˈveɪʃəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Full of energy and fun in an attractive way."],
+    "examples": [
+      "She is so vivacious that every party is more fun when she arrives.",
+      "The show's vivacious host kept the audience laughing all evening."
+    ]
+  },
+  {
     "id": "vivid",
     "word": "vivid",
     "pronunciation": "/ˈvɪvɪd/",
@@ -643,6 +1009,33 @@
     ]
   },
   {
+    "id": "vogue",
+    "word": "vogue",
+    "pronunciation": "/vəʊg/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Something that is popular or fashionable at a certain time."],
+    "examples": [
+      "The vogue for tiny handbags did not last long.",
+      "Short hair came back into vogue, and my mother was the first to cut hers."
+    ]
+  },
+  {
+    "id": "void",
+    "word": "void",
+    "pronunciation": "/vɔɪd/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A feeling of emptiness after losing someone or something important.",
+      "A large, completely empty space."
+    ],
+    "examples": [
+      "His death left a void in her life that nothing could fill.",
+      "She dropped a stone into the dark void and never heard it land."
+    ]
+  },
+  {
     "id": "volatile",
     "word": "volatile",
     "pronunciation": "/ˈvɒlətaɪl/",
@@ -655,6 +1048,18 @@
     "examples": [
       "Oil prices have been extremely volatile over the past few months.",
       "The situation in the region remains volatile after the disputed election."
+    ]
+  },
+  {
+    "id": "volition",
+    "word": "volition",
+    "pronunciation": "/vəˈlɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The power to choose something freely for yourself."],
+    "examples": [
+      "Nobody made her leave, and she went of her own volition.",
+      "He gave the money back of his own volition."
     ]
   },
   {

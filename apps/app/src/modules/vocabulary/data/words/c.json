@@ -1,5 +1,19 @@
 [
   {
+    "id": "cabal",
+    "word": "cabal",
+    "pronunciation": "/kəˈbæl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A small group who plan secretly together, usually to get power."
+    ],
+    "examples": [
+      "A cabal of army officers was plotting to remove the president.",
+      "The company was really run by a small cabal that met in secret."
+    ]
+  },
+  {
     "id": "cabbage",
     "word": "cabbage",
     "pronunciation": "/ˈkæbɪdʒ/",
@@ -57,6 +71,21 @@
     ]
   },
   {
+    "id": "cadence",
+    "word": "cadence",
+    "pronunciation": "/ˈkeɪdns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The way a voice goes up and down when someone speaks.",
+      "A pattern of beats or sounds in a poem."
+    ],
+    "examples": [
+      "I love the soft cadence of my grandmother's voice.",
+      "The poem has a slow cadence, like gentle footsteps."
+    ]
+  },
+  {
     "id": "cajole",
     "word": "cajole",
     "pronunciation": "/kəˈdʒəʊl/",
@@ -68,6 +97,18 @@
     "examples": [
       "She managed to cajole her brother into helping her move house.",
       "The children were cajoled into eating their vegetables with the promise of ice cream."
+    ]
+  },
+  {
+    "id": "calamity",
+    "word": "calamity",
+    "pronunciation": "/kəˈlæməti/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A terrible event that causes a lot of damage or suffering."],
+    "examples": [
+      "The flood was a calamity for the farmers in the valley.",
+      "Losing my phone felt like a calamity, but I soon found it."
     ]
   },
   {
@@ -101,6 +142,20 @@
     ]
   },
   {
+    "id": "calibrate",
+    "word": "calibrate",
+    "pronunciation": "/ˈkælɪbreɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To check and set a measuring tool so it gives correct results."
+    ],
+    "examples": [
+      "You must calibrate the scales before you weigh anything.",
+      "The machine was not calibrated, so every result was wrong."
+    ]
+  },
+  {
     "id": "callous",
     "word": "callous",
     "pronunciation": "/ˈkæləs/",
@@ -112,6 +167,18 @@
     "examples": [
       "It was callous of him to laugh while she was clearly upset.",
       "Critics condemned the company's callous decision to cut staff just before the holidays."
+    ]
+  },
+  {
+    "id": "callow",
+    "word": "callow",
+    "pronunciation": "/ˈkæləʊ/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Young and without much experience of life."],
+    "examples": [
+      "He was a callow boy of eighteen when he joined the army.",
+      "The story follows a callow young writer on his first trip to Paris."
     ]
   },
   {
@@ -158,6 +225,20 @@
     ]
   },
   {
+    "id": "camel",
+    "word": "camel",
+    "pronunciation": "/ˈkæml/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large desert animal with one or two raised parts on its back."
+    ],
+    "examples": [
+      "We rode a camel across the sand.",
+      "A camel can live for days without water."
+    ]
+  },
+  {
     "id": "camera",
     "word": "camera",
     "pronunciation": "/ˈkæmərə/",
@@ -184,6 +265,18 @@
     "examples": [
       "The charity launched a campaign to plant a million trees across the region.",
       "Her election campaign focused on cheaper public transport and safer streets."
+    ]
+  },
+  {
+    "id": "canal",
+    "word": "canal",
+    "pronunciation": "/kəˈnæl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A long path of water that people made for boats."],
+    "examples": [
+      "Small boats travel along the canal in summer.",
+      "We like to walk beside the canal after lunch."
     ]
   },
   {
@@ -231,6 +324,44 @@
     ]
   },
   {
+    "id": "cantankerous",
+    "word": "cantankerous",
+    "pronunciation": "/kænˈtæŋkərəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Often angry and always complaining or arguing."],
+    "examples": [
+      "The cantankerous old man shouted at anyone who walked on his grass.",
+      "My aunt gets cantankerous when she is hungry or tired."
+    ]
+  },
+  {
+    "id": "cantata",
+    "word": "cantata",
+    "pronunciation": "/kænˈtɑːtə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A piece of music for singers and instruments, often about religion."
+    ],
+    "examples": [
+      "The choir practised the cantata for weeks before the church concert.",
+      "The cantata begins with violins, and then a single singer joins in."
+    ]
+  },
+  {
+    "id": "cantilever",
+    "word": "cantilever",
+    "pronunciation": "/ˈkæntɪliːvə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A long beam or bar that is fixed at only one end."],
+    "examples": [
+      "The balcony rests on a steel cantilever fixed deep inside the wall.",
+      "Each cantilever sticks out over the river to hold up the bridge."
+    ]
+  },
+  {
     "id": "capable",
     "word": "capable",
     "pronunciation": "/ˈkeɪpəbl/",
@@ -259,6 +390,18 @@
     "examples": [
       "The stadium was filled to capacity for the final.",
       "She attended the meeting in her capacity as head of the parents' association."
+    ]
+  },
+  {
+    "id": "capillary",
+    "word": "capillary",
+    "pronunciation": "/kəˈpɪləri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["One of the tiny tubes that carry blood around the body."],
+    "examples": [
+      "Blood passes through each capillary slowly, giving oxygen to the body.",
+      "A capillary is so thin that you need a microscope to see it."
     ]
   },
   {
@@ -321,6 +464,44 @@
     ]
   },
   {
+    "id": "captivate",
+    "word": "captivate",
+    "pronunciation": "/ˈkæptɪveɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To be so interesting or beautiful that it keeps someone's attention."
+    ],
+    "examples": [
+      "Her stories about the sea captivated the whole class.",
+      "The island's beauty will captivate anyone who visits."
+    ]
+  },
+  {
+    "id": "carcinogen",
+    "word": "carcinogen",
+    "pronunciation": "/kɑːˈsɪnədʒən/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Something that can cause cancer."],
+    "examples": [
+      "Tobacco smoke contains more than one known carcinogen.",
+      "The factory stopped using the paint because it contained a carcinogen."
+    ]
+  },
+  {
+    "id": "cardiac",
+    "word": "cardiac",
+    "pronunciation": "/ˈkɑːdiæk/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Connected with the heart or with heart disease."],
+    "examples": [
+      "He works with cardiac patients after their heart operations.",
+      "The cardiac tests showed that her heart was beating normally."
+    ]
+  },
+  {
     "id": "careful",
     "word": "careful",
     "pronunciation": "/ˈkeəfl/",
@@ -333,6 +514,32 @@
     "examples": [
       "Be careful on the stairs; they are still wet from cleaning.",
       "After careful consideration, we decided not to buy the house."
+    ]
+  },
+  {
+    "id": "cargo",
+    "word": "cargo",
+    "pronunciation": "/ˈkɑːgəʊ/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Goods carried by a ship, plane or other vehicle."],
+    "examples": [
+      "The ship arrived with a cargo of bananas and coffee.",
+      "Workers spent all night taking the cargo off the plane."
+    ]
+  },
+  {
+    "id": "caricature",
+    "word": "caricature",
+    "pronunciation": "/ˈkærɪkətʃʊə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A funny picture or description that makes someone's features seem extreme."
+    ],
+    "examples": [
+      "A street artist drew a caricature of me with enormous ears.",
+      "The film turns the teacher into a caricature who only shouts."
     ]
   },
   {
@@ -363,6 +570,44 @@
     "examples": [
       "Peel the carrots and chop them into thin sticks.",
       "The bonus was a carrot to keep staff working through the busy season."
+    ]
+  },
+  {
+    "id": "cartel",
+    "word": "cartel",
+    "pronunciation": "/kɑːˈtel/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A group of companies that agree to keep prices high."],
+    "examples": [
+      "Five cement companies formed a cartel and charged builders too much.",
+      "The cartel broke up when one company began to lower its prices."
+    ]
+  },
+  {
+    "id": "cartilage",
+    "word": "cartilage",
+    "pronunciation": "/ˈkɑːtɪlɪdʒ/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Strong material in the body that can bend and protects the joints."
+    ],
+    "examples": [
+      "The runner had damaged the cartilage in her knee.",
+      "Your ears can bend because they are made of cartilage."
+    ]
+  },
+  {
+    "id": "cartography",
+    "word": "cartography",
+    "pronunciation": "/kɑːˈtɒgrəfi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The art or work of making maps."],
+    "examples": [
+      "Pictures from space have changed cartography, making maps more accurate.",
+      "He studied cartography because he loved drawing maps as a child."
     ]
   },
   {
@@ -410,6 +655,18 @@
     ]
   },
   {
+    "id": "casualty",
+    "word": "casualty",
+    "pronunciation": "/ˈkæʒuəlti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person who is hurt or killed in an accident or war."],
+    "examples": [
+      "The only casualty of the crash was a man with a broken arm.",
+      "Rescue workers carried each casualty out of the building."
+    ]
+  },
+  {
     "id": "casuistry",
     "word": "casuistry",
     "pronunciation": "/ˈkæzjuɪstri/",
@@ -421,6 +678,18 @@
     "examples": [
       "The lawyer's argument was dismissed as mere casuistry by the judge.",
       "No amount of casuistry could disguise the fact that the promise had been broken."
+    ]
+  },
+  {
+    "id": "cataclysm",
+    "word": "cataclysm",
+    "pronunciation": "/ˈkætəklɪzəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A sudden, violent event that causes great change or damage."],
+    "examples": [
+      "A huge rock from space may have caused the cataclysm that killed the dinosaurs.",
+      "For Europe, the war was a cataclysm that changed millions of lives."
     ]
   },
   {
@@ -439,6 +708,56 @@
     ]
   },
   {
+    "id": "catastrophe",
+    "word": "catastrophe",
+    "pronunciation": "/kəˈtæstrəfi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A sudden event that causes great damage, pain or trouble."],
+    "examples": [
+      "The flood was a catastrophe for farmers in the valley.",
+      "Losing the house was a catastrophe for the whole family."
+    ]
+  },
+  {
+    "id": "catharsis",
+    "word": "catharsis",
+    "pronunciation": "/kəˈθɑːsɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The good feeling that comes from letting out strong emotions."
+    ],
+    "examples": [
+      "Writing about his childhood was a catharsis that helped him feel better.",
+      "Crying at the end of the play was a catharsis for many people."
+    ]
+  },
+  {
+    "id": "catheter",
+    "word": "catheter",
+    "pronunciation": "/ˈkæθɪtə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A thin tube put into the body to move liquid in or out."],
+    "examples": [
+      "After the operation, a catheter took extra liquid out of his body.",
+      "The nurse checked that the catheter was not blocked."
+    ]
+  },
+  {
+    "id": "cattle",
+    "word": "cattle",
+    "pronunciation": "/ˈkætl/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Cows and bulls kept on a farm for milk or meat."],
+    "examples": [
+      "The cattle were eating grass at the far end of the field.",
+      "He raises cattle and sells their milk to local shops."
+    ]
+  },
+  {
     "id": "caustic",
     "word": "caustic",
     "pronunciation": "/ˈkɔːstɪk/",
@@ -451,6 +770,18 @@
     "examples": [
       "The critic's caustic review left the young author close to tears.",
       "Wear gloves when handling caustic cleaning products."
+    ]
+  },
+  {
+    "id": "cauterise",
+    "word": "cauterise",
+    "pronunciation": "/ˈkɔːtəraɪz/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To burn part of a wound to stop it bleeding."],
+    "examples": [
+      "The doctor used a hot tool to cauterise the cut.",
+      "Her nose would not stop bleeding, so the tiny wound was cauterised."
     ]
   },
   {
@@ -477,6 +808,18 @@
     "examples": [
       "His cavalier attitude to safety rules worried the rest of the crew.",
       "The company was criticised for its cavalier treatment of customer data."
+    ]
+  },
+  {
+    "id": "cave",
+    "word": "cave",
+    "pronunciation": "/keɪv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large natural hole in a hill or under the ground."],
+    "examples": [
+      "It was cold and dark inside the cave.",
+      "A family of bears sleeps in that cave."
     ]
   },
   {
@@ -518,6 +861,18 @@
     ]
   },
   {
+    "id": "ceiling",
+    "word": "ceiling",
+    "pronunciation": "/ˈsiːlɪŋ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The part of a room that is above your head."],
+    "examples": [
+      "There is a big spider on the ceiling above my bed.",
+      "The old house has low ceilings, so tall people hit their heads."
+    ]
+  },
+  {
     "id": "celebrate",
     "word": "celebrate",
     "pronunciation": "/ˈselɪbreɪt/",
@@ -533,6 +888,18 @@
     ]
   },
   {
+    "id": "celebrity",
+    "word": "celebrity",
+    "pronunciation": "/səˈlebrəti/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A famous person, such as an actor or singer."],
+    "examples": [
+      "I saw a celebrity in a café last week.",
+      "She became a celebrity after her first film."
+    ]
+  },
+  {
     "id": "celerity",
     "word": "celerity",
     "pronunciation": "/səˈlerəti/",
@@ -542,6 +909,18 @@
     "examples": [
       "The court acted with unusual celerity to hear the urgent appeal.",
       "She moved through the paperwork with a celerity that impressed her new colleagues."
+    ]
+  },
+  {
+    "id": "cemetery",
+    "word": "cemetery",
+    "pronunciation": "/ˈsemətri/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A place where dead people are buried."],
+    "examples": [
+      "We put flowers on Grandma's grave at the cemetery.",
+      "Hundreds of soldiers are buried in this quiet cemetery."
     ]
   },
   {
@@ -604,6 +983,20 @@
     ]
   },
   {
+    "id": "ceremony",
+    "word": "ceremony",
+    "pronunciation": "/ˈserəməni/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A special event where people follow set steps, such as a wedding."
+    ],
+    "examples": [
+      "The wedding ceremony took place in a small church.",
+      "Her parents cried at the ceremony when she finished university."
+    ]
+  },
+  {
     "id": "certain",
     "word": "certain",
     "pronunciation": "/ˈsɜːtn/",
@@ -616,6 +1009,30 @@
     "examples": [
       "Are you certain you locked the back door?",
       "Certain foods can make the symptoms worse."
+    ]
+  },
+  {
+    "id": "certificate",
+    "word": "certificate",
+    "pronunciation": "/səˈtɪfɪkət/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["An official paper that shows something is true or finished."],
+    "examples": [
+      "I got a certificate at the end of the course.",
+      "You need your birth certificate to get a passport."
+    ]
+  },
+  {
+    "id": "cessation",
+    "word": "cessation",
+    "pronunciation": "/seˈseɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The act of stopping something, or the time when it stops."],
+    "examples": [
+      "Both sides agreed to a cessation of fighting over the holiday.",
+      "The doctor runs a smoking cessation class to help people quit."
     ]
   },
   {
@@ -663,6 +1080,18 @@
     ]
   },
   {
+    "id": "champion",
+    "word": "champion",
+    "pronunciation": "/ˈtʃæmpiən/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A person or team that wins a competition."],
+    "examples": [
+      "She trained every day and became the world champion.",
+      "The crowd cheered as the champions held up the cup."
+    ]
+  },
+  {
     "id": "channel",
     "word": "channel",
     "pronunciation": "/ˈtʃænl/",
@@ -688,6 +1117,18 @@
     "examples": [
       "Heavy snow caused chaos on the roads this morning.",
       "The kitchen was in chaos after the children made pancakes."
+    ]
+  },
+  {
+    "id": "chapter",
+    "word": "chapter",
+    "pronunciation": "/ˈtʃæptə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["One of the main parts of a book."],
+    "examples": [
+      "Please read the first chapter for homework.",
+      "The last chapter of the story made me cry."
     ]
   },
   {
@@ -734,6 +1175,21 @@
     ]
   },
   {
+    "id": "chasm",
+    "word": "chasm",
+    "pronunciation": "/ˈkæzəm/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A very deep crack in the ground or ice.",
+      "A very big difference between people or groups."
+    ],
+    "examples": [
+      "A rope bridge was the only way across the deep chasm.",
+      "There is a chasm between what the rich and the poor can buy."
+    ]
+  },
+  {
     "id": "chastise",
     "word": "chastise",
     "pronunciation": "/tʃæˈstaɪz/",
@@ -745,6 +1201,18 @@
     "examples": [
       "The coach chastised the players for their lazy defending.",
       "She chastised herself for forgetting her best friend's birthday."
+    ]
+  },
+  {
+    "id": "chattel",
+    "word": "chattel",
+    "pronunciation": "/ˈtʃætl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["In law, something you own that is not land or a building."],
+    "examples": [
+      "In law, a painting is a chattel, but the house is not.",
+      "The slaves were treated as chattels and could be sold at any time."
     ]
   },
   {
@@ -760,6 +1228,33 @@
     "examples": [
       "The bus is much cheaper than the train, but it takes twice as long.",
       "These cheap shoes fell apart after only a month."
+    ]
+  },
+  {
+    "id": "cheat",
+    "word": "cheat",
+    "pronunciation": "/tʃiːt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": [
+      "To break the rules to win or do well.",
+      "To trick someone to get something, such as money."
+    ],
+    "examples": [
+      "He tried to cheat in the test by looking at my answers.",
+      "The shop cheated us by charging too much for the bread."
+    ]
+  },
+  {
+    "id": "cheek",
+    "word": "cheek",
+    "pronunciation": "/tʃiːk/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The soft part of your face below each eye."],
+    "examples": [
+      "She kissed the baby on the cheek.",
+      "A tear ran down his cheek."
     ]
   },
   {
@@ -851,6 +1346,18 @@
     ]
   },
   {
+    "id": "childhood",
+    "word": "childhood",
+    "pronunciation": "/ˈtʃaɪldhʊd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The part of your life when you are very young."],
+    "examples": [
+      "I had a happy childhood on a farm.",
+      "They have been friends since childhood, when they met at school."
+    ]
+  },
+  {
     "id": "chilly",
     "word": "chilly",
     "pronunciation": "/ˈtʃɪli/",
@@ -894,6 +1401,33 @@
     ]
   },
   {
+    "id": "chin",
+    "word": "chin",
+    "pronunciation": "/tʃɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The part of your face below your mouth."],
+    "examples": [
+      "You have some chocolate on your chin.",
+      "He has a short beard on his chin."
+    ]
+  },
+  {
+    "id": "chivalry",
+    "word": "chivalry",
+    "pronunciation": "/ˈʃɪvəlri/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "Polite and kind behaviour, especially by men towards women.",
+      "Rules for how knights should behave in the Middle Ages."
+    ],
+    "examples": [
+      "In an act of chivalry, he gave her his coat in the rain.",
+      "The rules of chivalry told knights to be brave and to protect the weak."
+    ]
+  },
+  {
     "id": "choice",
     "word": "choice",
     "pronunciation": "/tʃɔɪs/",
@@ -909,6 +1443,18 @@
     ]
   },
   {
+    "id": "choir",
+    "word": "choir",
+    "pronunciation": "/ˈkwaɪə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A group of people who sing together."],
+    "examples": [
+      "My sister sings in the school choir.",
+      "Forty voices joined together as the choir began its last song."
+    ]
+  },
+  {
     "id": "chop",
     "word": "chop",
     "pronunciation": "/tʃɒp/",
@@ -918,6 +1464,42 @@
     "examples": [
       "Chop the onions finely and fry them in a little oil.",
       "He spent the afternoon chopping wood for the stove."
+    ]
+  },
+  {
+    "id": "choreography",
+    "word": "choreography",
+    "pronunciation": "/ˌkɒriˈɒgrəfi/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The planned steps and movements of a dance."],
+    "examples": [
+      "The choreography was so fast that the dancers had to practise for months.",
+      "She won a prize for her choreography in a new ballet."
+    ]
+  },
+  {
+    "id": "chronic",
+    "word": "chronic",
+    "pronunciation": "/ˈkrɒnɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Lasting for a very long time, like some illnesses."],
+    "examples": [
+      "He has lived with chronic back pain for twenty years.",
+      "The city has a chronic shortage of cheap homes."
+    ]
+  },
+  {
+    "id": "chronicle",
+    "word": "chronicle",
+    "pronunciation": "/ˈkrɒnɪkl/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A written record of events in the order they happened."],
+    "examples": [
+      "The old chronicle describes every battle the king fought.",
+      "Her diary is a chronicle of daily life during the war."
     ]
   },
   {
@@ -933,6 +1515,18 @@
     "examples": [
       "Shall we go to the cinema on Friday night?",
       "She wrote her thesis on Italian cinema of the nineteen sixties."
+    ]
+  },
+  {
+    "id": "circuitous",
+    "word": "circuitous",
+    "pronunciation": "/səˈkjuːɪtəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Longer and less direct than it needs to be."],
+    "examples": [
+      "The main road was closed, so we took a circuitous route home.",
+      "After a long and circuitous story, he finally answered my question."
     ]
   },
   {
@@ -1023,6 +1617,30 @@
     ]
   },
   {
+    "id": "civilian",
+    "word": "civilian",
+    "pronunciation": "/səˈvɪliən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person who is not a member of the army or police."],
+    "examples": [
+      "The army moved every civilian away from the fighting.",
+      "After ten years as a soldier, she became a civilian again."
+    ]
+  },
+  {
+    "id": "clamour",
+    "word": "clamour",
+    "pronunciation": "/ˈklæmə/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To ask for something loudly and strongly."],
+    "examples": [
+      "Fans clamoured for tickets outside the theatre.",
+      "Children always clamour for ice cream when they hear the van."
+    ]
+  },
+  {
     "id": "clandestine",
     "word": "clandestine",
     "pronunciation": "/klænˈdestɪn/",
@@ -1048,6 +1666,46 @@
     "examples": [
       "Could you clarify what you mean by a flexible deadline?",
       "The new guidance should clarify who is entitled to the payment."
+    ]
+  },
+  {
+    "id": "clash",
+    "word": "clash",
+    "pronunciation": "/klæʃ/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": [
+      "To fight or argue because of very different views.",
+      "To happen at the same time as something else.",
+      "To look bad together because the colours do not match."
+    ],
+    "examples": [
+      "The two leaders often clash over how to spend the money.",
+      "My dentist appointment clashes with our meeting, so I need to change it."
+    ]
+  },
+  {
+    "id": "claw",
+    "word": "claw",
+    "pronunciation": "/klɔː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A sharp, curved nail on an animal's or bird's foot."],
+    "examples": [
+      "The cat hurt my hand with its claw.",
+      "The bird held the fish in its claws."
+    ]
+  },
+  {
+    "id": "clay",
+    "word": "clay",
+    "pronunciation": "/kleɪ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Soft earth that becomes hard when dried or baked."],
+    "examples": [
+      "We made little cups out of clay in art class.",
+      "These pots are made of red clay."
     ]
   },
   {
@@ -1094,6 +1752,30 @@
     ]
   },
   {
+    "id": "clique",
+    "word": "clique",
+    "pronunciation": "/kliːk/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["A small group of friends who do not let others join them."],
+    "examples": [
+      "The popular girls formed a clique and ignored everyone else.",
+      "It is hard to make friends here because every group is a clique."
+    ]
+  },
+  {
+    "id": "cloister",
+    "word": "cloister",
+    "pronunciation": "/ˈklɔɪstə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A covered path around a square, usually beside a church."],
+    "examples": [
+      "The monks walked slowly around the cloister as they prayed.",
+      "Stone arches line all four sides of the quiet cloister."
+    ]
+  },
+  {
     "id": "cloudy",
     "word": "cloudy",
     "pronunciation": "/ˈklaʊdi/",
@@ -1106,6 +1788,20 @@
     "examples": [
       "It will be cloudy this morning, with sunshine later in the afternoon.",
       "The water from the old tap looked cloudy, so we did not drink it."
+    ]
+  },
+  {
+    "id": "clue",
+    "word": "clue",
+    "pronunciation": "/kluː/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "Something that helps you find the answer to a question or problem."
+    ],
+    "examples": [
+      "The police found a clue that helped them catch the thief.",
+      "Give me a clue, because I can't guess the answer."
     ]
   },
   {
@@ -1124,6 +1820,18 @@
     ]
   },
   {
+    "id": "cluster",
+    "word": "cluster",
+    "pronunciation": "/ˈklʌstə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A group of similar things that are close together."],
+    "examples": [
+      "There is a cluster of small shops near the beach.",
+      "A cluster of bright stars appeared above the trees."
+    ]
+  },
+  {
     "id": "coach",
     "word": "coach",
     "pronunciation": "/kəʊtʃ/",
@@ -1139,6 +1847,34 @@
     ]
   },
   {
+    "id": "coagulate",
+    "word": "coagulate",
+    "pronunciation": "/kəʊˈægjuleɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To change from a liquid into something thick or almost solid, like blood does."
+    ],
+    "examples": [
+      "When you cut your skin, your blood starts to coagulate.",
+      "Egg whites coagulate when you cook them."
+    ]
+  },
+  {
+    "id": "coal",
+    "word": "coal",
+    "pronunciation": "/kəʊl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A hard, black material from underground that people burn for heat."
+    ],
+    "examples": [
+      "They burn coal to keep the house warm.",
+      "The men worked under the ground, digging for coal."
+    ]
+  },
+  {
     "id": "coalesce",
     "word": "coalesce",
     "pronunciation": "/ˌkəʊəˈles/",
@@ -1151,6 +1887,18 @@
     ]
   },
   {
+    "id": "coalition",
+    "word": "coalition",
+    "pronunciation": "/ˌkəʊəˈlɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A group of parties or groups that agree to work together."],
+    "examples": [
+      "No party won enough votes, so two of them formed a coalition.",
+      "A coalition of charities is asking for better housing laws."
+    ]
+  },
+  {
     "id": "coast",
     "word": "coast",
     "pronunciation": "/kəʊst/",
@@ -1160,6 +1908,30 @@
     "examples": [
       "We spent a week driving along the west coast of Ireland.",
       "The town lies on the coast, about an hour from the capital."
+    ]
+  },
+  {
+    "id": "coax",
+    "word": "coax",
+    "pronunciation": "/kəʊks/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To gently persuade a person or animal to do something."],
+    "examples": [
+      "We used a piece of fish to coax the cat down from the tree.",
+      "She coaxed her shy son into joining the game."
+    ]
+  },
+  {
+    "id": "coda",
+    "word": "coda",
+    "pronunciation": "/ˈkəʊdə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["The final part of a piece of music, book or play."],
+    "examples": [
+      "The music slows down in the coda and ends very softly.",
+      "In a short coda, the writer tells us what happened twenty years later."
     ]
   },
   {
@@ -1215,6 +1987,57 @@
     ]
   },
   {
+    "id": "cogitate",
+    "word": "cogitate",
+    "pronunciation": "/ˈkɒdʒɪteɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To think carefully and seriously about something."],
+    "examples": [
+      "He needed a long walk to cogitate on the job offer.",
+      "While the others cogitated, she had already found the answer."
+    ]
+  },
+  {
+    "id": "cognisant",
+    "word": "cognisant",
+    "pronunciation": "/ˈkɒgnɪzənt/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Knowing about something and understanding it."],
+    "examples": [
+      "Drivers must be cognisant of the dangers of icy roads.",
+      "The company was fully cognisant of the problem but did nothing."
+    ]
+  },
+  {
+    "id": "coherent",
+    "word": "coherent",
+    "pronunciation": "/kəʊˈhɪərənt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Clear, sensible and easy to follow.",
+      "Able to speak clearly so that people understand."
+    ],
+    "examples": [
+      "Her essay makes a coherent argument from start to finish.",
+      "He was so tired that he was barely coherent on the phone."
+    ]
+  },
+  {
+    "id": "coin",
+    "word": "coin",
+    "pronunciation": "/kɔɪn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A small, round piece of metal that is used as money."],
+    "examples": [
+      "I found a one pound coin on the street.",
+      "You need a coin to use this machine."
+    ]
+  },
+  {
     "id": "coincidence",
     "word": "coincidence",
     "pronunciation": "/kəʊˈɪnsɪdəns/",
@@ -1226,6 +2049,18 @@
     "examples": [
       "By coincidence, my new neighbour went to the same school as me.",
       "It is no coincidence that sales rose after the advertising campaign."
+    ]
+  },
+  {
+    "id": "collaborate",
+    "word": "collaborate",
+    "pronunciation": "/kəˈlæbəreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To work with others to make or do something."],
+    "examples": [
+      "The two schools will collaborate on a science project.",
+      "He collaborated with a famous singer on his new album."
     ]
   },
   {
@@ -1260,6 +2095,20 @@
     ]
   },
   {
+    "id": "collateral",
+    "word": "collateral",
+    "pronunciation": "/kəˈlætərəl/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something a bank can take from you if you do not pay back a loan."
+    ],
+    "examples": [
+      "They used their house as collateral for the loan.",
+      "The bank refused to lend him money without collateral."
+    ]
+  },
+  {
     "id": "colleague",
     "word": "colleague",
     "pronunciation": "/ˈkɒliːg/",
@@ -1290,6 +2139,30 @@
     ]
   },
   {
+    "id": "collide",
+    "word": "collide",
+    "pronunciation": "/kəˈlaɪd/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To hit something or each other while moving."],
+    "examples": [
+      "Two cyclists collided on the narrow path.",
+      "If the ships collide, oil could leak into the sea."
+    ]
+  },
+  {
+    "id": "colloquial",
+    "word": "colloquial",
+    "pronunciation": "/kəˈləʊkwiəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Used in everyday talk but not in formal speech or writing."],
+    "examples": [
+      "In colloquial English, people often say 'kids' when they mean 'children'.",
+      "The book's colloquial style makes it feel like a chat with a friend."
+    ]
+  },
+  {
     "id": "collusion",
     "word": "collusion",
     "pronunciation": "/kəˈluːʒn/",
@@ -1301,6 +2174,69 @@
     "examples": [
       "The firms were fined for collusion over the price of building materials.",
       "Investigators found no evidence of collusion between the referee and the players."
+    ]
+  },
+  {
+    "id": "colony",
+    "word": "colony",
+    "pronunciation": "/ˈkɒləni/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A place controlled by another country, often far away.",
+      "A group of the same animals living together."
+    ],
+    "examples": [
+      "The island was a French colony for over a hundred years.",
+      "A colony of ants lives under that stone."
+    ]
+  },
+  {
+    "id": "colossal",
+    "word": "colossal",
+    "pronunciation": "/kəˈlɒsl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Extremely big or great."],
+    "examples": [
+      "A colossal statue of a lion stands outside the museum.",
+      "Building the bridge took a colossal amount of money."
+    ]
+  },
+  {
+    "id": "comb",
+    "word": "comb",
+    "pronunciation": "/kəʊm/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A flat object with thin teeth for making your hair tidy."],
+    "examples": [
+      "He keeps a small comb in his pocket.",
+      "Use this comb to make your hair tidy."
+    ]
+  },
+  {
+    "id": "combat",
+    "word": "combat",
+    "pronunciation": "/ˈkɒmbæt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Fighting, especially in a war."],
+    "examples": [
+      "The young soldiers had never been in combat before.",
+      "He was hurt in combat and flown to a hospital."
+    ]
+  },
+  {
+    "id": "combine",
+    "word": "combine",
+    "pronunciation": "/kəmˈbaɪn/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To join or mix two or more things together."],
+    "examples": [
+      "Combine the eggs, sugar and milk in a large bowl.",
+      "The two schools will combine to make one big school."
     ]
   },
   {
@@ -1335,6 +2271,18 @@
     ]
   },
   {
+    "id": "commemorate",
+    "word": "commemorate",
+    "pronunciation": "/kəˈmeməreɪt/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To do something special to remember a person or event."],
+    "examples": [
+      "A concert was held to commemorate the end of the war.",
+      "The statue commemorates the people who built the railway."
+    ]
+  },
+  {
     "id": "commensurate",
     "word": "commensurate",
     "pronunciation": "/kəˈmenʃərət/",
@@ -1365,6 +2313,54 @@
     ]
   },
   {
+    "id": "commodity",
+    "word": "commodity",
+    "pronunciation": "/kəˈmɒdəti/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Something that people buy and sell, such as oil or wheat."],
+    "examples": [
+      "Coffee is the country's most important commodity.",
+      "When one commodity costs more, such as oil, other prices often rise."
+    ]
+  },
+  {
+    "id": "commotion",
+    "word": "commotion",
+    "pronunciation": "/kəˈməʊʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Sudden noise and confusion."],
+    "examples": [
+      "I heard a commotion outside and ran to the window.",
+      "A fox caused a commotion among the chickens."
+    ]
+  },
+  {
+    "id": "companion",
+    "word": "companion",
+    "pronunciation": "/kəmˈpæniən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person or animal that you spend time or travel with."],
+    "examples": [
+      "His dog was his only companion on the long walk.",
+      "She needs a travel companion for her trip to India."
+    ]
+  },
+  {
+    "id": "compass",
+    "word": "compass",
+    "pronunciation": "/ˈkʌmpəs/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A tool that shows you which way is north."],
+    "examples": [
+      "Take a map and a compass when you walk in the mountains.",
+      "The compass showed that we were going north."
+    ]
+  },
+  {
     "id": "compassion",
     "word": "compassion",
     "pronunciation": "/kəmˈpæʃn/",
@@ -1376,6 +2372,18 @@
     "examples": [
       "The nurses treated every patient with patience and compassion.",
       "He showed great compassion towards the refugees arriving in the town."
+    ]
+  },
+  {
+    "id": "compel",
+    "word": "compel",
+    "pronunciation": "/kəmˈpel/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To force someone to do something."],
+    "examples": [
+      "The law can compel companies to share this information.",
+      "Heavy snow compelled us to stay another night."
     ]
   },
   {
@@ -1489,6 +2497,18 @@
     ]
   },
   {
+    "id": "composure",
+    "word": "composure",
+    "pronunciation": "/kəmˈpəʊʒə/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The ability to stay calm and in control of your feelings."],
+    "examples": [
+      "He lost his composure and began to cry during the speech.",
+      "She took a deep breath to regain her composure before going on stage."
+    ]
+  },
+  {
     "id": "compromise",
     "word": "compromise",
     "pronunciation": "/ˈkɒmprəmaɪz/",
@@ -1503,6 +2523,30 @@
     ]
   },
   {
+    "id": "compulsory",
+    "word": "compulsory",
+    "pronunciation": "/kəmˈpʌlsəri/",
+    "partOfSpeech": "adjective",
+    "level": "intermediate",
+    "meanings": ["Needing to be done because of a rule or law."],
+    "examples": [
+      "English and maths are compulsory subjects at our school.",
+      "Wearing a seat belt is compulsory in this country."
+    ]
+  },
+  {
+    "id": "compunction",
+    "word": "compunction",
+    "pronunciation": "/kəmˈpʌŋkʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A feeling of guilt about something bad you did or may do."],
+    "examples": [
+      "He lied to his boss without compunction and even smiled.",
+      "I felt no compunction about leaving the boring party early."
+    ]
+  },
+  {
     "id": "conceal",
     "word": "conceal",
     "pronunciation": "/kənˈsiːl/",
@@ -1512,6 +2556,33 @@
     "examples": [
       "He tried to conceal his disappointment, but his face gave him away.",
       "The cameras were concealed inside the smoke alarms."
+    ]
+  },
+  {
+    "id": "concede",
+    "word": "concede",
+    "pronunciation": "/kənˈsiːd/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To admit that something is true when you do not want to.",
+      "To admit that you have lost."
+    ],
+    "examples": [
+      "I had to concede that my brother was right after all.",
+      "The mayor conceded defeat before all the votes were counted."
+    ]
+  },
+  {
+    "id": "conceited",
+    "word": "conceited",
+    "pronunciation": "/kənˈsiːtɪd/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Too proud of how clever, good-looking or important you are."],
+    "examples": [
+      "He is so conceited that he has ten photos of himself on his desk.",
+      "It may sound conceited, but I think I am the best cook here."
     ]
   },
   {
@@ -1528,6 +2599,18 @@
     "examples": [
       "The museum was first conceived as a small local gallery.",
       "I cannot conceive of a world without music."
+    ]
+  },
+  {
+    "id": "concentrate",
+    "word": "concentrate",
+    "pronunciation": "/ˈkɒnsntreɪt/",
+    "partOfSpeech": "verb",
+    "level": "beginner",
+    "meanings": ["To think only about what you are doing."],
+    "examples": [
+      "I can't concentrate on my homework with the TV on.",
+      "Please be quiet, because your sister needs to concentrate."
     ]
   },
   {
@@ -1552,6 +2635,33 @@
     "examples": [
       "Keep your answers concise and to the point.",
       "The guide gives a concise history of the city in under fifty pages."
+    ]
+  },
+  {
+    "id": "conclave",
+    "word": "conclave",
+    "pronunciation": "/ˈkɒŋkleɪv/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A private or secret meeting, such as one to choose a pope."],
+    "examples": [
+      "Church leaders met in a conclave to choose the new pope.",
+      "The family held a conclave in the kitchen to plan the surprise."
+    ]
+  },
+  {
+    "id": "concoct",
+    "word": "concoct",
+    "pronunciation": "/kənˈkɒkt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To make a food or drink by mixing different things together.",
+      "To invent a story or excuse that is not true."
+    ],
+    "examples": [
+      "She concocted a tasty soup from the vegetables in the fridge.",
+      "He had to concoct an excuse for coming home so late."
     ]
   },
   {
@@ -1584,6 +2694,18 @@
     ]
   },
   {
+    "id": "condemn",
+    "word": "condemn",
+    "pronunciation": "/kənˈdem/",
+    "partOfSpeech": "verb",
+    "level": "intermediate",
+    "meanings": ["To say strongly that something is very bad or wrong."],
+    "examples": [
+      "Leaders from many countries condemned the attack.",
+      "Why do so few people condemn this cruel sport?"
+    ]
+  },
+  {
     "id": "condescending",
     "word": "condescending",
     "pronunciation": "/ˌkɒndɪˈsendɪŋ/",
@@ -1595,6 +2717,30 @@
     "examples": [
       "I hate the condescending way he explains things I already know.",
       "Her condescending smile made the new interns feel unwelcome."
+    ]
+  },
+  {
+    "id": "condolence",
+    "word": "condolence",
+    "pronunciation": "/kənˈdəʊləns/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["Kind words or feelings shared with someone after a death."],
+    "examples": [
+      "We sent a letter of condolence to his wife after he died.",
+      "Please give my condolences to the family after the funeral."
+    ]
+  },
+  {
+    "id": "condone",
+    "word": "condone",
+    "pronunciation": "/kənˈdəʊn/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To accept bad behaviour or say that it is all right."],
+    "examples": [
+      "The school does not condone bullying of any kind.",
+      "I understand why he lied, but I cannot condone it."
     ]
   },
   {
@@ -1642,6 +2788,30 @@
     ]
   },
   {
+    "id": "confiscate",
+    "word": "confiscate",
+    "pronunciation": "/ˈkɒnfɪskeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To take something away because someone broke a rule or law."],
+    "examples": [
+      "The teacher will confiscate any phone used in class.",
+      "Airport staff confiscated the knife they found in his bag."
+    ]
+  },
+  {
+    "id": "conflagration",
+    "word": "conflagration",
+    "pronunciation": "/ˌkɒnfləˈgreɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A very large fire that causes a lot of damage."],
+    "examples": [
+      "The conflagration destroyed half of the old wooden city in one night.",
+      "Strong winds turned a small kitchen fire into a conflagration."
+    ]
+  },
+  {
     "id": "conflate",
     "word": "conflate",
     "pronunciation": "/kənˈfleɪt/",
@@ -1653,6 +2823,36 @@
     "examples": [
       "The article conflates correlation with causation.",
       "It is a mistake to conflate disagreement with disrespect."
+    ]
+  },
+  {
+    "id": "confluence",
+    "word": "confluence",
+    "pronunciation": "/ˈkɒnfluəns/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "The place where two rivers meet and become one.",
+      "A time when different things or ideas come together."
+    ],
+    "examples": [
+      "The town was built at the confluence of two large rivers.",
+      "His music is a confluence of jazz, folk and classical styles."
+    ]
+  },
+  {
+    "id": "confront",
+    "word": "confront",
+    "pronunciation": "/kənˈfrʌnt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To speak directly to someone about something they did wrong.",
+      "To deal with a problem or difficult situation."
+    ],
+    "examples": [
+      "She decided to confront him about the missing money.",
+      "We must confront our fears to overcome them."
     ]
   },
   {
@@ -1671,6 +2871,42 @@
     ]
   },
   {
+    "id": "congenial",
+    "word": "congenial",
+    "pronunciation": "/kənˈdʒiːniəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Pleasant to be with or be in."],
+    "examples": [
+      "I work with congenial people who make every day fun.",
+      "The little café is a congenial place to meet friends."
+    ]
+  },
+  {
+    "id": "congenital",
+    "word": "congenital",
+    "pronunciation": "/kənˈdʒenɪtl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Present in a person from the time they are born."],
+    "examples": [
+      "The baby had an operation to repair a congenital heart problem.",
+      "Her hearing loss is congenital, so she has never heard music."
+    ]
+  },
+  {
+    "id": "conglomerate",
+    "word": "conglomerate",
+    "pronunciation": "/kənˈglɒmərət/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A very large company that owns many different businesses."],
+    "examples": [
+      "The conglomerate owns hotels, newspapers and a car factory.",
+      "A food conglomerate bought the family's small biscuit company."
+    ]
+  },
+  {
     "id": "conjecture",
     "word": "conjecture",
     "pronunciation": "/kənˈdʒektʃə/",
@@ -1685,6 +2921,21 @@
     ]
   },
   {
+    "id": "connive",
+    "word": "connive",
+    "pronunciation": "/kəˈnaɪv/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To work secretly with others to do something wrong.",
+      "To let something wrong happen without stopping it."
+    ],
+    "examples": [
+      "Two managers connived to hide the company's losses.",
+      "Guards who connive in an escape will lose their jobs."
+    ]
+  },
+  {
     "id": "connoisseur",
     "word": "connoisseur",
     "pronunciation": "/ˌkɒnəˈsɜː/",
@@ -1696,6 +2947,32 @@
     "examples": [
       "Even a connoisseur would struggle to tell the copy from the original painting.",
       "He is something of a connoisseur of fine cheeses."
+    ]
+  },
+  {
+    "id": "connotation",
+    "word": "connotation",
+    "pronunciation": "/ˌkɒnəˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A feeling or idea a word suggests, besides its basic meaning."
+    ],
+    "examples": [
+      "The word 'cheap' can have a negative connotation, suggesting poor quality.",
+      "For me, the smell of pine has a warm connotation of winter holidays."
+    ]
+  },
+  {
+    "id": "conquest",
+    "word": "conquest",
+    "pronunciation": "/ˈkɒŋkwest/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The act of taking control of a place by force."],
+    "examples": [
+      "After the conquest, the new king built castles across the country.",
+      "The army's conquest of the island took only three days."
     ]
   },
   {
@@ -1724,6 +3001,30 @@
     "examples": [
       "My conscience would not let me keep the money I found.",
       "She left the job with a clear conscience, knowing she had done her best."
+    ]
+  },
+  {
+    "id": "consecrate",
+    "word": "consecrate",
+    "pronunciation": "/ˈkɒnsɪkreɪt/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To make a place or thing holy in a religious ceremony."],
+    "examples": [
+      "The bishop came to consecrate the new church.",
+      "The land was consecrated so that people could be buried there."
+    ]
+  },
+  {
+    "id": "consecutive",
+    "word": "consecutive",
+    "pronunciation": "/kənˈsekjətɪv/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Following one after another, without a break."],
+    "examples": [
+      "It has rained for five consecutive days, from Monday to Friday.",
+      "The team won three consecutive games and then lost the fourth."
     ]
   },
   {
@@ -1796,6 +3097,71 @@
     ]
   },
   {
+    "id": "console",
+    "word": "console",
+    "pronunciation": "/kənˈsəʊl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make a sad or disappointed person feel better."],
+    "examples": [
+      "I tried to console my sister when her cat died.",
+      "The coach consoled the players after they lost the final."
+    ]
+  },
+  {
+    "id": "consolidate",
+    "word": "consolidate",
+    "pronunciation": "/kənˈsɒlɪdeɪt/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To join several things together to make one.",
+      "To make power, success or knowledge stronger."
+    ],
+    "examples": [
+      "The company will consolidate its three offices into one.",
+      "Regular practice helps to consolidate what you learn in class."
+    ]
+  },
+  {
+    "id": "consortium",
+    "word": "consortium",
+    "pronunciation": "/kənˈsɔːtiəm/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A group of companies or other organisations that work together on a project."
+    ],
+    "examples": [
+      "A consortium of five companies built the new airport.",
+      "The universities formed a consortium to share the cost of the project."
+    ]
+  },
+  {
+    "id": "conspicuous",
+    "word": "conspicuous",
+    "pronunciation": "/kənˈspɪkjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Very easy to see or notice."],
+    "examples": [
+      "His bright yellow hat made him conspicuous in the crowd.",
+      "Put the sign in a conspicuous place where everyone will see it."
+    ]
+  },
+  {
+    "id": "conspiracy",
+    "word": "conspiracy",
+    "pronunciation": "/kənˈspɪrəsi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A secret plan by a group of people to do something bad."],
+    "examples": [
+      "Three men were sent to prison for a conspiracy to rob a bank.",
+      "Police discovered a conspiracy to steal paintings from the museum."
+    ]
+  },
+  {
     "id": "consternation",
     "word": "consternation",
     "pronunciation": "/ˌkɒnstəˈneɪʃn/",
@@ -1824,6 +3190,18 @@
     ]
   },
   {
+    "id": "construe",
+    "word": "construe",
+    "pronunciation": "/kənˈstruː/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To understand something in one particular way."],
+    "examples": [
+      "She was tired, but he construed her silence as anger.",
+      "Some people may construe his joke as an insult."
+    ]
+  },
+  {
     "id": "consult",
     "word": "consult",
     "pronunciation": "/kənˈsʌlt/",
@@ -1837,6 +3215,32 @@
     "examples": [
       "You should consult a doctor if the pain continues.",
       "Residents were not consulted about the plans for the new road."
+    ]
+  },
+  {
+    "id": "consumer",
+    "word": "consumer",
+    "pronunciation": "/kənˈsjuːmə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person who buys or uses goods and services."],
+    "examples": [
+      "Lower prices are good news for the consumer.",
+      "Each consumer has the right to return a broken product."
+    ]
+  },
+  {
+    "id": "contagious",
+    "word": "contagious",
+    "pronunciation": "/kənˈteɪdʒəs/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Passing easily from person to person, like an illness or feeling."
+    ],
+    "examples": [
+      "Stay at home, because this illness is very contagious.",
+      "Her laughter was so contagious that soon we were all laughing."
     ]
   },
   {
@@ -1885,6 +3289,20 @@
     ]
   },
   {
+    "id": "contempt",
+    "word": "contempt",
+    "pronunciation": "/kənˈtempt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A strong feeling that someone or something deserves no respect."
+    ],
+    "examples": [
+      "She looked at the cruel man with contempt.",
+      "He has nothing but contempt for people who hurt animals."
+    ]
+  },
+  {
     "id": "contentious",
     "word": "contentious",
     "pronunciation": "/kənˈtenʃəs/",
@@ -1894,6 +3312,42 @@
     "examples": [
       "Immigration remains a contentious issue in the election.",
       "The plan to build on the park has proved highly contentious."
+    ]
+  },
+  {
+    "id": "contiguous",
+    "word": "contiguous",
+    "pronunciation": "/kənˈtɪgjuəs/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Touching or sharing a border with something else."],
+    "examples": [
+      "The two farms are contiguous, so only a fence lies between them.",
+      "They bought three contiguous pieces of land to make one big garden."
+    ]
+  },
+  {
+    "id": "contingency",
+    "word": "contingency",
+    "pronunciation": "/kənˈtɪndʒənsi/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["Something that might happen and that you should plan for."],
+    "examples": [
+      "Rain is a contingency we must plan for at an outdoor wedding.",
+      "The hospital has a plan for every contingency, even a power cut."
+    ]
+  },
+  {
+    "id": "contractor",
+    "word": "contractor",
+    "pronunciation": "/kənˈtræktə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A person or company paid to do a job for another."],
+    "examples": [
+      "The school hired a contractor to repair the roof.",
+      "She works for several companies as a contractor, not as an employee."
     ]
   },
   {
@@ -1909,6 +3363,20 @@
     "examples": [
       "I did not want to contradict my boss in front of the client.",
       "The new evidence contradicts the witness's earlier statement."
+    ]
+  },
+  {
+    "id": "contraindication",
+    "word": "contraindication",
+    "pronunciation": "/ˌkɒntrəˌɪndɪˈkeɪʃn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "A medical reason why someone should not have a medicine or treatment."
+    ],
+    "examples": [
+      "Being pregnant is a contraindication for this drug, as it may harm the baby.",
+      "Check for any contraindication before you give a patient a new medicine."
     ]
   },
   {
@@ -1962,6 +3430,18 @@
     ]
   },
   {
+    "id": "contusion",
+    "word": "contusion",
+    "pronunciation": "/kənˈtjuːʒn/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A medical word for a dark mark on the skin after a knock."],
+    "examples": [
+      "The fall left him with a purple contusion on his leg.",
+      "No bones were broken, but the doctor noted one large contusion."
+    ]
+  },
+  {
     "id": "conundrum",
     "word": "conundrum",
     "pronunciation": "/kəˈnʌndrəm/",
@@ -1977,6 +3457,20 @@
     ]
   },
   {
+    "id": "convalesce",
+    "word": "convalesce",
+    "pronunciation": "/ˌkɒnvəˈles/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": [
+      "To rest and slowly get better after an illness or operation."
+    ],
+    "examples": [
+      "After her operation, she went to the coast to convalesce.",
+      "He convalesced at home for a month before going back to work."
+    ]
+  },
+  {
     "id": "convenient",
     "word": "convenient",
     "pronunciation": "/kənˈviːniənt/",
@@ -1989,6 +3483,18 @@
     "examples": [
       "Would Tuesday afternoon be convenient for a meeting?",
       "The flat is in a convenient spot, just two minutes from the station."
+    ]
+  },
+  {
+    "id": "converge",
+    "word": "converge",
+    "pronunciation": "/kənˈvɜːdʒ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To come from different directions and meet in one place."],
+    "examples": [
+      "The three paths converge at a small bridge.",
+      "Thousands of fans converged on the stadium before the match."
     ]
   },
   {
@@ -2019,6 +3525,18 @@
     "examples": [
       "He convinced the jury that he had been at home all evening.",
       "I finally convinced my dad to try the new restaurant."
+    ]
+  },
+  {
+    "id": "convivial",
+    "word": "convivial",
+    "pronunciation": "/kənˈvɪviəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Friendly and fun, with people enjoying being together."],
+    "examples": [
+      "There was a convivial mood as old friends shared food and stories.",
+      "He is a convivial host who makes every guest feel welcome."
     ]
   },
   {
@@ -2076,6 +3594,107 @@
     ]
   },
   {
+    "id": "copper",
+    "word": "copper",
+    "pronunciation": "/ˈkɒpə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A soft, red-brown metal that is often used in wires."],
+    "examples": [
+      "The wires in our house are made of copper.",
+      "This old pan is made of copper."
+    ]
+  },
+  {
+    "id": "copyright",
+    "word": "copyright",
+    "pronunciation": "/ˈkɒpiraɪt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The legal right to control who can use a book, song or film."
+    ],
+    "examples": [
+      "The writer owns the copyright, so you must ask her first.",
+      "Using the song without permission breaks copyright law."
+    ]
+  },
+  {
+    "id": "cordial",
+    "word": "cordial",
+    "pronunciation": "/ˈkɔːdiəl/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Polite and friendly, but often quite formal."],
+    "examples": [
+      "The two leaders had a cordial meeting and shook hands.",
+      "We are not close friends, but we keep things cordial at work."
+    ]
+  },
+  {
+    "id": "corner",
+    "word": "corner",
+    "pronunciation": "/ˈkɔːnə/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["The place where two walls, lines or streets meet."],
+    "examples": [
+      "There is a chair in the corner of the room.",
+      "Turn left at the next corner."
+    ]
+  },
+  {
+    "id": "cornice",
+    "word": "cornice",
+    "pronunciation": "/ˈkɔːnɪs/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A decorated edge where a wall meets the ceiling or roof."],
+    "examples": [
+      "The ceiling has a white cornice with carved leaves.",
+      "Birds had built a nest on the stone cornice under the roof."
+    ]
+  },
+  {
+    "id": "cornucopia",
+    "word": "cornucopia",
+    "pronunciation": "/ˌkɔːnjuˈkəʊpiə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A large amount of many different good things."],
+    "examples": [
+      "The market is a cornucopia of fresh fruit, bread and cheese.",
+      "Her attic was a cornucopia of old toys, books and costumes."
+    ]
+  },
+  {
+    "id": "corollary",
+    "word": "corollary",
+    "pronunciation": "/kəˈrɒləri/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Something that happens because of something else.",
+      "An idea that must be true because another idea is true."
+    ],
+    "examples": [
+      "More traffic is a corollary of building more houses here.",
+      "If every child has a right to learn, free schools are a corollary."
+    ]
+  },
+  {
+    "id": "corporeal",
+    "word": "corporeal",
+    "pronunciation": "/kɔːˈpɔːriəl/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Having a body, or connected with the body."],
+    "examples": [
+      "The ghost in the story is not corporeal, so it walks through walls.",
+      "Monks often gave up corporeal pleasures such as rich food."
+    ]
+  },
+  {
     "id": "correspond",
     "word": "correspond",
     "pronunciation": "/ˌkɒrəˈspɒnd/",
@@ -2088,6 +3707,20 @@
     "examples": [
       "The figures in the report do not correspond with our own records.",
       "The two scientists corresponded for years before they finally met."
+    ]
+  },
+  {
+    "id": "corridor",
+    "word": "corridor",
+    "pronunciation": "/ˈkɒrɪdɔː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A long, narrow space inside a building with doors to different rooms."
+    ],
+    "examples": [
+      "My office is at the end of the corridor, on the left.",
+      "Please do not run in the school corridors."
     ]
   },
   {
@@ -2149,6 +3782,18 @@
     ]
   },
   {
+    "id": "cotton",
+    "word": "cotton",
+    "pronunciation": "/ˈkɒtn/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A soft, light cloth made from a plant."],
+    "examples": [
+      "I wear cotton shirts in summer because they are cool.",
+      "This dress is made of cotton, so it is easy to wash."
+    ]
+  },
+  {
     "id": "cough",
     "word": "cough",
     "pronunciation": "/kɒf/",
@@ -2158,6 +3803,72 @@
     "examples": [
       "The smoke made everyone in the room cough.",
       "He was coughing all night, so I made him some honey and lemon."
+    ]
+  },
+  {
+    "id": "countenance",
+    "word": "countenance",
+    "pronunciation": "/ˈkaʊntənəns/",
+    "partOfSpeech": "verb",
+    "level": "professional",
+    "meanings": ["To accept something or allow it to happen."],
+    "examples": [
+      "The school will not countenance cheating of any kind.",
+      "Her father refused to countenance the idea of her leaving home."
+    ]
+  },
+  {
+    "id": "counterfeit",
+    "word": "counterfeit",
+    "pronunciation": "/ˈkaʊntəfɪt/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Made to look exactly like something real in order to trick people."
+    ],
+    "examples": [
+      "The shop would not take the note because it was counterfeit.",
+      "Police found hundreds of counterfeit watches in the van."
+    ]
+  },
+  {
+    "id": "counterpart",
+    "word": "counterpart",
+    "pronunciation": "/ˈkaʊntəpɑːt/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "A person or thing with the same job or place somewhere else."
+    ],
+    "examples": [
+      "The French president met her German counterpart in Berlin.",
+      "City schools are often bigger than their village counterparts."
+    ]
+  },
+  {
+    "id": "countryside",
+    "word": "countryside",
+    "pronunciation": "/ˈkʌntrisaɪd/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["Land with fields, trees and farms, away from towns."],
+    "examples": [
+      "We often walk in the countryside at weekends.",
+      "My grandparents live in a small house in the countryside."
+    ]
+  },
+  {
+    "id": "couplet",
+    "word": "couplet",
+    "pronunciation": "/ˈkʌplət/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": [
+      "Two lines of poetry together, usually with matching end sounds."
+    ],
+    "examples": [
+      "The last couplet of the poem rhymes 'night' with 'light'.",
+      "He wrote a funny couplet about his cat on her birthday card."
     ]
   },
   {
@@ -2197,6 +3908,18 @@
     ]
   },
   {
+    "id": "covert",
+    "word": "covert",
+    "pronunciation": "/ˈkʌvət/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Done in secret so that others do not know about it."],
+    "examples": [
+      "The spy was sent on a covert mission to find the hidden base.",
+      "Covert cameras filmed the thieves without them knowing."
+    ]
+  },
+  {
     "id": "covet",
     "word": "covet",
     "pronunciation": "/ˈkʌvɪt/",
@@ -2208,6 +3931,32 @@
     "examples": [
       "He had always coveted his neighbour's vintage sports car.",
       "The award is one of the most coveted prizes in journalism."
+    ]
+  },
+  {
+    "id": "crab",
+    "word": "crab",
+    "pronunciation": "/kræb/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A sea animal with a hard shell and ten legs."],
+    "examples": [
+      "A small crab was walking across the sand.",
+      "Crabs usually walk sideways on the beach."
+    ]
+  },
+  {
+    "id": "craft",
+    "word": "craft",
+    "pronunciation": "/krɑːft/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "An activity in which you make things skilfully with your hands."
+    ],
+    "examples": [
+      "Her favourite craft is making bowls from wood.",
+      "He learned the craft of making shoes from his father."
     ]
   },
   {
@@ -2227,6 +3976,30 @@
     ]
   },
   {
+    "id": "craven",
+    "word": "craven",
+    "pronunciation": "/ˈkreɪvən/",
+    "partOfSpeech": "adjective",
+    "level": "professional",
+    "meanings": ["Not at all brave, in a shameful way."],
+    "examples": [
+      "It was craven of the captain to leave the ship before his passengers.",
+      "His craven silence let the bullies win."
+    ]
+  },
+  {
+    "id": "creature",
+    "word": "creature",
+    "pronunciation": "/ˈkriːtʃə/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["Any living thing that can move, but not a plant."],
+    "examples": [
+      "Many strange creatures live at the bottom of the ocean.",
+      "A tiny creature with six legs was hiding under the leaf."
+    ]
+  },
+  {
     "id": "credible",
     "word": "credible",
     "pronunciation": "/ˈkredəbl/",
@@ -2236,6 +4009,18 @@
     "examples": [
       "The police received a credible threat against the stadium.",
       "She is a credible candidate with years of experience in local politics."
+    ]
+  },
+  {
+    "id": "creditor",
+    "word": "creditor",
+    "pronunciation": "/ˈkredɪtə/",
+    "partOfSpeech": "noun",
+    "level": "professional",
+    "meanings": ["A person or company that someone owes money to."],
+    "examples": [
+      "The shop closed with debts to more than one creditor.",
+      "He sold his car to pay back his biggest creditor."
     ]
   },
   {
@@ -2260,6 +4045,21 @@
     "examples": [
       "Deer are crepuscular animals, most often seen at the edges of the day.",
       "The painting captures the crepuscular light over the marshes."
+    ]
+  },
+  {
+    "id": "cringe",
+    "word": "cringe",
+    "pronunciation": "/krɪndʒ/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": [
+      "To feel very embarrassed about something.",
+      "To move back because you are afraid."
+    ],
+    "examples": [
+      "I cringe when I hear my own voice in a video.",
+      "The dog cringed when the man raised his hand."
     ]
   },
   {
@@ -2293,6 +4093,18 @@
     ]
   },
   {
+    "id": "criterion",
+    "word": "criterion",
+    "pronunciation": "/kraɪˈtɪəriən/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A rule or fact used to judge or decide something."],
+    "examples": [
+      "Price is not the only criterion when we choose a hotel.",
+      "The main criterion for the job is experience with children."
+    ]
+  },
+  {
     "id": "criticise",
     "word": "criticise",
     "pronunciation": "/ˈkrɪtɪsaɪz/",
@@ -2304,6 +4116,44 @@
     "examples": [
       "The council was criticised for closing the swimming pool.",
       "It is easy to criticise, but much harder to offer a better idea."
+    ]
+  },
+  {
+    "id": "crocodile",
+    "word": "crocodile",
+    "pronunciation": "/ˈkrɒkədaɪl/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": [
+      "A large, dangerous animal with sharp teeth that lives near water."
+    ],
+    "examples": [
+      "The crocodile opened its mouth and showed its teeth.",
+      "Do not swim here, because there is a crocodile in the river."
+    ]
+  },
+  {
+    "id": "crop",
+    "word": "crop",
+    "pronunciation": "/krɒp/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A plant that farmers grow for food, such as rice."],
+    "examples": [
+      "Rice is the most important crop in this area.",
+      "The farmers lost their crops because there was no rain."
+    ]
+  },
+  {
+    "id": "crow",
+    "word": "crow",
+    "pronunciation": "/krəʊ/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A large, black bird that makes a loud noise."],
+    "examples": [
+      "A black crow was sitting on the fence.",
+      "The crow made a loud noise and flew away."
     ]
   },
   {
@@ -2346,6 +4196,30 @@
     ]
   },
   {
+    "id": "crux",
+    "word": "crux",
+    "pronunciation": "/krʌks/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": ["The most important or difficult part of a problem."],
+    "examples": [
+      "The crux of the problem is that we have no money left.",
+      "We talked for an hour before we reached the crux of the matter."
+    ]
+  },
+  {
+    "id": "cryptic",
+    "word": "cryptic",
+    "pronunciation": "/ˈkrɪptɪk/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Having a hidden meaning that is hard to understand."],
+    "examples": [
+      "She left a cryptic note that said only 'Follow the birds'.",
+      "His answer was so cryptic that nobody knew if he meant yes or no."
+    ]
+  },
+  {
     "id": "culminate",
     "word": "culminate",
     "pronunciation": "/ˈkʌlmɪneɪt/",
@@ -2372,6 +4246,21 @@
     ]
   },
   {
+    "id": "culprit",
+    "word": "culprit",
+    "pronunciation": "/ˈkʌlprɪt/",
+    "partOfSpeech": "noun",
+    "level": "advanced",
+    "meanings": [
+      "A person who has done something wrong.",
+      "The thing that causes a problem."
+    ],
+    "examples": [
+      "Someone ate the cake, and the dog was the culprit.",
+      "My back hurts, and I think my old chair is the culprit."
+    ]
+  },
+  {
     "id": "cultivate",
     "word": "cultivate",
     "pronunciation": "/ˈkʌltɪveɪt/",
@@ -2384,6 +4273,33 @@
     "examples": [
       "Farmers here have cultivated rice on the terraces for centuries.",
       "She worked hard to cultivate good relationships with local suppliers."
+    ]
+  },
+  {
+    "id": "cumbersome",
+    "word": "cumbersome",
+    "pronunciation": "/ˈkʌmbəsəm/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": [
+      "Large, heavy and hard to carry or move.",
+      "Slow and difficult to do or use."
+    ],
+    "examples": [
+      "The old camera was too cumbersome to take on holiday.",
+      "Asking for a new passport used to be a cumbersome process."
+    ]
+  },
+  {
+    "id": "cunning",
+    "word": "cunning",
+    "pronunciation": "/ˈkʌnɪŋ/",
+    "partOfSpeech": "adjective",
+    "level": "advanced",
+    "meanings": ["Clever at tricking people to get what you want."],
+    "examples": [
+      "The cunning fox tricked the bird into dropping its food.",
+      "They thought of a cunning plan to get in without paying."
     ]
   },
   {
@@ -2427,6 +4343,18 @@
     ]
   },
   {
+    "id": "curfew",
+    "word": "curfew",
+    "pronunciation": "/ˈkɜːfjuː/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["A rule that people must stay indoors after a certain time."],
+    "examples": [
+      "During the curfew, nobody could leave home after eight at night.",
+      "The army ended the curfew when the streets became safe again."
+    ]
+  },
+  {
     "id": "curious",
     "word": "curious",
     "pronunciation": "/ˈkjʊəriəs/",
@@ -2456,6 +4384,32 @@
     ]
   },
   {
+    "id": "currency",
+    "word": "currency",
+    "pronunciation": "/ˈkʌrənsi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": ["The type of money that a country uses."],
+    "examples": [
+      "The currency used in Japan is the yen.",
+      "You can change your money into the local currency at the airport."
+    ]
+  },
+  {
+    "id": "curriculum",
+    "word": "curriculum",
+    "pronunciation": "/kəˈrɪkjələm/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "All the subjects that are taught at a school or on a course."
+    ],
+    "examples": [
+      "The school added cooking to the curriculum this year.",
+      "Art is an important part of the curriculum for young children."
+    ]
+  },
+  {
     "id": "cursory",
     "word": "cursory",
     "pronunciation": "/ˈkɜːsəri/",
@@ -2465,6 +4419,18 @@
     "examples": [
       "Even a cursory glance at the accounts revealed serious problems.",
       "The inspector made only a cursory check of the kitchen."
+    ]
+  },
+  {
+    "id": "curtail",
+    "word": "curtail",
+    "pronunciation": "/kɜːˈteɪl/",
+    "partOfSpeech": "verb",
+    "level": "advanced",
+    "meanings": ["To make something shorter or smaller, or to limit it."],
+    "examples": [
+      "We had to curtail our holiday because my son was ill.",
+      "The new law will curtail the power of big companies."
     ]
   },
   {
@@ -2483,6 +4449,18 @@
     ]
   },
   {
+    "id": "curve",
+    "word": "curve",
+    "pronunciation": "/kɜːv/",
+    "partOfSpeech": "noun",
+    "level": "beginner",
+    "meanings": ["A line or shape that bends like part of a circle."],
+    "examples": [
+      "Slow down, because there is a curve in the road.",
+      "She drew a curve on the paper to make a smile."
+    ]
+  },
+  {
     "id": "cushion",
     "word": "cushion",
     "pronunciation": "/ˈkʊʃn/",
@@ -2495,6 +4473,21 @@
     "examples": [
       "She piled cushions on the sofa so we could all sit comfortably.",
       "Their savings provided a cushion when he lost his job."
+    ]
+  },
+  {
+    "id": "custody",
+    "word": "custody",
+    "pronunciation": "/ˈkʌstədi/",
+    "partOfSpeech": "noun",
+    "level": "intermediate",
+    "meanings": [
+      "The legal right or duty to care for a child.",
+      "The state of being held by the police or in prison."
+    ],
+    "examples": [
+      "After the divorce, the parents shared custody of their son.",
+      "Police kept the man in custody until his trial."
     ]
   },
   {
